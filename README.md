@@ -4,6 +4,15 @@ Personal AI-powered production studio for creating original, funny, emotional, a
 
 > This workspace is **not** a website, SaaS application, frontend dashboard, or backend server. It is a structured local media production workspace.
 
+## Video previews
+
+Each silent loop shows 4.5 seconds of a fictional football parody. Click a preview to open it separately.
+
+| Manchester United’s Christmas Disaster | Both Feet on the Floor | The Never-Ending Race |
+| :---: | :---: | :---: |
+| [![A Christmas cake and a 17th-place sign greet United](docs/previews/christmas-disaster.gif)](docs/previews/christmas-disaster.gif) | [![A substitute watches the ball from the bench](docs/previews/both-feet.gif)](docs/previews/both-feet.gif) | [![Pelé shoots as the goalkeeper dives](docs/previews/never-ending-race.gif)](docs/previews/never-ending-race.gif) |
+| Full cut · 53 seconds | Full cut · 26 seconds | Full cut · 40 seconds |
+
 ## Restoring a clone
 
 Git tracks studio scripts, workflow skills, plans, research notes, manifests and selected artwork. Keep a separate backup of the local media library. A fresh clone needs the original audio, reference recordings and any omitted episode artwork before rerendering. Restore those files to the paths in the episode manifests. Local credentials, analytics, dependencies, backups and exported videos also stay outside Git.
