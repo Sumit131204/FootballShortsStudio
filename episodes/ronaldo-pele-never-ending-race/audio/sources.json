@@ -1,0 +1,222 @@
+{
+  "crowd": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/crowd.wav",
+    "source": "assets/sound-effects/ronaldo_pele/3022.wav",
+    "source_sha256": "f289617541c8ba4027345a3b30a277f4be42bb036135847b1e1076ddc981f27c",
+    "sha256": "0882fef45c0711852826f9e536b920e4c19ef2cd0f779cf02cdb56e2d076ccda",
+    "offset": 0,
+    "seconds": 2.0,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "kick": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav",
+    "source": "assets/sound-effects/ronaldo_pele/2108.wav",
+    "source_sha256": "ab761dc7126ca1f0425dbd1b0cea3ccbab71ff156602d0a6953a140b8c55f659",
+    "sha256": "543056ed4c472e78ac0b890cbd32abbb55eb7447005a07d677989712a8fa09a6",
+    "offset": 0,
+    "seconds": 0.8949,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "air": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/air.wav",
+    "source": "assets/sound-effects/ronaldo_pele/1490.wav",
+    "source_sha256": "2f914dcec1276107b888557e2e33043396cff10adad9e7b6f6adf93cc011c08b",
+    "sha256": "d7c86296380b63c39ef926e89ca4536d0166c723081f0d49d936054810a14123",
+    "offset": 0,
+    "seconds": 0.6,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "dive": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/dive.wav",
+    "source": "assets/sound-effects/ronaldo_pele/2498.wav",
+    "source_sha256": "fc7f137b2c85b5b730ee41bf32eb3747e6d0ee039a9344af8f6cfc6342e92e54",
+    "sha256": "792c38135dea0a885f37d14db4d32f24828929a9946f03a0c729a73552d9548e",
+    "offset": 0,
+    "seconds": 0.8891,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "plant": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/plant.wav",
+    "source": "assets/sound-effects/ronaldo_pele/1922.wav",
+    "source_sha256": "2050df8162220a7441a65ba80a2722255278eddca24ae3c4ca84a290c880df0e",
+    "sha256": "d98443e98286c3c156d5c77469998ef263ae52b8322a825099bf266656aebe38",
+    "offset": 0,
+    "seconds": 0.6268,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "steps": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/steps.wav",
+    "source": "assets/sound-effects/ronaldo_pele/1921.wav",
+    "source_sha256": "7f3437fc38af17b98f935a66218b9388dae85f9ca7ab542a92a98dd163ff0a95",
+    "sha256": "6dce780699796109c22af46763a440043cdfaf66366e6951f19cc607348e5de2",
+    "offset": 0,
+    "seconds": 1.9868,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "pant": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/pant.wav",
+    "source": "assets/sound-effects/ronaldo_pele/2232.wav",
+    "source_sha256": "6780bbb99a70f3a208862b991f304406804be63b20afa95b2cc11d28fb9f18d8",
+    "sha256": "23d2a4c42a6cc393afad242aa4c8a9ff1f3e7537e16365fe31455841b9c8f30a",
+    "offset": 0,
+    "seconds": 3.0,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "sip": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/sip.wav",
+    "source": "assets/sound-effects/ronaldo_pele/3207.wav",
+    "source_sha256": "d6ca8f974ed60c0af5ab967dd8b2b6099f90b131021223d5361af4e120f24d07",
+    "sha256": "1ab302b12c93dc58d6daa7e88964007ee3f144385ea3c5f02f357bc680086f4e",
+    "offset": 0,
+    "seconds": 0.9976,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "wind": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/wind.wav",
+    "source": "assets/sound-effects/ronaldo_pele/2658.wav",
+    "source_sha256": "63e6d732995dfe4cc646ea1edc7d6352559e337b75106c72266a97edf0412d3f",
+    "sha256": "7d1eab3ae804a97fbcc81079d1671c5992274ebe447443ead2593e914fef107a",
+    "offset": 0,
+    "seconds": 7.9994,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "click": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/click.wav",
+    "source": "assets/sound-effects/ronaldo_pele/1131.wav",
+    "source_sha256": "13942dc42ffb05e54ed4788a6c42db421bcb414c0f3ab83def8479bc313282aa",
+    "sha256": "5c9ae8c2ae00362ede565cc6f25cef35e028f6928de92cba9aae16a95e8473de",
+    "offset": 0,
+    "seconds": 0.6863,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "cup": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/cup.wav",
+    "source": "assets/sound-effects/ronaldo_pele/3166.wav",
+    "source_sha256": "c0f64ebdc6c90b96d68936a3e5a4d77e7c7fbd760d8fe4c43d8f45b0bf393d19",
+    "sha256": "c30d49d918394942db83566319cf188c7b0eee1a5eaf830aeb20ae1bee590d80",
+    "offset": 0,
+    "seconds": 1.0,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "drop": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/drop.wav",
+    "source": "assets/sound-effects/ronaldo_pele/534.wav",
+    "source_sha256": "6469aaa79a1c7e2437b73ee286e04585b1513d455469f19e9ef3db1ff5d21beb",
+    "sha256": "24b81eeb22c5ad9e063939cec1b1c9b32f970a2515d24acc31a2f4b43edaa9a3",
+    "offset": 0,
+    "seconds": 0.6388,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "cloud": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/cloud.wav",
+    "source": "assets/sound-effects/ronaldo_pele/534.wav",
+    "source_sha256": "6469aaa79a1c7e2437b73ee286e04585b1513d455469f19e9ef3db1ff5d21beb",
+    "sha256": "6301ced4853f6a36de8086b2cda287f824eaf95259beda2d27f0040a072fbbe0",
+    "offset": 0,
+    "seconds": 1.498,
+    "tempo": 1,
+    "license": "Mixkit SFX Free"
+  },
+  "net": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/net.wav",
+    "source": "episodes/after-you-001/audio/sfx_net_swish.wav",
+    "source_sha256": "d5b31b615f1ce1eb15c43749460bf6eb56ca9aa5b73ccf1bdf7d66606ba173c9",
+    "sha256": "933537f69b1e7b5d111a1b8752bea5569cb4b813708a92c20f09190140aa1cdb",
+    "offset": 1.54,
+    "seconds": 0.5287,
+    "tempo": 1,
+    "license": "studio original"
+  },
+  "ding": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/ding.wav",
+    "source": "episodes/after-you-001/audio/sfx_onside_ding.wav",
+    "source_sha256": "dce8909a7352b895d72f4edb39e5086591ed6997c13004b30c58954625ed3f3e",
+    "sha256": "20e36b1feae743228c0ae100b6efb70af1df64dbb8c7abe01993a15343d92ff4",
+    "offset": 0,
+    "seconds": 1.5,
+    "tempo": 1,
+    "license": "studio original"
+  },
+  "day": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/day.wav",
+    "source": "episodes/after-you-001/audio/ambience_daylight.wav",
+    "source_sha256": "51c3965cd76191f2ba85a16a510b61bb095ad7431cbe2a95d885a1056c3d372e",
+    "sha256": "ca462581608e2f775ebb3132e526def5eabad33c5e4833c13d6ea5dece1f9d79",
+    "offset": 0,
+    "seconds": 6.0,
+    "tempo": 1,
+    "license": "studio original"
+  },
+  "siuuu": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/siuuu.wav",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/music-6s-fb8b0af6f612.wav",
+    "source_sha256": "b16a3353e8645fbee4cfb89840a5ec29f704abf3b9b95b752a0d25adc715091c",
+    "sha256": "34c1b67219006d4e9d5f304ccd5294a4dec3a9da43fe7bf652ede60915d5be46",
+    "offset": 0,
+    "seconds": 1.5201,
+    "tempo": 1.18,
+    "license": "Sound output terms"
+  },
+  "retired": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/retired.wav",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/music-6s-fb8b0af6f612.wav",
+    "source_sha256": "b16a3353e8645fbee4cfb89840a5ec29f704abf3b9b95b752a0d25adc715091c",
+    "sha256": "f4fe1ee9289766ddf24e60edcdacda4a4a9b79764f35da22f1eaab2d24b7de16",
+    "offset": 2.84,
+    "seconds": 2.4287,
+    "tempo": 1.16,
+    "license": "Sound output terms"
+  },
+  "counts": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/counts.wav",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/music-6s-165ad2dfc433.wav",
+    "source_sha256": "fb5297287062b2bff42c685edc47bbd80ed6d368338719298abc9c13fdf76086",
+    "sha256": "45dc8b43c915cb4242a27a22e9b458f0e1b5d97cffc6041c19d6935464f28750",
+    "offset": 0.15,
+    "seconds": 1.9771,
+    "tempo": 1,
+    "license": "Sound output terms"
+  },
+  "earth": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/earth.wav",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/music-6s-165ad2dfc433.wav",
+    "source_sha256": "fb5297287062b2bff42c685edc47bbd80ed6d368338719298abc9c13fdf76086",
+    "sha256": "9503507d5221c06e67d08fdf4da79f34d8eae5d9f6d30ef3e99f8ae2695f714a",
+    "offset": 3.25,
+    "seconds": 2.4324,
+    "tempo": 1.11,
+    "license": "Sound output terms"
+  },
+  "brass": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/brass.wav",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/music-3s-92bc587aad7a.wav",
+    "source_sha256": "ad8992d5e6218092a54c542c7dd63a54ca4299d6b217e2cb7b6b3f612bbf8786",
+    "sha256": "522ba4a0b5c775b98cb6c2f061339b3b0a6e10881d31be9e37b5aabdb72c363c",
+    "offset": 0,
+    "seconds": 2.5434,
+    "tempo": 1,
+    "license": "Sound output terms"
+  },
+  "buzz": {
+    "path": "episodes/ronaldo-pele-never-ending-race/audio/buzz.wav",
+    "source": "assets/sound-effects/ronaldo_pele/1152.wav",
+    "source_sha256": "d1eb06ceff0c8e6475cb7cdda9d8c1f379855656a2491a4ce8718b05572a4593",
+    "sha256": "7ae47ebd15d1b2df6382feee27608eef7a6b4202eb9dfe89c10bd97340e1a687",
+    "offset": 0.05,
+    "seconds": 0.3669,
+    "tempo": 1.35,
+    "license": "Mixkit SFX Free"
+  }
+}

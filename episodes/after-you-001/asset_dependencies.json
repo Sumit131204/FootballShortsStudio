@@ -1,0 +1,121 @@
+{
+  "ambience_daylight": [],
+  "danny_welbeck": [
+    "danny_welbeck_source"
+  ],
+  "danny_welbeck_expr_alert": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_expr_amused": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_expr_awkward": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_expr_confused": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_expr_embarrassed": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_expr_nervous": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_expr_shocked": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_expr_suspicious": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_gesture_after_you": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_hesitate_freeze": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_point_goal": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_source": [],
+  "danny_welbeck_step_back_a": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_step_back_b": [
+    "danny_welbeck"
+  ],
+  "danny_welbeck_turn_to_goal": [
+    "danny_welbeck"
+  ],
+  "flashback_blue_wash": [],
+  "joao_pedro": [
+    "joao_pedro_source"
+  ],
+  "joao_pedro_applaud_clap": [
+    "joao_pedro"
+  ],
+  "joao_pedro_applaud_open": [
+    "joao_pedro"
+  ],
+  "joao_pedro_expr_alert": [
+    "joao_pedro"
+  ],
+  "joao_pedro_expr_amused": [
+    "joao_pedro"
+  ],
+  "joao_pedro_expr_awkward": [
+    "joao_pedro"
+  ],
+  "joao_pedro_expr_confused": [
+    "joao_pedro"
+  ],
+  "joao_pedro_expr_nervous": [
+    "joao_pedro"
+  ],
+  "joao_pedro_expr_shocked": [
+    "joao_pedro"
+  ],
+  "joao_pedro_expr_suspicious": [
+    "joao_pedro"
+  ],
+  "joao_pedro_gesture_after_you": [
+    "joao_pedro"
+  ],
+  "joao_pedro_hesitate_freeze": [
+    "joao_pedro"
+  ],
+  "joao_pedro_source": [],
+  "joao_pedro_step_back_a": [
+    "joao_pedro"
+  ],
+  "joao_pedro_step_back_b": [
+    "joao_pedro"
+  ],
+  "joao_pedro_turn_to_goal": [
+    "joao_pedro"
+  ],
+  "music_cheeky_bass": [],
+  "prop_chalk_line": [],
+  "prop_football": [],
+  "prop_mannequin_row": [],
+  "prop_offside_card_joao": [],
+  "prop_offside_card_welbeck": [],
+  "prop_onside_badge": [],
+  "prop_practice_goal": [],
+  "prop_practice_goal_ripple": [],
+  "prop_sweat_drop": [],
+  "sfx_backsteps": [],
+  "sfx_freeze_skid": [],
+  "sfx_net_swish": [],
+  "sfx_onside_ding": [],
+  "sfx_slow_claps": [],
+  "sfx_var_cards": [],
+  "touch_ground_and_goal": [
+    "danny_welbeck",
+    "joao_pedro",
+    "prop_football",
+    "prop_practice_goal",
+    "prop_practice_goal_ripple"
+  ],
+  "training_pitch_day": [],
+  "training_pitch_goal": []
+}

@@ -1,0 +1,75 @@
+{
+  "character_id": "joao_pedro",
+  "character_name": "João Pedro",
+  "aliases": [
+    "João Pedro",
+    "Joao Pedro",
+    "Joao",
+    "João",
+    "Pedro",
+    "Joao Pedro 9"
+  ],
+  "role": "striker",
+  "appearance_period": "2026-27 Chelsea home kit, user-supplied portrait reference",
+  "status": "legacy",
+  "style_reference": false,
+  "master": "assets/characters/joao_pedro/master/front.png",
+  "face_characteristics": "Youthful elongated oval face, warm medium-brown/tan complexion, softly arched dark brows, warm dark brown eyes, slender straight nose, full expressive lips with friendly slight toothy smile, thin neat dark mustache and compact chin goatee.",
+  "hairstyle": "Black cornrow braids parted front-to-back with small loose braid tails peeking behind the neck",
+  "body_proportions": "Master 682x1024 RGBA; poses flipped LEFT and normalized to 640x800 (foot baseline y=772, crisp upright #9); heads 512x512 centered",
+  "outfit": "Crestless Chelsea 2026/27 Bright Royal Blue polo-collar shirt #9 with Midwest Gold trim, blue shorts with gold trim, blue socks with gold/white bands, black/blue/gold boots",
+  "national_team": "Brazil",
+  "colour_palette": "Warm medium-brown/tan skin, black cornrow braids, Bright Royal Blue kit, Midwest Gold accents, crisp white #9",
+  "line_style": "Tapered near-black ink with fine interior contours and warm dimensional cel shading",
+  "author": "FootballShortsStudio (user-supplied master & externally generated atlases)",
+  "license": "User-supplied portrait reference, master, and externally generated sprite atlases for internal studio production. Original reference photography rights not independently cleared for redistribution.",
+  "research_date": "2026-12-24",
+  "sources": [
+    "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa"
+  ],
+  "reference": "assets/characters/incoming/joao_pedro_reference.png (user-supplied); archived 3/4 joao_pedro_reference_3q.png",
+  "generation_prompt": "Master + 4x2 whole-head expression atlas + 4x2 action pose atlas matching Bruno master B style and Welbeck #18 kit palette (#9).",
+  "generation_method": "User-supplied master & 2 atlases, sliced/cleaned/flipped-LEFT with upright #9 restoration via episodes/after-you-001/process_atlases.py & polish_poses.py.",
+  "expression_library": {
+    "alert": "assets/characters/joao_pedro/aligned-sprites/alert.png",
+    "nervous": "assets/characters/joao_pedro/aligned-sprites/nervous.png",
+    "awkward": "assets/characters/joao_pedro/aligned-sprites/awkward.png",
+    "amused": "assets/characters/joao_pedro/aligned-sprites/amused.png",
+    "shocked": "assets/characters/joao_pedro/aligned-sprites/shocked.png",
+    "suspicious": "assets/characters/joao_pedro/aligned-sprites/suspicious.png",
+    "confused": "assets/characters/joao_pedro/aligned-sprites/confused.png",
+    "laugh": "assets/characters/joao_pedro/aligned-sprites/laugh.png"
+  },
+  "pose_library": {
+    "stand_neutral": "assets/characters/joao_pedro/master/front.png",
+    "step_back_a": "assets/characters/joao_pedro/poses/step_back_a.png",
+    "step_back_b": "assets/characters/joao_pedro/poses/step_back_b.png",
+    "gesture_after_you": "assets/characters/joao_pedro/poses/gesture_after_you.png",
+    "hesitate_freeze": "assets/characters/joao_pedro/poses/hesitate_freeze.png",
+    "turn_to_goal": "assets/characters/joao_pedro/poses/turn_to_goal.png",
+    "point_goal": "assets/characters/joao_pedro/poses/point_goal.png",
+    "applaud_clap": "assets/characters/joao_pedro/poses/applaud_clap.png",
+    "shrug_smirk": "assets/characters/joao_pedro/poses/shrug_smirk.png"
+  },
+  "sequences": {},
+  "rig": {
+    "canvas": [
+      682,
+      1024
+    ],
+    "pose_canvas": [
+      640,
+      800
+    ],
+    "pose_baseline_y": 772,
+    "head_canvas": [
+      512,
+      512
+    ],
+    "head_mode": "replace",
+    "alignment": []
+  },
+  "quality": "All 17 files (master + 8 heads + 8 flipped-LEFT poses with upright #9) visually inspected PASS. Mini goal & burst ticks removed. Missing applaud_open (local palm-separation edit rejected due to occluded palm geometry).",
+  "animation_readiness": "1 pose missing for natural open->clap cycle: applaud_open.png (applaud_clap.png ready).",
+  "design_standard": "legacy"
+}

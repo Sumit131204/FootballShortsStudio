@@ -1,0 +1,61 @@
+{
+  "episode": "example-only",
+  "fps": 30,
+  "beats": [
+    {
+      "scene": "S01",
+      "frame": 0,
+      "end_frame": 28,
+      "intent": "breakthrough",
+      "sound": "crowd",
+      "role": "support",
+      "cause": "The far stand is visible",
+      "listener": "Keeper",
+      "tail": "Run down before boot contact"
+    },
+    {
+      "scene": "S01",
+      "frame": 28,
+      "end_frame": 39,
+      "intent": "breakthrough",
+      "sound": "kick",
+      "role": "lead",
+      "cause": "Boot meets ball",
+      "listener": "Keeper",
+      "tail": "Keep the attack and short body"
+    },
+    {
+      "scene": "S01",
+      "frame": 43,
+      "end_frame": 59,
+      "intent": "contact",
+      "sound": "post",
+      "role": "lead",
+      "cause": "Ball strikes the upright",
+      "listener": "Keeper",
+      "tail": "Ring decays before the glance"
+    },
+    {
+      "scene": "S01",
+      "frame": 59,
+      "end_frame": 73,
+      "intent": "alliance",
+      "sound": "quiet",
+      "role": "quiet",
+      "cause": "Keeper and striker notice the rebound together",
+      "listener": "Keeper",
+      "tail": "No carry across the glance"
+    },
+    {
+      "scene": "S01",
+      "frame": 73,
+      "end_frame": 92,
+      "intent": "misfire",
+      "sound": "squeak",
+      "role": "lead",
+      "cause": "Both brake on the indoor floor",
+      "listener": "Keeper",
+      "tail": "End before the cut"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "character_id": "florian_wirtz",
+  "name": "Florian Wirtz",
+  "role": "provider",
+  "aliases": [
+    "Wirtz"
+  ],
+  "nationality": "German",
+  "club": "Liverpool",
+  "national_team": "Germany",
+  "career_context": "Fictional breakfast following 19 December 2026, see episode story.md",
+  "period": "December 2026",
+  "research_date": "2026-12-24",
+  "kit": {
+    "number": null,
+    "shirt": "Claret zip jacket, cream piping",
+    "shorts": "",
+    "socks": "",
+    "accessories": ""
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181.jpg",
+      "author": "Bryan Berlin",
+      "published": "2026-07-07",
+      "taken": "2026-06-25",
+      "retrieved": "2026-12-24",
+      "angle": "Front three-quarter, raised short fringe with a stray curl, compressed brows over deep eyes",
+      "inspected": true,
+      "rights": "CC BY-SA 4.0. Research only. No user-supplied identity material.",
+      "observations": "Front three-quarter, raised short fringe with a stray curl, compressed brows over deep eyes."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-006.jpg",
+      "author": "Bryan Berlin",
+      "published": "2026-07-07",
+      "taken": "2026-06-25",
+      "retrieved": "2026-12-24",
+      "angle": "Turned right in warmup",
+      "inspected": true,
+      "rights": "CC BY-SA 4.0. Research only. No user-supplied identity material.",
+      "observations": "Turned right in warmup. Close sides, straight bridge and a long chin line."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-140.jpg",
+      "author": "Bryan Berlin",
+      "published": "2026-07-07",
+      "taken": "2026-06-25",
+      "retrieved": "2026-12-24",
+      "angle": "Running and alert",
+      "inspected": true,
+      "rights": "CC BY-SA 4.0. Research only. No user-supplied identity material.",
+      "observations": "Running and alert. Wide eyes under high forehead, small open oval mouth, shoulders pitched forward."
+    }
+  ],
+  "features": {
+    "face_shape": "Narrow cheek to tapered chin",
+    "head_structure": "Confirm from supplied views",
+    "hairline": "Confirm from supplied views",
+    "hairstyle": "Short forward fringe, broken central curl, close sides",
+    "hair_colour": "Brown",
+    "forehead": "Confirm from supplied views",
+    "brow_shape": "Confirm from supplied views",
+    "brow_thickness": "Confirm from supplied views",
+    "eye_shape": "Deep set under low brows",
+    "eye_spacing": "Confirm from supplied views",
+    "nose_shape": "Straight narrow bridge",
+    "nose_size": "Confirm from supplied views",
+    "cheekbones": "Confirm from supplied views",
+    "jawline": "Confirm from supplied views",
+    "chin": "Confirm from supplied views",
+    "mouth": "Confirm from supplied views",
+    "smile": "Confirm from supplied views",
+    "teeth": "Confirm from supplied views",
+    "facial_hair": "Light shadow only",
+    "skin_tone": "Confirm from supplied views",
+    "distinctive_features": "High fringe break, fine lips and small pointed chin"
+  },
+  "description": "Narrow cheek to tapered chin. Short forward fringe, broken central curl, close sides. High fringe break, fine lips and small pointed chin",
+  "uncertainties": [
+    "December grooming unverified",
+    "Side-leading expressions are performance direction only",
+    "No supplied animation reference"
+  ]
+}

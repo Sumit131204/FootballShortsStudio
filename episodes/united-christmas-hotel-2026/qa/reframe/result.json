@@ -1,0 +1,508 @@
+{
+  "tech": {
+    "sha256": "0c599d43f4fe69c51438bfbd4efd097bfce830f5e69b71888a37e1531c0c8003",
+    "duration": 50.0,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "level": 31,
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 720,
+        "height": 1280,
+        "coded_width": 720,
+        "coded_height": 1280,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 768000,
+        "duration": "50.000000",
+        "bit_rate": "1371369",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1500",
+        "extradata_size": 45,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "seek_preroll": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2400000,
+        "duration": "50.000000",
+        "bit_rate": "130278",
+        "nb_frames": "2345",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "decoded": true,
+    "preview_spec": true,
+    "final_spec": false,
+    "lufs": "-15.86",
+    "peak": "-1.64",
+    "silence": [
+      "silence_start: 0.596146",
+      "silence_end: 1.000021",
+      "silence_start: 4.723208",
+      "silence_end: 5.133542",
+      "silence_start: 8.415625",
+      "silence_end: 9.500292",
+      "silence_start: 11.09725",
+      "silence_end: 11.501146",
+      "silence_start: 12.199917",
+      "silence_end: 12.500396",
+      "silence_start: 18.604396",
+      "silence_end: 19.200375",
+      "silence_start: 21.192333",
+      "silence_end: 22.068312",
+      "silence_start: 22.759",
+      "silence_end: 23.133396",
+      "silence_start: 23.673333",
+      "silence_end: 25.101146",
+      "silence_start: 25.976458",
+      "silence_end: 26.433417",
+      "silence_start: 27.1325",
+      "silence_end: 28.3675",
+      "silence_start: 28.934958",
+      "silence_end: 29.833813",
+      "silence_start: 39.33225",
+      "silence_end: 40.366896",
+      "silence_start: 41.463917",
+      "silence_end: 42.534417",
+      "silence_start: 42.895292",
+      "silence_end: 43.534",
+      "silence_start: 44.796208",
+      "silence_end: 46.200063",
+      "silence_start: 47.049958",
+      "silence_end: 48.600042",
+      "silence_start: 48.632354",
+      "silence_end: 50"
+    ]
+  },
+  "cues": 58,
+  "sync": [
+    [
+      30,
+      0,
+      1.0
+    ],
+    [
+      30,
+      0,
+      1.0
+    ],
+    [
+      47,
+      0,
+      0.9997
+    ],
+    [
+      48,
+      0,
+      0.9998
+    ],
+    [
+      62,
+      0,
+      1.0
+    ],
+    [
+      104,
+      0,
+      1.0
+    ],
+    [
+      114,
+      0,
+      0.9996
+    ],
+    [
+      114,
+      0,
+      0.9996
+    ],
+    [
+      114,
+      0,
+      0.9996
+    ],
+    [
+      154,
+      0,
+      0.9999
+    ],
+    [
+      187,
+      0,
+      0.9999
+    ],
+    [
+      242,
+      0,
+      1.0
+    ],
+    [
+      285,
+      0,
+      1.0
+    ],
+    [
+      285,
+      0,
+      1.0
+    ],
+    [
+      345,
+      0,
+      0.9999
+    ],
+    [
+      375,
+      0,
+      1.0
+    ],
+    [
+      375,
+      0,
+      1.0
+    ],
+    [
+      436,
+      0,
+      1.0
+    ],
+    [
+      465,
+      0,
+      1.0
+    ],
+    [
+      495,
+      0,
+      1.0
+    ],
+    [
+      505,
+      0,
+      1.0
+    ],
+    [
+      532,
+      0,
+      1.0
+    ],
+    [
+      545,
+      0,
+      1.0
+    ],
+    [
+      576,
+      0,
+      1.0
+    ],
+    [
+      577,
+      0,
+      1.0
+    ],
+    [
+      590,
+      0,
+      0.9999
+    ],
+    [
+      604,
+      0,
+      1.0
+    ],
+    [
+      662,
+      0,
+      0.9999
+    ],
+    [
+      694,
+      0,
+      0.9999
+    ],
+    [
+      694,
+      0,
+      0.9999
+    ],
+    [
+      753,
+      0,
+      0.9999
+    ],
+    [
+      761,
+      0,
+      0.9999
+    ],
+    [
+      793,
+      0,
+      0.9999
+    ],
+    [
+      851,
+      0,
+      1.0
+    ],
+    [
+      859,
+      0,
+      0.9999
+    ],
+    [
+      895,
+      0,
+      0.999
+    ],
+    [
+      895,
+      0,
+      0.999
+    ],
+    [
+      912,
+      0,
+      0.9998
+    ],
+    [
+      948,
+      0,
+      0.9983
+    ],
+    [
+      985,
+      0,
+      1.0
+    ],
+    [
+      985,
+      0,
+      1.0
+    ],
+    [
+      1013,
+      0,
+      0.9997
+    ],
+    [
+      1041,
+      0,
+      1.0
+    ],
+    [
+      1054,
+      0,
+      1.0
+    ],
+    [
+      1080,
+      0,
+      1.0
+    ],
+    [
+      1106,
+      0,
+      1.0
+    ],
+    [
+      1131,
+      0,
+      0.9996
+    ],
+    [
+      1131,
+      0,
+      0.9996
+    ],
+    [
+      1165,
+      0,
+      0.9999
+    ],
+    [
+      1211,
+      0,
+      1.0
+    ],
+    [
+      1276,
+      0,
+      0.9959
+    ],
+    [
+      1306,
+      0,
+      0.9996
+    ],
+    [
+      1308,
+      0,
+      0.9998
+    ],
+    [
+      1332,
+      0,
+      0.999
+    ],
+    [
+      1332,
+      0,
+      0.999
+    ],
+    [
+      1386,
+      0,
+      1.0
+    ],
+    [
+      1458,
+      0,
+      0.9998
+    ]
+  ],
+  "frames": [
+    29,
+    30,
+    31,
+    46,
+    47,
+    48,
+    113,
+    114,
+    115,
+    185,
+    186,
+    187,
+    241,
+    242,
+    243,
+    435,
+    436,
+    437,
+    464,
+    465,
+    466,
+    544,
+    545,
+    546,
+    661,
+    662,
+    663,
+    693,
+    694,
+    695,
+    894,
+    895,
+    896,
+    1012,
+    1013,
+    1014,
+    1040,
+    1041,
+    1042,
+    1251,
+    1252,
+    1253,
+    1275,
+    1276,
+    1277,
+    1305,
+    1306,
+    1307,
+    1331,
+    1332,
+    1333,
+    1457,
+    1458,
+    1459
+  ],
+  "release": false
+}

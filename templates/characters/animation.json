@@ -1,0 +1,169 @@
+{
+  "fps": 30,
+  "preview": [
+    540,
+    960
+  ],
+  "final": [
+    1080,
+    1920
+  ],
+  "timeline": "asset_plan.json",
+  "frames": 90,
+  "performance": [
+    {
+      "scene": "S01",
+      "actor": "",
+      "intention": "",
+      "emotion": "",
+      "focus": "",
+      "gaze": "",
+      "expression": "",
+      "posture": "",
+      "hands": "",
+      "weight": "",
+      "timing": "",
+      "intensity": "",
+      "relationship": "",
+      "objects": ""
+    }
+  ],
+  "tracks": [
+    {
+      "id": "set",
+      "scene": "S01",
+      "keys": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "size": [
+        540,
+        960
+      ],
+      "frame_events": [
+        [
+          0,
+          "background_id"
+        ]
+      ],
+      "z": 0
+    },
+    {
+      "id": "body",
+      "scene": "S01",
+      "actor": "",
+      "sequence": "action_sequence",
+      "mode": "headless",
+      "size": [
+        1024,
+        1536
+      ],
+      "keys": [
+        [
+          0,
+          0,
+          0,
+          0.5,
+          0
+        ]
+      ],
+      "z": 1
+    },
+    {
+      "id": "head",
+      "scene": "S01",
+      "actor": "",
+      "sequence": "expression_sequence",
+      "mode": "full_head",
+      "cleared_base": "body",
+      "parent": "body",
+      "keys": [
+        [
+          0,
+          505,
+          540,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -248,
+        -565
+      ],
+      "size": [
+        496,
+        679
+      ],
+      "z": 2
+    }
+  ],
+  "camera": [
+    {
+      "start": 0,
+      "end": 90,
+      "cut": "hard",
+      "shot": "medium",
+      "why": "",
+      "keys": [
+        [
+          0,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "continuity": {
+        "axis": "",
+        "order": "",
+        "gaze": "",
+        "movement": "",
+        "scale": "",
+        "light": "",
+        "set": "",
+        "prop": ""
+      },
+      "move_reason": ""
+    }
+  ],
+  "beats": {},
+  "contacts": [],
+  "effects": [],
+  "captions": [],
+  "audio": [],
+  "mix": {},
+  "qa": {},
+  "creative_version": 3,
+  "acting_beats": [
+    {
+      "character": "",
+      "trigger": "",
+      "knowledge": "",
+      "intent": "",
+      "previous": "",
+      "state": "",
+      "personality": "",
+      "relationship": "",
+      "significance": "",
+      "reason": "",
+      "gaze": "",
+      "head": "",
+      "body": "",
+      "drawing": "",
+      "drawing_track": "head",
+      "trigger_frame": 0,
+      "perception": 0,
+      "realization": 0,
+      "delay": 0,
+      "transition": 0,
+      "hold": 1,
+      "intensity": "subtle",
+      "sync": []
+    }
+  ]
+}

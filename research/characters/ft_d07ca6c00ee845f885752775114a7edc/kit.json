@@ -1,0 +1,36 @@
+[
+  {
+    "finding": {
+      "number": 10,
+      "shirt": "navy with blue sleeves",
+      "shorts": "white",
+      "socks": "red",
+      "accessories": ""
+    },
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg",
+        "published": "2018-07-16",
+        "context": "CC BY-SA 3.0, observation only"
+      }
+    ],
+    "period": "July 2018",
+    "checked": "2026-12-24",
+    "confidence": "low",
+    "club": ""
+  },
+  {
+    "period": "2025/26",
+    "club": "Real Madrid",
+    "finding": "Real Madrid 2025/26 number 10. White home interpretation. Trim and badge simplified.",
+    "confidence": "medium",
+    "checked": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=hiE9hIrefNw",
+        "published": "2025-07-30",
+        "context": "Number report July 30 2025"
+      }
+    ]
+  }
+]

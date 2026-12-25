@@ -1,0 +1,4 @@
+interface:
+  display_name: "Football Sound Finder"
+  short_description: "Find football effects and plan music or quiet for each beat"
+  default_prompt: "Use $football-sound-finder to match the selected Short to local sound effects, original music direction and deliberate quiet. Show rights and gaps."

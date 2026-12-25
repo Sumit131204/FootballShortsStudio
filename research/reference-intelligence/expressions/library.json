@@ -1,0 +1,248 @@
+{
+  "basis": "Original rehearsal suggestions at 30fps. Choose one intention. Adjust to the task and allow skipped steps.",
+  "modes": [
+    {
+      "anticipation": "pause task",
+      "transition": 8,
+      "hold": 36,
+      "recovery": "resume or cut"
+    },
+    {
+      "anticipation": "look first",
+      "transition": 4,
+      "hold": 18,
+      "recovery": "redirect once"
+    },
+    {
+      "anticipation": "brace",
+      "transition": 6,
+      "hold": 22,
+      "recovery": "release fingers"
+    },
+    {
+      "anticipation": "compress",
+      "transition": 3,
+      "hold": 15,
+      "recovery": "settle weight"
+    }
+  ],
+  "states": {
+    "neutral": {
+      "reason": "task continues",
+      "face": "level gaze, loose lids, resting lip",
+      "body": "stack neck, level shoulders, busy fingers",
+      "cue": "air",
+      "mode": 0
+    },
+    "curiosity": {
+      "reason": "new detail",
+      "face": "near pupil first, lift near brow, part lips",
+      "body": "chin leads, stop one hand",
+      "cue": "tick",
+      "mode": 1
+    },
+    "suspicion": {
+      "reason": "claim conflicts",
+      "face": "side glance, one low brow, lip skew",
+      "body": "chin in, shoulder screens object",
+      "cue": "quiet",
+      "mode": 1
+    },
+    "confusion": {
+      "reason": "two competing targets",
+      "face": "alternate focus once, uneven arches, slack jaw",
+      "body": "tip head, turn palm up",
+      "cue": "question inflection",
+      "mode": 1
+    },
+    "realization": {
+      "reason": "evidence connects",
+      "face": "lock gaze, lift inner brow, lip parts",
+      "body": "neck forward, hand arrested",
+      "cue": "drop bed",
+      "mode": 1
+    },
+    "disbelief": {
+      "reason": "impossible result",
+      "face": "stare through raised lid, tiny O",
+      "body": "retract head, elbows suspended",
+      "cue": "hollow knock",
+      "mode": 2
+    },
+    "awkward silence": {
+      "reason": "no answer",
+      "face": "avoid eyes, flat brows, sealed lips",
+      "body": "long still spine, half offered hand",
+      "cue": "room",
+      "mode": 0
+    },
+    "embarrassment": {
+      "reason": "witness notices",
+      "face": "glance down, peaked brow, tucked lip",
+      "body": "hide jaw between shoulders, release grip",
+      "cue": "cloth",
+      "mode": 0
+    },
+    "nervous laughter": {
+      "reason": "cover a mistake",
+      "face": "dart then fix, lifted inner brow, pinched grin",
+      "body": "short neck, one hand rubs sleeve",
+      "cue": "one breath",
+      "mode": 1
+    },
+    "sarcasm": {
+      "reason": "obvious pretense",
+      "face": "half lid, high outer brow, one corner up",
+      "body": "tilt away, open palm",
+      "cue": "dry tap",
+      "mode": 0
+    },
+    "smug satisfaction": {
+      "reason": "advantage confirmed",
+      "face": "closed lids, relaxed brow, closed rising lip",
+      "body": "chin high, elbows out, hands on hips",
+      "cue": "short chuckle",
+      "mode": 0
+    },
+    "jealousy": {
+      "reason": "other wins",
+      "face": "off-axis pupils, angled brow, pressed corners",
+      "body": "neck cranes from behind, fist hidden",
+      "cue": "distant cheer",
+      "mode": 1
+    },
+    "pride": {
+      "reason": "recognition",
+      "face": "gaze high, clear brow, restrained grin",
+      "body": "lengthen spine, spread hands",
+      "cue": "lift",
+      "mode": 2
+    },
+    "happiness": {
+      "reason": "relief arrives",
+      "face": "soft crescent eyes, high cheeks, parted grin",
+      "body": "lean in, open arms",
+      "cue": "exhale",
+      "mode": 2
+    },
+    "extreme celebration": {
+      "reason": "decisive success",
+      "face": "eyes squeezed, brows up, broad jaw",
+      "body": "chest leads, arms fan, planted landing",
+      "cue": "crowd",
+      "mode": 3
+    },
+    "frustration": {
+      "reason": "attempt fails",
+      "face": "return gaze, knit brow, clenched molars",
+      "body": "shoulders forward, squeeze prop",
+      "cue": "grunt",
+      "mode": 2
+    },
+    "controlled anger": {
+      "reason": "boundary crossed",
+      "face": "fixed pupils, low brows, horizontal teeth",
+      "body": "short neck, fist by thigh",
+      "cue": "quiet",
+      "mode": 0
+    },
+    "rage": {
+      "reason": "restraint breaks",
+      "face": "stare, V brows, deep jaw cavity",
+      "body": "neck projects, elbows out, grip tight",
+      "cue": "single bark",
+      "mode": 3
+    },
+    "disappointment": {
+      "reason": "expectation fails",
+      "face": "look down, inner brow high, low corners",
+      "body": "head sinks, fingers uncurl",
+      "cue": "falling air",
+      "mode": 0
+    },
+    "sadness": {
+      "reason": "loss recognized",
+      "face": "low lids, tent brow, trembling lip",
+      "body": "bow spine, hands seek support",
+      "cue": "breath",
+      "mode": 0
+    },
+    "dramatic crying": {
+      "reason": "loss public",
+      "face": "crushed lids, furrowed brow, wide tongue cavity",
+      "body": "jaw tips back, neck arcs, hands spread",
+      "cue": "one wail",
+      "mode": 3
+    },
+    "fear": {
+      "reason": "threat approaches",
+      "face": "pupils up, high brow, thin open teeth",
+      "body": "chin back, palms guard",
+      "cue": "inhale",
+      "mode": 2
+    },
+    "panic": {
+      "reason": "escape closes",
+      "face": "snap to exit, lifted brow, uneven gape",
+      "body": "torso turns first, reach clear",
+      "cue": "rush",
+      "mode": 3
+    },
+    "shock": {
+      "reason": "instant contradiction",
+      "face": "small fixed pupils, peaked brow, dropped jaw",
+      "body": "head recoils, fingers splay",
+      "cue": "hit then space",
+      "mode": 3
+    },
+    "exhaustion": {
+      "reason": "effort spent",
+      "face": "heavy lids, sag brow, lip open",
+      "body": "neck hangs, hands on knees",
+      "cue": "breath",
+      "mode": 0
+    },
+    "deadpan acceptance": {
+      "reason": "inevitable repeat",
+      "face": "steady pupils, flat brow, shut mouth",
+      "body": "return upright, palm lowers",
+      "cue": "quiet",
+      "mode": 0
+    },
+    "mockery": {
+      "reason": "rival exposed",
+      "face": "squint at target, tilted brow, tooth wedge",
+      "body": "chin juts, pointing hand",
+      "cue": "laugh",
+      "mode": 2
+    },
+    "mischief": {
+      "reason": "concealed intention",
+      "face": "side glance, single arch, corner hook",
+      "body": "hunch over hidden hand",
+      "cue": "soft click",
+      "mode": 1
+    },
+    "guilt": {
+      "reason": "caught",
+      "face": "avert gaze, high inner brow, lip in",
+      "body": "chin folds, wrists cross",
+      "cue": "swallow",
+      "mode": 0
+    },
+    "false confidence": {
+      "reason": "risk denied",
+      "face": "wide staring lids, lifted arch, rigid teeth",
+      "body": "puff chest, hands stiff",
+      "cue": "forced laugh",
+      "mode": 1
+    },
+    "emotional defeat": {
+      "reason": "last remedy fails",
+      "face": "unfocused pupils, brow collapses, slack jaw",
+      "body": "curl forward, arms fall",
+      "cue": "bed out",
+      "mode": 0
+    }
+  }
+}

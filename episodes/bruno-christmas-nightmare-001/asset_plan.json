@@ -1,0 +1,816 @@
+{
+  "fps": 30,
+  "clock": "absolute zero-based frames, held until next event",
+  "story": "story.md",
+  "status": "draft",
+  "blocking_assets": [
+    "User-provided Ronaldo source for requested animated likeness. Keep fictional stand-in until available."
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0,
+      "end_sec": 4,
+      "camera": "Front medium, push into dream",
+      "interaction": "Reporter brings mic towards Bruno. He signals upward.",
+      "props": [
+        "mic",
+        "score",
+        "arrow"
+      ],
+      "characters": [
+        {
+          "name": "Bruno Fernandes",
+          "master": "assets/characters/bruno_fernandes/master/front.png",
+          "expression_sequence": [
+            [
+              0,
+              "confident"
+            ],
+            [
+              27,
+              "half_blink"
+            ],
+            [
+              28,
+              "closed_blink"
+            ],
+            [
+              30,
+              "half_blink"
+            ],
+            [
+              31,
+              "confident"
+            ]
+          ],
+          "action_sequence": [
+            [
+              0,
+              "stand"
+            ],
+            [
+              60,
+              "raise arm"
+            ],
+            [
+              115,
+              "settle"
+            ]
+          ],
+          "action": "Answer with gesture",
+          "head_direction": "toward reporter",
+          "eye_gaze": "forward",
+          "blink": "27-31",
+          "mouth": "grin",
+          "missing_assets": [],
+          "reusable_assets": [
+            "assets/characters/bruno_fernandes/master/front.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confident.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/half_blink.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/closed_blink.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/half_blink.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confident.png"
+          ],
+          "generation_prompts": [],
+          "expression_states": {
+            "initial": "confident",
+            "intermediate": [
+              "half_blink",
+              "closed_blink",
+              "half_blink"
+            ],
+            "final": "confident"
+          },
+          "action_states": {
+            "initial": "stand",
+            "intermediate": [
+              "raise arm"
+            ],
+            "final": "settle"
+          }
+        },
+        {
+          "name": "Reporter",
+          "master": "assets/characters/christmas_reporter/master/front.png",
+          "expression_sequence": [
+            [
+              0,
+              "questioning"
+            ]
+          ],
+          "action_sequence": [
+            [
+              0,
+              "lean"
+            ],
+            [
+              25,
+              "mic forward"
+            ],
+            [
+              72,
+              "withdraw"
+            ]
+          ],
+          "action": "Question Bruno",
+          "head_direction": "left",
+          "eye_gaze": "Bruno",
+          "blink": "none",
+          "mouth": "closed",
+          "missing_assets": [],
+          "reusable_assets": [
+            "assets/characters/christmas_reporter/master/front.png",
+            "episodes/bruno-christmas-nightmare-001/art/cast.png"
+          ],
+          "generation_prompts": [],
+          "expression_states": {
+            "initial": "questioning",
+            "intermediate": [],
+            "final": "questioning"
+          },
+          "action_states": {
+            "initial": "lean",
+            "intermediate": [
+              "mic forward"
+            ],
+            "final": "withdraw"
+          }
+        }
+      ],
+      "prop_source": "episodes/bruno-christmas-nightmare-001/props.py"
+    },
+    {
+      "scene_id": "S02",
+      "start_sec": 4,
+      "end_sec": 9,
+      "camera": "Full frontal wide",
+      "interaction": "The rank card extends into nineteen steps above Bruno.",
+      "props": [
+        "ladder",
+        "rank cards"
+      ],
+      "characters": [
+        {
+          "name": "Bruno Fernandes",
+          "master": "assets/characters/bruno_fernandes/master/front.png",
+          "expression_sequence": [
+            [
+              120,
+              "confident"
+            ],
+            [
+              180,
+              "smile_fades"
+            ],
+            [
+              228,
+              "confused"
+            ]
+          ],
+          "action_sequence": [
+            [
+              120,
+              "stand"
+            ],
+            [
+              177,
+              "tilt up"
+            ],
+            [
+              265,
+              "brace"
+            ]
+          ],
+          "action": "Look to top rung",
+          "head_direction": "up right",
+          "eye_gaze": "up right",
+          "blink": "none",
+          "mouth": "silent",
+          "missing_assets": [
+            "look_up_right"
+          ],
+          "reusable_assets": [
+            "assets/characters/bruno_fernandes/master/front.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confident.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+            "assets/characters/bruno_fernandes/poses/brace.png"
+          ],
+          "generation_prompts": [
+            {
+              "id": "look_up_right",
+              "path": "assets/characters/incoming/bruno_fernandes_look_up_right.png",
+              "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the look up right variant for Look to top rung. Direction up right, gaze up right, camera Full frontal wide. Match the neighboring states [[120, 'confident'], [180, 'smile_fades'], [228, 'confused']] and [[120, 'stand'], [177, 'tilt up'], [265, 'brace']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+            }
+          ],
+          "expression_states": {
+            "initial": "confident",
+            "intermediate": [
+              "smile_fades"
+            ],
+            "final": "confused"
+          },
+          "action_states": {
+            "initial": "stand",
+            "intermediate": [
+              "tilt up"
+            ],
+            "final": "brace"
+          }
+        }
+      ],
+      "prop_source": "episodes/bruno-christmas-nightmare-001/props.py"
+    },
+    {
+      "scene_id": "S03",
+      "start_sec": 9,
+      "end_sec": 15,
+      "camera": "Wide lateral climb",
+      "interaction": "Sack pulls Bruno down as the rails buckle.",
+      "props": [
+        "ladder",
+        "MAN UNITED sack"
+      ],
+      "characters": [
+        {
+          "name": "Bruno Fernandes",
+          "master": "assets/characters/bruno_fernandes/master/front.png",
+          "expression_sequence": [
+            [
+              270,
+              "determined"
+            ],
+            [
+              285,
+              "grit"
+            ],
+            [
+              382,
+              "startled"
+            ],
+            [
+              403,
+              "shock"
+            ]
+          ],
+          "action_sequence": [
+            [
+              270,
+              "brace"
+            ],
+            [
+              285,
+              "reach"
+            ],
+            [
+              305,
+              "brace"
+            ],
+            [
+              321,
+              "reach"
+            ],
+            [
+              342,
+              "brace"
+            ],
+            [
+              355,
+              "reach"
+            ],
+            [
+              382,
+              "slip"
+            ],
+            [
+              432,
+              "stand"
+            ]
+          ],
+          "action": "Pull, strain and recoil",
+          "head_direction": "right",
+          "eye_gaze": "upper rung then down",
+          "blink": "none",
+          "mouth": "baked into full poses",
+          "missing_assets": [],
+          "reusable_assets": [
+            "assets/characters/bruno_fernandes/master/front.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/startled.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/shock.png",
+            "assets/characters/bruno_fernandes/poses/brace.png",
+            "assets/characters/bruno_fernandes/poses/reach.png",
+            "assets/characters/bruno_fernandes/poses/brace.png",
+            "assets/characters/bruno_fernandes/poses/reach.png",
+            "assets/characters/bruno_fernandes/poses/brace.png",
+            "assets/characters/bruno_fernandes/poses/reach.png",
+            "assets/characters/bruno_fernandes/poses/slip.png"
+          ],
+          "generation_prompts": [],
+          "expression_states": {
+            "initial": "determined",
+            "intermediate": [
+              "grit",
+              "startled"
+            ],
+            "final": "shock"
+          },
+          "action_states": {
+            "initial": "brace",
+            "intermediate": [
+              "reach",
+              "brace",
+              "reach",
+              "brace",
+              "reach",
+              "slip"
+            ],
+            "final": "stand"
+          }
+        }
+      ],
+      "prop_source": "episodes/bruno-christmas-nightmare-001/props.py"
+    },
+    {
+      "scene_id": "S04",
+      "start_sec": 15,
+      "end_sec": 21,
+      "camera": "Two-shot with phone insert",
+      "interaction": "Bruno silently shows the caller the table.",
+      "props": [
+        "phone",
+        "rank card"
+      ],
+      "characters": [
+        {
+          "name": "Bruno Fernandes",
+          "master": "assets/characters/bruno_fernandes/master/front.png",
+          "expression_sequence": [
+            [
+              450,
+              "confused"
+            ],
+            [
+              501,
+              "smile_fades"
+            ],
+            [
+              539,
+              "look_down_right"
+            ],
+            [
+              573,
+              "confused"
+            ]
+          ],
+          "action_sequence": [
+            [
+              450,
+              "stand"
+            ],
+            [
+              510,
+              "lift card"
+            ],
+            [
+              570,
+              "hold card"
+            ]
+          ],
+          "action": "Show result",
+          "head_direction": "right",
+          "eye_gaze": "screen then table",
+          "blink": "none",
+          "mouth": "silent",
+          "missing_assets": [
+            "hold_card"
+          ],
+          "reusable_assets": [
+            "assets/characters/bruno_fernandes/master/front.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confused.png"
+          ],
+          "generation_prompts": [
+            {
+              "id": "hold_card",
+              "path": "assets/characters/incoming/bruno_fernandes_hold_card.png",
+              "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the hold card variant for Show result. Direction right, gaze screen then table, camera Two-shot with phone insert. Match the neighboring states [[450, 'confused'], [501, 'smile_fades'], [539, 'look_down_right'], [573, 'confused']] and [[450, 'stand'], [510, 'lift card'], [570, 'hold card']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+            }
+          ],
+          "expression_states": {
+            "initial": "confused",
+            "intermediate": [
+              "smile_fades",
+              "look_down_right"
+            ],
+            "final": "confused"
+          },
+          "action_states": {
+            "initial": "stand",
+            "intermediate": [
+              "lift card"
+            ],
+            "final": "hold card"
+          }
+        },
+        {
+          "name": "Fictional caller",
+          "master": "assets/characters/christmas_caller/master/front.png",
+          "expression_sequence": [
+            [
+              450,
+              "smile"
+            ],
+            [
+              563,
+              "notice"
+            ],
+            [
+              571,
+              "shock"
+            ]
+          ],
+          "action_sequence": [
+            [
+              450,
+              "enter"
+            ],
+            [
+              568,
+              "recoil"
+            ],
+            [
+              591,
+              "freeze"
+            ]
+          ],
+          "action": "React on phone",
+          "head_direction": "front",
+          "eye_gaze": "toward camera",
+          "blink": "none",
+          "mouth": "caption only",
+          "missing_assets": [
+            "caller_shock"
+          ],
+          "reusable_assets": [
+            "assets/characters/christmas_caller/master/front.png",
+            "episodes/bruno-christmas-nightmare-001/art/cast.png"
+          ],
+          "generation_prompts": [
+            {
+              "id": "caller_shock",
+              "path": "assets/characters/incoming/fictional_caller_caller_shock.png",
+              "prompt": "Using assets/characters/christmas_caller/master/front.png isolate Fictional caller. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the caller shock variant for React on phone. Direction front, gaze toward camera, camera Two-shot with phone insert. Match the neighboring states [[450, 'smile'], [563, 'notice'], [571, 'shock']] and [[450, 'enter'], [568, 'recoil'], [591, 'freeze']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+            }
+          ],
+          "expression_states": {
+            "initial": "smile",
+            "intermediate": [
+              "notice"
+            ],
+            "final": "shock"
+          },
+          "action_states": {
+            "initial": "enter",
+            "intermediate": [
+              "recoil"
+            ],
+            "final": "freeze"
+          }
+        }
+      ],
+      "prop_source": "episodes/bruno-christmas-nightmare-001/props.py"
+    },
+    {
+      "scene_id": "S05",
+      "start_sec": 21,
+      "end_sec": 27,
+      "camera": "Medium two-shot",
+      "interaction": "Santa hands over a gift. Bruno opens the box.",
+      "props": [
+        "gift",
+        "wish bubble",
+        "map"
+      ],
+      "characters": [
+        {
+          "name": "Bruno Fernandes",
+          "master": "assets/characters/bruno_fernandes/master/front.png",
+          "expression_sequence": [
+            [
+              630,
+              "confident"
+            ],
+            [
+              690,
+              "look_down_right"
+            ],
+            [
+              758,
+              "smile_fades"
+            ],
+            [
+              772,
+              "confused"
+            ],
+            [
+              781,
+              "startled"
+            ],
+            [
+              791,
+              "surprised"
+            ],
+            [
+              800,
+              "shock"
+            ]
+          ],
+          "action_sequence": [
+            [
+              630,
+              "stand"
+            ],
+            [
+              688,
+              "receive"
+            ],
+            [
+              754,
+              "raise lid"
+            ],
+            [
+              781,
+              "recoil"
+            ]
+          ],
+          "action": "Expect points and find a map",
+          "head_direction": "down right",
+          "eye_gaze": "box",
+          "blink": "none",
+          "mouth": "smile to open jaw",
+          "missing_assets": [
+            "receive",
+            "raise_lid"
+          ],
+          "reusable_assets": [
+            "assets/characters/bruno_fernandes/master/front.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confident.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/startled.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/surprised.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/shock.png"
+          ],
+          "generation_prompts": [
+            {
+              "id": "receive",
+              "path": "assets/characters/incoming/bruno_fernandes_receive.png",
+              "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the receive variant for Expect points and find a map. Direction down right, gaze box, camera Medium two-shot. Match the neighboring states [[630, 'confident'], [690, 'look_down_right'], [758, 'smile_fades'], [772, 'confused'], [781, 'startled'], [791, 'surprised'], [800, 'shock']] and [[630, 'stand'], [688, 'receive'], [754, 'raise lid'], [781, 'recoil']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+            },
+            {
+              "id": "raise_lid",
+              "path": "assets/characters/incoming/bruno_fernandes_raise_lid.png",
+              "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the raise lid variant for Expect points and find a map. Direction down right, gaze box, camera Medium two-shot. Match the neighboring states [[630, 'confident'], [690, 'look_down_right'], [758, 'smile_fades'], [772, 'confused'], [781, 'startled'], [791, 'surprised'], [800, 'shock']] and [[630, 'stand'], [688, 'receive'], [754, 'raise lid'], [781, 'recoil']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+            }
+          ],
+          "expression_states": {
+            "initial": "confident",
+            "intermediate": [
+              "look_down_right",
+              "smile_fades",
+              "confused",
+              "startled",
+              "surprised"
+            ],
+            "final": "shock"
+          },
+          "action_states": {
+            "initial": "stand",
+            "intermediate": [
+              "receive",
+              "raise lid"
+            ],
+            "final": "recoil"
+          }
+        },
+        {
+          "name": "Santa Claus",
+          "master": "assets/characters/santa_claus/master/front.png",
+          "expression_sequence": [
+            [
+              630,
+              "jolly"
+            ]
+          ],
+          "action_sequence": [
+            [
+              630,
+              "enter"
+            ],
+            [
+              674,
+              "offer"
+            ],
+            [
+              706,
+              "release"
+            ]
+          ],
+          "action": "Give gift",
+          "head_direction": "left",
+          "eye_gaze": "Bruno",
+          "blink": "none",
+          "mouth": "smiling",
+          "missing_assets": [
+            "offer_box"
+          ],
+          "reusable_assets": [
+            "assets/characters/santa_claus/master/front.png",
+            "episodes/bruno-christmas-nightmare-001/art/cast.png"
+          ],
+          "generation_prompts": [
+            {
+              "id": "offer_box",
+              "path": "assets/characters/incoming/santa_claus_offer_box.png",
+              "prompt": "Using assets/characters/santa_claus/master/front.png isolate Santa Claus. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the offer box variant for Give gift. Direction left, gaze Bruno, camera Medium two-shot. Match the neighboring states [[630, 'jolly']] and [[630, 'enter'], [674, 'offer'], [706, 'release']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+            }
+          ],
+          "expression_states": {
+            "initial": "jolly",
+            "intermediate": [],
+            "final": "jolly"
+          },
+          "action_states": {
+            "initial": "enter",
+            "intermediate": [
+              "offer"
+            ],
+            "final": "release"
+          }
+        }
+      ],
+      "prop_source": "episodes/bruno-christmas-nightmare-001/props.py"
+    },
+    {
+      "scene_id": "S06",
+      "start_sec": 27,
+      "end_sec": 32,
+      "camera": "Medium to frontal punch-in",
+      "interaction": "Santa backs away as Bruno realizes the joke.",
+      "props": [
+        "map",
+        "impact rays"
+      ],
+      "characters": [
+        {
+          "name": "Bruno Fernandes",
+          "master": "assets/characters/bruno_fernandes/master/front.png",
+          "expression_sequence": [
+            [
+              810,
+              "surprised"
+            ],
+            [
+              837,
+              "confused"
+            ],
+            [
+              883,
+              "startled"
+            ],
+            [
+              898,
+              "surprised"
+            ],
+            [
+              902,
+              "shock"
+            ]
+          ],
+          "action_sequence": [
+            [
+              810,
+              "freeze"
+            ],
+            [
+              837,
+              "turn"
+            ],
+            [
+              902,
+              "recoil"
+            ],
+            [
+              922,
+              "hold"
+            ]
+          ],
+          "action": "Glance then recoil",
+          "head_direction": "right to front",
+          "eye_gaze": "Santa then camera",
+          "blink": "none",
+          "mouth": "open jaw",
+          "missing_assets": [
+            "look_right"
+          ],
+          "reusable_assets": [
+            "assets/characters/bruno_fernandes/master/front.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/surprised.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/startled.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/surprised.png",
+            "assets/characters/bruno_fernandes/aligned-sprites/shock.png"
+          ],
+          "generation_prompts": [
+            {
+              "id": "look_right",
+              "path": "assets/characters/incoming/bruno_fernandes_look_right.png",
+              "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the look right variant for Glance then recoil. Direction right to front, gaze Santa then camera, camera Medium to frontal punch-in. Match the neighboring states [[810, 'surprised'], [837, 'confused'], [883, 'startled'], [898, 'surprised'], [902, 'shock']] and [[810, 'freeze'], [837, 'turn'], [902, 'recoil'], [922, 'hold']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+            }
+          ],
+          "expression_states": {
+            "initial": "surprised",
+            "intermediate": [
+              "confused",
+              "startled",
+              "surprised"
+            ],
+            "final": "shock"
+          },
+          "action_states": {
+            "initial": "freeze",
+            "intermediate": [
+              "turn",
+              "recoil"
+            ],
+            "final": "hold"
+          }
+        },
+        {
+          "name": "Santa Claus",
+          "master": "assets/characters/santa_claus/master/front.png",
+          "expression_sequence": [
+            [
+              810,
+              "jolly"
+            ],
+            [
+              831,
+              "sheepish"
+            ]
+          ],
+          "action_sequence": [
+            [
+              810,
+              "hesitate"
+            ],
+            [
+              843,
+              "backstep"
+            ],
+            [
+              896,
+              "exit"
+            ]
+          ],
+          "action": "Retreat",
+          "head_direction": "left",
+          "eye_gaze": "Bruno",
+          "blink": "none",
+          "mouth": "awkward smile",
+          "missing_assets": [
+            "sheepish"
+          ],
+          "reusable_assets": [
+            "assets/characters/santa_claus/master/front.png",
+            "episodes/bruno-christmas-nightmare-001/art/cast.png"
+          ],
+          "generation_prompts": [
+            {
+              "id": "sheepish",
+              "path": "assets/characters/incoming/santa_claus_sheepish.png",
+              "prompt": "Using assets/characters/santa_claus/master/front.png isolate Santa Claus. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the sheepish variant for Retreat. Direction left, gaze Bruno, camera Medium to frontal punch-in. Match the neighboring states [[810, 'jolly'], [831, 'sheepish']] and [[810, 'hesitate'], [843, 'backstep'], [896, 'exit']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+            }
+          ],
+          "expression_states": {
+            "initial": "jolly",
+            "intermediate": [],
+            "final": "sheepish"
+          },
+          "action_states": {
+            "initial": "hesitate",
+            "intermediate": [
+              "backstep"
+            ],
+            "final": "exit"
+          }
+        }
+      ],
+      "prop_source": "episodes/bruno-christmas-nightmare-001/props.py"
+    }
+  ]
+}

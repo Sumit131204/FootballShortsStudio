@@ -1,0 +1,6 @@
+{
+  "reference": "C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png",
+  "attempts": 1,
+  "result": "no image",
+  "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 2314f8dd-d7e7-4f1b-b95f-2ad6a12a4fa6.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"input\\\",\\n      \\\"categories\\\": [\\n        \\\"public-figure\\\"\\n      ]\\n    }\\n  }\\n}\")"
+}

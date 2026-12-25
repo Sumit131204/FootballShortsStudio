@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "mode": "replace",
+  "frames": [
+    {
+      "frame": 0,
+      "id": "open",
+      "path": "assets/characters/<id>/aligned-sprites/open.png"
+    },
+    {
+      "frame": 2,
+      "id": "half",
+      "path": "assets/characters/<id>/aligned-sprites/half.png"
+    },
+    {
+      "frame": 3,
+      "id": "closed",
+      "path": "assets/characters/<id>/aligned-sprites/closed.png"
+    },
+    {
+      "frame": 5,
+      "id": "half",
+      "path": "assets/characters/<id>/aligned-sprites/half.png"
+    },
+    {
+      "frame": 6,
+      "id": "open",
+      "path": "assets/characters/<id>/aligned-sprites/open.png"
+    }
+  ]
+}

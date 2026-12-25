@@ -1,0 +1,293 @@
+{
+  "stage": [
+    600,
+    760
+  ],
+  "head_canvas": [
+    344,
+    366
+  ],
+  "neck": [
+    300,
+    365
+  ],
+  "head_origin": [
+    129,
+    93
+  ],
+  "overrides": {
+    "eat": {
+      "head_origin": [
+        103,
+        93
+      ],
+      "front": "episodes/never-pass-him-the-bill/phase_c/fork_tip.png",
+      "xy": [
+        178,
+        356
+      ]
+    }
+  },
+  "origin": "Native pixels from upper left, active arm shoulder elbow wrist, whole drawings for grip changes.",
+  "body": {
+    "offer": {
+      "atlas": "poses",
+      "rect": [
+        522,
+        105,
+        564,
+        390
+      ],
+      "neck": [
+        300,
+        365
+      ],
+      "shoulder_elbow_wrist": [
+        [
+          178,
+          450
+        ],
+        [
+          85,
+          620
+        ],
+        [
+          122,
+          609
+        ]
+      ],
+      "contact": [
+        169,
+        619
+      ]
+    },
+    "point": {
+      "atlas": "poses",
+      "rect": [
+        514,
+        548,
+        572,
+        392
+      ],
+      "neck": [
+        300,
+        365
+      ],
+      "shoulder_elbow_wrist": [
+        [
+          161,
+          432
+        ],
+        [
+          82,
+          586
+        ],
+        [
+          159,
+          519
+        ]
+      ],
+      "contact": [
+        260,
+        601
+      ]
+    },
+    "salute": {
+      "atlas": "poses",
+      "rect": [
+        544,
+        971,
+        542,
+        440
+      ],
+      "neck": [
+        300,
+        365
+      ],
+      "shoulder_elbow_wrist": [
+        [
+          445,
+          429
+        ],
+        [
+          541,
+          581
+        ],
+        [
+          538,
+          465
+        ]
+      ],
+      "contact": [
+        530,
+        355
+      ]
+    },
+    "eat": {
+      "atlas": "bridges",
+      "rect": [
+        515,
+        110,
+        571,
+        390
+      ],
+      "neck": [
+        300,
+        365
+      ],
+      "shoulder_elbow_wrist": [
+        [
+          170,
+          441
+        ],
+        [
+          86,
+          610
+        ],
+        [
+          88,
+          520
+        ]
+      ],
+      "contact": [
+        110,
+        444
+      ]
+    },
+    "rest": {
+      "atlas": "bridges",
+      "rect": [
+        532,
+        539,
+        554,
+        377
+      ],
+      "neck": [
+        300,
+        365
+      ],
+      "shoulder_elbow_wrist": [
+        [
+          177,
+          422
+        ],
+        [
+          108,
+          608
+        ],
+        [
+          201,
+          624
+        ]
+      ],
+      "contact": [
+        253,
+        622
+      ]
+    },
+    "lower": {
+      "atlas": "bridges",
+      "rect": [
+        530,
+        1000,
+        556,
+        415
+      ],
+      "neck": [
+        300,
+        365
+      ],
+      "shoulder_elbow_wrist": [
+        [
+          437,
+          430
+        ],
+        [
+          530,
+          577
+        ],
+        [
+          505,
+          598
+        ]
+      ],
+      "contact": [
+        476,
+        639
+      ]
+    }
+  },
+  "overhead": {
+    "pin": {
+      "wrist": [
+        204,
+        136
+      ],
+      "tines": [
+        141,
+        377
+      ]
+    },
+    "carry": {
+      "wrist": [
+        303,
+        122
+      ],
+      "tines": [
+        146,
+        317
+      ]
+    },
+    "trap": {
+      "reader": [
+        538,
+        366
+      ],
+      "brace": [
+        138,
+        444
+      ],
+      "card": [
+        749,
+        471
+      ]
+    },
+    "tap": {
+      "reader": [
+        538,
+        366
+      ],
+      "brace": [
+        138,
+        444
+      ],
+      "card": [
+        589,
+        545
+      ]
+    },
+    "pay": {
+      "reader": [
+        538,
+        366
+      ],
+      "brace": [
+        138,
+        444
+      ],
+      "card": [
+        589,
+        545
+      ]
+    }
+  },
+  "depth": [
+    "room and chairs",
+    "seated body",
+    "table foreground",
+    "drawn arm and held prop contact",
+    "whole head",
+    "bite tip if eating",
+    "near salt"
+  ]
+}

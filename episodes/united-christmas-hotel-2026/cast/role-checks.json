@@ -1,0 +1,1406 @@
+{
+  "Bruno Fernandes": {
+    "plan": {
+      "subject": "Bruno Fernandes",
+      "studies": [
+        {
+          "subject": "Bruno Fernandes",
+          "frames": "R11 7,10",
+          "identity": "Probable taper beard, unequal circles, incisors and flared ears",
+          "silhouette": "Tiny trunk, huge soles",
+          "parody": "One raised hand against a rigid tree",
+          "evidence": "ears",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "direction": {
+        "direction": "Let the upper incisors peek past the lip, framed by a tapered beard. Keep the ears clear of the head. Try a small trunk over broad soles.",
+        "basis": "User direction and probable R11 figure at 10 s. The tooth shape should survive a change of expression without forcing a grin.",
+        "compare": "R11 7,11,26",
+        "aliases": [
+          "Bruno Fernandes"
+        ],
+        "confidence": "tentative"
+      },
+      "unverified_leads": [],
+      "method": null,
+      "next_step": "Inspect cited frames and verify identity for the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    },
+    "research": {
+      "request": {
+        "name": "Bruno Fernandes",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": "ft_dab2d485657e46ebbca8ee34ccaf68df",
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "appearance",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Bruno Fernandes 2026-12 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Bruno+Fernandes+2026-12+dated+portrait+front+profile+haircut+beard"
+        }
+      ],
+      "studies": [
+        {
+          "subject": "Bruno Fernandes",
+          "frames": "R11 7,10",
+          "identity": "Probable taper beard, unequal circles, incisors and flared ears",
+          "silhouette": "Tiny trunk, huge soles",
+          "parody": "One raised hand against a rigid tree",
+          "evidence": "ears",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "cached": [
+        "research/characters/bruno_fernandes/2026.json"
+      ],
+      "meme_ids": [
+        "united",
+        "ears"
+      ],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "refresh appearance",
+      "path": null,
+      "asset_id": null,
+      "phase1": {
+        "studies": [
+          {
+            "subject": "Bruno Fernandes",
+            "frames": "R11 7,10",
+            "identity": "Probable taper beard, unequal circles, incisors and flared ears",
+            "silhouette": "Tiny trunk, huge soles",
+            "parody": "One raised hand against a rigid tree",
+            "evidence": "ears",
+            "reviewed": "2026-12-25",
+            "aliases": []
+          }
+        ],
+        "player_design": {
+          "subject": "Bruno Fernandes",
+          "studies": [
+            {
+              "subject": "Bruno Fernandes",
+              "frames": "R11 7,10",
+              "identity": "Probable taper beard, unequal circles, incisors and flared ears",
+              "silhouette": "Tiny trunk, huge soles",
+              "parody": "One raised hand against a rigid tree",
+              "evidence": "ears",
+              "reviewed": "2026-12-25",
+              "aliases": []
+            }
+          ],
+          "direction": {
+            "direction": "Let the upper incisors peek past the lip, framed by a tapered beard. Keep the ears clear of the head. Try a small trunk over broad soles.",
+            "basis": "User direction and probable R11 figure at 10 s. The tooth shape should survive a change of expression without forcing a grin.",
+            "compare": "R11 7,11,26",
+            "aliases": [
+              "Bruno Fernandes"
+            ],
+            "confidence": "tentative"
+          },
+          "unverified_leads": [],
+          "method": null,
+          "next_step": "Inspect cited frames and verify identity for the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": [
+          "united",
+          "ears"
+        ],
+        "documented": [
+          {
+            "id": "united",
+            "subjects": [
+              "Bruno Fernandes",
+              "Diogo Dalot",
+              "Matheus Cunha",
+              "Manchester United"
+            ],
+            "tags": [
+              "player",
+              "club",
+              "historical"
+            ],
+            "event": "2025-07 and 2025-12-08",
+            "sources": [
+              {
+                "url": "https://www.manutd.com/en/news/lineups-wolves-v-man-utd-8-december-2025",
+                "published": "2025-12-08"
+              },
+              {
+                "url": "https://www.manutd.com/en/news/diogo-dalot-changes-shirt-numbers-at-man-utd",
+                "published": "2025-07 (day unavailable)"
+              }
+            ],
+            "verified": "2026-12-25",
+            "classification": "fact",
+            "origin": "Dalot switched to 2. Fernandes captained the side against Wolves. Cunha assigned 10.",
+            "context": "B central teeth suggest Bruno, shorts strengthen Dalot reading. Other likenesses need corroboration.",
+            "application": "Contrast the spokesperson’s posture with the crowd’s.",
+            "confidence": "high context",
+            "relevance": "B · player club historical"
+          },
+          {
+            "id": "ears",
+            "subjects": [
+              "Bruno Fernandes"
+            ],
+            "tags": [
+              "player",
+              "historical",
+              "recurring",
+              "celebration",
+              "interview"
+            ],
+            "event": "by 2020-10-06",
+            "verified": "2026-12-25",
+            "classification": "meme",
+            "sources": [
+              {
+                "url": "https://www.theplayerstribune.com/articles/bruno-fernandes-manchester-united-portugal-cover-your-ears",
+                "published": "2020-10-06"
+              }
+            ],
+            "origin": "Fernandes links hands over ears to daughter Matilde playing at ignoring instructions.",
+            "application": "Distinguish affectionate play from defiance.",
+            "confidence": "high for public association",
+            "context": "Independent personality research. No claim this gesture occurs in the capture.",
+            "relevance": "B captain"
+          }
+        ],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": []
+      }
+    }
+  },
+  "Mikel Arteta": {
+    "plan": {
+      "subject": "Mikel Arteta",
+      "studies": [
+        {
+          "subject": "Mikel Arteta",
+          "frames": "R13 12",
+          "identity": "Probable dark straight hair cap and converging brows",
+          "silhouette": "Small black top, legs wide",
+          "parody": "Recoil below an intruding hand",
+          "evidence": "ref-london",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "direction": {
+        "basis": "Design proposal informed by R13 12. Check the period before use.",
+        "compare": "R13 2",
+        "aliases": [
+          "Arteta"
+        ],
+        "direction": "Keep the sharp hair cap distinct from the converging brows. Compress the jacket into a short dark block over wide feet. Hands at hips can lose their symmetry at surprise.",
+        "confidence": "tentative"
+      },
+      "unverified_leads": [],
+      "method": null,
+      "next_step": "Inspect cited frames and verify identity for the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered.",
+      "period_notes": [
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "face": "Straight dark close crop with grey temples, low angular brows beside deep eyes, defined jaw and short stubble.",
+          "body": "Rigid upright shoulders, weight on left leg. Hands behind back at the finish.",
+          "contrast": "Rice has a wavier crown and sloping shoulders.",
+          "lead": "Right brow tightens first. Mouth resists a smile.",
+          "reference": "assets/characters/incoming/mikel_arteta_reference.png",
+          "rights": "User supplied for internal animation work. No public photo licence assumed.",
+          "view": "three-quarter left",
+          "status": "candidate brief"
+        },
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "revision": "02",
+          "direction": "Black squared hair cap, tilted block of brows, one stiff shoulder and shoes pressed together.",
+          "user_feedback": "Retain likeness and introduce hand-drawn asymmetry from the 14 studies.",
+          "status": "Candidate only"
+        }
+      ]
+    },
+    "research": {
+      "request": {
+        "name": "Mikel Arteta",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+      "source": null,
+      "cache_hit": true,
+      "research": [],
+      "studies": [
+        {
+          "subject": "Mikel Arteta",
+          "frames": "R13 12",
+          "identity": "Probable dark straight hair cap and converging brows",
+          "silhouette": "Small black top, legs wide",
+          "parody": "Recoil below an intruding hand",
+          "evidence": "ref-london",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "cached": [],
+      "meme_ids": [
+        "dec25-e2-2026",
+        "ref-london"
+      ],
+      "action": "REUSE_EXISTING",
+      "reason": "approved and compatible",
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "asset_id": "d3ef7775e58c40c6aa2e02bc5bf830e9",
+      "phase1": {
+        "studies": [
+          {
+            "subject": "Mikel Arteta",
+            "frames": "R13 12",
+            "identity": "Probable dark straight hair cap and converging brows",
+            "silhouette": "Small black top, legs wide",
+            "parody": "Recoil below an intruding hand",
+            "evidence": "ref-london",
+            "reviewed": "2026-12-25",
+            "aliases": []
+          }
+        ],
+        "player_design": {
+          "subject": "Mikel Arteta",
+          "studies": [
+            {
+              "subject": "Mikel Arteta",
+              "frames": "R13 12",
+              "identity": "Probable dark straight hair cap and converging brows",
+              "silhouette": "Small black top, legs wide",
+              "parody": "Recoil below an intruding hand",
+              "evidence": "ref-london",
+              "reviewed": "2026-12-25",
+              "aliases": []
+            }
+          ],
+          "direction": {
+            "basis": "Design proposal informed by R13 12. Check the period before use.",
+            "compare": "R13 2",
+            "aliases": [
+              "Arteta"
+            ],
+            "direction": "Keep the sharp hair cap distinct from the converging brows. Compress the jacket into a short dark block over wide feet. Hands at hips can lose their symmetry at surprise.",
+            "confidence": "tentative"
+          },
+          "unverified_leads": [],
+          "method": null,
+          "next_step": "Inspect cited frames and verify identity for the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": [
+          "dec25-e2-2026",
+          "ref-london"
+        ],
+        "documented": [
+          {
+            "id": "dec25-e2-2026",
+            "subjects": [
+              "Bukayo Saka",
+              "Mikel Arteta",
+              "Arsenal"
+            ],
+            "tags": [
+              "recent",
+              "context"
+            ],
+            "origin": "Arsenal must 'minimise risk' to Saka - Arteta",
+            "context": "Arteta stressed caution as Saka approached a return after injury. No comeback date assumed.",
+            "application": "Balance impatience and protection.",
+            "confidence": "Report only. No recurring fan meme established.",
+            "relevance": "Balance impatience and protection.",
+            "event": "2026-12-23",
+            "verified": "2026-12-25",
+            "classification": "fact",
+            "sources": [
+              {
+                "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+                "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+                "published": "2026-12-23"
+              },
+              {
+                "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+                "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+                "published": "2026-12-24"
+              }
+            ]
+          },
+          {
+            "id": "ref-london",
+            "subjects": [
+              "Real Madrid",
+              "Arsenal",
+              "Mikel Arteta",
+              "Kylian Mbappé",
+              "Jude Bellingham",
+              "José Mourinho"
+            ],
+            "event": "2026-12-09",
+            "origin": "Madrid won 4–2 at Arsenal. Fan comments discuss lost creativity. The funeral, chase and trophy are fictional.",
+            "context": "European pedigree trumps a premature verdict. Perspective makes the confident host seem tiny.",
+            "application": "Perspective makes the confident host seem tiny.",
+            "reference": "R13",
+            "classification": "fact",
+            "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+            "relevance": "Historical context. Check lineup and current supporter response before use.",
+            "verified": "2026-12-25",
+            "tags": [
+              "reference",
+              "london"
+            ],
+            "sources": [
+              {
+                "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-arsenal-real-madrid-j6-champions-09-12-2026",
+                "published": "2026-12-09"
+              },
+              {
+                "url": "https://www.thestar.com.my/sport/football/2026/12/10/soccer-mbappe-double-helps-real-madrid-beat-arsenal-and-seal-last-16-place",
+                "published": "2026-12-10"
+              },
+              {
+                "url": "https://www.reddit.com/r/soccer/comments/1yh217w/post_match_thread_arsenal_24_real_madrid_uefa/",
+                "published": "2026-12-09"
+              }
+            ]
+          }
+        ],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": []
+      }
+    }
+  },
+  "Mauricio Pochettino": {
+    "plan": {
+      "subject": "Mauricio Pochettino",
+      "studies": [],
+      "direction": null,
+      "unverified_leads": [],
+      "method": {
+        "scope": "New player. Study techniques only. No inherited anatomy.",
+        "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+        "choices": [
+          "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+          "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+          "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+          "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+          "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+        ],
+        "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+        "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+        "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+      },
+      "next_step": "No indexed match. Use individual evidence and verify the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    },
+    "research": {
+      "request": {
+        "name": "Mauricio Pochettino",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": null,
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "identity",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Mauricio Pochettino 2026-12 official profile nationality date of birth position",
+          "url": "https://www.google.com/search?q=Mauricio+Pochettino+2026-12+official+profile+nationality+date+of+birth+position"
+        },
+        {
+          "field": "appearance",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Mauricio Pochettino 2026-12 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Mauricio+Pochettino+2026-12+dated+portrait+front+profile+haircut+beard"
+        }
+      ],
+      "studies": [],
+      "cached": [],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "unknown or ambiguous name, confirm full identity and context",
+      "path": null,
+      "asset_id": null,
+      "phase1": {
+        "studies": [],
+        "player_design": {
+          "subject": "Mauricio Pochettino",
+          "studies": [],
+          "direction": null,
+          "unverified_leads": [],
+          "method": {
+            "scope": "New player. Study techniques only. No inherited anatomy.",
+            "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+            "choices": [
+              "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+              "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+              "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+              "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+              "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+            ],
+            "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+            "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+            "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+          },
+          "next_step": "No indexed match. Use individual evidence and verify the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": [
+          "hotel-20261225-cold"
+        ],
+        "documented": [
+          {
+            "id": "hotel-20261225-cold",
+            "subjects": [
+              "Mauricio Pochettino"
+            ],
+            "tags": [
+              "context"
+            ],
+            "origin": "20 December match, Christmas bottom, Pochettino, 1936 comparison",
+            "context": "20 December match, Christmas bottom, Pochettino, 1936 comparison",
+            "application": "Warm hands, then count points with the same fingers.",
+            "confidence": "High on dated context only",
+            "relevance": "User story, invented performance",
+            "event": "2026-12-23",
+            "verified": "2026-12-25",
+            "classification": "fact",
+            "sources": [
+              {
+                "url": "https://www.premierleague.com/en/news/4802729/how-many-teams-in-premier-league-bottom-three-at-christmas-avoid-relegation",
+                "published": "2026-12-23"
+              }
+            ]
+          }
+        ],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": [
+          "Mauricio Pochettino official profile period gesture celebration interview",
+          "Mauricio Pochettino fan reaction counterexamples footage rights"
+        ]
+      }
+    }
+  },
+  "Bukayo Saka": {
+    "plan": {
+      "subject": "Bukayo Saka",
+      "studies": [],
+      "direction": null,
+      "unverified_leads": [],
+      "method": {
+        "scope": "New player. Study techniques only. No inherited anatomy.",
+        "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+        "choices": [
+          "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+          "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+          "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+          "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+          "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+        ],
+        "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+        "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+        "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+      },
+      "next_step": "No indexed match. Use individual evidence and verify the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered.",
+      "period_notes": [
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "face": "Dark complexion, close narrow cornrows along the scalp, rounded cheeks, clean chin, compact nose and full lips.",
+          "body": "Compact forward lean from seated hips. Left palm braces while left sock reaches.",
+          "contrast": "Saliba has a raised curly crown and goatee.",
+          "lead": "Left cheek lifts before the laugh.",
+          "reference": "assets/characters/incoming/bukayo_saka_reference.png",
+          "rights": "User supplied for internal animation work. No public photo licence assumed.",
+          "view": "three-quarter right",
+          "status": "candidate brief"
+        },
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "revision": "02",
+          "direction": "Low cornrow outline, a cheek that lifts before the laugh, one eyebrow running ahead of the other.",
+          "user_feedback": "Retain likeness and introduce hand-drawn asymmetry from the 14 studies.",
+          "status": "Candidate only"
+        }
+      ]
+    },
+    "research": {
+      "request": {
+        "name": "Bukayo Saka",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+      "source": null,
+      "cache_hit": true,
+      "research": [],
+      "studies": [],
+      "cached": [],
+      "meme_ids": [],
+      "action": "REUSE_EXISTING",
+      "reason": "approved and compatible",
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "asset_id": "1ddef0ce5d0c4708804851271a534fa9",
+      "phase1": {
+        "studies": [],
+        "player_design": {
+          "subject": "Bukayo Saka",
+          "studies": [],
+          "direction": null,
+          "unverified_leads": [],
+          "method": {
+            "scope": "New player. Study techniques only. No inherited anatomy.",
+            "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+            "choices": [
+              "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+              "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+              "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+              "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+              "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+            ],
+            "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+            "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+            "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+          },
+          "next_step": "No indexed match. Use individual evidence and verify the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": [
+          "dec25-e2-2026"
+        ],
+        "documented": [
+          {
+            "id": "dec25-e2-2026",
+            "subjects": [
+              "Bukayo Saka",
+              "Mikel Arteta",
+              "Arsenal"
+            ],
+            "tags": [
+              "recent",
+              "context"
+            ],
+            "origin": "Arsenal must 'minimise risk' to Saka - Arteta",
+            "context": "Arteta stressed caution as Saka approached a return after injury. No comeback date assumed.",
+            "application": "Balance impatience and protection.",
+            "confidence": "Report only. No recurring fan meme established.",
+            "relevance": "Balance impatience and protection.",
+            "event": "2026-12-23",
+            "verified": "2026-12-25",
+            "classification": "fact",
+            "sources": [
+              {
+                "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+                "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+                "published": "2026-12-23"
+              },
+              {
+                "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+                "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+                "published": "2026-12-24"
+              }
+            ]
+          }
+        ],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": [
+          "Bukayo Saka official profile period gesture celebration interview",
+          "Bukayo Saka fan reaction counterexamples footage rights"
+        ]
+      }
+    }
+  },
+  "Pep Guardiola": {
+    "plan": {
+      "subject": "Pep Guardiola",
+      "studies": [],
+      "direction": null,
+      "unverified_leads": [],
+      "method": {
+        "scope": "New player. Study techniques only. No inherited anatomy.",
+        "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+        "choices": [
+          "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+          "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+          "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+          "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+          "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+        ],
+        "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+        "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+        "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+      },
+      "next_step": "No indexed match. Use individual evidence and verify the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    },
+    "research": {
+      "request": {
+        "name": "Pep Guardiola",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": null,
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "identity",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Pep Guardiola 2026-12 official profile nationality date of birth position",
+          "url": "https://www.google.com/search?q=Pep+Guardiola+2026-12+official+profile+nationality+date+of+birth+position"
+        },
+        {
+          "field": "appearance",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Pep Guardiola 2026-12 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Pep+Guardiola+2026-12+dated+portrait+front+profile+haircut+beard"
+        }
+      ],
+      "studies": [],
+      "cached": [],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "unknown or ambiguous name, confirm full identity and context",
+      "path": null,
+      "asset_id": null,
+      "phase1": {
+        "studies": [],
+        "player_design": {
+          "subject": "Pep Guardiola",
+          "studies": [],
+          "direction": null,
+          "unverified_leads": [],
+          "method": {
+            "scope": "New player. Study techniques only. No inherited anatomy.",
+            "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+            "choices": [
+              "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+              "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+              "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+              "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+              "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+            ],
+            "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+            "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+            "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+          },
+          "next_step": "No indexed match. Use individual evidence and verify the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": [
+          "hotel-20261225-guest"
+        ],
+        "documented": [
+          {
+            "id": "hotel-20261225-guest",
+            "subjects": [
+              "Pep Guardiola"
+            ],
+            "tags": [
+              "context"
+            ],
+            "origin": "City team selected by Maresca. Pep is a fictional guest.",
+            "context": "City team selected by Maresca. Pep is a fictional guest.",
+            "application": "Treat Pep as a party guest. No current coach label or uniform.",
+            "confidence": "High on dated context only",
+            "relevance": "User story, invented performance",
+            "event": "2026-12-19",
+            "verified": "2026-12-25",
+            "classification": "no-match",
+            "sources": [
+              {
+                "url": "https://live.mancity.com/news/mens/city-v-hull-match-preview-pl-19-dec-63932956",
+                "published": "2026-12-19"
+              }
+            ]
+          }
+        ],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": [
+          "Pep Guardiola official profile period gesture celebration interview",
+          "Pep Guardiola fan reaction counterexamples footage rights"
+        ]
+      }
+    }
+  },
+  "Erling Haaland": {
+    "plan": {
+      "subject": "Erling Haaland",
+      "studies": [
+        {
+          "subject": "Erling Haaland",
+          "frames": "R02 8,22",
+          "identity": "Pale hair, red snout, enormous crescent grin. Horns are metaphor",
+          "silhouette": "Heavy inverted head, long curved back",
+          "parody": "Lead with grin, fold at waist after reversal",
+          "evidence": "ref-depleted",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "direction": {
+        "basis": "Design proposal informed by R02 8,22. Check the period before use.",
+        "compare": "R02 14,20,25",
+        "aliases": [
+          "Haaland"
+        ],
+        "direction": "Let the light swept hair and jaw lead an unusually long bowed back. Keep wrists far from the hips. Choose the grin for the moment. Exclude the horns from identity.",
+        "confidence": "study attribution"
+      },
+      "unverified_leads": [],
+      "method": null,
+      "next_step": "Inspect cited frames and verify identity for the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    },
+    "research": {
+      "request": {
+        "name": "Erling Haaland",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": null,
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "identity",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Erling Haaland 2026-12 official profile nationality date of birth position",
+          "url": "https://www.google.com/search?q=Erling+Haaland+2026-12+official+profile+nationality+date+of+birth+position"
+        },
+        {
+          "field": "appearance",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Erling Haaland 2026-12 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Erling+Haaland+2026-12+dated+portrait+front+profile+haircut+beard"
+        }
+      ],
+      "studies": [
+        {
+          "subject": "Erling Haaland",
+          "frames": "R02 8,22",
+          "identity": "Pale hair, red snout, enormous crescent grin. Horns are metaphor",
+          "silhouette": "Heavy inverted head, long curved back",
+          "parody": "Lead with grin, fold at waist after reversal",
+          "evidence": "ref-depleted",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "cached": [],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "unknown or ambiguous name, confirm full identity and context",
+      "path": null,
+      "asset_id": null,
+      "phase1": {
+        "studies": [
+          {
+            "subject": "Erling Haaland",
+            "frames": "R02 8,22",
+            "identity": "Pale hair, red snout, enormous crescent grin. Horns are metaphor",
+            "silhouette": "Heavy inverted head, long curved back",
+            "parody": "Lead with grin, fold at waist after reversal",
+            "evidence": "ref-depleted",
+            "reviewed": "2026-12-25",
+            "aliases": []
+          }
+        ],
+        "player_design": {
+          "subject": "Erling Haaland",
+          "studies": [
+            {
+              "subject": "Erling Haaland",
+              "frames": "R02 8,22",
+              "identity": "Pale hair, red snout, enormous crescent grin. Horns are metaphor",
+              "silhouette": "Heavy inverted head, long curved back",
+              "parody": "Lead with grin, fold at waist after reversal",
+              "evidence": "ref-depleted",
+              "reviewed": "2026-12-25",
+              "aliases": []
+            }
+          ],
+          "direction": {
+            "basis": "Design proposal informed by R02 8,22. Check the period before use.",
+            "compare": "R02 14,20,25",
+            "aliases": [
+              "Haaland"
+            ],
+            "direction": "Let the light swept hair and jaw lead an unusually long bowed back. Keep wrists far from the hips. Choose the grin for the moment. Exclude the horns from identity.",
+            "confidence": "study attribution"
+          },
+          "unverified_leads": [],
+          "method": null,
+          "next_step": "Inspect cited frames and verify identity for the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": [
+          "ref-depleted"
+        ],
+        "documented": [
+          {
+            "id": "ref-depleted",
+            "subjects": [
+              "Barcelona",
+              "Manchester City",
+              "Erling Haaland",
+              "Haaland",
+              "Raphinha",
+              "Hansi Flick",
+              "Pedri",
+              "Lamine Yamal"
+            ],
+            "event": "2026-12-08",
+            "origin": "Barcelona won 2–1 after reported injury problems. Do not map the depicted injuries to diagnoses.",
+            "context": "Apparent vulnerability makes the confident invader look foolish. Support equipment conceals agency.",
+            "application": "Support equipment conceals agency.",
+            "reference": "R02",
+            "classification": "fact",
+            "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+            "relevance": "Historical context. Check lineup and current supporter response before use.",
+            "verified": "2026-12-25",
+            "tags": [
+              "reference",
+              "depleted"
+            ],
+            "sources": [
+              {
+                "url": "https://www.fcbarcelona.com/en/football/first-team/news/4620669/fc-barcelona-21-manchester-city-tabletoppers",
+                "published": "2026-12-08"
+              },
+              {
+                "url": "https://www.uefa.com/newsfiles/UCL/2027/2049644_FR.pdf#page=1",
+                "published": "2026-12-08"
+              },
+              {
+                "url": "https://en.as.com/soccer/pedri-injury-update-will-the-barcelona-midfielder-play-against-manchester-city-f202612-n/",
+                "published": "2026-12-06"
+              }
+            ]
+          }
+        ],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": []
+      }
+    }
+  },
+  "Sir Alex Ferguson": {
+    "plan": {
+      "subject": "Sir Alex Ferguson",
+      "studies": [],
+      "direction": null,
+      "unverified_leads": [],
+      "method": {
+        "scope": "New player. Study techniques only. No inherited anatomy.",
+        "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+        "choices": [
+          "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+          "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+          "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+          "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+          "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+        ],
+        "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+        "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+        "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+      },
+      "next_step": "No indexed match. Use individual evidence and verify the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    },
+    "research": {
+      "request": {
+        "name": "Sir Alex Ferguson",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": null,
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "identity",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Sir Alex Ferguson 2026-12 official profile nationality date of birth position",
+          "url": "https://www.google.com/search?q=Sir+Alex+Ferguson+2026-12+official+profile+nationality+date+of+birth+position"
+        },
+        {
+          "field": "appearance",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Sir Alex Ferguson 2026-12 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Sir+Alex+Ferguson+2026-12+dated+portrait+front+profile+haircut+beard"
+        }
+      ],
+      "studies": [],
+      "cached": [],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "unknown or ambiguous name, confirm full identity and context",
+      "path": null,
+      "asset_id": null,
+      "phase1": {
+        "studies": [],
+        "player_design": {
+          "subject": "Sir Alex Ferguson",
+          "studies": [],
+          "direction": null,
+          "unverified_leads": [],
+          "method": {
+            "scope": "New player. Study techniques only. No inherited anatomy.",
+            "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+            "choices": [
+              "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+              "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+              "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+              "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+              "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+            ],
+            "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+            "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+            "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+          },
+          "next_step": "No indexed match. Use individual evidence and verify the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": [
+          "hotel-20261225-dryer"
+        ],
+        "documented": [
+          {
+            "id": "hotel-20261225-dryer",
+            "subjects": [
+              "Sir Alex Ferguson"
+            ],
+            "tags": [
+              "context"
+            ],
+            "origin": "Ferguson hairdryer joke",
+            "context": "Ferguson hairdryer joke",
+            "application": "Make the familiar hairdryer gag a visual prop. No rant or voice impersonation.",
+            "confidence": "High on dated context only",
+            "relevance": "User story, invented performance",
+            "event": "2013-03-08",
+            "verified": "2026-12-25",
+            "classification": "fact",
+            "sources": [
+              {
+                "url": "https://www.theguardian.com/football/2013/mar/08/the-fiver-sir-alex-ferguson",
+                "published": "2013-03-08"
+              }
+            ]
+          }
+        ],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": [
+          "Sir Alex Ferguson official profile period gesture celebration interview",
+          "Sir Alex Ferguson fan reaction counterexamples footage rights"
+        ]
+      }
+    }
+  },
+  "Santa": {
+    "plan": {
+      "subject": "Santa",
+      "studies": [],
+      "direction": null,
+      "unverified_leads": [],
+      "method": {
+        "scope": "New player. Study techniques only. No inherited anatomy.",
+        "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+        "choices": [
+          "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+          "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+          "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+          "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+          "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+        ],
+        "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+        "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+        "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+      },
+      "next_step": "No indexed match. Use individual evidence and verify the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    },
+    "research": {
+      "request": {
+        "name": "Santa Claus",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": "ft_e7b71ecea22c49718ffaf3ba59cb508b",
+      "source": null,
+      "cache_hit": false,
+      "research": [],
+      "studies": [],
+      "cached": [],
+      "meme_ids": [],
+      "action": "CREATE_NEW_CHARACTER",
+      "reason": "no active V3 design, preserve existing identity",
+      "path": null,
+      "asset_id": null,
+      "phase1": {
+        "studies": [],
+        "player_design": {
+          "subject": "Santa Claus",
+          "studies": [],
+          "direction": null,
+          "unverified_leads": [],
+          "method": {
+            "scope": "New player. Study techniques only. No inherited anatomy.",
+            "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+            "choices": [
+              "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+              "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+              "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+              "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+              "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+            ],
+            "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+            "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+            "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+          },
+          "next_step": "No indexed match. Use individual evidence and verify the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": {
+          "research": [
+            "Santa Claus football interview celebration reaction origin",
+            "Santa Claus football fan joke meme context date",
+            "Santa Claus football last 24 hours",
+            "Santa Claus football last 7 days",
+            "Santa Claus football last 30 days",
+            "Santa Claus football historical rivalry",
+            "Santa Claus football evergreen gesture"
+          ]
+        },
+        "documented": [],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": [
+          "Santa Claus official profile period gesture celebration interview",
+          "Santa Claus fan reaction counterexamples footage rights"
+        ]
+      }
+    }
+  },
+  "Cristiano Ronaldo": {
+    "plan": {
+      "subject": "Cristiano Ronaldo",
+      "studies": [
+        {
+          "subject": "Cristiano Ronaldo",
+          "frames": "R12 9,18 R14 16",
+          "identity": "Hard hair step, square high jaw, taut narrowed lid, puckered muzzle",
+          "silhouette": "Long neck, shelf chest, high knees",
+          "parody": "Point under a carried weight. Keep the free wrist loose",
+          "evidence": "siu",
+          "reviewed": "2026-12-25",
+          "aliases": [
+            "CR7"
+          ]
+        }
+      ],
+      "direction": {
+        "basis": "Design proposal informed by R03 13 R12 9,18 R14 16. Check the period before use.",
+        "compare": "R05 30.9 R12 19 R14 29",
+        "aliases": [
+          "Ronaldo",
+          "CR7"
+        ],
+        "direction": "Use a hard temple step, lifted chin and compressed lip line. Carry the long throat off a proud chest. Counter a forceful pointing arm with a soft wrist. A pucker belongs to one thought.",
+        "confidence": "study attribution"
+      },
+      "unverified_leads": [],
+      "method": null,
+      "next_step": "Inspect cited frames and verify identity for the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    },
+    "research": {
+      "request": {
+        "name": "Cristiano Ronaldo",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance"
+        ],
+        "period": "2026-12",
+        "club": "",
+        "chrome": false,
+        "animation": false
+      },
+      "person_id": "ft_81c6561679094e6e97ae609acca3e29f",
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "appearance",
+          "provider": "web_search",
+          "fallback": "web_search",
+          "query": "Cristiano Ronaldo 2026-12 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Cristiano+Ronaldo+2026-12+dated+portrait+front+profile+haircut+beard"
+        }
+      ],
+      "studies": [
+        {
+          "subject": "Cristiano Ronaldo",
+          "frames": "R12 9,18 R14 16",
+          "identity": "Hard hair step, square high jaw, taut narrowed lid, puckered muzzle",
+          "silhouette": "Long neck, shelf chest, high knees",
+          "parody": "Point under a carried weight. Keep the free wrist loose",
+          "evidence": "siu",
+          "reviewed": "2026-12-25",
+          "aliases": [
+            "CR7"
+          ]
+        }
+      ],
+      "cached": [
+        "research/characters/cristiano_ronaldo_rf2018/2018-06.json"
+      ],
+      "meme_ids": [
+        "cup",
+        "siu",
+        "ref-provocation"
+      ],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "refresh appearance",
+      "path": null,
+      "asset_id": null,
+      "phase1": {
+        "studies": [
+          {
+            "subject": "Cristiano Ronaldo",
+            "frames": "R12 9,18 R14 16",
+            "identity": "Hard hair step, square high jaw, taut narrowed lid, puckered muzzle",
+            "silhouette": "Long neck, shelf chest, high knees",
+            "parody": "Point under a carried weight. Keep the free wrist loose",
+            "evidence": "siu",
+            "reviewed": "2026-12-25",
+            "aliases": [
+              "CR7"
+            ]
+          }
+        ],
+        "player_design": {
+          "subject": "Cristiano Ronaldo",
+          "studies": [
+            {
+              "subject": "Cristiano Ronaldo",
+              "frames": "R12 9,18 R14 16",
+              "identity": "Hard hair step, square high jaw, taut narrowed lid, puckered muzzle",
+              "silhouette": "Long neck, shelf chest, high knees",
+              "parody": "Point under a carried weight. Keep the free wrist loose",
+              "evidence": "siu",
+              "reviewed": "2026-12-25",
+              "aliases": [
+                "CR7"
+              ]
+            }
+          ],
+          "direction": {
+            "basis": "Design proposal informed by R03 13 R12 9,18 R14 16. Check the period before use.",
+            "compare": "R05 30.9 R12 19 R14 29",
+            "aliases": [
+              "Ronaldo",
+              "CR7"
+            ],
+            "direction": "Use a hard temple step, lifted chin and compressed lip line. Carry the long throat off a proud chest. Counter a forceful pointing arm with a soft wrist. A pucker belongs to one thought.",
+            "confidence": "study attribution"
+          },
+          "unverified_leads": [],
+          "method": null,
+          "next_step": "Inspect cited frames and verify identity for the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        },
+        "context": [
+          "cup",
+          "siu",
+          "ref-provocation"
+        ],
+        "documented": [
+          {
+            "id": "cup",
+            "subjects": [
+              "Cristiano Ronaldo",
+              "Ronaldo",
+              "CR7",
+              "Sadio Mané",
+              "Mané",
+              "Al Nassr",
+              "Al Ahli",
+              "Ivan Toney"
+            ],
+            "tags": [
+              "player",
+              "club",
+              "recent",
+              "milestone"
+            ],
+            "event": "2026-12-23",
+            "sources": [
+              {
+                "url": "https://www.spl.com.sa/en/news/we-deserve-this-ronaldo-reigns-again-as-al-nassr-seal-saudi-super-cup",
+                "published": "2026-12-24"
+              },
+              {
+                "url": "https://gulfnews.com/sport/football/cristiano-ronaldo-scores-his-992nd-career-goal-and-lifts-his-38th-trophy-as-al-nassr-win-saudi-super-cup-1.500794451",
+                "published": "2026-12-23 (update)"
+              }
+            ],
+            "verified": "2026-12-25",
+            "classification": "fact",
+            "origin": "Al Nassr 3–1 Al Ahli. Toney equalized, Ronaldo converted a penalty for 992, Mané sealed it. Gulf News counts trophy 38.",
+            "context": "C reverses scale. The tally is dated and depends on counting convention.",
+            "application": "Stage contrasting status through viewpoint. Preserve teammate contribution.",
+            "confidence": "high event",
+            "relevance": "C · player club recent milestone"
+          },
+          {
+            "id": "siu",
+            "subjects": [
+              "Cristiano Ronaldo",
+              "Ronaldo",
+              "CR7"
+            ],
+            "tags": [
+              "player",
+              "celebration",
+              "recurring",
+              "historical"
+            ],
+            "event": "2022-10-09",
+            "sources": [
+              {
+                "url": "https://www.manutd.com/en/news/cristiano-ronaldo-goal-celebration-explained-from-everton-1-man-utd-2",
+                "published": "2022-10 (day unavailable)"
+              }
+            ],
+            "verified": "2026-12-25",
+            "classification": "meme",
+            "origin": "Club describes expected Siu and its replacement at Everton. Evidence of recognition, not first use.",
+            "context": "C stretches a recognizable vocal call over the dominance reveal.",
+            "application": "Exploit anticipation through timing without sampling or imitating the person.",
+            "confidence": "high",
+            "relevance": "C · player celebration recurring historical"
+          },
+          {
+            "id": "ref-provocation",
+            "subjects": [
+              "Ali Al-Bulayhi",
+              "Al Bulayhi",
+              "Lionel Messi",
+              "Messi",
+              "Cristiano Ronaldo",
+              "Ronaldo"
+            ],
+            "event": "2022-11-22 and 2024-04-08",
+            "origin": "Al-Bulayhi confronted Messi at the World Cup and clashed with Ronaldo in the Saudi Super Cup. A Reuters image caption dates the latter April 9. Monday match reporting supports April 8.",
+            "context": "A shared antagonist interrupts the GOAT debate. The alliance and retaliation are entirely fictional.",
+            "application": "The alliance and retaliation are entirely fictional.",
+            "reference": "R14",
+            "classification": "fact",
+            "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+            "relevance": "Historical context. Check lineup and current supporter response before use.",
+            "verified": "2026-12-25",
+            "tags": [
+              "reference",
+              "provocation"
+            ],
+            "sources": [
+              {
+                "url": "https://ge.globo.com/futebol/selecoes/argentina/noticia/2022/11/22/jogador-da-arabia-saudita-parte-para-cima-de-messi-no-gol-da-virada-video.ghtml",
+                "published": "2022-11-22"
+              },
+              {
+                "url": "https://www.reutersconnect.com/item/saudi-super-cup-semi-final-al-hilal-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjQ6bmV3c21sX1VQMUVLNDgxT0haRUY",
+                "published": "2024-04-09"
+              },
+              {
+                "url": "https://gulfnews.com/sport/football/al-nassrs-cristiano-ronaldo-red-carded-as-al-hilal-win-saudi-super-cup-semi-final-1.102079976",
+                "published": "2024-04-09"
+              }
+            ]
+          }
+        ],
+        "guide": "research/reference-intelligence/CRAFT.md",
+        "research": []
+      }
+    }
+  }
+}

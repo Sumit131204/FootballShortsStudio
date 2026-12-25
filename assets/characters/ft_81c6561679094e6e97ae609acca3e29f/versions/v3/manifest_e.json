@@ -1,0 +1,24 @@
+{
+  "requests": 1,
+  "source": "exec-01a05acd-682d-4029-942d-1d089f6179c9.png",
+  "record": {
+    "name": "Cristiano Ronaldo",
+    "kind": "original",
+    "label": "E - Al Nassr captain on white",
+    "version": "v3_e",
+    "period": "2026",
+    "author": "FootyToons via OpenAI ImageGen",
+    "license": "Internal still review only. Club marks and likeness not cleared for publication or endorsement.",
+    "provenance": "User supplied trophy crop as visual guide. White ground. See brief_e.md and prompt_e.txt.",
+    "path": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/v3_e/originals/fdeb1f986e837af0e0f93145839c620ac5ef5fca2fd8812a20cf92c2c9b28165.png",
+    "sha256": "fdeb1f986e837af0e0f93145839c620ac5ef5fca2fd8812a20cf92c2c9b28165",
+    "created": "2026-12-25T06:41:33+00:00",
+    "id": "9be813ea4ba443a4beeb31ccdcfc1824",
+    "status": "V3_CANDIDATE"
+  },
+  "kit_context": [
+    "https://www.soccerbox.com/club-teams/other-european-clubs/al-nassr/ronaldo-7-home-shirt-25-26-aln25rhsa",
+    "https://ksa.gosportme.com/en/collections/football-apparel/products/mens-al-nassr-fc-home-26-27-replica-jersey-kb2017"
+  ],
+  "note": "Publication dates unavailable. No season-specific verification. Simplified badge and uneven shoulder stripes. Still review 81/100 (16,13,9,8,9,8,7,8,3). Still feasibility 5/5."
+}

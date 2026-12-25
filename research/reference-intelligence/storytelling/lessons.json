@@ -1,0 +1,678 @@
+{
+  "R01": {
+    "title": "The borrowed shoulder",
+    "setup": "A rival treats the smaller player as an armrest.",
+    "turn": "The camera retreats until a much larger ally becomes visible behind them.",
+    "payoff": "The leaning player loses his footing. The ally and the previously smaller figure now share the space.",
+    "lesson": "Establish who depends on whom through a single point of contact. Let the viewer discover a power shift just before the confident player does.",
+    "signature": [
+      "armrest taunt",
+      "giant ally appears",
+      "bully kicked away",
+      "two victors under a giant"
+    ],
+    "scene": {
+      "palette": "Amber haze over a dark grass baseline, then a hard band of red flame.",
+      "blocking": "Keep the two backs small and low. The empty upper field admits a third presence without moving their feet.",
+      "transfer": "Leave one side of an original training pitch open for a shadow. Keep it free of crowd detail.",
+      "frames": [
+        {
+          "second": 1.5,
+          "label": "Ember field"
+        },
+        {
+          "second": 3.2,
+          "label": "Opening sky"
+        },
+        {
+          "second": 10,
+          "label": "Flame horizon"
+        },
+        {
+          "second": 17.4,
+          "label": "Claimed ground"
+        }
+      ]
+    }
+  },
+  "R02": {
+    "title": "The last defender",
+    "setup": "A raider reads the casts and crutches as proof that passage is easy.",
+    "turn": "Only the seated captain blocks the path. A covering conceals what the captain can do.",
+    "payoff": "He stands and sends the invader back toward the ship. The rival crowd sees the humiliation.",
+    "lesson": "Give the audience a reason to make the wrong inference. Establish the destination of a consequence early.",
+    "signature": [
+      "injured defenders",
+      "concealed strength in chair",
+      "raider launched to ship",
+      "rivals laughing around cup"
+    ],
+    "scene": {
+      "palette": "Cool water under warm sky, peach field, muted blue masonry and a soft crowd gradient.",
+      "blocking": "The harbour sets geography. Gate towers converge on a small central figure. The cup in front gives the final crowd a common target.",
+      "transfer": "Establish a distant endpoint before an interior exchange. Return by matching horizon colour and direction.",
+      "frames": [
+        {
+          "second": 1.5,
+          "label": "Port"
+        },
+        {
+          "second": 6,
+          "label": "Injured line"
+        },
+        {
+          "second": 11,
+          "label": "Chair cluster"
+        },
+        {
+          "second": 15.8,
+          "label": "Fortress gate"
+        },
+        {
+          "second": 18,
+          "label": "Covered lap"
+        },
+        {
+          "second": 22,
+          "label": "Countermove"
+        },
+        {
+          "second": 28,
+          "label": "Harbour return"
+        },
+        {
+          "second": 33,
+          "label": "Cup circle"
+        }
+      ]
+    }
+  },
+  "R03": {
+    "title": "The premature party",
+    "setup": "A group celebrates a score while a nervous observer keeps watching the screen.",
+    "turn": "A blackout arrests the dance. The relit score contradicts the celebration before anyone moves.",
+    "payoff": "The broadcast continues as one player after another folds, cries or drops to the floor.",
+    "lesson": "Change a single reliable piece of information. Stagger responses according to who understands first.",
+    "signature": [
+      "premature celebration",
+      "blackout score reversal",
+      "party collapses",
+      "money covered room in tears"
+    ],
+    "scene": {
+      "palette": "Violet walls and tiled floor surround a pale screen above a green foreground.",
+      "blocking": "Lock the wall rectangle and the crest of the money pile across light changes. Separate heads from the bright rectangle.",
+      "transfer": "Use a fixed source of light to change a room’s meaning. Preserve readable hand gaps in silhouette.",
+      "frames": [
+        {
+          "second": 3,
+          "label": "Lit room"
+        },
+        {
+          "second": 6.4,
+          "label": "Blackout"
+        },
+        {
+          "second": 8.6,
+          "label": "Screen light"
+        },
+        {
+          "second": 10,
+          "label": "Changed score"
+        },
+        {
+          "second": 14,
+          "label": "Faces on screen"
+        }
+      ]
+    }
+  },
+  "R04": {
+    "title": "The borrowed move",
+    "setup": "Two players wait for a suspended ball. One seems able to change who is inside the shirt.",
+    "turn": "An impossible exchange sets up an extravagant kick that hits the opponent instead.",
+    "payoff": "A card interrupts the frozen kick. Further handoffs reveal the trick as a relay.",
+    "lesson": "Give the viewer one common eyeline and preserve the evidence of a mistake until its consequence arrives.",
+    "signature": [
+      "borrowed identity",
+      "costume exchange",
+      "high kick punished",
+      "identity relay"
+    ],
+    "scene": {
+      "palette": "Horizontal blue stand bands over a green pitch with a diagonal white stripe.",
+      "blocking": "The diagonal anchors the feet. Clear sky above the ball and spare room at the right let new shapes enter.",
+      "transfer": "Use line markings to recover distances after a close shot. Keep the impact contour above a quiet band.",
+      "frames": [
+        {
+          "second": 1.5,
+          "label": "Centre line"
+        },
+        {
+          "second": 5.8,
+          "label": "Vertical clearance"
+        },
+        {
+          "second": 11.4,
+          "label": "Contact"
+        },
+        {
+          "second": 13.9,
+          "label": "Touchline intrusion"
+        },
+        {
+          "second": 18,
+          "label": "Group reset"
+        }
+      ]
+    }
+  },
+  "R05": {
+    "title": "The returning glove",
+    "setup": "A mascot watches a string of goalkeeping failures until a familiar glove reaches him.",
+    "turn": "A sequence of saves reframes the quiet visitor as the keeper the spectator misses.",
+    "payoff": "Back at the same rail the mascot drops the trident and embraces the keeper as colour drains.",
+    "lesson": "A familiar place can acquire new meaning. Show a change of priority through an abandoned task or object.",
+    "signature": [
+      "keeper nostalgia",
+      "visitor triggers save montage",
+      "reunion hug",
+      "discarded trident in monochrome"
+    ],
+    "scene": {
+      "palette": "Blue stands, green field and a tan diagonal rail give way to mint, blue and mauve memory spaces.",
+      "blocking": "Separate the witness from the distant net. The rail returns at the same angle and supports the change of attention.",
+      "transfer": "Choose a unique architectural edge that returns unchanged after an insert. Let it frame hands at the reunion.",
+      "frames": [
+        {
+          "second": 2,
+          "label": "Rail and goal"
+        },
+        {
+          "second": 12,
+          "label": "Near rail"
+        },
+        {
+          "second": 21,
+          "label": "Visitor"
+        },
+        {
+          "second": 25,
+          "label": "Net close-up"
+        },
+        {
+          "second": 26.6,
+          "label": "Second save"
+        },
+        {
+          "second": 28,
+          "label": "Open field"
+        },
+        {
+          "second": 30.9,
+          "label": "Running lane"
+        },
+        {
+          "second": 33,
+          "label": "Goal mouth"
+        },
+        {
+          "second": 35,
+          "label": "Cup field"
+        },
+        {
+          "second": 41,
+          "label": "Rail return"
+        },
+        {
+          "second": 44,
+          "label": "Grey hold"
+        }
+      ]
+    }
+  },
+  "R06": {
+    "title": "Who owns the catch",
+    "setup": "A coach confronts a seated musician over a basket.",
+    "turn": "The pipe draws out a snake. After a long wait the coach appears to have secured it.",
+    "payoff": "An eagle descends from above and takes control while the musician recoils.",
+    "lesson": "Make the apparent winner commit both hands. Keep a second direction available for the actual decision.",
+    "signature": [
+      "basket confrontation",
+      "snake capture",
+      "eagle intervenes",
+      "shocked musician below bird"
+    ],
+    "scene": {
+      "palette": "Soft blue sky, pale repeating arches and a low olive plane.",
+      "blocking": "The central basket fixes the actors’ distance. Leave a continuous quiet column from basket rim to sky.",
+      "transfer": "Place a working object between two incompatible postures. Reserve vertical room for a change of focus.",
+      "frames": [
+        {
+          "second": 1,
+          "label": "Courtyard"
+        },
+        {
+          "second": 6,
+          "label": "Basket plane"
+        },
+        {
+          "second": 12,
+          "label": "Rising snake"
+        },
+        {
+          "second": 20,
+          "label": "Catch"
+        },
+        {
+          "second": 23,
+          "label": "Overhead arrival"
+        }
+      ]
+    }
+  },
+  "R07": {
+    "title": "The weight of praise",
+    "setup": "A coach needs a missing presence beside two exhausted players.",
+    "turn": "A scoring run and the wide arm celebration spread through a chain of witnesses.",
+    "payoff": "The pose becomes part of a visual comparison between one player and an entire team.",
+    "lesson": "Give one gesture a readable meaning before changing its function. Keep crowded reactions shorter than the original action.",
+    "signature": [
+      "missing star",
+      "celebration echoes",
+      "one player outweighs team",
+      "arms beside comparison sign"
+    ],
+    "scene": {
+      "palette": "Blue signage, striped turf, tiered seats, subdued monitor room and a near blank cream field.",
+      "blocking": "The bench compresses the group. Pitch lines change the axis. The graphic field clears away every rival to the final gesture.",
+      "transfer": "Carry one directional gesture through two original spaces. Simplify the last background as the cast expands.",
+      "frames": [
+        {
+          "second": 3,
+          "label": "Sign and bench"
+        },
+        {
+          "second": 8,
+          "label": "Arrival"
+        },
+        {
+          "second": 11,
+          "label": "Pitch run"
+        },
+        {
+          "second": 16,
+          "label": "Goal view"
+        },
+        {
+          "second": 21,
+          "label": "Celebration"
+        },
+        {
+          "second": 24,
+          "label": "Blue seats"
+        },
+        {
+          "second": 27,
+          "label": "Dugout"
+        },
+        {
+          "second": 30,
+          "label": "Monitor room"
+        },
+        {
+          "second": 34,
+          "label": "Empty ground"
+        },
+        {
+          "second": 39,
+          "label": "Wide comparison"
+        }
+      ]
+    }
+  },
+  "R08": {
+    "title": "The empty shelf",
+    "setup": "A noisy party ignores the witness at the window and an official approaching a cabinet.",
+    "turn": "An empty shelf turns the party into a pursuit through increasingly open space.",
+    "payoff": "The chase shrinks into the distance. A grieving pair and a separate group of rivals offer different readings of the same setback.",
+    "lesson": "Let an absence change the objective. Use distance to show how hard the new objective is to reach.",
+    "signature": [
+      "trophy drought",
+      "empty cabinet exposed",
+      "party turns into pursuit",
+      "rival tableau across wasteland"
+    ],
+    "scene": {
+      "palette": "Cool room and dark wood, desaturated horizontal streaks, then layered rose rock planes.",
+      "blocking": "Use the window and shelf as competing rectangles. Shrink the group against a large empty landform. Separate watchers by height.",
+      "transfer": "Give the first room a visible exit and match movement into a very different exterior. Keep silhouettes legible at the widest size.",
+      "frames": [
+        {
+          "second": 3,
+          "label": "Party window"
+        },
+        {
+          "second": 9,
+          "label": "Cabinet"
+        },
+        {
+          "second": 12,
+          "label": "Return to party"
+        },
+        {
+          "second": 16,
+          "label": "Running strip"
+        },
+        {
+          "second": 19,
+          "label": "Distant canyon"
+        },
+        {
+          "second": 21,
+          "label": "Lower ledge"
+        },
+        {
+          "second": 24,
+          "label": "Reverse group"
+        }
+      ]
+    }
+  },
+  "R09": {
+    "title": "A divided rescue",
+    "setup": "A coach works to restore a club emblem’s heartbeat.",
+    "turn": "A second bed draws attention away. Repeating the same intervention on a laughing player wastes the first recovery.",
+    "payoff": "The first monitor goes flat. A distant viewer takes quiet satisfaction.",
+    "lesson": "When effort is finite, show the cost of redirecting it. Let the viewer remember what the lead has forgotten.",
+    "signature": [
+      "two patients",
+      "rescue redirected",
+      "first patient flatlines",
+      "smiling television witness"
+    ],
+    "scene": {
+      "palette": "Steel blue wall, pale bedding, a dark monitor and a warmer beige room beyond the cut.",
+      "blocking": "Cables lead across the shared room. The repeated bed height links the patients. A new wall colour announces the outside observer.",
+      "transfer": "Make two workstations read as adjacent using a shared horizon and repeated floor seam. Reserve the warmer colour for an outsider.",
+      "frames": [
+        {
+          "second": 2,
+          "label": "Monitor"
+        },
+        {
+          "second": 9,
+          "label": "First bed"
+        },
+        {
+          "second": 14,
+          "label": "Second bed"
+        },
+        {
+          "second": 24,
+          "label": "Intervention"
+        },
+        {
+          "second": 31,
+          "label": "Monitor return"
+        },
+        {
+          "second": 36,
+          "label": "Viewing room"
+        }
+      ]
+    }
+  },
+  "R10": {
+    "title": "The signal that survives",
+    "setup": "A group tries to escape an unwelcome broadcast.",
+    "turn": "Sleep, breakfast and a holiday cover all fail. One viewer finally carries the set to the window.",
+    "payoff": "The discarded screen still works below. Four faces converge on the proof.",
+    "lesson": "Make each attempted solution costlier for a different reason. Hold the result of the final choice out of sight for a beat.",
+    "signature": [
+      "inescapable broadcast",
+      "domestic resets",
+      "television thrown out",
+      "screen survives fall"
+    ],
+    "scene": {
+      "palette": "Cool grey room, dark bedding, pale kitchen, warm pink holiday room and dusty exterior.",
+      "blocking": "Keep the trigger on one side despite time jumps. Window edges lead to a high reverse where heads frame an empty centre.",
+      "transfer": "Use changing light and furniture to mark time while preserving the direction of attention. Choose a new location and cause.",
+      "frames": [
+        {
+          "second": 3,
+          "label": "Clock room"
+        },
+        {
+          "second": 10,
+          "label": "Night bedding"
+        },
+        {
+          "second": 16,
+          "label": "Screen glow"
+        },
+        {
+          "second": 23,
+          "label": "Breakfast"
+        },
+        {
+          "second": 34,
+          "label": "Tree and covered set"
+        },
+        {
+          "second": 40,
+          "label": "Carry"
+        },
+        {
+          "second": 44,
+          "label": "Sill"
+        },
+        {
+          "second": 47,
+          "label": "Pavement"
+        },
+        {
+          "second": 51,
+          "label": "Overhead faces"
+        }
+      ]
+    }
+  },
+  "R11": {
+    "title": "The unread gift",
+    "setup": "A tree doubles as a standings table. Attention descends to the bottom before a gift is opened.",
+    "turn": "A mass of hair and a turned sheet hide who understands what. The paper finally faces the viewer.",
+    "payoff": "The recipient cries and the others laugh. The invented ranking and gift belong to the joke.",
+    "lesson": "Separate discovery by the audience from discovery by the recipient. Let a small hand or eye change end the wait.",
+    "signature": [
+      "bottom ranked gift",
+      "concealed paper reveal",
+      "recipient breaks down",
+      "group laughs by ranking tree"
+    ],
+    "scene": {
+      "palette": "Burgundy wall, oval portraits and green tree with a pale floor. The gift insert softens the room.",
+      "blocking": "The tree is a vertical reading path. A low semicircle leaves the middle visible. Red sleeves bracket pale paper.",
+      "transfer": "Build a vertical hierarchy out of an original venue feature. Reduce contrast behind a small hand action.",
+      "frames": [
+        {
+          "second": 2.4,
+          "label": "Upper tree"
+        },
+        {
+          "second": 7,
+          "label": "Badge descent"
+        },
+        {
+          "second": 11,
+          "label": "Tree group"
+        },
+        {
+          "second": 16,
+          "label": "Gift close-up"
+        },
+        {
+          "second": 21,
+          "label": "Paper turn"
+        },
+        {
+          "second": 26,
+          "label": "Room return"
+        }
+      ]
+    }
+  },
+  "R12": {
+    "title": "The small decorations",
+    "setup": "Two opponents hang upside down from a palm until a shadow crosses them.",
+    "turn": "Two larger figures bend into view and their scale changes how the hanging pair read.",
+    "payoff": "The location switches to an honours hall. A player pauses his trophy walk to point out totals.",
+    "lesson": "Express relative status through successive eyelines. Hold the object steady while the carrier changes direction.",
+    "signature": [
+      "opponents as decorations",
+      "giants bend over palm",
+      "trophy count displayed",
+      "pointing in trophy hall"
+    ],
+    "scene": {
+      "palette": "Orange sky and green ground switch to violet display cases, gold objects and a darker lower wall.",
+      "blocking": "The trunk divides two mirrored figures. Repeating shelves give scale to the walker. The lower side is free for a pointing gesture.",
+      "transfer": "Create scale with a repeated architectural unit. Separate its rhythm from the walking silhouette.",
+      "frames": [
+        {
+          "second": 2,
+          "label": "Sunset palm"
+        },
+        {
+          "second": 6,
+          "label": "Shadow"
+        },
+        {
+          "second": 9,
+          "label": "Giant reveal"
+        },
+        {
+          "second": 10.7,
+          "label": "Low profiles"
+        },
+        {
+          "second": 14,
+          "label": "Hall entrance"
+        },
+        {
+          "second": 19,
+          "label": "Numbers"
+        },
+        {
+          "second": 20.4,
+          "label": "Held count"
+        }
+      ]
+    }
+  },
+  "R13": {
+    "title": "The premature burial",
+    "setup": "A team gathers around a box bearing a rival crest before the outcome is secure.",
+    "turn": "The lid opens, a huge hand intrudes and the supposed loser becomes a giant. A chase follows.",
+    "payoff": "The crest takes the throne while a distressed cannon sits below the cup.",
+    "lesson": "Reveal an effect before its owner. Change the vertical relationship between the opening and the ending.",
+    "signature": [
+      "premature funeral",
+      "giant hand resurrection",
+      "pursuit reverses defeat",
+      "crest throne and cannon"
+    ],
+    "scene": {
+      "palette": "Clouded blue clearing, pink horizon over green road, flat neutral wall then pale ground.",
+      "blocking": "The box is a low diagonal. A hand crosses the near plane. The chase needs a horizontal lane before the final steps settle the hierarchy.",
+      "transfer": "Plan an offscreen entrance and a clear path out. Anchor the final status change with different floor elevations.",
+      "frames": [
+        {
+          "second": 2,
+          "label": "Box clearing"
+        },
+        {
+          "second": 6,
+          "label": "Lid open"
+        },
+        {
+          "second": 11,
+          "label": "Hand entry"
+        },
+        {
+          "second": 17,
+          "label": "Giant reveal"
+        },
+        {
+          "second": 24,
+          "label": "Chase road"
+        },
+        {
+          "second": 29,
+          "label": "Group wall"
+        },
+        {
+          "second": 34,
+          "label": "Throne"
+        },
+        {
+          "second": 38,
+          "label": "Last reaction"
+        }
+      ]
+    }
+  },
+  "R14": {
+    "title": "A common target",
+    "setup": "Two seated rivals take turns claiming superiority.",
+    "turn": "A third figure intervenes. For the first time both rivals point their attention the same way.",
+    "payoff": "Their actions synchronize and they resume their seated formation on a shared support.",
+    "lesson": "Make agreement visible through a change in gaze before any joint action. Let the closing composition demonstrate the new relationship.",
+    "signature": [
+      "rivals compare awards",
+      "third party provokes both",
+      "rivals unite against intruder",
+      "shared human bench"
+    ],
+    "scene": {
+      "palette": "Blue atmospheric stands and a green lower field with a strongly marked white line.",
+      "blocking": "Two blue seats define left and right. The open centre receives claims, then an entrant. The line registers the height of feet and bodies.",
+      "transfer": "Hold a fixed axis and give an empty gap a second function. Never reuse the seat gag.",
+      "frames": [
+        {
+          "second": 2,
+          "label": "Opposed seats"
+        },
+        {
+          "second": 8,
+          "label": "Award space"
+        },
+        {
+          "second": 16,
+          "label": "Centre arrival"
+        },
+        {
+          "second": 20,
+          "label": "Face-off"
+        },
+        {
+          "second": 24,
+          "label": "Contact"
+        },
+        {
+          "second": 29,
+          "label": "Floor reversal"
+        },
+        {
+          "second": 35,
+          "label": "Air gap"
+        },
+        {
+          "second": 39,
+          "label": "Closing pose"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,312 @@
+[
+  {
+    "scene": "S01",
+    "id": "fx_stand",
+    "start": 0.0,
+    "end": 3.0,
+    "cue": "distant stadium behind dugout",
+    "offset": 0,
+    "peak": 0.048
+  },
+  {
+    "scene": "S01",
+    "id": "fx_roll",
+    "start": 0.0,
+    "end": 0.4,
+    "cue": "rolling approach",
+    "offset": 0,
+    "peak": 0.094
+  },
+  {
+    "scene": "S01",
+    "id": "fx_stop",
+    "start": 0.4,
+    "end": 0.8,
+    "cue": "sole stop",
+    "offset": 0,
+    "peak": 0.62
+  },
+  {
+    "scene": "S01",
+    "id": "comic_brake",
+    "start": 0.6,
+    "end": 0.8333333333333334,
+    "cue": "Sock stops short",
+    "offset": 0,
+    "peak": 0.22
+  },
+  {
+    "scene": "S01",
+    "id": "comic_look",
+    "start": 1.6,
+    "end": 1.9,
+    "cue": "Eyes dart up to the coach",
+    "offset": 0,
+    "peak": 0.24
+  },
+  {
+    "scene": "S02",
+    "id": "fx_stand2",
+    "start": 3.0,
+    "end": 7.0,
+    "cue": "distant stadium behind dugout",
+    "offset": 0,
+    "peak": 0.042
+  },
+  {
+    "scene": "S02",
+    "id": "comic_pluck",
+    "start": 3.2,
+    "end": 3.566666666666667,
+    "cue": "Finger catches boot loop",
+    "offset": 0,
+    "peak": 0.225
+  },
+  {
+    "scene": "S02",
+    "id": "fx_stud",
+    "start": 3.933333333333333,
+    "end": 4.866666666666666,
+    "cue": "studs slide",
+    "offset": 0,
+    "peak": 0.079
+  },
+  {
+    "scene": "S02",
+    "id": "comic_zip",
+    "start": 4.0,
+    "end": 4.666666666666667,
+    "cue": "Boots whisked away",
+    "offset": 0,
+    "peak": 0.22
+  },
+  {
+    "scene": "S02",
+    "id": "fx_tap1",
+    "start": 5.333333333333333,
+    "end": 5.6,
+    "cue": "first tap",
+    "offset": 0,
+    "peak": 0.34
+  },
+  {
+    "scene": "S02",
+    "id": "fx_tap2",
+    "start": 5.866666666666666,
+    "end": 6.166666666666667,
+    "cue": "second tap",
+    "offset": 0,
+    "peak": 0.27
+  },
+  {
+    "scene": "S03",
+    "id": "silence",
+    "start": 7.0,
+    "end": 8.4,
+    "cue": "Hold the expression"
+  },
+  {
+    "scene": "S03",
+    "id": "comic_idea",
+    "start": 8.4,
+    "end": 9.266666666666667,
+    "cue": "Rice spots the lane before the grin",
+    "offset": 0,
+    "peak": 0.245
+  },
+  {
+    "scene": "S03",
+    "id": "silence",
+    "start": 9.266666666666667,
+    "end": 10.0,
+    "cue": "Hold the expression"
+  },
+  {
+    "scene": "S04",
+    "id": "fx_stand3",
+    "start": 10.0,
+    "end": 12.533333333333333,
+    "cue": "distant stadium behind dugout",
+    "offset": 0,
+    "peak": 0.033
+  },
+  {
+    "scene": "S04",
+    "id": "comic_point",
+    "start": 10.8,
+    "end": 11.133333333333333,
+    "cue": "Index finger shoots out",
+    "offset": 0,
+    "peak": 0.26
+  },
+  {
+    "scene": "S04",
+    "id": "fx_pivot",
+    "start": 12.533333333333333,
+    "end": 13.1,
+    "cue": "pivot",
+    "offset": 0,
+    "peak": 0.065
+  },
+  {
+    "scene": "S04",
+    "id": "comic_turn",
+    "start": 12.633333333333333,
+    "end": 13.133333333333333,
+    "cue": "Saliba falls for it too",
+    "offset": 0,
+    "peak": 0.245
+  },
+  {
+    "scene": "S05",
+    "id": "fx_stand4",
+    "start": 14.0,
+    "end": 15.9,
+    "cue": "distant stadium behind dugout",
+    "offset": 0,
+    "peak": 0.028
+  },
+  {
+    "scene": "S05",
+    "id": "comic_pulse",
+    "start": 14.133333333333333,
+    "end": 14.533333333333333,
+    "cue": "Sole lifts, the lane opens",
+    "offset": 0,
+    "peak": 0.22
+  },
+  {
+    "scene": "S05",
+    "id": "fx_1922",
+    "start": 14.566666666666666,
+    "end": 15.0,
+    "cue": "shoe plants",
+    "offset": 0.09895833333333333,
+    "peak": 0.34
+  },
+  {
+    "scene": "S05",
+    "id": "fx_2108",
+    "start": 15.4,
+    "end": 15.9,
+    "cue": "sock meets ball",
+    "offset": 0.13541666666666666,
+    "peak": 0.51
+  },
+  {
+    "scene": "S05",
+    "id": "comic_slip",
+    "start": 15.666666666666666,
+    "end": 16.333333333333332,
+    "cue": "Ball slips through and escapes",
+    "offset": 0,
+    "peak": 0.235
+  },
+  {
+    "scene": "S05",
+    "id": "fx_away",
+    "start": 15.9,
+    "end": 16.766666666666666,
+    "cue": "ball leaves frame",
+    "offset": 0,
+    "peak": 0.116
+  },
+  {
+    "scene": "S06",
+    "id": "fx_stand5",
+    "start": 17.0,
+    "end": 18.166666666666668,
+    "cue": "distant stadium behind dugout",
+    "offset": 0,
+    "peak": 0.024
+  },
+  {
+    "scene": "S06",
+    "id": "fx_sleeve",
+    "start": 17.733333333333334,
+    "end": 18.133333333333333,
+    "cue": "folded sleeves",
+    "offset": 0,
+    "peak": 0.108
+  },
+  {
+    "scene": "S06",
+    "id": "comic_gulp",
+    "start": 18.433333333333334,
+    "end": 18.866666666666667,
+    "cue": "Hand stifles the reaction",
+    "offset": 0,
+    "peak": 0.25
+  },
+  {
+    "scene": "S06",
+    "id": "silence",
+    "start": 18.866666666666667,
+    "end": 19.933333333333334,
+    "cue": "Hold the expression"
+  },
+  {
+    "scene": "S06",
+    "id": "comic_blink",
+    "start": 19.933333333333334,
+    "end": 20.133333333333333,
+    "cue": "Saka blinks once",
+    "offset": 0,
+    "peak": 0.115
+  },
+  {
+    "scene": "S06",
+    "id": "silence",
+    "start": 20.133333333333333,
+    "end": 21.0,
+    "cue": "Hold the expression"
+  },
+  {
+    "scene": "S07",
+    "id": "silence",
+    "start": 21.0,
+    "end": 22.4,
+    "cue": "Hold the expression"
+  },
+  {
+    "scene": "S07",
+    "id": "fx_close",
+    "start": 22.4,
+    "end": 23.333333333333332,
+    "cue": "close stance",
+    "offset": 0,
+    "peak": 0.19
+  },
+  {
+    "scene": "S07",
+    "id": "comic_squeak",
+    "start": 23.3,
+    "end": 23.466666666666665,
+    "cue": "Shoes finally touch",
+    "offset": 1.165,
+    "peak": 0.31
+  },
+  {
+    "scene": "S07",
+    "id": "silence",
+    "start": 23.466666666666665,
+    "end": 24.8,
+    "cue": "Hold the expression"
+  },
+  {
+    "scene": "S07",
+    "id": "comic_wobble",
+    "start": 24.8,
+    "end": 25.733333333333334,
+    "cue": "Shoulder bounce after held silence",
+    "offset": 0,
+    "peak": 0.235
+  },
+  {
+    "scene": "S07",
+    "id": "silence",
+    "start": 25.733333333333334,
+    "end": 26.0,
+    "cue": "Hold the expression"
+  }
+]

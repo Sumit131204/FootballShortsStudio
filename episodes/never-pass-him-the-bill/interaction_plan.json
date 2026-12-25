@@ -1,0 +1,349 @@
+[
+  {
+    "id": "test_s01",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S01.mp4",
+    "scenes": [
+      "S01"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Hands only.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "0 fork enters from R. 6 W left wrist angles right to clear ketchup space. 18 G right fork pins three pancake coins, 23 lifts. 36 W pulls bare plate back, 47 G sets ketchup in the vacated spot with his left.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Locked overhead 90°, seam at x50%, gap y53%, space right for trap",
+    "gaze": "Hands only, W thumb goes rigid on return. G fork arcs out top right.",
+    "poses": "push_rim/take_stack",
+    "layers": [
+      "Near salt pot toe",
+      "Oak seam and moving hands",
+      "Far curved apron and tile glimpse"
+    ],
+    "occlusion": "Object under gripping fingertips. Near salt pot toe"
+  },
+  {
+    "id": "test_s02",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S02.mp4",
+    "scenes": [
+      "S02"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Shoulders at far edge.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "60 G finishes bite, 72 lowers fork by cup. 81 extends bottle another inch. 94 W rolls rim, 112 sets it down. G picks up his own menu at 120.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins",
+    "gaze": "G right cheek high, eyes warm on W. W left brow up, eyes plate to G to underside. Shoulders follow late.",
+    "poses": "tilt_rim/offer",
+    "layers": [
+      "Table lip and clipped napkin",
+      "Chairs, shoulders and tabletop",
+      "Scarf, arch and window"
+    ],
+    "occlusion": "Object under gripping fingertips. Table lip and clipped napkin"
+  },
+  {
+    "id": "test_s03",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S03.mp4",
+    "scenes": [
+      "S03"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Hands only.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "135 W left pinch, 148 feint, 152 G right index follows. 166 release, 177 pinch across seam. 189 G lifts toward mouth. W traces the empty path.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Locked overhead 90°, seam at x50%, gap y53%, space right for trap",
+    "gaze": "Hands only. G left braces menu, W palm opens in disbelief.",
+    "poses": "dummy/pinch",
+    "layers": [
+      "Near salt pot toe",
+      "Oak seam and moving hands",
+      "Far curved apron and tile glimpse"
+    ],
+    "occlusion": "Object under gripping fingertips. Near salt pot toe"
+  },
+  {
+    "id": "test_s04",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S04.mp4",
+    "scenes": [
+      "S04"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Only G in crop.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "210 G right thumb feeds chip. 222 first bite, 231 left thumb rolls page, 243 lips tuck last piece. 252 page settles.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "G right three-quarter close, table +38 cm, level, eyes x60%, look room left",
+    "gaze": "G eyes track print, right cheek pushes lower lid, opposite brow relaxed. Wrist drops.",
+    "poses": "-/read",
+    "layers": [
+      "Page or receipt",
+      "G cheek, cup and hand",
+      "Quiet ochre plaster"
+    ],
+    "occlusion": "Object under gripping fingertips. Page or receipt"
+  },
+  {
+    "id": "test_s05",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S05.mp4",
+    "scenes": [
+      "S05"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Shoulders at far edge.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "270 W slides toast from side dish to plate. 286 points to chest. 300 G lays his menu down, 311 palms up. 322 W folds tent, 345 seats it along right rim.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins",
+    "gaze": "W left lid narrows, chin tucks behind toast. G gaze toast to W, crooked oath smile with raised right cheek.",
+    "poses": "guard/oath",
+    "layers": [
+      "Table lip and clipped napkin",
+      "Chairs, shoulders and tabletop",
+      "Scarf, arch and window"
+    ],
+    "occlusion": "Object under gripping fingertips. Table lip and clipped napkin"
+  },
+  {
+    "id": "test_s06",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S06.mp4",
+    "scenes": [
+      "S06"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Shoulders at far edge.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "360 W right reaches across, left cuff drags rim at 374. 389 toast crosses seam under tent. 403 G right hand drops from oath, fingers curl round far end.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Low two-shot down seam, table +9 cm, 5° up, tent ridge central, far end visible",
+    "gaze": "W eyes on bottle, chin above fold. G eyes drop before his hand, right brow ticks up.",
+    "poses": "snag/reach",
+    "layers": [
+      "Table grain and near pot",
+      "Tent tunnel and faces",
+      "Arch above ridge"
+    ],
+    "occlusion": "Object under gripping fingertips. Table grain and near pot"
+  },
+  {
+    "id": "test_s07",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S07.mp4",
+    "scenes": [
+      "S07"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Shoulders at far edge.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "420 right thumb under crust, 427 lift clear, 437 bite in upper right, 448 crumb lands. Rack from corner to ridge at 448. W stops squeezing before sauce comes out.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Low two-shot down seam, table +9 cm, 5° up, tent ridge central, far end visible + 12% push on bite",
+    "gaze": "G leans down into bite, jaw lifts unevenly. W tracks hand too late, nose almost meets ridge.",
+    "poses": "freeze/bite",
+    "layers": [
+      "Table grain and near pot",
+      "Tent tunnel and faces",
+      "Arch above ridge"
+    ],
+    "occlusion": "Object under gripping fingertips. Table grain and near pot"
+  },
+  {
+    "id": "test_s08",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S08.mp4",
+    "scenes": [
+      "S08"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz"
+    ],
+    "positions": "W left to right, G right to left. Only W in crop.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "480 W lowers shoulders. 498 eyes converge. 510 left lid folds, 522 chin sinks. 534 wallet shadow.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "W left three-quarter close, table +38 cm, level, eyes x38%, look room right",
+    "gaze": "W looks down right, compressed lower lip slides left, shoulders slack.",
+    "poses": "nod/-",
+    "layers": [
+      "Tent edge or collapsed fold",
+      "W cheek and active wrist",
+      "Soft window jamb"
+    ],
+    "occlusion": "Object under gripping fingertips. Tent edge or collapsed fold"
+  },
+  {
+    "id": "test_s09",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S09.mp4",
+    "scenes": [
+      "S09"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Shoulders at far edge.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "540 cuff enters lower left, 552 folder stops. 561 G right index taps cup, 570 left hand shows card. 579 W left guards folder, right sets ketchup back. 590 cuff exits.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins",
+    "gaze": "G still chewing, eyes on server. W scowls at intruding shape then spots the card.",
+    "poses": "shield/card_out",
+    "layers": [
+      "Table lip and clipped napkin",
+      "Chairs, shoulders and tabletop",
+      "Scarf, arch and window"
+    ],
+    "occlusion": "Object under gripping fingertips. Table lip and clipped napkin"
+  },
+  {
+    "id": "test_s10",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S10.mp4",
+    "scenes": [
+      "S10"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz"
+    ],
+    "positions": "W left to right, G right to left. Only W in crop.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "600 glance right, 611 down, 621 left brow unknots. 629 right palm flattens tent away, crumb falls onto plate. 645 pulls plate left.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "W left three-quarter close, table +38 cm, level, eyes x38%, look room right",
+    "gaze": "W cheek catches up with left half smile. Shoulders square, eyes lead wrist.",
+    "poses": "scheme/-",
+    "layers": [
+      "Tent edge or collapsed fold",
+      "W cheek and active wrist",
+      "Soft window jamb"
+    ],
+    "occlusion": "Object under gripping fingertips. Tent edge or collapsed fold"
+  },
+  {
+    "id": "test_s11",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S11.mp4",
+    "scenes": [
+      "S11"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Hands only.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "660 W left squares near corner. 677 dummy left. 693 two fingers release right. 710 G right fingertips cushion folder. 723 left card taps pad. 738 green tick beside the long breakfast receipt.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Locked overhead 90°, seam at x50%, gap y53%, space right for trap",
+    "gaze": "Hands only. W follow-through points straight at tick, G thumb remains on card.",
+    "poses": "assist/tap",
+    "layers": [
+      "Near salt pot toe",
+      "Oak seam and moving hands",
+      "Far curved apron and tile glimpse"
+    ],
+    "occlusion": "Object under gripping fingertips. Near salt pot toe"
+  },
+  {
+    "id": "test_s12",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S12.mp4",
+    "scenes": [
+      "S12"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Only G in crop.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "750 start on pictograms, tilt to eyes by 768. 777 jaw arrests, 790 one slow blink, 804 eyes cut left, 816 head follows.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "G right three-quarter close, table +38 cm, level, eyes x60%, look room left + tilt as timed",
+    "gaze": "Right cheek stays puffed as left eye widens. Card hand suspended below chin. Smile leaks out at one corner.",
+    "poses": "-/reckon",
+    "layers": [
+      "Page or receipt",
+      "G cheek, cup and hand",
+      "Quiet ochre plaster"
+    ],
+    "occlusion": "Object under gripping fingertips. Page or receipt"
+  },
+  {
+    "id": "test_s13",
+    "category": "interaction",
+    "path": "episodes/never-pass-him-the-bill/renders/check_S13.mp4",
+    "scenes": [
+      "S13"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "positions": "W left to right, G right to left. Shoulders at far edge.",
+    "scale": "19 cm plate, 12 cm folder",
+    "hands": "825 W right grips bottle, 843 lift, 849 squeeze. 852 G nods, 858 right pinches crumb from near plate edge. 871 offers at centre, 879 W leans. 888 G doubles back, 894 crumb gone.",
+    "feet": "Seated, grounded below crop",
+    "anchors": "See design.md grip points and seam y4",
+    "orientation": "Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins",
+    "gaze": "W left brow triumph to open hope to flat stare. G meets eyes, right cheek kicks up again. Left hand lowers card.",
+    "poses": "cup_lift/last_crumb",
+    "layers": [
+      "Table lip and clipped napkin",
+      "Chairs, shoulders and tabletop",
+      "Scarf, arch and window"
+    ],
+    "occlusion": "Object under gripping fingertips. Table lip and clipped napkin"
+  }
+]

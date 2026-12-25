@@ -1,0 +1,26 @@
+[
+  {
+    "finding": "Florian Wirtz",
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181.jpg",
+        "published": "2026-07-07",
+        "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-006.jpg",
+        "published": "2026-07-07",
+        "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-140.jpg",
+        "published": "2026-07-07",
+        "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+      }
+    ],
+    "period": "December 2026",
+    "checked": "2026-12-24",
+    "confidence": "medium",
+    "club": "Liverpool"
+  }
+]

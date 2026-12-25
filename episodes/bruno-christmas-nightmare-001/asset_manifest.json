@@ -1,0 +1,1925 @@
+{
+  "assets": [
+    {
+      "id": "bruno_fernandes",
+      "name": "bruno fernandes",
+      "category": "master",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/bruno_fernandes/master/front.png",
+      "expected_path": "assets/characters/bruno_fernandes/master/front.png",
+      "sha256": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1024,
+          1536
+        ],
+        "alpha": [
+          0,
+          254
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_brace",
+      "name": "bruno fernandes brace",
+      "category": "pose",
+      "scenes": [
+        "S02",
+        "S03"
+      ],
+      "path": "assets/characters/bruno_fernandes/poses/brace.png",
+      "expected_path": "assets/characters/bruno_fernandes/poses/brace.png",
+      "sha256": "7cc1e176b3a64b5d2b7ee6529aee43bbd5b85ee62a1fb01e7c377b0b0a5e55a7",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          720,
+          1320
+        ],
+        "alpha": [
+          0,
+          254
+        ]
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "hip": [
+          360,
+          820
+        ]
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_closed_blink",
+      "name": "bruno fernandes closed blink",
+      "category": "expression",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/closed_blink.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/closed_blink.png",
+      "sha256": "5fb7345272c572245175936372cfbaaeae1a6c55254577c9d900816d8dc59bd9",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_confident",
+      "name": "bruno fernandes confident",
+      "category": "expression",
+      "scenes": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/confident.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/confident.png",
+      "sha256": "a454378a526fee0514dca0f4eb0b7a35f1bf07b98067bb783c59ddacf46a5470",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_confused",
+      "name": "bruno fernandes confused",
+      "category": "expression",
+      "scenes": [
+        "S02",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+      "sha256": "f8217294f38ac8cadd35694977e5ac88b4716861528bb9d76cd77e95ac9cbf65",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_half_blink",
+      "name": "bruno fernandes half blink",
+      "category": "expression",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/half_blink.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/half_blink.png",
+      "sha256": "3d98a55b1079a44456d3a7219eed735a3ef64abf92feae59cc9dc92cada4e29b",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_hold_card",
+      "name": "bruno fernandes hold card",
+      "category": "pose",
+      "scenes": [
+        "S04"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/bruno_fernandes_hold_card.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs bruno_fernandes",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Bruno Fernandes",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_look_down_right",
+      "name": "bruno fernandes look down right",
+      "category": "expression",
+      "scenes": [
+        "S04",
+        "S05"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png",
+      "sha256": "0b8bc55c6306c84169e1baf67ea3a7631d09bd727d63341d40629f1564826a50",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_look_right",
+      "name": "bruno fernandes look right",
+      "category": "expression",
+      "scenes": [
+        "S06"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/bruno_fernandes_look_right.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs bruno_fernandes",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Bruno Fernandes",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_look_up_right",
+      "name": "bruno fernandes look up right",
+      "category": "expression",
+      "scenes": [
+        "S02"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/bruno_fernandes_look_up_right.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs bruno_fernandes",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Bruno Fernandes",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_raise_lid",
+      "name": "bruno fernandes raise lid",
+      "category": "pose",
+      "scenes": [
+        "S05"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/bruno_fernandes_raise_lid.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes_receive"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs bruno_fernandes_receive",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Bruno Fernandes",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_reach",
+      "name": "bruno fernandes reach",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/bruno_fernandes/poses/reach.png",
+      "expected_path": "assets/characters/bruno_fernandes/poses/reach.png",
+      "sha256": "483803245a7a72e1b428d8fd4a997e6703fc65af67f468a2509fdac5dff96d7f",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          720,
+          1320
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "hip": [
+          360,
+          820
+        ]
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_receive",
+      "name": "bruno fernandes receive",
+      "category": "pose",
+      "scenes": [
+        "S05"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/bruno_fernandes_receive.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs bruno_fernandes",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Bruno Fernandes",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_screen_right",
+      "name": "bruno fernandes screen right",
+      "category": "expression",
+      "scenes": [
+        "S04"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/bruno_fernandes_screen_right.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "MODIFY",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": "Bruno Fernandes",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_shock",
+      "name": "bruno fernandes shock",
+      "category": "expression",
+      "scenes": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/shock.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/shock.png",
+      "sha256": "e7f1d873c784382cbd8c3a9c559e5f909917fb9944c6f5ac86a226862d6462c1",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_slip",
+      "name": "bruno fernandes slip",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/bruno_fernandes/poses/slip.png",
+      "expected_path": "assets/characters/bruno_fernandes/poses/slip.png",
+      "sha256": "a8a5bd3ae3017c3c7c30b1c219b659c78023dcc2b7736e85b0581fa80b0383cf",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          720,
+          1320
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "hip": [
+          360,
+          820
+        ]
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_smile_fades",
+      "name": "bruno fernandes smile fades",
+      "category": "expression",
+      "scenes": [
+        "S02",
+        "S04",
+        "S05"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png",
+      "sha256": "a39aadc139ee8b4ee2a2f57104f38840b06eca8f7b3f223a53269465f83282c7",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_startled",
+      "name": "bruno fernandes startled",
+      "category": "expression",
+      "scenes": [
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/startled.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/startled.png",
+      "sha256": "1babf4ecc984666eac7e9d71e21e936a53805c8c8de035dee08281b2e6f7850a",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "bruno_fernandes_surprised",
+      "name": "bruno fernandes surprised",
+      "category": "expression",
+      "scenes": [
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/surprised.png",
+      "expected_path": "assets/characters/bruno_fernandes/aligned-sprites/surprised.png",
+      "sha256": "5a97b63408c5b0b39e2a85a4756f37456f0b256132a930f0cbf240ba2840bb87",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          320,
+          438
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Document source, author, license, attribution and rights review | needs bruno_fernandes",
+      "status": "MODIFY",
+      "anchors": {
+        "ear_line": [
+          160,
+          212
+        ],
+        "target": [
+          505,
+          304
+        ],
+        "scale": 1.55
+      },
+      "character": "Bruno Fernandes",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "call_shock",
+      "name": "call shock",
+      "category": "expression",
+      "scenes": [
+        "S04"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/cristiano_ronaldo_call_shock.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "call_smile"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs call_smile",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Cristiano Ronaldo",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "call_smile",
+      "name": "call smile",
+      "category": "expression",
+      "scenes": [
+        "S04"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/cristiano_ronaldo_call_smile.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "ronaldo_source"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs ronaldo_source",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Cristiano Ronaldo",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "card_grip",
+      "name": "card grip",
+      "category": "interaction",
+      "scenes": [
+        "S04"
+      ],
+      "path": null,
+      "expected_path": "episodes/bruno-christmas-nightmare-001/renders/check_card_grip.mp4",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "LOCAL_CREATE",
+      "essential": true,
+      "dependencies": [
+        "bruno_fernandes_hold_card",
+        "prop_rank_card"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs bruno_fernandes_hold_card | needs prop_rank_card",
+      "status": "LOCAL_CREATE",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "gift_handoff",
+      "name": "gift handoff",
+      "category": "interaction",
+      "scenes": [
+        "S05"
+      ],
+      "path": null,
+      "expected_path": "episodes/bruno-christmas-nightmare-001/renders/check_gift_handoff.mp4",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "LOCAL_CREATE",
+      "essential": true,
+      "dependencies": [
+        "santa_claus_offer_box",
+        "bruno_fernandes_receive",
+        "prop_gift"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs santa_claus_offer_box | needs bruno_fernandes_receive | needs prop_gift",
+      "status": "LOCAL_CREATE",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "gift_open",
+      "name": "gift open",
+      "category": "interaction",
+      "scenes": [
+        "S05"
+      ],
+      "path": null,
+      "expected_path": "episodes/bruno-christmas-nightmare-001/renders/check_gift_open.mp4",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "LOCAL_CREATE",
+      "essential": true,
+      "dependencies": [
+        "gift_handoff",
+        "bruno_fernandes_raise_lid",
+        "prop_map"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs gift_handoff | needs bruno_fernandes_raise_lid | needs prop_map",
+      "status": "LOCAL_CREATE",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "ladder_foot_contact",
+      "name": "ladder foot contact",
+      "category": "interaction",
+      "scenes": [
+        "S03"
+      ],
+      "path": null,
+      "expected_path": "episodes/bruno-christmas-nightmare-001/renders/check_ladder_foot_contact.mp4",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "LOCAL_CREATE",
+      "essential": true,
+      "dependencies": [
+        "prop_ladder",
+        "bruno_fernandes_slip"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs prop_ladder | needs bruno_fernandes_slip",
+      "status": "LOCAL_CREATE",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "ladder_hand_grip",
+      "name": "ladder hand grip",
+      "category": "interaction",
+      "scenes": [
+        "S02",
+        "S03"
+      ],
+      "path": null,
+      "expected_path": "episodes/bruno-christmas-nightmare-001/renders/check_ladder_hand_grip.mp4",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "LOCAL_CREATE",
+      "essential": true,
+      "dependencies": [
+        "prop_ladder",
+        "bruno_fernandes_reach",
+        "bruno_fernandes_brace"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs prop_ladder | needs bruno_fernandes_reach | needs bruno_fernandes_brace",
+      "status": "LOCAL_CREATE",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "mic_contact",
+      "name": "mic contact",
+      "category": "interaction",
+      "scenes": [
+        "S01"
+      ],
+      "path": null,
+      "expected_path": "episodes/bruno-christmas-nightmare-001/renders/check_mic_contact.mp4",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "LOCAL_CREATE",
+      "essential": true,
+      "dependencies": [
+        "reporter",
+        "prop_mic"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs reporter | needs prop_mic",
+      "status": "LOCAL_CREATE",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "mix",
+      "name": "mix",
+      "category": "audio",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/audio/mix.wav",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/audio/mix.wav",
+      "sha256": "117d55d0faa651bccd6a52238c4299b8a61dbdfbddf1abe8a3221f473fc01c92",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 32.0
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_arrow",
+      "name": "arrow",
+      "category": "prop",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "interview"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "interview",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_gift",
+      "name": "gift",
+      "category": "prop",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "present"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "present",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_impact_rays",
+      "name": "impact rays",
+      "category": "prop",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "stage"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "stage",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_ladder",
+      "name": "ladder",
+      "category": "prop",
+      "scenes": [
+        "S02",
+        "S03"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/scene.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/scene.py",
+      "sha256": "2fbe7ecac6b109535443ea6b6cac9dbd03ab72098d6d69d33bfc5711b84370ac",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "ladder"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "ladder",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_man_united_sack",
+      "name": "MAN UNITED sack",
+      "category": "prop",
+      "scenes": [
+        "S03"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/scene.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/scene.py",
+      "sha256": "2fbe7ecac6b109535443ea6b6cac9dbd03ab72098d6d69d33bfc5711b84370ac",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "sack"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "sack",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_map",
+      "name": "map",
+      "category": "prop",
+      "scenes": [
+        "S05",
+        "S06"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "present"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "present",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_mic",
+      "name": "mic",
+      "category": "prop",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "interview"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "interview",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_phone",
+      "name": "phone",
+      "category": "prop",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "call"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "call",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_rank_card",
+      "name": "rank card",
+      "category": "prop",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "call"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "call",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_rank_cards",
+      "name": "rank cards",
+      "category": "prop",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/scene.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/scene.py",
+      "sha256": "2fbe7ecac6b109535443ea6b6cac9dbd03ab72098d6d69d33bfc5711b84370ac",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "ladder"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "ladder",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_score",
+      "name": "score",
+      "category": "prop",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "interview"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "interview",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_wish_bubble",
+      "name": "wish bubble",
+      "category": "prop",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "present"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "present",
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "reporter",
+      "name": "reporter",
+      "category": "master",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/christmas_reporter/master/front.png",
+      "expected_path": "assets/characters/christmas_reporter/master/front.png",
+      "sha256": "885398a5e004967e64852562d400d5014ab723db4d41b04212edcef52ed8f2bc",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "Crop from existing episode cast atlas",
+      "license": "Original episode artwork for internal use",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          450,
+          989
+        ],
+        "alpha": [
+          0,
+          254
+        ]
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": "Reporter",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "reveal",
+      "name": "reveal",
+      "category": "interaction",
+      "scenes": [
+        "S06"
+      ],
+      "path": null,
+      "expected_path": "episodes/bruno-christmas-nightmare-001/renders/check_reveal.mp4",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "LOCAL_CREATE",
+      "essential": true,
+      "dependencies": [
+        "santa_claus_sheepish",
+        "bruno_fernandes_look_right"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs santa_claus_sheepish | needs bruno_fernandes_look_right",
+      "status": "LOCAL_CREATE",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "ronaldo_source",
+      "name": "ronaldo source",
+      "category": "reference",
+      "scenes": [
+        "S04"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/cristiano_ronaldo_reference.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "USER_INPUT_REQUIRED",
+      "essential": true,
+      "dependencies": [],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "User-supplied material required at assets/characters/incoming/cristiano_ronaldo_reference.png",
+      "status": "USER_INPUT_REQUIRED",
+      "anchors": null,
+      "character": "Cristiano Ronaldo",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "santa_claus",
+      "name": "santa claus",
+      "category": "master",
+      "scenes": [
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/santa_claus/master/front.png",
+      "expected_path": "assets/characters/santa_claus/master/front.png",
+      "sha256": "74007b2e7f134d89a27615bc4e38a3ae3bf937e4b88fc4cd6ba468afe6eaf409",
+      "author": "FootballShortsStudio with ImageGen",
+      "source": "Crop from existing episode cast atlas",
+      "license": "Original episode artwork for internal use",
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          613,
+          989
+        ],
+        "alpha": [
+          0,
+          254
+        ]
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": "Santa Claus",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "santa_claus_offer_box",
+      "name": "santa claus offer box",
+      "category": "pose",
+      "scenes": [
+        "S05"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/santa_claus_offer_box.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "santa_claus"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs santa_claus",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Santa Claus",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "santa_claus_sheepish",
+      "name": "santa claus sheepish",
+      "category": "expression",
+      "scenes": [
+        "S06"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/santa_claus_sheepish.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "GENERATE",
+      "essential": true,
+      "dependencies": [
+        "santa_claus"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs santa_claus",
+      "status": "GENERATE",
+      "anchors": null,
+      "character": "Santa Claus",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "winter_city",
+      "name": "winter city",
+      "category": "background",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "expected_path": "episodes/bruno-christmas-nightmare-001/props.py",
+      "sha256": "010a3e489d4da4eb24178ae9bd029c25b4b3f3c72f4bf71df6292b0540b3937e",
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "source_only": "backdrop"
+      },
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Inspect and approve current file",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": "backdrop",
+      "ready": false,
+      "reusable": false
+    }
+  ],
+  "scenes": {
+    "S01": [
+      "bruno_fernandes",
+      "bruno_fernandes_closed_blink",
+      "bruno_fernandes_confident",
+      "bruno_fernandes_half_blink",
+      "mic_contact",
+      "mix",
+      "prop_arrow",
+      "prop_mic",
+      "prop_score",
+      "reporter",
+      "winter_city"
+    ],
+    "S02": [
+      "bruno_fernandes",
+      "bruno_fernandes_brace",
+      "bruno_fernandes_confident",
+      "bruno_fernandes_confused",
+      "bruno_fernandes_look_up_right",
+      "bruno_fernandes_smile_fades",
+      "ladder_hand_grip",
+      "mix",
+      "prop_ladder",
+      "prop_rank_cards",
+      "winter_city"
+    ],
+    "S03": [
+      "bruno_fernandes",
+      "bruno_fernandes_brace",
+      "bruno_fernandes_reach",
+      "bruno_fernandes_shock",
+      "bruno_fernandes_slip",
+      "bruno_fernandes_startled",
+      "ladder_foot_contact",
+      "ladder_hand_grip",
+      "mix",
+      "prop_ladder",
+      "prop_man_united_sack",
+      "winter_city"
+    ],
+    "S04": [
+      "bruno_fernandes",
+      "bruno_fernandes_confused",
+      "bruno_fernandes_hold_card",
+      "bruno_fernandes_look_down_right",
+      "bruno_fernandes_screen_right",
+      "bruno_fernandes_smile_fades",
+      "call_shock",
+      "call_smile",
+      "card_grip",
+      "mix",
+      "prop_phone",
+      "prop_rank_card",
+      "ronaldo_source",
+      "winter_city"
+    ],
+    "S05": [
+      "bruno_fernandes",
+      "bruno_fernandes_confident",
+      "bruno_fernandes_confused",
+      "bruno_fernandes_look_down_right",
+      "bruno_fernandes_raise_lid",
+      "bruno_fernandes_receive",
+      "bruno_fernandes_shock",
+      "bruno_fernandes_smile_fades",
+      "bruno_fernandes_startled",
+      "bruno_fernandes_surprised",
+      "gift_handoff",
+      "gift_open",
+      "mix",
+      "prop_gift",
+      "prop_map",
+      "prop_wish_bubble",
+      "santa_claus",
+      "santa_claus_offer_box",
+      "winter_city"
+    ],
+    "S06": [
+      "bruno_fernandes",
+      "bruno_fernandes_confused",
+      "bruno_fernandes_look_right",
+      "bruno_fernandes_shock",
+      "bruno_fernandes_startled",
+      "bruno_fernandes_surprised",
+      "mix",
+      "prop_impact_rays",
+      "prop_map",
+      "reveal",
+      "santa_claus",
+      "santa_claus_sheepish",
+      "winter_city"
+    ]
+  },
+  "duplicates": []
+}

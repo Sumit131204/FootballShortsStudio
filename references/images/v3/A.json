@@ -1,0 +1,24 @@
+{
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 418,
+      "height": 730,
+      "r_frame_rate": "30/1",
+      "start_time": "0.000000",
+      "duration": "55.100000"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "54.954646"
+    }
+  ],
+  "format": {
+    "duration": "55.100000",
+    "bit_rate": "1488347"
+  },
+  "file": "Screen Recording 2026-12-25 101603.mp4"
+}

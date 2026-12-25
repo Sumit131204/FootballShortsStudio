@@ -1,0 +1,42 @@
+{
+  "requests": 1,
+  "record": {
+    "name": "Bruno Fernandes",
+    "kind": "original",
+    "label": "A - The appeal",
+    "version": "v3_a",
+    "period": "2025/26",
+    "author": "FootyToons via OpenAI ImageGen",
+    "license": "Internal still candidate. No endorsement, release or animation clearance.",
+    "provenance": "Text only. See brief.md and prompt_a.txt in assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/v3",
+    "path": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/v3_a/originals/ad954b36d6961fefd12449fa4a460a694c31ec73359eef46e8cada88942c49ee.png",
+    "sha256": "ad954b36d6961fefd12449fa4a460a694c31ec73359eef46e8cada88942c49ee",
+    "created": "2026-12-25T08:35:25+00:00",
+    "id": "4d9061dfe9364a1e96f76731018ecb65",
+    "status": "V3_CANDIDATE"
+  },
+  "study": "R11 7,10,26 seconds and retired studio master, internal study only, no inputs attached. Kit markings approximate.",
+  "review": {
+    "version": "v3_a",
+    "date": "2026-12-25",
+    "evidence": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/v3/study.jpg",
+    "confidence": "Tentative R11 identity, explicit user direction on teeth",
+    "contour": "Flared ears, uneven upper incisors under moustache above tapered beard.",
+    "body": "Compact shirt, neck slanted forward and staggered knees. Keep palm separate from chest.",
+    "temporary": "Appeal, one open eye and questioning palm.",
+    "review": "At 360px the teeth, raised brow and forward lean still read. Head larger and beard busier than R11. Sponsor crowded at right edge. Retain only as candidate."
+  },
+  "brief_score": 39,
+  "still_score": [
+    17,
+    13,
+    9,
+    8,
+    7,
+    8,
+    7,
+    8,
+    3
+  ],
+  "feasibility": 5
+}

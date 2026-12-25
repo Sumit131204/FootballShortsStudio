@@ -1,0 +1,69 @@
+{
+  "character_id": "kylian_mbappe_rf2018",
+  "character_name": "Kylian Mbappé",
+  "aliases": [
+    "Mbappé",
+    "Kylian Mbappe France 2018"
+  ],
+  "role": "player",
+  "appearance_period": "July 2018",
+  "status": "approved",
+  "master": "assets/characters/kylian_mbappe_rf2018/master/front.png",
+  "face_characteristics": "Broad rounded forehead, high cheeks, short rounded nose, wide smile, soft chin. The wink belongs to this celebration.",
+  "hairstyle": "Close dark buzz cut with a low temple fade",
+  "body_proportions": "Compact stance, short visible neck, shoulders tilted, folded arms, weight on one leg.",
+  "outfit": "France-inspired navy jersey with royal blue sleeves and white 10, white shorts, red socks and blue studded boots.",
+  "national_team": "France",
+  "colour_palette": "Warm brown, navy, royal blue, red, white, sky blue and black",
+  "line_style": "Variable black strokes, tapered accents and flat colour masses",
+  "author": "FootballShortsStudio with OpenAI ImageGen",
+  "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+  "research_date": "2026-12-24",
+  "sources": [
+    "research/characters/kylian_mbappe_rf2018/2018-07.json",
+    "assets/characters/incoming/mbappe_organic_2018/brief.md",
+    "references/reset/acting-study.png",
+    "assets/characters/cristiano_ronaldo_rf2018/master/front.png"
+  ],
+  "reference": "User approved organic folded-arm still. Shared technique example for acting and line pressure only.",
+  "generation_prompt": "One standalone full-body original hand-inked football comedy caricature of KYLIAN MBAPPÉ, France 2018, alone doing his famous arms-crossed goal celebration. Transparent PNG portrait canvas. The first three reference images show the degrees of playful facial asymmetry, varied brush pressure and visual economy to aim for. The last is an example from this series to guide the simple kit, loose expressive limbs and finished cleats ONLY. Give Mbappé a completely different face, stance, clothes and silhouette. Do not reproduce any pictured player, drawing or scene. Only Kylian Mbappé in the output.\nCatch the funny instant when he tries to stay smug, catches a teammate's eye off screen RIGHT and nearly cracks up laughing. His round, youthful face is tipped on a rakish diagonal, chin a little high, turned three quarters to the right. Very recognizable Kylian Mbappé facial likeness: very short near-shaved dark buzz cut contour hugging his round skull, neat low fade indicated by one flat temple patch, broad gently rounded forehead, medium brown warm skin, full high rounded cheeks, a short rounded nose, wide smiling mouth, soft rounded chin, clean shaven. His cheek on image LEFT bunches high into an uneven crescent dimple, squeezing that eyelid nearly shut; the OTHER dark eye stays much more open under a raised arching brow with one small curved forehead crease. Both pupils aiming right. A big spontaneous off-center sideways grin pulled much higher into that left cheek, slanted irregular curved upper tooth band with a couple of uneven short divisions, small dark laughing wedge under it, jaw shifted slightly with the grin. Give the mouth a specific crooked contour, avoid a perfect white semicircle. No symmetrical mascot geometry. Expressive without grotesque distortion.\nCompact lively silhouette, short visible neck, shoulders on a slant. Both arms clearly folded across his chest with hands tucked under opposite upper arms, two elbows distinct. Loose navy France jersey with bright royal blue short sleeves, white number 10 below the crossed arms, simple white shorts, red long socks. Legs slightly apart, weight on one hip with the other knee bent and foot angled outward. Playfully oversized sky blue low rounded football boots with two white lace ticks each, dark soles and small black studs. Keep his whole hair outline, elbows and all studs fully within frame, generous clear margin around every edge.\nUse bold lively black brush pen strokes that swell and taper, subtle irregular turns in the silhouette, varied thin interior marks, confident spontaneous cartoon drawing. Mostly flat colour, sparse short creases only. No digital gloss, shading gradients, polished vectors, photo realism, defined muscles, random scratches, grain or smudges. No other figures, background, shadows, logos, labels, panels or UI. Only text is 10.",
+  "generation_method": "OpenAI ImageGen, reference-first organic acting study",
+  "expression_library": {},
+  "pose_library": {},
+  "sequences": {},
+  "rig": {
+    "canvas": [
+      1024,
+      1536
+    ],
+    "neck": [],
+    "feet": [],
+    "head_mode": "replace"
+  },
+  "quality": {
+    "scores": [],
+    "notes": "User approved the wink and folded-arm celebration still. No sequence score."
+  },
+  "animation_readiness": "Still only. No rig, action sequence or animation approval.",
+  "design_standard": "reference-first",
+  "recording_frames": [
+    "A17",
+    "B7"
+  ],
+  "facial_continuity": {
+    "stable_landmarks": [
+      "rounded cheek contour",
+      "close fade",
+      "compact nose",
+      "soft chin"
+    ],
+    "actor_left": "Raised brow and open eye looking screen right for this reaction.",
+    "actor_right": "Raised cheek compresses the eyelid into a wink and lifts the corner of the grin. Release together.",
+    "ink_variation": "Broad outer arcs, thinner cheek, eyelid and fabric strokes.",
+    "evidence": [
+      "A17 f518",
+      "B7 f218",
+      "assets/characters/incoming/mbappe_organic_2018/identity-check.jpg"
+    ]
+  }
+}

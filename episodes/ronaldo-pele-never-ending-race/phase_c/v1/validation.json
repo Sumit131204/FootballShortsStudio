@@ -1,0 +1,34 @@
+{
+  "final_mix.wav": {
+    "input_i": -14.0,
+    "input_tp": -1.83,
+    "input_lra": 7.6,
+    "stream": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "40.000000"
+    },
+    "silence_peak": [
+      0.0,
+      0.0
+    ],
+    "sha256": "9bd7e46b63f98b92ece3abd1e77eea8d4944cfb1891e484c04be4914eafb0c46"
+  },
+  "final_mix.m4a": {
+    "input_i": -14.02,
+    "input_tp": -1.83,
+    "input_lra": 7.6,
+    "stream": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "40.000000"
+    },
+    "silence_peak": [
+      5.8073317632079124e-05,
+      1.087626787921181e-05
+    ],
+    "sha256": "f7193ecca2a3a2df740c9421f980ce96eb9aa1c9447cbc827991691d33df8bda"
+  }
+}

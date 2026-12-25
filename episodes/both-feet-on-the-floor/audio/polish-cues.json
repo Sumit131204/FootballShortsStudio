@@ -1,0 +1,70 @@
+{
+  "base": "dugout-cartoon.wav",
+  "previous": "laughter/cartoon-manifest.json",
+  "scope": "Private review only. One cricket during the awkward hold, then silence until brass.",
+  "changes": [
+    {
+      "source": {
+        "title": "Cartoon realization ding",
+        "tags": [
+          "Cartoon realization ding",
+          "Realization"
+        ],
+        "path": "assets/sound-effects/cartoon-reactions/realization/cartoon-realization-ding.wav",
+        "sha256": "0047471085d0c512a5f75a29f70ded06ecd99cd082b3bcee1c96ee4f14a76e5a",
+        "duration": 1.0,
+        "author": "FootballShortsStudio",
+        "source": "scripts/build_cartoon_sounds.py",
+        "license": "Original studio synthesis",
+        "scope": "Studio library. Verify episode rights before release.",
+        "kind": "effect"
+      },
+      "frame": 252,
+      "peak": 0.38,
+      "onset": 2,
+      "end_sample": 425280
+    },
+    {
+      "source": {
+        "title": "rubber impact",
+        "tags": [
+          "rubber impact",
+          "Physical comedy"
+        ],
+        "path": "assets/sound-effects/cartoon-reactions/physical-comedy/rubber-impact.wav",
+        "sha256": "d8fef3232cbb925565f3800cab41b83b8efca838d249daa5fa1e2d050876c2d5",
+        "duration": 0.31,
+        "author": "FootballShortsStudio",
+        "source": "scripts/build_cartoon_sounds.py",
+        "license": "Original studio synthesis",
+        "scope": "Studio library. Verify episode rights before release.",
+        "kind": "effect"
+      },
+      "frame": 462,
+      "peak": 0.34,
+      "onset": 3,
+      "end_sample": 746880
+    },
+    {
+      "source": {
+        "title": "Cricket chirping",
+        "tags": [
+          "Cricket chirping",
+          "Awkward moments"
+        ],
+        "path": "assets/sound-effects/cartoon-reactions/awkward-moments/cricket-chirping.wav",
+        "sha256": "ac0433098a4d34fdbe1e3d18257ea00323ac2eaf4c9e72fcf36366df67b787c5",
+        "duration": 2.16,
+        "author": "FootballShortsStudio",
+        "source": "scripts/build_cartoon_sounds.py",
+        "license": "Original studio synthesis",
+        "scope": "Studio library. Verify episode rights before release.",
+        "kind": "effect"
+      },
+      "frame": 608,
+      "peak": 0.072,
+      "onset": 30,
+      "end_sample": 991520
+    }
+  ]
+}

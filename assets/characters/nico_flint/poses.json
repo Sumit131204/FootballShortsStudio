@@ -1,0 +1,42 @@
+{
+  "view": "front",
+  "fps": 30,
+  "neutral": {
+    "status": "rendered",
+    "file": "assets/characters/nico_flint/turnaround_front.png"
+  },
+  "joint_check": {
+    "status": "static QA",
+    "degrees": [
+      -25,
+      25
+    ],
+    "parts": [
+      "head",
+      "both arms as chains"
+    ],
+    "padding_each_side_px": 50
+  },
+  "kick": {
+    "status": "spec only",
+    "support": "left boot stays planted",
+    "beats": [
+      {
+        "frames": 6,
+        "pose": "Shift weight left, draw right boot back and open arms."
+      },
+      {
+        "frames": 3,
+        "pose": "Right instep strikes ball across frame, counter-tilt torso."
+      },
+      {
+        "frames": 8,
+        "pose": "Extend right knee, then settle shoulders."
+      }
+    ]
+  },
+  "reaction": {
+    "status": "spec only",
+    "pose": "Recoil with spread arms, swap shocked face, pop head to 115%, hold 18 frames."
+  }
+}

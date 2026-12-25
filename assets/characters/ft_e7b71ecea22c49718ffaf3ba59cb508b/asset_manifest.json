@@ -1,0 +1,89 @@
+{
+  "id": "ft_e7b71ecea22c49718ffaf3ba59cb508b",
+  "active_master": null,
+  "assets": [
+    {
+      "id": "santa_claus_0",
+      "version": "santa_claus",
+      "kind": "master",
+      "path": "assets/characters/santa_claus/master/front.png",
+      "sha256": "74007b2e7f134d89a27615bc4e38a3ae3bf937e4b88fc4cd6ba468afe6eaf409",
+      "label": "front",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "santa_claus_1",
+      "version": "santa_claus",
+      "kind": "animation",
+      "path": "assets/characters/santa_claus/expressions.json",
+      "sha256": "26c00f0c07a581aa035d79b36a5c6146d677db5689be38499e3117b31b343724",
+      "label": "expressions",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "santa_claus_2",
+      "version": "santa_claus",
+      "kind": "animation",
+      "path": "assets/characters/santa_claus/poses.json",
+      "sha256": "569f306ba4e33cdb1fc3bcf6d7c78b6a241af2f9f1cb2a7da336d20fca582acb",
+      "label": "poses",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "santa_claus_3",
+      "version": "santa_claus",
+      "kind": "animation",
+      "path": "assets/characters/santa_claus/registration.json",
+      "sha256": "2139275d1908c6c957f1ac264378795be0e903618de79458f822ac8d72b149ca",
+      "label": "registration",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "santa_claus_4",
+      "version": "santa_claus",
+      "kind": "animation",
+      "path": "assets/characters/santa_claus/rig/rig.json",
+      "sha256": "361dccec1b93463acfaa359f3e73c3fab8e7566198b6cb0153857b90b7c9b206",
+      "label": "rig",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "name": "Santa Claus",
+      "version": "hotel_01",
+      "kind": "pose",
+      "path": "assets/characters/ft_e7b71ecea22c49718ffaf3ba59cb508b/versions/hotel_01/poses/b1cbf638b06f969efab8abbb07ce24f67077b20438047e401e157bb7d4d44f05.png",
+      "label": "focus",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Original folklore Santa",
+      "period": "2026-12",
+      "candidate_original": true,
+      "episode": "united-christmas-hotel-2026",
+      "sha256": "b1cbf638b06f969efab8abbb07ce24f67077b20438047e401e157bb7d4d44f05",
+      "created": "2026-12-25T12:00:23+00:00",
+      "id": "e4269828c2274a9ca837455d7f8873c1",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "sources": []
+}

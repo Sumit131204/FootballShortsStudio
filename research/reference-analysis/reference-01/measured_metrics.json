@@ -1,0 +1,247 @@
+{
+  "reference": "reference-01",
+  "video_path": "references\\videos\\reference-01.mp4",
+  "ffprobe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "vp9",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30000/1001",
+        "avg_frame_rate": "868000/28961",
+        "bit_rate": "2051973",
+        "nb_read_frames": "868"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "bit_rate": "127999",
+        "nb_read_frames": "1250"
+      }
+    ],
+    "format": {
+      "duration": "29.024943",
+      "size": "7923884",
+      "bit_rate": "2184020"
+    }
+  },
+  "one_fps_frame_count": 29,
+  "scene_cuts_threshold_0_22": [],
+  "scene_cut_count": 8,
+  "audio_analysis": {
+    "mean_volume_db": -9.3,
+    "max_volume_db": 0.0,
+    "silence_intervals_below_minus35db_ge_0_2s": []
+  },
+  "scene_cuts_opencv_hist": [
+    {
+      "index": 1,
+      "frame": 0,
+      "timestamp_sec": 0.0,
+      "diff_score": 1.0,
+      "file": "cut_001_t0.00s.png"
+    },
+    {
+      "index": 2,
+      "frame": 82,
+      "timestamp_sec": 2.736,
+      "diff_score": 0.944,
+      "file": "cut_002_t2.74s.png"
+    },
+    {
+      "index": 3,
+      "frame": 117,
+      "timestamp_sec": 3.904,
+      "diff_score": 0.51,
+      "file": "cut_003_t3.90s.png"
+    },
+    {
+      "index": 4,
+      "frame": 356,
+      "timestamp_sec": 11.878,
+      "diff_score": 1.002,
+      "file": "cut_004_t11.88s.png"
+    },
+    {
+      "index": 5,
+      "frame": 493,
+      "timestamp_sec": 16.449,
+      "diff_score": 0.301,
+      "file": "cut_005_t16.45s.png"
+    },
+    {
+      "index": 6,
+      "frame": 823,
+      "timestamp_sec": 27.46,
+      "diff_score": 0.419,
+      "file": "cut_006_t27.46s.png"
+    },
+    {
+      "index": 7,
+      "frame": 837,
+      "timestamp_sec": 27.927,
+      "diff_score": 0.434,
+      "file": "cut_007_t27.93s.png"
+    },
+    {
+      "index": 8,
+      "frame": 849,
+      "timestamp_sec": 28.327,
+      "diff_score": 0.975,
+      "file": "cut_008_t28.33s.png"
+    }
+  ],
+  "audio_1s_rms_db": [
+    {
+      "sec": 0,
+      "rms_db": -9.9
+    },
+    {
+      "sec": 1,
+      "rms_db": -6.7
+    },
+    {
+      "sec": 2,
+      "rms_db": -6.7
+    },
+    {
+      "sec": 3,
+      "rms_db": -6.5
+    },
+    {
+      "sec": 4,
+      "rms_db": -8.5
+    },
+    {
+      "sec": 5,
+      "rms_db": -10.6
+    },
+    {
+      "sec": 6,
+      "rms_db": -22.3
+    },
+    {
+      "sec": 7,
+      "rms_db": -12.2
+    },
+    {
+      "sec": 8,
+      "rms_db": -12.2
+    },
+    {
+      "sec": 9,
+      "rms_db": -9.5
+    },
+    {
+      "sec": 10,
+      "rms_db": -10.2
+    },
+    {
+      "sec": 11,
+      "rms_db": -8.1
+    },
+    {
+      "sec": 12,
+      "rms_db": -7.8
+    },
+    {
+      "sec": 13,
+      "rms_db": -9.2
+    },
+    {
+      "sec": 14,
+      "rms_db": -9.8
+    },
+    {
+      "sec": 15,
+      "rms_db": -10.3
+    },
+    {
+      "sec": 16,
+      "rms_db": -11.0
+    },
+    {
+      "sec": 17,
+      "rms_db": -10.2
+    },
+    {
+      "sec": 18,
+      "rms_db": -8.9
+    },
+    {
+      "sec": 19,
+      "rms_db": -9.0
+    },
+    {
+      "sec": 20,
+      "rms_db": -8.5
+    },
+    {
+      "sec": 21,
+      "rms_db": -10.7
+    },
+    {
+      "sec": 22,
+      "rms_db": -14.6
+    },
+    {
+      "sec": 23,
+      "rms_db": -11.2
+    },
+    {
+      "sec": 24,
+      "rms_db": -9.0
+    },
+    {
+      "sec": 25,
+      "rms_db": -9.1
+    },
+    {
+      "sec": 26,
+      "rms_db": -8.2
+    },
+    {
+      "sec": 27,
+      "rms_db": -10.5
+    },
+    {
+      "sec": 28,
+      "rms_db": -17.9
+    },
+    {
+      "sec": 29,
+      "rms_db": -180.0
+    }
+  ],
+  "sample_palettes_hex": {
+    "sec_005.png": [
+      "#00952B",
+      "#329B98",
+      "#E9B13D",
+      "#F3DBCF",
+      "#402F17"
+    ],
+    "sec_015.png": [
+      "#0B3616",
+      "#650900",
+      "#B91300",
+      "#E7B89F",
+      "#F1BA37"
+    ],
+    "sec_028.png": [
+      "#0A3213",
+      "#5D0801",
+      "#A91202",
+      "#DEA172",
+      "#F0EDE9"
+    ]
+  }
+}

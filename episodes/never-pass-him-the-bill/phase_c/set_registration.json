@@ -1,0 +1,281 @@
+{
+  "18": {
+    "view": "T",
+    "size": [
+      936,
+      1664
+    ],
+    "layers": [
+      {
+        "id": "salt1",
+        "source": "assets/props/bill_pilot/T_salt.png",
+        "rect": [
+          425,
+          450,
+          86,
+          89
+        ],
+        "rotation_deg": 0,
+        "z": 10
+      },
+      {
+        "id": "coffee2",
+        "source": "assets/props/bill_pilot/T_coffee.png",
+        "rect": [
+          688,
+          411,
+          172,
+          142
+        ],
+        "rotation_deg": 0,
+        "z": 20
+      },
+      {
+        "id": "nozzle3",
+        "source": "assets/props/bill_pilot/T_nozzle.png",
+        "rect": [
+          94,
+          443,
+          119,
+          124
+        ],
+        "rotation_deg": 0,
+        "z": 30
+      },
+      {
+        "id": "plate4",
+        "source": "assets/props/bill_pilot/T_plate.png",
+        "rect": [
+          282,
+          578,
+          411,
+          417
+        ],
+        "rotation_deg": 0,
+        "z": 40
+      },
+      {
+        "id": "stack5",
+        "source": "assets/props/bill_pilot/T_stack.png",
+        "rect": [
+          397,
+          692,
+          182,
+          187
+        ],
+        "rotation_deg": 0,
+        "z": 50
+      },
+      {
+        "id": "fork6",
+        "source": "assets/props/bill_pilot/T_fork.png",
+        "rect": [
+          495,
+          427,
+          104,
+          370
+        ],
+        "rotation_deg": 180,
+        "z": 60
+      },
+      {
+        "id": "salt7",
+        "source": "assets/props/bill_pilot/T_salt.png",
+        "rect": [
+          425,
+          1032,
+          86,
+          89
+        ],
+        "rotation_deg": 0,
+        "z": 70
+      }
+    ]
+  },
+  "188": {
+    "view": "T",
+    "size": [
+      936,
+      1664
+    ],
+    "layers": [
+      {
+        "id": "salt1",
+        "source": "assets/props/bill_pilot/T_salt.png",
+        "rect": [
+          425,
+          450,
+          86,
+          89
+        ],
+        "rotation_deg": 0,
+        "z": 10
+      },
+      {
+        "id": "coffee2",
+        "source": "assets/props/bill_pilot/T_coffee.png",
+        "rect": [
+          688,
+          411,
+          172,
+          142
+        ],
+        "rotation_deg": 0,
+        "z": 20
+      },
+      {
+        "id": "nozzle3",
+        "source": "assets/props/bill_pilot/T_nozzle.png",
+        "rect": [
+          94,
+          443,
+          119,
+          124
+        ],
+        "rotation_deg": 0,
+        "z": 30
+      },
+      {
+        "id": "bill4",
+        "source": "assets/props/bill_pilot/T_bill.png",
+        "rect": [
+          410,
+          674,
+          260,
+          225
+        ],
+        "rotation_deg": 0,
+        "z": 40
+      },
+      {
+        "id": "card5",
+        "source": "assets/props/bill_pilot/T_card.png",
+        "rect": [
+          584,
+          792,
+          183,
+          123
+        ],
+        "rotation_deg": 0,
+        "z": 50
+      },
+      {
+        "id": "paid6",
+        "source": "assets/props/bill_pilot/T_paid.png",
+        "rect": [
+          583,
+          730,
+          38,
+          39
+        ],
+        "rotation_deg": 0,
+        "z": 60
+      },
+      {
+        "id": "salt7",
+        "source": "assets/props/bill_pilot/T_salt.png",
+        "rect": [
+          425,
+          1032,
+          86,
+          89
+        ],
+        "rotation_deg": 0,
+        "z": 70
+      }
+    ]
+  },
+  "111": {
+    "view": "M",
+    "size": [
+      837,
+      1488
+    ],
+    "layers": [
+      {
+        "id": "salt1",
+        "source": "assets/props/bill_pilot/M_salt.png",
+        "rect": [
+          400,
+          982,
+          37,
+          48
+        ],
+        "rotation_deg": 0,
+        "z": 10
+      },
+      {
+        "id": "coffee2",
+        "source": "assets/props/bill_pilot/M_coffee.png",
+        "rect": [
+          626,
+          1001,
+          89,
+          62
+        ],
+        "rotation_deg": 0,
+        "z": 20
+      },
+      {
+        "id": "fork3",
+        "source": "assets/props/bill_pilot/M_fork.png",
+        "rect": [
+          674,
+          1084,
+          139,
+          34
+        ],
+        "rotation_deg": 0,
+        "z": 30
+      },
+      {
+        "id": "ketchup4",
+        "source": "assets/props/bill_pilot/M_ketchup.png",
+        "rect": [
+          270,
+          876,
+          91,
+          173
+        ],
+        "rotation_deg": 0,
+        "z": 40
+      },
+      {
+        "id": "salt5",
+        "source": "assets/props/bill_pilot/M_salt.png",
+        "rect": [
+          399,
+          1140,
+          40,
+          52
+        ],
+        "rotation_deg": 0,
+        "z": 50
+      },
+      {
+        "id": "plate6",
+        "source": "assets/props/bill_pilot/M_plate.png",
+        "rect": [
+          75,
+          1014,
+          166,
+          63
+        ],
+        "rotation_deg": 0,
+        "z": 60
+      },
+      {
+        "id": "bill7",
+        "source": "assets/props/bill_pilot/M_bill.png",
+        "rect": [
+          226,
+          1094,
+          126,
+          72
+        ],
+        "rotation_deg": 0,
+        "z": 70
+      }
+    ]
+  }
+}

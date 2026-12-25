@@ -1,0 +1,45 @@
+{
+  "stage": "fixture",
+  "score": null,
+  "checks": {
+    "concept score": "NOT_VERIFIED",
+    "hook score": "NOT_VERIFIED",
+    "identity score": "NOT_VERIFIED",
+    "impact score": "NOT_VERIFIED",
+    "animation score": "NOT_VERIFIED",
+    "cinema score": "NOT_VERIFIED",
+    "world score": "NOT_VERIFIED",
+    "sound score": "NOT_VERIFIED",
+    "assets": "PASS",
+    "technical": "PASS",
+    "facts": "NOT_VERIFIED",
+    "identity": "NOT_VERIFIED",
+    "rights": "NOT_VERIFIED",
+    "audio": "PASS",
+    "captions": "PASS",
+    "contacts": "NEEDS_CORRECTION",
+    "parody": "PASS",
+    "disclosure": "NOT_VERIFIED",
+    "file": "BLOCKED",
+    "perspectives casual": "NOT_VERIFIED",
+    "perspectives expert": "NOT_VERIFIED",
+    "perspectives international": "NOT_VERIFIED",
+    "perspectives newcomer": "NOT_VERIFIED",
+    "perspectives animation": "NOT_VERIFIED",
+    "perspectives comedy": "NOT_VERIFIED",
+    "perspectives editor": "NOT_VERIFIED",
+    "perspectives mobile": "NOT_VERIFIED",
+    "package": "NOT_VERIFIED",
+    "issues": "NEEDS_CORRECTION"
+  },
+  "corrections": [
+    {
+      "kind": "pose",
+      "second": 1.8,
+      "shot": 2,
+      "fix": "For continuous eating add a closed-mouth extraction drawing before the reverse cut.",
+      "owner": "story-asset-collector"
+    }
+  ],
+  "status": "BLOCKED"
+}

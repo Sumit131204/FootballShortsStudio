@@ -1,0 +1,37 @@
+{
+  "stage": "fixture",
+  "score": 82,
+  "checks": {
+    "creative": "NEEDS_CORRECTION",
+    "assets": "PASS",
+    "technical": "PASS",
+    "facts": "PASS",
+    "identity": "PASS",
+    "rights": "NOT_VERIFIED",
+    "audio": "PASS",
+    "captions": "PASS",
+    "contacts": "NEEDS_CORRECTION",
+    "parody": "PASS",
+    "disclosure": "NOT_VERIFIED",
+    "file": "BLOCKED",
+    "package": "NOT_VERIFIED",
+    "issues": "NEEDS_CORRECTION"
+  },
+  "corrections": [
+    {
+      "kind": "contact",
+      "shot": 1,
+      "second": 0.8,
+      "fix": "Draw a mid-lift wrist turn between the vertical fork and tilted carry.",
+      "owner": "football-animation-director"
+    },
+    {
+      "kind": "pose",
+      "shot": 6,
+      "second": 9.43,
+      "fix": "Add a half-raised card pose between the low card and salute.",
+      "owner": "story-asset-collector"
+    }
+  ],
+  "status": "BLOCKED"
+}

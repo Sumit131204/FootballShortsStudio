@@ -1,0 +1,17 @@
+{
+  "ready": true,
+  "scope": "Direct DOCX private Step 5 only",
+  "final_authorized": false,
+  "selection": "8905d8b251f4158a79c7dcfbac74c7634decdbc16a347c28f3864c946918dc4b",
+  "shots": 8,
+  "frames": 1140,
+  "poses": 33,
+  "visuals": 72,
+  "cues": 58,
+  "resolution": [
+    720,
+    1280
+  ],
+  "renderer": "Local raster compositor",
+  "hyperframes_receipt": false
+}

@@ -1,0 +1,3865 @@
+{
+  "asset_plan.json": {
+    "fps": 30,
+    "duration_sec": 26,
+    "total_frames": 780,
+    "episode_slug": "both-feet-on-the-floor",
+    "batch": "20261225-142543-e917a5",
+    "choice": 1,
+    "story": "story.md",
+    "clock": "Absolute frames, end exclusive",
+    "assets": {
+      "assets/characters/incoming/bukayo_saka_dec26.png": "planned",
+      "assets/characters/incoming/bukayo_saka_look_eager_grin.png": "planned",
+      "assets/characters/incoming/bukayo_saka_reach_left_sock.png": "planned",
+      "assets/characters/incoming/mikel_arteta_dec26.png": "planned",
+      "assets/characters/incoming/mikel_arteta_look_firm.png": "planned",
+      "assets/characters/incoming/mikel_arteta_stop_under_right_sole.png": "planned",
+      "assets/characters/incoming/declan_rice_dec26.png": "planned",
+      "assets/characters/incoming/declan_rice_look_curious.png": "planned",
+      "assets/characters/incoming/declan_rice_look_down.png": "planned",
+      "assets/characters/incoming/declan_rice_look_watching_play.png": "planned",
+      "assets/characters/incoming/declan_rice_sit_upright.png": "planned",
+      "assets/characters/incoming/william_saliba_dec26.png": "planned",
+      "assets/characters/incoming/william_saliba_look_attentive.png": "planned",
+      "assets/characters/incoming/william_saliba_look_watching_play.png": "planned",
+      "assets/characters/incoming/william_saliba_sit_upright.png": "planned",
+      "assets/characters/incoming/william_saliba_watch_coach.png": "planned",
+      "assets/backgrounds/dugout_team_v3/stadium.png": "existing",
+      "assets/backgrounds/dugout_team_v3/match_grass.png": "existing",
+      "assets/props/dugout_team_v3/dugout_shell.png": "existing",
+      "assets/props/dugout_team_v3/bucket_pair.png": "existing",
+      "assets/props/dugout_team_v3/cushion_edge.png": "existing",
+      "assets/props/dugout_team_v3/winter_matchball.png": "existing",
+      "assets/props/dugout_team_v3/match_boots.png": "existing",
+      "assets/props/dugout_team_v3/pitch_contact.png": "existing",
+      "assets/props/dugout_team_v3/stud_contact.png": "existing",
+      "assets/props/dugout_team_v3/rear_row.png": "existing",
+      "assets/characters/incoming/bukayo_saka_look_hopeful.png": "planned",
+      "assets/characters/incoming/bukayo_saka_reach_for_loops.png": "planned",
+      "assets/characters/incoming/mikel_arteta_look_patient_warning.png": "planned",
+      "assets/characters/incoming/mikel_arteta_slide_boots_then_tap_twice.png": "planned",
+      "assets/characters/incoming/declan_rice_follow_boots.png": "planned",
+      "assets/characters/incoming/declan_rice_look_tracking_boots.png": "planned",
+      "assets/characters/incoming/william_saliba_look_out.png": "planned",
+      "assets/characters/incoming/william_saliba_look_relaxed.png": "planned",
+      "assets/characters/incoming/bukayo_saka_brace_left_palm.png": "planned",
+      "assets/characters/incoming/bukayo_saka_look_calculating.png": "planned",
+      "assets/characters/incoming/mikel_arteta_guard_ball.png": "planned",
+      "assets/characters/incoming/mikel_arteta_look_watchful.png": "planned",
+      "assets/characters/incoming/declan_rice_look_suppressed_grin.png": "planned",
+      "assets/characters/incoming/declan_rice_purse_lips.png": "planned",
+      "assets/characters/incoming/bukayo_saka_look_mock_alarm.png": "planned",
+      "assets/characters/incoming/bukayo_saka_point_right.png": "planned",
+      "assets/characters/incoming/mikel_arteta_look_suspicious.png": "planned",
+      "assets/characters/incoming/mikel_arteta_pivot_on_left_leg.png": "planned",
+      "assets/characters/incoming/declan_rice_hold_gaze_low.png": "planned",
+      "assets/characters/incoming/declan_rice_look_anticipating.png": "planned",
+      "assets/characters/incoming/william_saliba_look_distracted.png": "planned",
+      "assets/characters/incoming/william_saliba_turn_right.png": "planned",
+      "assets/characters/incoming/bukayo_saka_look_concentrating.png": "planned",
+      "assets/characters/incoming/bukayo_saka_sweep_left_instep.png": "planned",
+      "assets/characters/incoming/mikel_arteta_look_searching.png": "planned",
+      "assets/characters/incoming/mikel_arteta_plant_wide.png": "planned",
+      "assets/characters/incoming/bukayo_saka_fold_hands.png": "planned",
+      "assets/characters/incoming/bukayo_saka_look_innocent.png": "planned",
+      "assets/characters/incoming/mikel_arteta_look_back.png": "planned",
+      "assets/characters/incoming/mikel_arteta_look_caught_out.png": "planned",
+      "assets/characters/incoming/declan_rice_face_forward.png": "planned",
+      "assets/characters/incoming/declan_rice_look_half_grin.png": "planned",
+      "assets/characters/incoming/declan_rice_look_playing_innocent.png": "planned",
+      "assets/characters/incoming/william_saliba_cover_mouth.png": "planned",
+      "assets/characters/incoming/william_saliba_look_stifled_laugh.png": "planned",
+      "assets/characters/incoming/bukayo_saka_break_into_laughter.png": "planned",
+      "assets/characters/incoming/bukayo_saka_cheek_lifts.png": "planned",
+      "assets/characters/incoming/bukayo_saka_look_suppressed_laughter.png": "planned",
+      "assets/characters/incoming/mikel_arteta_close_stance.png": "planned",
+      "assets/characters/incoming/mikel_arteta_inspect_stance.png": "planned",
+      "assets/characters/incoming/mikel_arteta_look_deadpan.png": "planned",
+      "assets/characters/incoming/mikel_arteta_shoes_together.png": "planned",
+      "assets/characters/incoming/declan_rice_hold_shoulders_still.png": "planned",
+      "assets/characters/incoming/declan_rice_look_biting_cheek.png": "planned",
+      "assets/characters/incoming/william_saliba_look_amused.png": "planned",
+      "assets/characters/incoming/william_saliba_small_shoulder_bounce.png": "planned"
+    },
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "start_sec": 0,
+        "end_sec": 3,
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "duration_frames": 90,
+        "camera": "Low medium two-shot, ball below Saka’s chin line",
+        "interaction": "Trainer on crown F12. Keep front seam exposed.",
+        "props": [],
+        "characters": [
+          {
+            "name": "Bukayo Saka",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "winger",
+            "master": "assets/characters/incoming/bukayo_saka_dec26.png",
+            "view_angle": "three-quarter facing right",
+            "head_direction": "three-quarter facing right",
+            "eye_gaze": "ball then coach",
+            "blink": "no scheduled blink",
+            "mouth": "eager grin",
+            "action": "reach left sock",
+            "expression_sequence": [
+              [
+                0,
+                "eager grin"
+              ]
+            ],
+            "action_sequence": [
+              [
+                0,
+                "reach left sock"
+              ]
+            ],
+            "missing_assets": [
+              "look_eager_grin",
+              "reach_left_sock"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "resting",
+              "intermediate": [],
+              "final": "eager grin"
+            },
+            "action_states": {
+              "initial": "ready",
+              "intermediate": [],
+              "final": "reach left sock"
+            },
+            "facial_acting": {
+              "thought": "The reach is blocked.",
+              "leading_side": "left cheek",
+              "connected_response": "eager grin with reach left sock",
+              "visible_or_hidden": "Both faces and feet, trainer enters high right",
+              "release": "Keep the thwarted sock still through F47.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "reach left sock": "bukayo_saka_reach_left_sock",
+              "eager grin": "bukayo_saka_look_eager_grin"
+            }
+          },
+          {
+            "name": "Mikel Arteta",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "manager",
+            "master": "assets/characters/incoming/mikel_arteta_dec26.png",
+            "view_angle": "three-quarter facing left",
+            "head_direction": "three-quarter facing left",
+            "eye_gaze": "ball",
+            "blink": "no scheduled blink",
+            "mouth": "firm",
+            "action": "stop under right sole",
+            "expression_sequence": [
+              [
+                0,
+                "firm"
+              ]
+            ],
+            "action_sequence": [
+              [
+                0,
+                "stop under right sole"
+              ]
+            ],
+            "missing_assets": [
+              "look_firm",
+              "stop_under_right_sole"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "resting",
+              "intermediate": [],
+              "final": "firm"
+            },
+            "action_states": {
+              "initial": "ready",
+              "intermediate": [],
+              "final": "stop under right sole"
+            },
+            "facial_acting": {
+              "thought": "ball is loose",
+              "leading_side": "right brow",
+              "connected_response": "firm with stop under right sole",
+              "visible_or_hidden": "Both faces and feet, trainer enters high right",
+              "release": "Keep the thwarted sock still through F47.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "stop under right sole": "mikel_arteta_stop_under_right_sole",
+              "firm": "mikel_arteta_look_firm"
+            }
+          },
+          {
+            "name": "Declan Rice",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "midfielder witness",
+            "master": "assets/characters/incoming/declan_rice_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "ball",
+            "blink": "No added blink",
+            "mouth": "curious",
+            "action": "look down",
+            "expression_sequence": [
+              [
+                0,
+                "watching play"
+              ],
+              [
+                48,
+                "curious"
+              ]
+            ],
+            "action_sequence": [
+              [
+                0,
+                "sit upright"
+              ],
+              [
+                48,
+                "look down"
+              ]
+            ],
+            "missing_assets": [
+              "look_watching_play",
+              "look_curious",
+              "sit_upright",
+              "look_down"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "watching play",
+              "intermediate": [],
+              "final": "curious"
+            },
+            "action_states": {
+              "initial": "sit upright",
+              "intermediate": [],
+              "final": "look down"
+            },
+            "facial_acting": {
+              "thought": "F48 Declan Rice glances down from the rear left seat. F62 William Saliba, rear right, watches Arteta. Both stay seated.",
+              "leading_side": "left cheek",
+              "connected_response": "curious with look down",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "watching play": "declan_rice_look_watching_play",
+              "curious": "declan_rice_look_curious",
+              "sit upright": "declan_rice_sit_upright",
+              "look down": "declan_rice_look_down"
+            }
+          },
+          {
+            "name": "William Saliba",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "defender witness",
+            "master": "assets/characters/incoming/william_saliba_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "coach",
+            "blink": "No added blink",
+            "mouth": "attentive",
+            "action": "watch coach",
+            "expression_sequence": [
+              [
+                0,
+                "watching play"
+              ],
+              [
+                62,
+                "attentive"
+              ]
+            ],
+            "action_sequence": [
+              [
+                0,
+                "sit upright"
+              ],
+              [
+                62,
+                "watch coach"
+              ]
+            ],
+            "missing_assets": [
+              "look_watching_play",
+              "look_attentive",
+              "sit_upright",
+              "watch_coach"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "watching play",
+              "intermediate": [],
+              "final": "attentive"
+            },
+            "action_states": {
+              "initial": "sit upright",
+              "intermediate": [],
+              "final": "watch coach"
+            },
+            "facial_acting": {
+              "thought": "F48 Declan Rice glances down from the rear left seat. F62 William Saliba, rear right, watches Arteta. Both stay seated.",
+              "leading_side": "right hand",
+              "connected_response": "attentive with watch coach",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "watching play": "william_saliba_look_watching_play",
+              "attentive": "william_saliba_look_attentive",
+              "sit upright": "william_saliba_sit_upright",
+              "watch coach": "william_saliba_watch_coach"
+            }
+          }
+        ],
+        "materials": [
+          {
+            "id": "stadium",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "match_grass",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "dugout_shell",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/dugout_shell.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "bucket_pair",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/bucket_pair.png",
+            "anchors": {
+              "seat": [
+                423,
+                439
+              ],
+              "neighbor": [
+                135,
+                439
+              ],
+              "base": [
+                401,
+                661
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "cushion_edge",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/cushion_edge.png",
+            "anchors": {
+              "tap": [
+                239,
+                463
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "winter_matchball",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/winter_matchball.png",
+            "anchors": {
+              "pivot": [
+                200,
+                200
+              ],
+              "crown": [
+                200,
+                4
+              ],
+              "ground": [
+                200,
+                396
+              ]
+            },
+            "method": "local",
+            "w": 400,
+            "h": 400
+          },
+          {
+            "id": "match_boots",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/match_boots.png",
+            "anchors": {
+              "loop": [
+                60,
+                108
+              ],
+              "far_loop": [
+                161,
+                63
+              ],
+              "studs": [
+                202,
+                286
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "pitch_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/pitch_contact.png",
+            "anchors": {
+              "center": [
+                310,
+                60
+              ]
+            },
+            "method": "local",
+            "w": 620,
+            "h": 120
+          },
+          {
+            "id": "stud_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/stud_contact.png",
+            "anchors": {
+              "base": [
+                177,
+                278
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "rear_row",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/rear_row.png",
+            "anchors": {
+              "left": [
+                138,
+                438
+              ],
+              "right": [
+                423,
+                438
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          }
+        ],
+        "prop_source": "Planned only",
+        "direction": {
+          "composition": "Low medium two-shot, ball below Saka’s chin line",
+          "positions": "Saka screen left at 32%, Arteta right at 69%. Preserve rightward ball lane. Both faces and feet, trainer enters high right Elevated row at 79% scale. Rice x107, Saliba x332, seat y780. Front backs mask knees. Keep witness heads below roof, eyes near y485.",
+          "angles": "Pitch side looking diagonally toward bench. Low medium two-shot, ball below Saka’s chin line",
+          "actions": "Saka leans off the bench, grinning. A black trainer drops between his white sock and a rolling ball. The sole stops the spin at F12. Saka’s foot brakes a finger short at F18. At F48 he follows the trouser seam up to Arteta. Saka stays seated. Arteta loads his left leg. F48 Declan Rice glances down from the rear left seat. F62 William Saliba, rear right, watches Arteta. Both stay seated.",
+          "expressions": "The grin hangs on for eight frames after the stop. Gaze follows ball to coach.",
+          "foreground": "Trainer on crown F12. Keep front seam exposed.",
+          "midground": "Red dugout seats on left. Boot studs rest on neighboring cushion. Clear lane in front. Both faces and feet, trainer enters high right",
+          "background": "Soft blue stadium tiers above rich green turf. White diagonal below feet. Open space to the right.",
+          "props": "Ball, bench, paired boots",
+          "reveal": "The reach is blocked.",
+          "transition": "Cut up the leg to the owner.",
+          "cues": "F12 rubber thump. Let the roll die.",
+          "purpose": "Will he reach it? Keep the thwarted sock still through F47."
+        }
+      },
+      {
+        "scene_id": "S02",
+        "start_sec": 3,
+        "end_sec": 7,
+        "start_frame": 90,
+        "end_frame_exclusive": 210,
+        "duration_frames": 120,
+        "camera": "Eye-level medium pair, bench in profile",
+        "interaction": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers.",
+        "props": [],
+        "characters": [
+          {
+            "name": "Bukayo Saka",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "winger",
+            "master": "assets/characters/incoming/bukayo_saka_dec26.png",
+            "view_angle": "three-quarter facing right",
+            "head_direction": "three-quarter facing right",
+            "eye_gaze": "boot loops",
+            "blink": "no scheduled blink",
+            "mouth": "hopeful",
+            "action": "reach for loops",
+            "expression_sequence": [
+              [
+                90,
+                "eager grin"
+              ],
+              [
+                96,
+                "hopeful"
+              ]
+            ],
+            "action_sequence": [
+              [
+                90,
+                "reach left sock"
+              ],
+              [
+                96,
+                "reach for loops"
+              ]
+            ],
+            "missing_assets": [
+              "look_hopeful",
+              "reach_for_loops",
+              "reach_left_sock",
+              "look_eager_grin"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "eager grin",
+              "intermediate": [],
+              "final": "hopeful"
+            },
+            "action_states": {
+              "initial": "reach left sock",
+              "intermediate": [],
+              "final": "reach for loops"
+            },
+            "facial_acting": {
+              "thought": "The boots go, but the ball stays.",
+              "leading_side": "left cheek",
+              "connected_response": "hopeful with reach for loops",
+              "visible_or_hidden": "Both faces and left hand, sole at lower edge",
+              "release": "Wait between the taps.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "reach left sock": "bukayo_saka_reach_left_sock",
+              "reach for loops": "bukayo_saka_reach_for_loops",
+              "eager grin": "bukayo_saka_look_eager_grin",
+              "hopeful": "bukayo_saka_look_hopeful"
+            }
+          },
+          {
+            "name": "Mikel Arteta",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "manager",
+            "master": "assets/characters/incoming/mikel_arteta_dec26.png",
+            "view_angle": "three-quarter facing left",
+            "head_direction": "three-quarter facing left",
+            "eye_gaze": "bench",
+            "blink": "no scheduled blink",
+            "mouth": "patient warning",
+            "action": "slide boots then tap twice",
+            "expression_sequence": [
+              [
+                90,
+                "firm"
+              ],
+              [
+                118,
+                "patient warning"
+              ]
+            ],
+            "action_sequence": [
+              [
+                90,
+                "stop under right sole"
+              ],
+              [
+                118,
+                "slide boots then tap twice"
+              ]
+            ],
+            "missing_assets": [
+              "look_patient_warning",
+              "slide_boots_then_tap_twice",
+              "stop_under_right_sole",
+              "look_firm"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "firm",
+              "intermediate": [],
+              "final": "patient warning"
+            },
+            "action_states": {
+              "initial": "stop under right sole",
+              "intermediate": [],
+              "final": "slide boots then tap twice"
+            },
+            "facial_acting": {
+              "thought": "boots within reach",
+              "leading_side": "right brow",
+              "connected_response": "patient warning with slide boots then tap twice",
+              "visible_or_hidden": "Both faces and left hand, sole at lower edge",
+              "release": "Wait between the taps.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "stop under right sole": "mikel_arteta_stop_under_right_sole",
+              "slide boots then tap twice": "mikel_arteta_slide_boots_then_tap_twice",
+              "firm": "mikel_arteta_look_firm",
+              "patient warning": "mikel_arteta_look_patient_warning"
+            }
+          },
+          {
+            "name": "Declan Rice",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "midfielder witness",
+            "master": "assets/characters/incoming/declan_rice_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "boots",
+            "blink": "No added blink",
+            "mouth": "tracking boots",
+            "action": "follow boots",
+            "expression_sequence": [
+              [
+                90,
+                "curious"
+              ],
+              [
+                168,
+                "tracking boots"
+              ]
+            ],
+            "action_sequence": [
+              [
+                90,
+                "look down"
+              ],
+              [
+                168,
+                "follow boots"
+              ]
+            ],
+            "missing_assets": [
+              "look_curious",
+              "look_tracking_boots",
+              "look_down",
+              "follow_boots"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "curious",
+              "intermediate": [],
+              "final": "tracking boots"
+            },
+            "action_states": {
+              "initial": "look down",
+              "intermediate": [],
+              "final": "follow boots"
+            },
+            "facial_acting": {
+              "thought": "F168 Rice follows the boots. F180 Saliba looks back at the pitch, convinced the game is over.",
+              "leading_side": "left cheek",
+              "connected_response": "tracking boots with follow boots",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "curious": "declan_rice_look_curious",
+              "tracking boots": "declan_rice_look_tracking_boots",
+              "look down": "declan_rice_look_down",
+              "follow boots": "declan_rice_follow_boots"
+            }
+          },
+          {
+            "name": "William Saliba",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "defender witness",
+            "master": "assets/characters/incoming/william_saliba_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "pitch",
+            "blink": "No added blink",
+            "mouth": "relaxed",
+            "action": "look out",
+            "expression_sequence": [
+              [
+                90,
+                "attentive"
+              ],
+              [
+                180,
+                "relaxed"
+              ]
+            ],
+            "action_sequence": [
+              [
+                90,
+                "watch coach"
+              ],
+              [
+                180,
+                "look out"
+              ]
+            ],
+            "missing_assets": [
+              "look_attentive",
+              "look_relaxed",
+              "watch_coach",
+              "look_out"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "attentive",
+              "intermediate": [],
+              "final": "relaxed"
+            },
+            "action_states": {
+              "initial": "watch coach",
+              "intermediate": [],
+              "final": "look out"
+            },
+            "facial_acting": {
+              "thought": "F168 Rice follows the boots. F180 Saliba looks back at the pitch, convinced the game is over.",
+              "leading_side": "right hand",
+              "connected_response": "relaxed with look out",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "attentive": "william_saliba_look_attentive",
+              "relaxed": "william_saliba_look_relaxed",
+              "watch coach": "william_saliba_watch_coach",
+              "look out": "william_saliba_look_out"
+            }
+          }
+        ],
+        "materials": [
+          {
+            "id": "stadium",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "match_grass",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "dugout_shell",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/dugout_shell.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "bucket_pair",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/bucket_pair.png",
+            "anchors": {
+              "seat": [
+                423,
+                439
+              ],
+              "neighbor": [
+                135,
+                439
+              ],
+              "base": [
+                401,
+                661
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "cushion_edge",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/cushion_edge.png",
+            "anchors": {
+              "tap": [
+                239,
+                463
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "winter_matchball",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/winter_matchball.png",
+            "anchors": {
+              "pivot": [
+                200,
+                200
+              ],
+              "crown": [
+                200,
+                4
+              ],
+              "ground": [
+                200,
+                396
+              ]
+            },
+            "method": "local",
+            "w": 400,
+            "h": 400
+          },
+          {
+            "id": "match_boots",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/match_boots.png",
+            "anchors": {
+              "loop": [
+                60,
+                108
+              ],
+              "far_loop": [
+                161,
+                63
+              ],
+              "studs": [
+                202,
+                286
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "pitch_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/pitch_contact.png",
+            "anchors": {
+              "center": [
+                310,
+                60
+              ]
+            },
+            "method": "local",
+            "w": 620,
+            "h": 120
+          },
+          {
+            "id": "stud_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/stud_contact.png",
+            "anchors": {
+              "base": [
+                177,
+                278
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "rear_row",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/rear_row.png",
+            "anchors": {
+              "left": [
+                138,
+                438
+              ],
+              "right": [
+                423,
+                438
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          }
+        ],
+        "prop_source": "Planned only",
+        "direction": {
+          "composition": "Eye-level medium pair, bench in profile",
+          "positions": "Saka screen left at 32%, Arteta right at 69%. Preserve rightward ball lane. Both faces and left hand, sole at lower edge Elevated row at 79% scale. Rice x107, Saliba x332, seat y780. Front backs mask knees. Keep witness heads below roof, eyes near y485.",
+          "angles": "Pitch side looking diagonally toward bench. Eye-level medium pair, bench in profile",
+          "actions": "F96 Saka hooks a finger into his boot loops. F118 Arteta slides both boots to the outer edge of the neighboring bucket seat with his left hand. F146 he releases them. F160 and F176 he taps the vacant cushion edge twice. F195 Saka straightens. Right sole still on ball. Saka lets go at F114. F168 Rice follows the boots. F180 Saliba looks back at the pitch, convinced the game is over.",
+          "expressions": "Arteta raises one brow. Saka presses his lips flat. Gaze follows boots to bench to each other.",
+          "foreground": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers.",
+          "midground": "Red dugout seats on left. Boot studs rest on neighboring cushion. Clear lane in front. Both faces and left hand, sole at lower edge",
+          "background": "Soft blue stadium tiers above rich green turf. White diagonal below feet. Open space to the right.",
+          "props": "Ball, bench, paired boots",
+          "reveal": "The boots go, but the ball stays.",
+          "transition": "Cut on the second glance down.",
+          "cues": "F118 soft stud shuffle, two muffled cushion taps F160 and F176.",
+          "purpose": "Is the game over? Wait between the taps."
+        }
+      },
+      {
+        "scene_id": "S03",
+        "start_sec": 7,
+        "end_sec": 10,
+        "start_frame": 210,
+        "end_frame_exclusive": 300,
+        "duration_frames": 90,
+        "camera": "Close over Arteta’s shoulder, feet framed below",
+        "interaction": "Ball under right sole throughout.",
+        "props": [],
+        "characters": [
+          {
+            "name": "Bukayo Saka",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "winger",
+            "master": "assets/characters/incoming/bukayo_saka_dec26.png",
+            "view_angle": "three-quarter facing right",
+            "head_direction": "three-quarter facing right",
+            "eye_gaze": "gap",
+            "blink": "no scheduled blink",
+            "mouth": "calculating",
+            "action": "brace left palm",
+            "expression_sequence": [
+              [
+                210,
+                "hopeful"
+              ],
+              [
+                222,
+                "calculating"
+              ]
+            ],
+            "action_sequence": [
+              [
+                210,
+                "reach for loops"
+              ],
+              [
+                222,
+                "brace left palm"
+              ]
+            ],
+            "missing_assets": [
+              "look_calculating",
+              "brace_left_palm",
+              "reach_for_loops",
+              "look_hopeful"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "hopeful",
+              "intermediate": [],
+              "final": "calculating"
+            },
+            "action_states": {
+              "initial": "reach for loops",
+              "intermediate": [],
+              "final": "brace left palm"
+            },
+            "facial_acting": {
+              "thought": "Saka sees a route.",
+              "leading_side": "left cheek",
+              "connected_response": "calculating with brace left palm",
+              "visible_or_hidden": "Saka face, coach shoulder and shoes only",
+              "release": "Let the idea register F266–299.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "reach for loops": "bukayo_saka_reach_for_loops",
+              "brace left palm": "bukayo_saka_brace_left_palm",
+              "hopeful": "bukayo_saka_look_hopeful",
+              "calculating": "bukayo_saka_look_calculating"
+            }
+          },
+          {
+            "name": "Mikel Arteta",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "manager",
+            "master": "assets/characters/incoming/mikel_arteta_dec26.png",
+            "view_angle": "three-quarter facing left",
+            "head_direction": "three-quarter facing left",
+            "eye_gaze": "Saka",
+            "blink": "no scheduled blink",
+            "mouth": "watchful",
+            "action": "guard ball",
+            "expression_sequence": [
+              [
+                210,
+                "watchful"
+              ]
+            ],
+            "action_sequence": [
+              [
+                210,
+                "guard ball"
+              ]
+            ],
+            "missing_assets": [
+              "look_watchful",
+              "guard_ball"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "patient warning",
+              "intermediate": [],
+              "final": "watchful"
+            },
+            "action_states": {
+              "initial": "slide boots then tap twice",
+              "intermediate": [],
+              "final": "guard ball"
+            },
+            "facial_acting": {
+              "thought": "player seated",
+              "leading_side": "right brow",
+              "connected_response": "watchful with guard ball",
+              "visible_or_hidden": "Saka face, coach shoulder and shoes only",
+              "release": "Let the idea register F266–299.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "guard ball": "mikel_arteta_guard_ball",
+              "watchful": "mikel_arteta_look_watchful"
+            }
+          },
+          {
+            "name": "Declan Rice",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "midfielder witness",
+            "master": "assets/characters/incoming/declan_rice_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "gap",
+            "blink": "No added blink",
+            "mouth": "suppressed grin",
+            "action": "purse lips",
+            "expression_sequence": [
+              [
+                210,
+                "tracking boots"
+              ],
+              [
+                252,
+                "suppressed grin"
+              ]
+            ],
+            "action_sequence": [
+              [
+                210,
+                "follow boots"
+              ],
+              [
+                252,
+                "purse lips"
+              ]
+            ],
+            "missing_assets": [
+              "look_tracking_boots",
+              "look_suppressed_grin",
+              "follow_boots",
+              "purse_lips"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "tracking boots",
+              "intermediate": [],
+              "final": "suppressed grin"
+            },
+            "action_states": {
+              "initial": "follow boots",
+              "intermediate": [],
+              "final": "purse lips"
+            },
+            "facial_acting": {
+              "thought": "F252 Rice follows Saka’s eyes to the gap and slowly purses his lips. Saliba stays outside this close crop.",
+              "leading_side": "left cheek",
+              "connected_response": "suppressed grin with purse lips",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "tracking boots": "declan_rice_look_tracking_boots",
+              "suppressed grin": "declan_rice_look_suppressed_grin",
+              "follow boots": "declan_rice_follow_boots",
+              "purse lips": "declan_rice_purse_lips"
+            }
+          }
+        ],
+        "materials": [
+          {
+            "id": "stadium",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "match_grass",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "dugout_shell",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/dugout_shell.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "bucket_pair",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/bucket_pair.png",
+            "anchors": {
+              "seat": [
+                423,
+                439
+              ],
+              "neighbor": [
+                135,
+                439
+              ],
+              "base": [
+                401,
+                661
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "cushion_edge",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/cushion_edge.png",
+            "anchors": {
+              "tap": [
+                239,
+                463
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "winter_matchball",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/winter_matchball.png",
+            "anchors": {
+              "pivot": [
+                200,
+                200
+              ],
+              "crown": [
+                200,
+                4
+              ],
+              "ground": [
+                200,
+                396
+              ]
+            },
+            "method": "local",
+            "w": 400,
+            "h": 400
+          },
+          {
+            "id": "match_boots",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/match_boots.png",
+            "anchors": {
+              "loop": [
+                60,
+                108
+              ],
+              "far_loop": [
+                161,
+                63
+              ],
+              "studs": [
+                202,
+                286
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "pitch_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/pitch_contact.png",
+            "anchors": {
+              "center": [
+                310,
+                60
+              ]
+            },
+            "method": "local",
+            "w": 620,
+            "h": 120
+          },
+          {
+            "id": "stud_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/stud_contact.png",
+            "anchors": {
+              "base": [
+                177,
+                278
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "rear_row",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/rear_row.png",
+            "anchors": {
+              "left": [
+                138,
+                438
+              ],
+              "right": [
+                423,
+                438
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          }
+        ],
+        "prop_source": "Planned only",
+        "direction": {
+          "composition": "Close over Arteta’s shoulder, feet framed below",
+          "positions": "Saka screen left at 32%, Arteta right at 69%. Preserve rightward ball lane. Saka face, coach shoulder and shoes only Elevated row at 79% scale. Rice x107, Saliba x332, seat y780. Front backs mask knees. Rice visible at left edge, Saliba off camera.",
+          "angles": "Pitch side looking diagonally toward bench. Close over Arteta’s shoulder, feet framed below",
+          "actions": "F222 Saka studies the ball. F241 his eyes move to the space between Arteta’s feet. F266 one corner of his mouth lifts. Left palm braces against seat. Both hips stay down. F252 Rice follows Saka’s eyes to the gap and slowly purses his lips. Saliba stays outside this close crop.",
+          "expressions": "Keep the brow still so only the eyes give him away. Gaze follows ball to gap, then beyond right shoulder.",
+          "foreground": "Ball under right sole throughout.",
+          "midground": "Red dugout seats on left. Boot studs rest on neighboring cushion. Clear lane in front. Saka face, coach shoulder and shoes only",
+          "background": "Soft blue stadium tiers above rich green turf. White diagonal below feet. Open space to the right.",
+          "props": "Ball, bench, paired boots",
+          "reveal": "Saka sees a route.",
+          "transition": "Follow his gaze into the next frame.",
+          "cues": "Quiet from F210.",
+          "purpose": "What has he spotted? Let the idea register F266–299."
+        }
+      },
+      {
+        "scene_id": "S04",
+        "start_sec": 10,
+        "end_sec": 14,
+        "start_frame": 300,
+        "end_frame_exclusive": 420,
+        "duration_frames": 120,
+        "camera": "Medium pair with a strip of empty pitch on right",
+        "interaction": "Right index clears face F324. Heel lifts F404.",
+        "props": [],
+        "characters": [
+          {
+            "name": "Bukayo Saka",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "winger",
+            "master": "assets/characters/incoming/bukayo_saka_dec26.png",
+            "view_angle": "three-quarter facing right",
+            "head_direction": "three-quarter facing right",
+            "eye_gaze": "past coach then ball",
+            "blink": "no scheduled blink",
+            "mouth": "mock alarm",
+            "action": "point right",
+            "expression_sequence": [
+              [
+                300,
+                "calculating"
+              ],
+              [
+                305,
+                "mock alarm"
+              ]
+            ],
+            "action_sequence": [
+              [
+                300,
+                "brace left palm"
+              ],
+              [
+                305,
+                "point right"
+              ]
+            ],
+            "missing_assets": [
+              "look_mock_alarm",
+              "point_right",
+              "brace_left_palm",
+              "look_calculating"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "calculating",
+              "intermediate": [],
+              "final": "mock alarm"
+            },
+            "action_states": {
+              "initial": "brace left palm",
+              "intermediate": [],
+              "final": "point right"
+            },
+            "facial_acting": {
+              "thought": "Arteta takes the bait.",
+              "leading_side": "left cheek",
+              "connected_response": "mock alarm with point right",
+              "visible_or_hidden": "Both faces and pointing hand",
+              "release": "Delay the coach’s turn until F376.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "brace left palm": "bukayo_saka_brace_left_palm",
+              "point right": "bukayo_saka_point_right",
+              "calculating": "bukayo_saka_look_calculating",
+              "mock alarm": "bukayo_saka_look_mock_alarm"
+            }
+          },
+          {
+            "name": "Mikel Arteta",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "manager",
+            "master": "assets/characters/incoming/mikel_arteta_dec26.png",
+            "view_angle": "three-quarter facing left",
+            "head_direction": "three-quarter facing left",
+            "eye_gaze": "right touchline",
+            "blink": "no scheduled blink",
+            "mouth": "suspicious",
+            "action": "pivot on left leg",
+            "expression_sequence": [
+              [
+                300,
+                "watchful"
+              ],
+              [
+                354,
+                "suspicious"
+              ]
+            ],
+            "action_sequence": [
+              [
+                300,
+                "guard ball"
+              ],
+              [
+                354,
+                "pivot on left leg"
+              ]
+            ],
+            "missing_assets": [
+              "look_suspicious",
+              "pivot_on_left_leg",
+              "guard_ball",
+              "look_watchful"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "watchful",
+              "intermediate": [],
+              "final": "suspicious"
+            },
+            "action_states": {
+              "initial": "guard ball",
+              "intermediate": [],
+              "final": "pivot on left leg"
+            },
+            "facial_acting": {
+              "thought": "possible distraction behind",
+              "leading_side": "right brow",
+              "connected_response": "suspicious with pivot on left leg",
+              "visible_or_hidden": "Both faces and pointing hand",
+              "release": "Delay the coach’s turn until F376.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "guard ball": "mikel_arteta_guard_ball",
+              "pivot on left leg": "mikel_arteta_pivot_on_left_leg",
+              "watchful": "mikel_arteta_look_watchful",
+              "suspicious": "mikel_arteta_look_suspicious"
+            }
+          },
+          {
+            "name": "Declan Rice",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "midfielder witness",
+            "master": "assets/characters/incoming/declan_rice_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "ball",
+            "blink": "No added blink",
+            "mouth": "anticipating",
+            "action": "hold gaze low",
+            "expression_sequence": [
+              [
+                300,
+                "suppressed grin"
+              ],
+              [
+                340,
+                "anticipating"
+              ]
+            ],
+            "action_sequence": [
+              [
+                300,
+                "purse lips"
+              ],
+              [
+                340,
+                "hold gaze low"
+              ]
+            ],
+            "missing_assets": [
+              "look_suppressed_grin",
+              "look_anticipating",
+              "purse_lips",
+              "hold_gaze_low"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "suppressed grin",
+              "intermediate": [],
+              "final": "anticipating"
+            },
+            "action_states": {
+              "initial": "purse lips",
+              "intermediate": [],
+              "final": "hold gaze low"
+            },
+            "facial_acting": {
+              "thought": "F340 Rice keeps watching the ball. F379 Saliba follows Arteta’s turn, falling for the same distraction.",
+              "leading_side": "left cheek",
+              "connected_response": "anticipating with hold gaze low",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "suppressed grin": "declan_rice_look_suppressed_grin",
+              "anticipating": "declan_rice_look_anticipating",
+              "purse lips": "declan_rice_purse_lips",
+              "hold gaze low": "declan_rice_hold_gaze_low"
+            }
+          },
+          {
+            "name": "William Saliba",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "defender witness",
+            "master": "assets/characters/incoming/william_saliba_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "empty right",
+            "blink": "No added blink",
+            "mouth": "distracted",
+            "action": "turn right",
+            "expression_sequence": [
+              [
+                300,
+                "relaxed"
+              ],
+              [
+                379,
+                "distracted"
+              ]
+            ],
+            "action_sequence": [
+              [
+                300,
+                "look out"
+              ],
+              [
+                379,
+                "turn right"
+              ]
+            ],
+            "missing_assets": [
+              "look_relaxed",
+              "look_distracted",
+              "look_out",
+              "turn_right"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "relaxed",
+              "intermediate": [],
+              "final": "distracted"
+            },
+            "action_states": {
+              "initial": "look out",
+              "intermediate": [],
+              "final": "turn right"
+            },
+            "facial_acting": {
+              "thought": "F340 Rice keeps watching the ball. F379 Saliba follows Arteta’s turn, falling for the same distraction.",
+              "leading_side": "right hand",
+              "connected_response": "distracted with turn right",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "relaxed": "william_saliba_look_relaxed",
+              "distracted": "william_saliba_look_distracted",
+              "look out": "william_saliba_look_out",
+              "turn right": "william_saliba_turn_right"
+            }
+          }
+        ],
+        "materials": [
+          {
+            "id": "stadium",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "match_grass",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "dugout_shell",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/dugout_shell.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "bucket_pair",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/bucket_pair.png",
+            "anchors": {
+              "seat": [
+                423,
+                439
+              ],
+              "neighbor": [
+                135,
+                439
+              ],
+              "base": [
+                401,
+                661
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "cushion_edge",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/cushion_edge.png",
+            "anchors": {
+              "tap": [
+                239,
+                463
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "winter_matchball",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/winter_matchball.png",
+            "anchors": {
+              "pivot": [
+                200,
+                200
+              ],
+              "crown": [
+                200,
+                4
+              ],
+              "ground": [
+                200,
+                396
+              ]
+            },
+            "method": "local",
+            "w": 400,
+            "h": 400
+          },
+          {
+            "id": "match_boots",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/match_boots.png",
+            "anchors": {
+              "loop": [
+                60,
+                108
+              ],
+              "far_loop": [
+                161,
+                63
+              ],
+              "studs": [
+                202,
+                286
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "pitch_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/pitch_contact.png",
+            "anchors": {
+              "center": [
+                310,
+                60
+              ]
+            },
+            "method": "local",
+            "w": 620,
+            "h": 120
+          },
+          {
+            "id": "stud_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/stud_contact.png",
+            "anchors": {
+              "base": [
+                177,
+                278
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "rear_row",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/rear_row.png",
+            "anchors": {
+              "left": [
+                138,
+                438
+              ],
+              "right": [
+                423,
+                438
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          }
+        ],
+        "prop_source": "Planned only",
+        "direction": {
+          "composition": "Medium pair with a strip of empty pitch on right",
+          "positions": "Saka screen left at 32%, Arteta right at 69%. Preserve rightward ball lane. Both faces and pointing hand Elevated row at 79% scale. Rice x107, Saliba x332, seat y780. Front backs mask knees. Keep witness heads below roof, eyes near y485.",
+          "angles": "Pitch side looking diagonally toward bench. Medium pair with a strip of empty pitch on right",
+          "actions": "F305 Saka looks past Arteta. F324 he points with his right index finger. F354 Arteta checks Saka’s eyes. F376 his head turns toward the empty pitch. F404 his hips follow. Arteta pivots on the planted left leg. His right heel rises. F340 Rice keeps watching the ball. F379 Saliba follows Arteta’s turn, falling for the same distraction.",
+          "expressions": "Saka opens his eyes with false concern. Arteta’s brow pinches. Gaze follows both off right, Saka drops gaze at F398.",
+          "foreground": "Right index clears face F324. Heel lifts F404.",
+          "midground": "Red dugout seats on left. Boot studs rest on neighboring cushion. Clear lane in front. Both faces and pointing hand",
+          "background": "Soft blue stadium tiers above rich green turf. White diagonal below feet. Open space to the right.",
+          "props": "Ball, bench, paired boots",
+          "reveal": "Arteta takes the bait.",
+          "transition": "Match the rising heel.",
+          "cues": "F376 cloth twist, then hush.",
+          "purpose": "Will the coach turn? Delay the coach’s turn until F376."
+        }
+      },
+      {
+        "scene_id": "S05",
+        "start_sec": 14,
+        "end_sec": 17,
+        "start_frame": 420,
+        "end_frame_exclusive": 510,
+        "duration_frames": 90,
+        "camera": "Locked low three-quarter wide, both soles and exit visible",
+        "interaction": "Near leg in front of ball, far leg behind. Keep exit open F482–503.",
+        "props": [],
+        "characters": [
+          {
+            "name": "Bukayo Saka",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "winger",
+            "master": "assets/characters/incoming/bukayo_saka_dec26.png",
+            "view_angle": "three-quarter facing right",
+            "head_direction": "three-quarter facing right",
+            "eye_gaze": "ball lane",
+            "blink": "no scheduled blink",
+            "mouth": "concentrating",
+            "action": "sweep left instep",
+            "expression_sequence": [
+              [
+                420,
+                "mock alarm"
+              ],
+              [
+                449,
+                "concentrating"
+              ]
+            ],
+            "action_sequence": [
+              [
+                420,
+                "point right"
+              ],
+              [
+                449,
+                "sweep left instep"
+              ]
+            ],
+            "missing_assets": [
+              "look_concentrating",
+              "sweep_left_instep",
+              "point_right",
+              "look_mock_alarm"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "mock alarm",
+              "intermediate": [],
+              "final": "concentrating"
+            },
+            "action_states": {
+              "initial": "point right",
+              "intermediate": [],
+              "final": "sweep left instep"
+            },
+            "facial_acting": {
+              "thought": "A seated nutmeg in one take.",
+              "leading_side": "left cheek",
+              "connected_response": "concentrating with sweep left instep",
+              "visible_or_hidden": "Coach face cropped, show both heels and complete exit",
+              "release": "No cut through contact.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "point right": "bukayo_saka_point_right",
+              "sweep left instep": "bukayo_saka_sweep_left_instep",
+              "mock alarm": "bukayo_saka_look_mock_alarm",
+              "concentrating": "bukayo_saka_look_concentrating"
+            }
+          },
+          {
+            "name": "Mikel Arteta",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "manager",
+            "master": "assets/characters/incoming/mikel_arteta_dec26.png",
+            "view_angle": "three-quarter away right",
+            "head_direction": "three-quarter away right",
+            "eye_gaze": "empty pitch",
+            "blink": "no scheduled blink",
+            "mouth": "searching",
+            "action": "plant wide",
+            "expression_sequence": [
+              [
+                420,
+                "suspicious"
+              ],
+              [
+                424,
+                "searching"
+              ]
+            ],
+            "action_sequence": [
+              [
+                420,
+                "pivot on left leg"
+              ],
+              [
+                424,
+                "plant wide"
+              ]
+            ],
+            "missing_assets": [
+              "look_searching",
+              "plant_wide",
+              "pivot_on_left_leg",
+              "look_suspicious"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "suspicious",
+              "intermediate": [],
+              "final": "searching"
+            },
+            "action_states": {
+              "initial": "pivot on left leg",
+              "intermediate": [],
+              "final": "plant wide"
+            },
+            "facial_acting": {
+              "thought": "checking pitch",
+              "leading_side": "right brow",
+              "connected_response": "searching with plant wide",
+              "visible_or_hidden": "Coach face cropped, show both heels and complete exit",
+              "release": "No cut through contact.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "pivot on left leg": "mikel_arteta_pivot_on_left_leg",
+              "plant wide": "mikel_arteta_plant_wide",
+              "suspicious": "mikel_arteta_look_suspicious",
+              "searching": "mikel_arteta_look_searching"
+            }
+          }
+        ],
+        "materials": [
+          {
+            "id": "stadium",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "match_grass",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "dugout_shell",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/dugout_shell.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "bucket_pair",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/bucket_pair.png",
+            "anchors": {
+              "seat": [
+                423,
+                439
+              ],
+              "neighbor": [
+                135,
+                439
+              ],
+              "base": [
+                401,
+                661
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "cushion_edge",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/cushion_edge.png",
+            "anchors": {
+              "tap": [
+                239,
+                463
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "winter_matchball",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/winter_matchball.png",
+            "anchors": {
+              "pivot": [
+                200,
+                200
+              ],
+              "crown": [
+                200,
+                4
+              ],
+              "ground": [
+                200,
+                396
+              ]
+            },
+            "method": "local",
+            "w": 400,
+            "h": 400
+          },
+          {
+            "id": "match_boots",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/match_boots.png",
+            "anchors": {
+              "loop": [
+                60,
+                108
+              ],
+              "far_loop": [
+                161,
+                63
+              ],
+              "studs": [
+                202,
+                286
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "pitch_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/pitch_contact.png",
+            "anchors": {
+              "center": [
+                310,
+                60
+              ]
+            },
+            "method": "local",
+            "w": 620,
+            "h": 120
+          },
+          {
+            "id": "stud_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/stud_contact.png",
+            "anchors": {
+              "base": [
+                177,
+                278
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "rear_row",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/rear_row.png",
+            "anchors": {
+              "left": [
+                138,
+                438
+              ],
+              "right": [
+                423,
+                438
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          }
+        ],
+        "prop_source": "Planned only",
+        "direction": {
+          "composition": "Locked low three-quarter wide, both soles and exit visible",
+          "positions": "Saka screen left at 32%, Arteta right at 69%. Preserve rightward ball lane. Coach face cropped, show both heels and complete exit Elevated row at 79% scale. Rice x107, Saliba x332, seat y780. Front backs mask knees. Crop out rear row.",
+          "angles": "Pitch side looking diagonally toward bench. Locked low three-quarter wide, both soles and exit visible",
+          "actions": "F424 Arteta lifts his right sole clear. F437 the right shoe lands wide on the near side. F449 Saka draws his left sock back. F462 the inside of his foot taps the stationary ball. F470 it passes between the shoes. F482 it clears both heels. F503 it exits right. Keep the bench planted. Right hand retracts. Sock releases F464. F470–503 stay low on the pass. Neither witness is visible. No reaction insert.",
+          "expressions": "Saka bites his lower lip. Arteta is still searching. Gaze follows Saka tracks the lane. Coach looks high right..",
+          "foreground": "Near leg in front of ball, far leg behind. Keep exit open F482–503.",
+          "midground": "Red dugout seats on left. Boot studs rest on neighboring cushion. Clear lane in front. Coach face cropped, show both heels and complete exit",
+          "background": "Soft blue stadium tiers above rich green turf. White diagonal below feet. Open space to the right.",
+          "props": "Ball, bench, paired boots",
+          "reveal": "A seated nutmeg in one take.",
+          "transition": "Cut only after the whole ball clears.",
+          "cues": "F437 shoe plant, F462 soft tap. No sting.",
+          "purpose": "Can the ball clear both feet? No cut through contact."
+        }
+      },
+      {
+        "scene_id": "S06",
+        "start_sec": 17,
+        "end_sec": 21,
+        "start_frame": 510,
+        "end_frame_exclusive": 630,
+        "duration_frames": 120,
+        "camera": "Medium pair, matching opening angle",
+        "interaction": "F532 overlap wrists above lap. Keep fingers visible.",
+        "props": [],
+        "characters": [
+          {
+            "name": "Bukayo Saka",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "winger",
+            "master": "assets/characters/incoming/bukayo_saka_dec26.png",
+            "view_angle": "three-quarter facing right",
+            "head_direction": "three-quarter facing right",
+            "eye_gaze": "coach",
+            "blink": "F598–602",
+            "mouth": "innocent",
+            "action": "fold hands",
+            "expression_sequence": [
+              [
+                510,
+                "concentrating"
+              ],
+              [
+                515,
+                "innocent"
+              ]
+            ],
+            "action_sequence": [
+              [
+                510,
+                "sweep left instep"
+              ],
+              [
+                515,
+                "fold hands"
+              ]
+            ],
+            "missing_assets": [
+              "look_innocent",
+              "fold_hands",
+              "sweep_left_instep",
+              "look_concentrating"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "concentrating",
+              "intermediate": [],
+              "final": "innocent"
+            },
+            "action_states": {
+              "initial": "sweep left instep",
+              "intermediate": [],
+              "final": "fold hands"
+            },
+            "facial_acting": {
+              "thought": "Arteta knows, but the evidence has rolled away.",
+              "leading_side": "left cheek",
+              "connected_response": "innocent with fold hands",
+              "visible_or_hidden": "Both faces and lap, shoes below crop",
+              "release": "Hold eye contact F571–597.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "sweep left instep": "bukayo_saka_sweep_left_instep",
+              "fold hands": "bukayo_saka_fold_hands",
+              "concentrating": "bukayo_saka_look_concentrating",
+              "innocent": "bukayo_saka_look_innocent"
+            }
+          },
+          {
+            "name": "Mikel Arteta",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "manager",
+            "master": "assets/characters/incoming/mikel_arteta_dec26.png",
+            "view_angle": "three-quarter facing left",
+            "head_direction": "three-quarter facing left",
+            "eye_gaze": "ground then Saka",
+            "blink": "no scheduled blink",
+            "mouth": "caught out",
+            "action": "look back",
+            "expression_sequence": [
+              [
+                510,
+                "searching"
+              ],
+              [
+                545,
+                "caught out"
+              ]
+            ],
+            "action_sequence": [
+              [
+                510,
+                "plant wide"
+              ],
+              [
+                545,
+                "look back"
+              ]
+            ],
+            "missing_assets": [
+              "look_caught_out",
+              "look_back",
+              "plant_wide",
+              "look_searching"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "searching",
+              "intermediate": [],
+              "final": "caught out"
+            },
+            "action_states": {
+              "initial": "plant wide",
+              "intermediate": [],
+              "final": "look back"
+            },
+            "facial_acting": {
+              "thought": "ball missing",
+              "leading_side": "right brow",
+              "connected_response": "caught out with look back",
+              "visible_or_hidden": "Both faces and lap, shoes below crop",
+              "release": "Hold eye contact F571–597.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "plant wide": "mikel_arteta_plant_wide",
+              "look back": "mikel_arteta_look_back",
+              "searching": "mikel_arteta_look_searching",
+              "caught out": "mikel_arteta_look_caught_out"
+            }
+          },
+          {
+            "name": "Declan Rice",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "midfielder witness",
+            "master": "assets/characters/incoming/declan_rice_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "straight ahead",
+            "blink": "No added blink",
+            "mouth": "playing innocent",
+            "action": "face forward",
+            "expression_sequence": [
+              [
+                510,
+                "anticipating"
+              ],
+              [
+                521,
+                "half grin"
+              ],
+              [
+                558,
+                "playing innocent"
+              ]
+            ],
+            "action_sequence": [
+              [
+                510,
+                "hold gaze low"
+              ],
+              [
+                558,
+                "face forward"
+              ]
+            ],
+            "missing_assets": [
+              "look_anticipating",
+              "look_half_grin",
+              "look_playing_innocent",
+              "hold_gaze_low",
+              "face_forward"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "anticipating",
+              "intermediate": [
+                "half grin"
+              ],
+              "final": "playing innocent"
+            },
+            "action_states": {
+              "initial": "hold gaze low",
+              "intermediate": [],
+              "final": "face forward"
+            },
+            "facial_acting": {
+              "thought": "F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+              "leading_side": "left cheek",
+              "connected_response": "playing innocent with face forward",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "anticipating": "declan_rice_look_anticipating",
+              "half grin": "declan_rice_look_half_grin",
+              "playing innocent": "declan_rice_look_playing_innocent",
+              "hold gaze low": "declan_rice_hold_gaze_low",
+              "face forward": "declan_rice_face_forward"
+            }
+          },
+          {
+            "name": "William Saliba",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "defender witness",
+            "master": "assets/characters/incoming/william_saliba_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "empty patch",
+            "blink": "No added blink",
+            "mouth": "stifled laugh",
+            "action": "cover mouth",
+            "expression_sequence": [
+              [
+                510,
+                "distracted"
+              ],
+              [
+                553,
+                "stifled laugh"
+              ]
+            ],
+            "action_sequence": [
+              [
+                510,
+                "turn right"
+              ],
+              [
+                553,
+                "cover mouth"
+              ]
+            ],
+            "missing_assets": [
+              "look_distracted",
+              "look_stifled_laugh",
+              "turn_right",
+              "cover_mouth"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "distracted",
+              "intermediate": [],
+              "final": "stifled laugh"
+            },
+            "action_states": {
+              "initial": "turn right",
+              "intermediate": [],
+              "final": "cover mouth"
+            },
+            "facial_acting": {
+              "thought": "F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+              "leading_side": "right hand",
+              "connected_response": "stifled laugh with cover mouth",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "distracted": "william_saliba_look_distracted",
+              "stifled laugh": "william_saliba_look_stifled_laugh",
+              "turn right": "william_saliba_turn_right",
+              "cover mouth": "william_saliba_cover_mouth"
+            }
+          }
+        ],
+        "materials": [
+          {
+            "id": "stadium",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "match_grass",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "dugout_shell",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/dugout_shell.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "bucket_pair",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/bucket_pair.png",
+            "anchors": {
+              "seat": [
+                423,
+                439
+              ],
+              "neighbor": [
+                135,
+                439
+              ],
+              "base": [
+                401,
+                661
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "cushion_edge",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/cushion_edge.png",
+            "anchors": {
+              "tap": [
+                239,
+                463
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "match_boots",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/match_boots.png",
+            "anchors": {
+              "loop": [
+                60,
+                108
+              ],
+              "far_loop": [
+                161,
+                63
+              ],
+              "studs": [
+                202,
+                286
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "pitch_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/pitch_contact.png",
+            "anchors": {
+              "center": [
+                310,
+                60
+              ]
+            },
+            "method": "local",
+            "w": 620,
+            "h": 120
+          },
+          {
+            "id": "stud_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/stud_contact.png",
+            "anchors": {
+              "base": [
+                177,
+                278
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "rear_row",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/rear_row.png",
+            "anchors": {
+              "left": [
+                138,
+                438
+              ],
+              "right": [
+                423,
+                438
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          }
+        ],
+        "prop_source": "Planned only",
+        "direction": {
+          "composition": "Medium pair, matching opening angle",
+          "positions": "Saka screen left at 32%, Arteta right at 69%. Preserve rightward ball lane. Both faces and lap, shoes below crop Elevated row at 79% scale. Rice x107, Saliba x332, seat y780. Front backs mask knees. Keep witness heads below roof, eyes near y485.",
+          "angles": "Pitch side looking diagonally toward bench. Medium pair, matching opening angle",
+          "actions": "F515 Saka tucks his foot back. F532 hands fold in his lap. F545 Arteta looks down at the empty patch, then back at Saka at F571. F598 Saka blinks once. Saka sits square. Coach keeps both shoes apart. F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+          "expressions": "Saka’s blank smile holds. Arteta narrows his eyes. Gaze follows empty patch to folded hands to eye contact.",
+          "foreground": "F532 overlap wrists above lap. Keep fingers visible.",
+          "midground": "Red dugout seats on left. Boot studs rest on neighboring cushion. Clear lane in front. Both faces and lap, shoes below crop",
+          "background": "Soft blue stadium tiers above rich green turf. White diagonal below feet. Open space to the right.",
+          "props": "Bench, boots, ball out of frame",
+          "reveal": "Arteta knows, but the evidence has rolled away.",
+          "transition": "Widen along the same axis to show the answer.",
+          "cues": "F532 sleeve brush. Silence from F545.",
+          "purpose": "Will Saka give himself away? Hold eye contact F571–597."
+        }
+      },
+      {
+        "scene_id": "S07",
+        "start_sec": 21,
+        "end_sec": 26,
+        "start_frame": 630,
+        "end_frame_exclusive": 780,
+        "duration_frames": 150,
+        "camera": "Full pair with space below both shoes",
+        "interaction": "Inner shoe edges meet F699 without overlap.",
+        "props": [],
+        "characters": [
+          {
+            "name": "Bukayo Saka",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "winger",
+            "master": "assets/characters/incoming/bukayo_saka_dec26.png",
+            "view_angle": "three-quarter facing right",
+            "head_direction": "three-quarter facing right",
+            "eye_gaze": "shoes then face",
+            "blink": "no scheduled blink",
+            "mouth": "suppressed laughter",
+            "action": "break into laughter",
+            "expression_sequence": [
+              [
+                630,
+                "innocent"
+              ],
+              [
+                720,
+                "suppressed laughter"
+              ]
+            ],
+            "action_sequence": [
+              [
+                630,
+                "fold hands"
+              ],
+              [
+                720,
+                "cheek lifts"
+              ],
+              [
+                741,
+                "break into laughter"
+              ]
+            ],
+            "missing_assets": [
+              "look_suppressed_laughter",
+              "break_into_laughter",
+              "fold_hands",
+              "cheek_lifts",
+              "break_into_laughter",
+              "look_innocent"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "innocent",
+              "intermediate": [],
+              "final": "suppressed laughter"
+            },
+            "action_states": {
+              "initial": "fold hands",
+              "intermediate": [],
+              "final": "break into laughter"
+            },
+            "facial_acting": {
+              "thought": "The coach makes one tactical adjustment.",
+              "leading_side": "left cheek",
+              "connected_response": "suppressed laughter with break into laughter",
+              "visible_or_hidden": "Full two-shot including soles",
+              "release": "Wait 21 frames after the shoes meet.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "fold hands": "bukayo_saka_fold_hands",
+              "cheek lifts": "bukayo_saka_cheek_lifts",
+              "break into laughter": "bukayo_saka_break_into_laughter",
+              "innocent": "bukayo_saka_look_innocent",
+              "suppressed laughter": "bukayo_saka_look_suppressed_laughter"
+            }
+          },
+          {
+            "name": "Mikel Arteta",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "manager",
+            "master": "assets/characters/incoming/mikel_arteta_dec26.png",
+            "view_angle": "three-quarter facing left",
+            "head_direction": "three-quarter facing left",
+            "eye_gaze": "feet then forward",
+            "blink": "no scheduled blink",
+            "mouth": "deadpan",
+            "action": "close stance",
+            "expression_sequence": [
+              [
+                630,
+                "caught out"
+              ],
+              [
+                642,
+                "deadpan"
+              ]
+            ],
+            "action_sequence": [
+              [
+                630,
+                "look back"
+              ],
+              [
+                642,
+                "inspect stance"
+              ],
+              [
+                672,
+                "close stance"
+              ],
+              [
+                699,
+                "shoes together"
+              ]
+            ],
+            "missing_assets": [
+              "look_deadpan",
+              "close_stance",
+              "look_back",
+              "inspect_stance",
+              "close_stance",
+              "shoes_together",
+              "look_caught_out"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "caught out",
+              "intermediate": [],
+              "final": "deadpan"
+            },
+            "action_states": {
+              "initial": "look back",
+              "intermediate": [],
+              "final": "close stance"
+            },
+            "facial_acting": {
+              "thought": "gap exposed",
+              "leading_side": "right brow",
+              "connected_response": "deadpan with close stance",
+              "visible_or_hidden": "Full two-shot including soles",
+              "release": "Wait 21 frames after the shoes meet.",
+              "reference_frames": []
+            },
+            "bindings": {
+              "look back": "mikel_arteta_look_back",
+              "inspect stance": "mikel_arteta_inspect_stance",
+              "close stance": "mikel_arteta_close_stance",
+              "shoes together": "mikel_arteta_shoes_together",
+              "caught out": "mikel_arteta_look_caught_out",
+              "deadpan": "mikel_arteta_look_deadpan"
+            }
+          },
+          {
+            "name": "Declan Rice",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "midfielder witness",
+            "master": "assets/characters/incoming/declan_rice_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "shoes",
+            "blink": "No added blink",
+            "mouth": "biting cheek",
+            "action": "hold shoulders still",
+            "expression_sequence": [
+              [
+                630,
+                "playing innocent"
+              ],
+              [
+                707,
+                "biting cheek"
+              ]
+            ],
+            "action_sequence": [
+              [
+                630,
+                "face forward"
+              ],
+              [
+                707,
+                "hold shoulders still"
+              ]
+            ],
+            "missing_assets": [
+              "look_playing_innocent",
+              "look_biting_cheek",
+              "face_forward",
+              "hold_shoulders_still"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "playing innocent",
+              "intermediate": [],
+              "final": "biting cheek"
+            },
+            "action_states": {
+              "initial": "face forward",
+              "intermediate": [],
+              "final": "hold shoulders still"
+            },
+            "facial_acting": {
+              "thought": "F707 Rice sees the closed stance and bites his cheek. F744 Saliba’s shoulders give one tiny shake behind his hand. Saka keeps the big laugh.",
+              "leading_side": "left cheek",
+              "connected_response": "biting cheek with hold shoulders still",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "playing innocent": "declan_rice_look_playing_innocent",
+              "biting cheek": "declan_rice_look_biting_cheek",
+              "face forward": "declan_rice_face_forward",
+              "hold shoulders still": "declan_rice_hold_shoulders_still"
+            }
+          },
+          {
+            "name": "William Saliba",
+            "period": "2026-12",
+            "club": "Arsenal",
+            "role": "defender witness",
+            "master": "assets/characters/incoming/william_saliba_dec26.png",
+            "view_angle": "three-quarter right, elevated row",
+            "head_direction": "three-quarter right, elevated row",
+            "eye_gaze": "Saka",
+            "blink": "No added blink",
+            "mouth": "amused",
+            "action": "small shoulder bounce",
+            "expression_sequence": [
+              [
+                630,
+                "stifled laugh"
+              ],
+              [
+                744,
+                "amused"
+              ]
+            ],
+            "action_sequence": [
+              [
+                630,
+                "cover mouth"
+              ],
+              [
+                744,
+                "small shoulder bounce"
+              ]
+            ],
+            "missing_assets": [
+              "look_stifled_laugh",
+              "look_amused",
+              "cover_mouth",
+              "small_shoulder_bounce"
+            ],
+            "reusable_assets": [],
+            "generation_prompts": [],
+            "expression_states": {
+              "initial": "stifled laugh",
+              "intermediate": [],
+              "final": "amused"
+            },
+            "action_states": {
+              "initial": "cover mouth",
+              "intermediate": [],
+              "final": "small shoulder bounce"
+            },
+            "facial_acting": {
+              "thought": "F707 Rice sees the closed stance and bites his cheek. F744 Saliba’s shoulders give one tiny shake behind his hand. Saka keeps the big laugh.",
+              "leading_side": "right hand",
+              "connected_response": "amused with small shoulder bounce",
+              "visible_or_hidden": "Rear row above front seats",
+              "release": "Follow next cause",
+              "reference_frames": []
+            },
+            "bindings": {
+              "stifled laugh": "william_saliba_look_stifled_laugh",
+              "amused": "william_saliba_look_amused",
+              "cover mouth": "william_saliba_cover_mouth",
+              "small shoulder bounce": "william_saliba_small_shoulder_bounce"
+            }
+          }
+        ],
+        "materials": [
+          {
+            "id": "stadium",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "match_grass",
+            "category": "background",
+            "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "dugout_shell",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/dugout_shell.png",
+            "anchors": {
+              "frame_origin": [
+                108,
+                192
+              ]
+            },
+            "method": "local",
+            "w": 1296,
+            "h": 2304
+          },
+          {
+            "id": "bucket_pair",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/bucket_pair.png",
+            "anchors": {
+              "seat": [
+                423,
+                439
+              ],
+              "neighbor": [
+                135,
+                439
+              ],
+              "base": [
+                401,
+                661
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "cushion_edge",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/cushion_edge.png",
+            "anchors": {
+              "tap": [
+                239,
+                463
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          },
+          {
+            "id": "match_boots",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/match_boots.png",
+            "anchors": {
+              "loop": [
+                60,
+                108
+              ],
+              "far_loop": [
+                161,
+                63
+              ],
+              "studs": [
+                202,
+                286
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "pitch_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/pitch_contact.png",
+            "anchors": {
+              "center": [
+                310,
+                60
+              ]
+            },
+            "method": "local",
+            "w": 620,
+            "h": 120
+          },
+          {
+            "id": "stud_contact",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/stud_contact.png",
+            "anchors": {
+              "base": [
+                177,
+                278
+              ]
+            },
+            "method": "local",
+            "w": 436,
+            "h": 296
+          },
+          {
+            "id": "rear_row",
+            "category": "prop",
+            "path": "assets/props/dugout_team_v3/rear_row.png",
+            "anchors": {
+              "left": [
+                138,
+                438
+              ],
+              "right": [
+                423,
+                438
+              ]
+            },
+            "method": "local",
+            "w": 590,
+            "h": 674
+          }
+        ],
+        "prop_source": "Planned only",
+        "direction": {
+          "composition": "Full pair with space below both shoes",
+          "positions": "Saka screen left at 32%, Arteta right at 69%. Preserve rightward ball lane. Full two-shot including soles Elevated row at 79% scale. Rice x107, Saliba x332, seat y780. Front backs mask knees. Keep witness heads below roof, eyes near y485.",
+          "angles": "Pitch side looking diagonally toward bench. Full pair with space below both shoes",
+          "actions": "F642 Arteta looks down at his stance. F672 his right foot starts sliding in. F699 the shoes touch. F720 Saka’s cheek gives first. F741 his shoulders bounce and he breaks into a silent laugh. Arteta keeps looking straight ahead. Weight stays left. Hands behind back. Saka remains on the bench. F707 Rice sees the closed stance and bites his cheek. F744 Saliba’s shoulders give one tiny shake behind his hand. Saka keeps the big laugh.",
+          "expressions": "Arteta refuses to smile. Saka loses the straight face. Gaze follows Saka watches shoes then coach. Arteta stares ahead..",
+          "foreground": "Inner shoe edges meet F699 without overlap.",
+          "midground": "Red dugout seats on left. Boot studs rest on neighboring cushion. Clear lane in front. Full two-shot including soles",
+          "background": "Soft blue stadium tiers above rich green turf. White diagonal below feet. Open space to the right.",
+          "props": "Bench, boots, ball out of frame",
+          "reveal": "The coach makes one tactical adjustment.",
+          "transition": "Hold the closed stance through F779. Hard out.",
+          "cues": "F672–699 one quiet shoe scrape. Let the laugh play visually.",
+          "purpose": "Will Arteta admit it? Wait 21 frames after the shoes meet."
+        }
+      }
+    ],
+    "blocking_assets": [
+      "Four supplied sources, period designs, contact and acting checks required."
+    ]
+  },
+  "animation_plan.json": {
+    "fps": 30,
+    "duration_sec": 26,
+    "total_frames": 780,
+    "episode_slug": "both-feet-on-the-floor",
+    "batch": "20261225-142543-e917a5",
+    "choice": 1,
+    "frames": 780,
+    "acting_beats": [
+      {
+        "character": "Bukayo Saka",
+        "trigger_frame": 0,
+        "delay": 0,
+        "transition": 10,
+        "hold": 80,
+        "drawing": "eager grin",
+        "previous": "resting",
+        "state": "eager grin",
+        "intensity": "moderate",
+        "trigger": "rolling ball",
+        "knowledge": "The reach is blocked.",
+        "intent": "reach left sock",
+        "significance": "The reach is blocked.",
+        "gaze": "ball then coach",
+        "head": "eyes lead chin toward ball then coach",
+        "body": "reach left sock",
+        "reason": "Keep the thwarted sock still through F47.",
+        "personality": "playful precision",
+        "relationship": "testing the coach",
+        "important": false,
+        "perception": 0,
+        "realization": 0,
+        "drawing_track": "saka_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Both faces and feet, trainer enters high right",
+        "synchrony_reason": "Opening block or carried guard stance."
+      },
+      {
+        "character": "Mikel Arteta",
+        "trigger_frame": 0,
+        "delay": 0,
+        "transition": 10,
+        "hold": 80,
+        "drawing": "firm",
+        "previous": "resting",
+        "state": "firm",
+        "intensity": "moderate",
+        "trigger": "reaching sock",
+        "knowledge": "ball is loose",
+        "intent": "stop under right sole",
+        "significance": "The reach is blocked.",
+        "gaze": "ball",
+        "head": "eyes lead chin toward ball",
+        "body": "stop under right sole",
+        "reason": "Keep the thwarted sock still through F47.",
+        "personality": "controlled vigilance",
+        "relationship": "protecting the winger",
+        "important": false,
+        "perception": 0,
+        "realization": 0,
+        "drawing_track": "arteta_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Both faces and feet, trainer enters high right",
+        "synchrony_reason": "Opening block or carried guard stance."
+      },
+      {
+        "character": "Bukayo Saka",
+        "trigger_frame": 90,
+        "delay": 6,
+        "transition": 10,
+        "hold": 104,
+        "drawing": "hopeful",
+        "previous": "eager grin",
+        "state": "hopeful",
+        "intensity": "moderate",
+        "trigger": "boots within reach",
+        "knowledge": "The boots go, but the ball stays.",
+        "intent": "reach for loops",
+        "significance": "The boots go, but the ball stays.",
+        "gaze": "boot loops",
+        "head": "eyes lead chin toward boot loops",
+        "body": "reach for loops",
+        "reason": "Wait between the taps.",
+        "personality": "playful precision",
+        "relationship": "testing the coach",
+        "important": false,
+        "perception": 90,
+        "realization": 96,
+        "drawing_track": "saka_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Both faces and left hand, sole at lower edge"
+      },
+      {
+        "character": "Mikel Arteta",
+        "trigger_frame": 114,
+        "delay": 4,
+        "transition": 10,
+        "hold": 82,
+        "drawing": "patient warning",
+        "previous": "firm",
+        "state": "patient warning",
+        "intensity": "moderate",
+        "trigger": "loops let go",
+        "knowledge": "boots within reach",
+        "intent": "slide boots then tap twice",
+        "significance": "The boots go, but the ball stays.",
+        "gaze": "bench",
+        "head": "eyes lead chin toward bench",
+        "body": "slide boots then tap twice",
+        "reason": "Wait between the taps.",
+        "personality": "controlled vigilance",
+        "relationship": "protecting the winger",
+        "important": false,
+        "perception": 114,
+        "realization": 118,
+        "drawing_track": "arteta_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Both faces and left hand, sole at lower edge"
+      },
+      {
+        "character": "Bukayo Saka",
+        "trigger_frame": 210,
+        "delay": 12,
+        "transition": 10,
+        "hold": 68,
+        "drawing": "calculating",
+        "previous": "hopeful",
+        "state": "calculating",
+        "intensity": "moderate",
+        "trigger": "stationary ball",
+        "knowledge": "Saka sees a route.",
+        "intent": "brace left palm",
+        "significance": "Saka sees a route.",
+        "gaze": "gap",
+        "head": "eyes lead chin toward gap",
+        "body": "brace left palm",
+        "reason": "Let the idea register F266–299.",
+        "personality": "playful precision",
+        "relationship": "testing the coach",
+        "important": false,
+        "perception": 210,
+        "realization": 222,
+        "drawing_track": "saka_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Saka face, coach shoulder and shoes only"
+      },
+      {
+        "character": "Mikel Arteta",
+        "trigger_frame": 210,
+        "delay": 0,
+        "transition": 10,
+        "hold": 80,
+        "drawing": "watchful",
+        "previous": "patient warning",
+        "state": "watchful",
+        "intensity": "moderate",
+        "trigger": "winger still seated",
+        "knowledge": "player seated",
+        "intent": "guard ball",
+        "significance": "Saka sees a route.",
+        "gaze": "Saka",
+        "head": "eyes lead chin toward Saka",
+        "body": "guard ball",
+        "reason": "Let the idea register F266–299.",
+        "personality": "controlled vigilance",
+        "relationship": "protecting the winger",
+        "important": false,
+        "perception": 210,
+        "realization": 210,
+        "drawing_track": "arteta_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Saka face, coach shoulder and shoes only",
+        "synchrony_reason": "Opening block or carried guard stance."
+      },
+      {
+        "character": "Bukayo Saka",
+        "trigger_frame": 300,
+        "delay": 5,
+        "transition": 10,
+        "hold": 105,
+        "drawing": "mock alarm",
+        "previous": "calculating",
+        "state": "mock alarm",
+        "intensity": "moderate",
+        "trigger": "open lane",
+        "knowledge": "Arteta takes the bait.",
+        "intent": "point right",
+        "significance": "Arteta takes the bait.",
+        "gaze": "past coach then ball",
+        "head": "eyes lead chin toward past coach then ball",
+        "body": "point right",
+        "reason": "Delay the coach’s turn until F376.",
+        "personality": "playful precision",
+        "relationship": "testing the coach",
+        "important": false,
+        "perception": 300,
+        "realization": 305,
+        "drawing_track": "saka_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Both faces and pointing hand"
+      },
+      {
+        "character": "Mikel Arteta",
+        "trigger_frame": 324,
+        "delay": 30,
+        "transition": 10,
+        "hold": 56,
+        "drawing": "suspicious",
+        "previous": "watchful",
+        "state": "suspicious",
+        "intensity": "moderate",
+        "trigger": "pointing finger",
+        "knowledge": "possible distraction behind",
+        "intent": "pivot on left leg",
+        "significance": "Arteta takes the bait.",
+        "gaze": "right touchline",
+        "head": "eyes lead chin toward right touchline",
+        "body": "pivot on left leg",
+        "reason": "Delay the coach’s turn until F376.",
+        "personality": "controlled vigilance",
+        "relationship": "protecting the winger",
+        "important": false,
+        "perception": 324,
+        "realization": 354,
+        "drawing_track": "arteta_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Both faces and pointing hand"
+      },
+      {
+        "character": "Bukayo Saka",
+        "trigger_frame": 437,
+        "delay": 12,
+        "transition": 10,
+        "hold": 51,
+        "drawing": "concentrating",
+        "previous": "mock alarm",
+        "state": "concentrating",
+        "intensity": "moderate",
+        "trigger": "shoe planted wide",
+        "knowledge": "A seated nutmeg in one take.",
+        "intent": "sweep left instep",
+        "significance": "A seated nutmeg in one take.",
+        "gaze": "ball lane",
+        "head": "eyes lead chin toward ball lane",
+        "body": "sweep left instep",
+        "reason": "No cut through contact.",
+        "personality": "playful precision",
+        "relationship": "testing the coach",
+        "important": true,
+        "perception": 437,
+        "realization": 449,
+        "drawing_track": "saka_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Coach face cropped, show both heels and complete exit"
+      },
+      {
+        "character": "Mikel Arteta",
+        "trigger_frame": 420,
+        "delay": 4,
+        "transition": 10,
+        "hold": 76,
+        "drawing": "searching",
+        "previous": "suspicious",
+        "state": "searching",
+        "intensity": "moderate",
+        "trigger": "body turned",
+        "knowledge": "checking pitch",
+        "intent": "plant wide",
+        "significance": "A seated nutmeg in one take.",
+        "gaze": "empty pitch",
+        "head": "eyes lead chin toward empty pitch",
+        "body": "plant wide",
+        "reason": "No cut through contact.",
+        "personality": "controlled vigilance",
+        "relationship": "protecting the winger",
+        "important": true,
+        "perception": 420,
+        "realization": 424,
+        "drawing_track": "arteta_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Coach face cropped, show both heels and complete exit"
+      },
+      {
+        "character": "Bukayo Saka",
+        "trigger_frame": 503,
+        "delay": 12,
+        "transition": 10,
+        "hold": 105,
+        "drawing": "innocent",
+        "previous": "concentrating",
+        "state": "innocent",
+        "intensity": "moderate",
+        "trigger": "ball leaves view",
+        "knowledge": "Arteta knows, but the evidence has rolled away.",
+        "intent": "fold hands",
+        "significance": "Arteta knows, but the evidence has rolled away.",
+        "gaze": "coach",
+        "head": "eyes lead chin toward coach",
+        "body": "fold hands",
+        "reason": "Hold eye contact F571–597.",
+        "personality": "playful precision",
+        "relationship": "testing the coach",
+        "important": false,
+        "perception": 503,
+        "realization": 515,
+        "drawing_track": "saka_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Both faces and lap, shoes below crop"
+      },
+      {
+        "character": "Mikel Arteta",
+        "trigger_frame": 532,
+        "delay": 13,
+        "transition": 10,
+        "hold": 75,
+        "drawing": "caught out",
+        "previous": "searching",
+        "state": "caught out",
+        "intensity": "moderate",
+        "trigger": "hands already folded",
+        "knowledge": "ball missing",
+        "intent": "look back",
+        "significance": "Arteta knows, but the evidence has rolled away.",
+        "gaze": "ground then Saka",
+        "head": "eyes lead chin toward ground then Saka",
+        "body": "look back",
+        "reason": "Hold eye contact F571–597.",
+        "personality": "controlled vigilance",
+        "relationship": "protecting the winger",
+        "important": false,
+        "perception": 532,
+        "realization": 545,
+        "drawing_track": "arteta_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Both faces and lap, shoes below crop"
+      },
+      {
+        "character": "Bukayo Saka",
+        "trigger_frame": 699,
+        "delay": 21,
+        "transition": 10,
+        "hold": 50,
+        "drawing": "suppressed laughter",
+        "previous": "innocent",
+        "state": "suppressed laughter",
+        "intensity": "exaggerated",
+        "trigger": "shoes touch",
+        "knowledge": "The coach makes one tactical adjustment.",
+        "intent": "break into laughter",
+        "significance": "The coach makes one tactical adjustment.",
+        "gaze": "shoes then face",
+        "head": "eyes lead chin toward shoes then face",
+        "body": "break into laughter",
+        "reason": "Wait 21 frames after the shoes meet.",
+        "personality": "playful precision",
+        "relationship": "testing the coach",
+        "important": true,
+        "perception": 699,
+        "realization": 720,
+        "drawing_track": "saka_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Full two-shot including soles"
+      },
+      {
+        "character": "Mikel Arteta",
+        "trigger_frame": 630,
+        "delay": 12,
+        "transition": 10,
+        "hold": 128,
+        "drawing": "deadpan",
+        "previous": "caught out",
+        "state": "deadpan",
+        "intensity": "moderate",
+        "trigger": "empty stance visible",
+        "knowledge": "gap exposed",
+        "intent": "close stance",
+        "significance": "The coach makes one tactical adjustment.",
+        "gaze": "feet then forward",
+        "head": "eyes lead chin toward feet then forward",
+        "body": "close stance",
+        "reason": "Wait 21 frames after the shoes meet.",
+        "personality": "controlled vigilance",
+        "relationship": "protecting the winger",
+        "important": true,
+        "perception": 630,
+        "realization": 642,
+        "drawing_track": "arteta_head",
+        "sync": [],
+        "study": "R04",
+        "visibility": "Full two-shot including soles"
+      },
+      {
+        "character": "Declan Rice",
+        "trigger_frame": 12,
+        "delay": 36,
+        "transition": 8,
+        "hold": 34,
+        "drawing": "curious",
+        "previous": "watching play",
+        "state": "curious",
+        "intensity": "subtle",
+        "trigger": "F48 Declan Rice glances down from the rear left seat. F62 William Saliba, rear right, watches Arteta. Both stay seated.",
+        "knowledge": "F48 Declan Rice glances down from the rear left seat. F62 William Saliba, rear right, watches Arteta. Both stay seated.",
+        "intent": "look down",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "ball",
+        "head": "chin follows gaze",
+        "body": "look down",
+        "reason": "Separate reaction from lead",
+        "personality": "notices space first",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 12,
+        "realization": 48,
+        "drawing_track": "declan_rice_head",
+        "sync": [],
+        "study": "R10",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "William Saliba",
+        "trigger_frame": 48,
+        "delay": 14,
+        "transition": 8,
+        "hold": 20,
+        "drawing": "attentive",
+        "previous": "watching play",
+        "state": "attentive",
+        "intensity": "subtle",
+        "trigger": "F48 Declan Rice glances down from the rear left seat. F62 William Saliba, rear right, watches Arteta. Both stay seated.",
+        "knowledge": "F48 Declan Rice glances down from the rear left seat. F62 William Saliba, rear right, watches Arteta. Both stay seated.",
+        "intent": "watch coach",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "coach",
+        "head": "chin follows gaze",
+        "body": "watch coach",
+        "reason": "Separate reaction from lead",
+        "personality": "guards expression after being fooled",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 48,
+        "realization": 62,
+        "drawing_track": "william_saliba_head",
+        "sync": [],
+        "study": "R03",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "Declan Rice",
+        "trigger_frame": 146,
+        "delay": 22,
+        "transition": 8,
+        "hold": 34,
+        "drawing": "tracking boots",
+        "previous": "curious",
+        "state": "tracking boots",
+        "intensity": "subtle",
+        "trigger": "F168 Rice follows the boots. F180 Saliba looks back at the pitch, convinced the game is over.",
+        "knowledge": "F168 Rice follows the boots. F180 Saliba looks back at the pitch, convinced the game is over.",
+        "intent": "follow boots",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "boots",
+        "head": "chin follows gaze",
+        "body": "follow boots",
+        "reason": "Separate reaction from lead",
+        "personality": "notices space first",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 146,
+        "realization": 168,
+        "drawing_track": "declan_rice_head",
+        "sync": [],
+        "study": "R10",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "William Saliba",
+        "trigger_frame": 176,
+        "delay": 4,
+        "transition": 8,
+        "hold": 22,
+        "drawing": "relaxed",
+        "previous": "attentive",
+        "state": "relaxed",
+        "intensity": "subtle",
+        "trigger": "F168 Rice follows the boots. F180 Saliba looks back at the pitch, convinced the game is over.",
+        "knowledge": "F168 Rice follows the boots. F180 Saliba looks back at the pitch, convinced the game is over.",
+        "intent": "look out",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "pitch",
+        "head": "chin follows gaze",
+        "body": "look out",
+        "reason": "Separate reaction from lead",
+        "personality": "guards expression after being fooled",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 176,
+        "realization": 180,
+        "drawing_track": "william_saliba_head",
+        "sync": [],
+        "study": "R03",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "Declan Rice",
+        "trigger_frame": 241,
+        "delay": 11,
+        "transition": 8,
+        "hold": 40,
+        "drawing": "suppressed grin",
+        "previous": "tracking boots",
+        "state": "suppressed grin",
+        "intensity": "subtle",
+        "trigger": "F252 Rice follows Saka’s eyes to the gap and slowly purses his lips. Saliba stays outside this close crop.",
+        "knowledge": "F252 Rice follows Saka’s eyes to the gap and slowly purses his lips. Saliba stays outside this close crop.",
+        "intent": "purse lips",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "gap",
+        "head": "chin follows gaze",
+        "body": "purse lips",
+        "reason": "Separate reaction from lead",
+        "personality": "notices space first",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 241,
+        "realization": 252,
+        "drawing_track": "declan_rice_head",
+        "sync": [],
+        "study": "R10",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "Declan Rice",
+        "trigger_frame": 324,
+        "delay": 16,
+        "transition": 8,
+        "hold": 72,
+        "drawing": "anticipating",
+        "previous": "suppressed grin",
+        "state": "anticipating",
+        "intensity": "subtle",
+        "trigger": "F340 Rice keeps watching the ball. F379 Saliba follows Arteta’s turn, falling for the same distraction.",
+        "knowledge": "F340 Rice keeps watching the ball. F379 Saliba follows Arteta’s turn, falling for the same distraction.",
+        "intent": "hold gaze low",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "ball",
+        "head": "chin follows gaze",
+        "body": "hold gaze low",
+        "reason": "Separate reaction from lead",
+        "personality": "notices space first",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 324,
+        "realization": 340,
+        "drawing_track": "declan_rice_head",
+        "sync": [],
+        "study": "R10",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "William Saliba",
+        "trigger_frame": 376,
+        "delay": 3,
+        "transition": 8,
+        "hold": 33,
+        "drawing": "distracted",
+        "previous": "relaxed",
+        "state": "distracted",
+        "intensity": "subtle",
+        "trigger": "F340 Rice keeps watching the ball. F379 Saliba follows Arteta’s turn, falling for the same distraction.",
+        "knowledge": "F340 Rice keeps watching the ball. F379 Saliba follows Arteta’s turn, falling for the same distraction.",
+        "intent": "turn right",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "empty right",
+        "head": "chin follows gaze",
+        "body": "turn right",
+        "reason": "Separate reaction from lead",
+        "personality": "guards expression after being fooled",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 376,
+        "realization": 379,
+        "drawing_track": "william_saliba_head",
+        "sync": [],
+        "study": "R03",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "Declan Rice",
+        "trigger_frame": 510,
+        "delay": 11,
+        "transition": 6,
+        "hold": 31,
+        "drawing": "half grin",
+        "previous": "anticipating",
+        "state": "half grin",
+        "intensity": "subtle",
+        "trigger": "F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+        "knowledge": "F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+        "intent": "catch the joke",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "Saka",
+        "head": "chin follows gaze",
+        "body": "still shoulders",
+        "reason": "Separate reaction from lead",
+        "personality": "notices space first",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 510,
+        "realization": 521,
+        "drawing_track": "declan_rice_head",
+        "sync": [],
+        "study": "R10",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "Declan Rice",
+        "trigger_frame": 521,
+        "delay": 37,
+        "transition": 8,
+        "hold": 64,
+        "drawing": "playing innocent",
+        "previous": "half grin",
+        "state": "playing innocent",
+        "intensity": "subtle",
+        "trigger": "F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+        "knowledge": "F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+        "intent": "face forward",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "straight ahead",
+        "head": "chin follows gaze",
+        "body": "face forward",
+        "reason": "Separate reaction from lead",
+        "personality": "notices space first",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 521,
+        "realization": 558,
+        "drawing_track": "declan_rice_head",
+        "sync": [],
+        "study": "R10",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "William Saliba",
+        "trigger_frame": 545,
+        "delay": 8,
+        "transition": 8,
+        "hold": 69,
+        "drawing": "stifled laugh",
+        "previous": "distracted",
+        "state": "stifled laugh",
+        "intensity": "subtle",
+        "trigger": "F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+        "knowledge": "F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka.",
+        "intent": "cover mouth",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "empty patch",
+        "head": "chin follows gaze",
+        "body": "cover mouth",
+        "reason": "Separate reaction from lead",
+        "personality": "guards expression after being fooled",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 545,
+        "realization": 553,
+        "drawing_track": "william_saliba_head",
+        "sync": [],
+        "study": "R03",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "Declan Rice",
+        "trigger_frame": 699,
+        "delay": 8,
+        "transition": 8,
+        "hold": 65,
+        "drawing": "biting cheek",
+        "previous": "playing innocent",
+        "state": "biting cheek",
+        "intensity": "subtle",
+        "trigger": "F707 Rice sees the closed stance and bites his cheek. F744 Saliba’s shoulders give one tiny shake behind his hand. Saka keeps the big laugh.",
+        "knowledge": "F707 Rice sees the closed stance and bites his cheek. F744 Saliba’s shoulders give one tiny shake behind his hand. Saka keeps the big laugh.",
+        "intent": "hold shoulders still",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "shoes",
+        "head": "chin follows gaze",
+        "body": "hold shoulders still",
+        "reason": "Separate reaction from lead",
+        "personality": "notices space first",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 699,
+        "realization": 707,
+        "drawing_track": "declan_rice_head",
+        "sync": [],
+        "study": "R10",
+        "visibility": "Rear row, seated torso and head"
+      },
+      {
+        "character": "William Saliba",
+        "trigger_frame": 741,
+        "delay": 3,
+        "transition": 8,
+        "hold": 28,
+        "drawing": "amused",
+        "previous": "stifled laugh",
+        "state": "amused",
+        "intensity": "subtle",
+        "trigger": "F707 Rice sees the closed stance and bites his cheek. F744 Saliba’s shoulders give one tiny shake behind his hand. Saka keeps the big laugh.",
+        "knowledge": "F707 Rice sees the closed stance and bites his cheek. F744 Saliba’s shoulders give one tiny shake behind his hand. Saka keeps the big laugh.",
+        "intent": "small shoulder bounce",
+        "significance": "Widen the joke without stealing the main reaction",
+        "gaze": "Saka",
+        "head": "chin follows gaze",
+        "body": "small shoulder bounce",
+        "reason": "Separate reaction from lead",
+        "personality": "guards expression after being fooled",
+        "relationship": "teammate watching Saka",
+        "important": false,
+        "perception": 741,
+        "realization": 744,
+        "drawing_track": "william_saliba_head",
+        "sync": [],
+        "study": "R03",
+        "visibility": "Rear row, seated torso and head"
+      }
+    ],
+    "beats": [
+      {
+        "scene_id": "S01",
+        "start_sec": 0,
+        "end_sec": 3,
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "duration_frames": 90,
+        "action": "Saka leans off the bench, grinning. A black trainer drops between his white sock and a rolling ball. The sole stops the spin at F12. Saka’s foot brakes a finger short at F18. At F48 he follows the trouser seam up to Arteta. F48 Declan Rice glances down from the rear left seat. F62 William Saliba, rear right, watches Arteta. Both stay seated."
+      },
+      {
+        "scene_id": "S02",
+        "start_sec": 3,
+        "end_sec": 7,
+        "start_frame": 90,
+        "end_frame_exclusive": 210,
+        "duration_frames": 120,
+        "action": "F96 Saka hooks a finger into his boot loops. F118 Arteta slides both boots to the outer edge of the neighboring bucket seat with his left hand. F146 he releases them. F160 and F176 he taps the vacant cushion edge twice. F195 Saka straightens. F168 Rice follows the boots. F180 Saliba looks back at the pitch, convinced the game is over."
+      },
+      {
+        "scene_id": "S03",
+        "start_sec": 7,
+        "end_sec": 10,
+        "start_frame": 210,
+        "end_frame_exclusive": 300,
+        "duration_frames": 90,
+        "action": "F222 Saka studies the ball. F241 his eyes move to the space between Arteta’s feet. F266 one corner of his mouth lifts. F252 Rice follows Saka’s eyes to the gap and slowly purses his lips. Saliba stays outside this close crop."
+      },
+      {
+        "scene_id": "S04",
+        "start_sec": 10,
+        "end_sec": 14,
+        "start_frame": 300,
+        "end_frame_exclusive": 420,
+        "duration_frames": 120,
+        "action": "F305 Saka looks past Arteta. F324 he points with his right index finger. F354 Arteta checks Saka’s eyes. F376 his head turns toward the empty pitch. F404 his hips follow. F340 Rice keeps watching the ball. F379 Saliba follows Arteta’s turn, falling for the same distraction."
+      },
+      {
+        "scene_id": "S05",
+        "start_sec": 14,
+        "end_sec": 17,
+        "start_frame": 420,
+        "end_frame_exclusive": 510,
+        "duration_frames": 90,
+        "action": "F424 Arteta lifts his right sole clear. F437 the right shoe lands wide on the near side. F449 Saka draws his left sock back. F462 the inside of his foot taps the stationary ball. F470 it passes between the shoes. F482 it clears both heels. F503 it exits right. F470–503 stay low on the pass. Neither witness is visible. No reaction insert."
+      },
+      {
+        "scene_id": "S06",
+        "start_sec": 17,
+        "end_sec": 21,
+        "start_frame": 510,
+        "end_frame_exclusive": 630,
+        "duration_frames": 120,
+        "action": "F515 Saka tucks his foot back. F532 hands fold in his lap. F545 Arteta looks down at the empty patch, then back at Saka at F571. F598 Saka blinks once. F521 Rice starts a grin. F553 Saliba spots the empty patch and covers his mouth with one hand. Rice immediately looks straight ahead, playing innocent with Saka."
+      },
+      {
+        "scene_id": "S07",
+        "start_sec": 21,
+        "end_sec": 26,
+        "start_frame": 630,
+        "end_frame_exclusive": 780,
+        "duration_frames": 150,
+        "action": "F642 Arteta looks down at his stance. F672 his right foot starts sliding in. F699 the shoes touch. F720 Saka’s cheek gives first. F741 his shoulders bounce and he breaks into a silent laugh. Arteta keeps looking straight ahead. F707 Rice sees the closed stance and bites his cheek. F744 Saliba’s shoulders give one tiny shake behind his hand. Saka keeps the big laugh."
+      }
+    ],
+    "scope": "Timing only. No render tracks or source clearance."
+  }
+}

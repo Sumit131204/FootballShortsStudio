@@ -1,0 +1,952 @@
+{
+  "Cartoon gasp": {
+    "query": "cartoon gasp",
+    "family": "gasp",
+    "state": "missing",
+    "selected": null,
+    "search": "small group gasp nonverbal",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "gulp": {
+    "query": "gulp",
+    "family": "gulp",
+    "state": "missing",
+    "selected": null,
+    "search": "gulp",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "jaw drop": {
+    "query": "jaw drop",
+    "family": "jaw drop",
+    "state": "missing",
+    "selected": null,
+    "search": "jaw drop",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "eye pop": {
+    "query": "eye pop",
+    "family": "eye pop",
+    "state": "missing",
+    "selected": null,
+    "search": "eye pop",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Cartoon realization ding": {
+    "query": "cartoon realization ding",
+    "family": "cartoon realization ding",
+    "state": "missing",
+    "selected": null,
+    "search": "Cartoon realization ding",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "surprise sting": {
+    "query": "surprise sting",
+    "family": "surprise sting",
+    "state": "missing",
+    "selected": null,
+    "search": "surprise sting",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Suspense pluck": {
+    "query": "suspense pluck",
+    "family": "suspense pluck",
+    "state": "missing",
+    "selected": null,
+    "search": "Suspense pluck",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "curious pizzicato": {
+    "query": "curious pizzicato",
+    "family": "curious pizzicato",
+    "state": "missing",
+    "selected": null,
+    "search": "curious pizzicato",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Short cartoon swish": {
+    "query": "short cartoon swish",
+    "family": "whoosh",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/1490.wav",
+    "search": "single fast soft cloth air pass",
+    "discovery_only": null,
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/1490.wav",
+        "title": "Fast whoosh transition",
+        "heard": "",
+        "sha256": "2f914dcec1276107b888557e2e33043396cff10adad9e7b6f6adf93cc011c08b",
+        "seconds": 1.7567,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/whoosh/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "whoosh"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/Whoosh Sounds effects No copyright.mp3",
+        "title": "Whoosh Sounds effects No copyright",
+        "heard": "air swipes",
+        "sha256": "91875288c26556c24d02b7a5a68bddbcb38119be0f6cbdba2e6609a3f0519e6b",
+        "seconds": 5.968,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "dash",
+          "minor_version": "0",
+          "compatible_brands": "iso6mp41",
+          "encoder": "Lavf58.29.100"
+        },
+        "matched": [
+          "whoosh",
+          "air swipe",
+          "swipe"
+        ]
+      }
+    ]
+  },
+  "quick whoosh": {
+    "query": "quick whoosh",
+    "family": "whoosh",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/1490.wav",
+    "search": "single fast soft cloth air pass",
+    "discovery_only": null,
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/1490.wav",
+        "title": "Fast whoosh transition",
+        "heard": "",
+        "sha256": "2f914dcec1276107b888557e2e33043396cff10adad9e7b6f6adf93cc011c08b",
+        "seconds": 1.7567,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/whoosh/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "whoosh"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/Whoosh Sounds effects No copyright.mp3",
+        "title": "Whoosh Sounds effects No copyright",
+        "heard": "air swipes",
+        "sha256": "91875288c26556c24d02b7a5a68bddbcb38119be0f6cbdba2e6609a3f0519e6b",
+        "seconds": 5.968,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "dash",
+          "minor_version": "0",
+          "compatible_brands": "iso6mp41",
+          "encoder": "Lavf58.29.100"
+        },
+        "matched": [
+          "whoosh",
+          "air swipe",
+          "swipe"
+        ]
+      }
+    ]
+  },
+  "Rubber stretch": {
+    "query": "rubber stretch",
+    "family": "rubber stretch",
+    "state": "missing",
+    "selected": null,
+    "search": "Rubber stretch",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "elastic stretch": {
+    "query": "elastic stretch",
+    "family": "elastic stretch",
+    "state": "missing",
+    "selected": null,
+    "search": "elastic stretch",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "spring boing": {
+    "query": "spring boing",
+    "family": "spring boing",
+    "state": "missing",
+    "selected": null,
+    "search": "spring boing",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Cricket chirping": {
+    "query": "cricket chirping",
+    "family": "cricket chirping",
+    "state": "missing",
+    "selected": null,
+    "search": "Cricket chirping",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "awkward silence": {
+    "query": "awkward silence",
+    "family": "awkward silence",
+    "state": "missing",
+    "selected": null,
+    "search": "awkward silence",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Sad trombone": {
+    "query": "sad trombone",
+    "family": "sad trombone",
+    "state": "missing",
+    "selected": null,
+    "search": "Sad trombone",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "descending slide whistle": {
+    "query": "descending slide whistle",
+    "family": "whistle",
+    "state": "missing",
+    "selected": null,
+    "search": "single referee whistle football short",
+    "discovery_only": "https://mixkit.co/free-sound-effects/whistle/",
+    "candidates": []
+  },
+  "Record scratch": {
+    "query": "record scratch",
+    "family": "record scratch",
+    "state": "missing",
+    "selected": null,
+    "search": "Record scratch",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "dramatic sting": {
+    "query": "dramatic sting",
+    "family": "dramatic sting",
+    "state": "missing",
+    "selected": null,
+    "search": "dramatic sting",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "orchestral hit": {
+    "query": "orchestral hit",
+    "family": "orchestral hit",
+    "state": "missing",
+    "selected": null,
+    "search": "orchestral hit",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Cartoon steam whistle": {
+    "query": "cartoon steam whistle",
+    "family": "whistle",
+    "state": "missing",
+    "selected": null,
+    "search": "single referee whistle football short",
+    "discovery_only": "https://mixkit.co/free-sound-effects/whistle/",
+    "candidates": []
+  },
+  "angry grunt": {
+    "query": "angry grunt",
+    "family": "angry grunt",
+    "state": "missing",
+    "selected": null,
+    "search": "angry grunt",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Cartoon footsteps": {
+    "query": "cartoon footsteps",
+    "family": "footstep",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/534.wav",
+    "search": "football boots grass steps isolated dry",
+    "discovery_only": null,
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/534.wav",
+        "title": "Footsteps on mattress loop",
+        "heard": "",
+        "sha256": "6469aaa79a1c7e2437b73ee286e04585b1513d455469f19e9ef3db1ff5d21beb",
+        "seconds": 26.123,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/footsteps/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "footstep",
+          "footsteps"
+        ]
+      },
+      {
+        "path": "assets/sound-effects/ronaldo_pele/1921.wav",
+        "title": "Walking on grass",
+        "heard": "",
+        "sha256": "7f3437fc38af17b98f935a66218b9388dae85f9ca7ab542a92a98dd163ff0a95",
+        "seconds": 14.595,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/footsteps/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "walking on grass"
+        ]
+      },
+      {
+        "path": "assets/sound-effects/ronaldo_pele/1922.wav",
+        "title": "Heavy grass step",
+        "heard": "",
+        "sha256": "2050df8162220a7441a65ba80a2722255278eddca24ae3c4ca84a290c880df0e",
+        "seconds": 0.657,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/footsteps/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "grass step"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/Footsteps Grass Sound Effect (HD).mp3",
+        "title": "Footsteps Grass Sound Effect (HD)",
+        "heard": "short running impacts",
+        "sha256": "06af23adad0f93f9bc9a74cccac0053cfedd471eed231d2e3bdeee500ca66f28",
+        "seconds": 4.621,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "dash",
+          "minor_version": "0",
+          "compatible_brands": "iso6mp41",
+          "encoder": "Lavf58.29.100"
+        },
+        "matched": [
+          "footstep",
+          "running impacts",
+          "footsteps"
+        ]
+      }
+    ]
+  },
+  "running feet": {
+    "query": "running feet",
+    "family": "running feet",
+    "state": "missing",
+    "selected": null,
+    "search": "running feet",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "skid stop": {
+    "query": "skid stop",
+    "family": "skid stop",
+    "state": "missing",
+    "selected": null,
+    "search": "skid stop",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Bonk": {
+    "query": "bonk",
+    "family": "bonk",
+    "state": "missing",
+    "selected": null,
+    "search": "Bonk",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "slap": {
+    "query": "slap",
+    "family": "slap",
+    "state": "missing",
+    "selected": null,
+    "search": "slap",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "cartoon thud": {
+    "query": "cartoon thud",
+    "family": "impact",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/2498.wav",
+    "search": "short dry slapstick thud",
+    "discovery_only": null,
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/2498.wav",
+        "title": "Body impact falling into the sand",
+        "heard": "",
+        "sha256": "fc7f137b2c85b5b730ee41bf32eb3747e6d0ee039a9344af8f6cfc6342e92e54",
+        "seconds": 1.104,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/thud/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "body impact"
+        ]
+      },
+      {
+        "path": "assets/sound-effects/ronaldo_pele/757.wav",
+        "title": "Falling hit",
+        "heard": "",
+        "sha256": "35b5083de419d635c820023d555e09845e9699e3338da027f1dc373905f69abc",
+        "seconds": 1.5504,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/thud/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "falling hit"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/SFX Body Fall In Grass C L O S E - ROYALTY FREE.mp3",
+        "title": "SFX Body Fall In Grass C L O S E - ROYALTY FREE",
+        "heard": "soft thud in grass",
+        "sha256": "82fc0f5c5a27144480105a7885d16a1536a73344d41a9da6889cdf4deaf60008",
+        "seconds": 5.782,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "mp42",
+          "minor_version": "0",
+          "compatible_brands": "isommp42",
+          "encoder": "Lavf60.16.100"
+        },
+        "matched": [
+          "thud",
+          "body fall"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/Person Jump Landing - Vault Sound Effect.mp3",
+        "title": "Person Jump Landing - Vault Sound Effect",
+        "heard": "dull landing thump",
+        "sha256": "cc1879554139fa9d5f3576505d90644f5ef0e8a10a9aa714a847e6cf6cdb214b",
+        "seconds": 7.105,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "dash",
+          "minor_version": "0",
+          "compatible_brands": "iso6mp41",
+          "encoder": "Lavf60.16.100"
+        },
+        "matched": [
+          "thump",
+          "landing thump"
+        ]
+      }
+    ]
+  },
+  "rubber impact": {
+    "query": "rubber impact",
+    "family": "impact",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/2498.wav",
+    "search": "short dry slapstick thud",
+    "discovery_only": null,
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/2498.wav",
+        "title": "Body impact falling into the sand",
+        "heard": "",
+        "sha256": "fc7f137b2c85b5b730ee41bf32eb3747e6d0ee039a9344af8f6cfc6342e92e54",
+        "seconds": 1.104,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/thud/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "body impact"
+        ]
+      },
+      {
+        "path": "assets/sound-effects/ronaldo_pele/757.wav",
+        "title": "Falling hit",
+        "heard": "",
+        "sha256": "35b5083de419d635c820023d555e09845e9699e3338da027f1dc373905f69abc",
+        "seconds": 1.5504,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/thud/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "falling hit"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/Person Jump Landing - Vault Sound Effect.mp3",
+        "title": "Person Jump Landing - Vault Sound Effect",
+        "heard": "dull landing thump",
+        "sha256": "cc1879554139fa9d5f3576505d90644f5ef0e8a10a9aa714a847e6cf6cdb214b",
+        "seconds": 7.105,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "dash",
+          "minor_version": "0",
+          "compatible_brands": "iso6mp41",
+          "encoder": "Lavf60.16.100"
+        },
+        "matched": [
+          "thump",
+          "landing thump"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/SFX Body Fall In Grass C L O S E - ROYALTY FREE.mp3",
+        "title": "SFX Body Fall In Grass C L O S E - ROYALTY FREE",
+        "heard": "soft thud in grass",
+        "sha256": "82fc0f5c5a27144480105a7885d16a1536a73344d41a9da6889cdf4deaf60008",
+        "seconds": 5.782,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "mp42",
+          "minor_version": "0",
+          "compatible_brands": "isommp42",
+          "encoder": "Lavf60.16.100"
+        },
+        "matched": [
+          "thud",
+          "body fall"
+        ]
+      }
+    ]
+  },
+  "Descending whistle": {
+    "query": "descending whistle",
+    "family": "whistle",
+    "state": "missing",
+    "selected": null,
+    "search": "single referee whistle football short",
+    "discovery_only": "https://mixkit.co/free-sound-effects/whistle/",
+    "candidates": []
+  },
+  "cartoon crash": {
+    "query": "cartoon crash",
+    "family": "crash",
+    "state": "missing",
+    "selected": null,
+    "search": "isolated brittle object break short decay",
+    "discovery_only": "https://mixkit.co/free-sound-effects/glass/",
+    "candidates": []
+  },
+  "Crowd cheer": {
+    "query": "crowd cheer",
+    "family": "crowd",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/3022.wav",
+    "search": "distant stadium reaction no commentary",
+    "discovery_only": "https://mixkit.co/free-sound-effects/soccer/",
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/3022.wav",
+        "title": "Stadium joy shouting crowd",
+        "heard": "",
+        "sha256": "f289617541c8ba4027345a3b30a277f4be42bb036135847b1e1076ddc981f27c",
+        "seconds": 15.7667,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/soccer/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "stadium"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/Stadium Crowd Sound Effects 1 hour.mp3",
+        "title": "Stadium Crowd Sound Effects 1 hour",
+        "heard": "sustained crowd roar",
+        "sha256": "8c64b47518b5843300c6a7c2292fbfa93fc67ff7972ac53c54a2c0e50638e58a",
+        "seconds": 4200.002,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "mp42",
+          "minor_version": "0",
+          "compatible_brands": "isommp42",
+          "encoder": "Lavf58.29.100"
+        },
+        "matched": [
+          "stadium",
+          "stadium crowd"
+        ]
+      }
+    ]
+  },
+  "party horn": {
+    "query": "party horn",
+    "family": "party horn",
+    "state": "missing",
+    "selected": null,
+    "search": "party horn",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "victory fanfare": {
+    "query": "victory fanfare",
+    "family": "victory fanfare",
+    "state": "missing",
+    "selected": null,
+    "search": "victory fanfare",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Ball kick": {
+    "query": "ball kick",
+    "family": "kick",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/2108.wav",
+    "search": "single boot leather strike close dry",
+    "discovery_only": "https://mixkit.co/free-sound-effects/soccer/",
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/2108.wav",
+        "title": "Soccer ball quick kick",
+        "heard": "",
+        "sha256": "ab761dc7126ca1f0425dbd1b0cea3ccbab71ff156602d0a6953a140b8c55f659",
+        "seconds": 0.93,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/soccer/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "soccer ball quick kick"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP.mp3",
+        "title": "FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP",
+        "heard": "low impact with air",
+        "sha256": "ac601d233a4bbd1704add7fca0504d83c7d50638bdebbe967df0326b54ebe5a9",
+        "seconds": 5.596,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "dash",
+          "minor_version": "0",
+          "compatible_brands": "iso6mp41",
+          "encoder": "Lavf58.29.100"
+        },
+        "matched": [
+          "football kick"
+        ]
+      }
+    ]
+  },
+  "net swish": {
+    "query": "net swish",
+    "family": "whoosh",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/1490.wav",
+    "search": "single fast soft cloth air pass",
+    "discovery_only": null,
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/1490.wav",
+        "title": "Fast whoosh transition",
+        "heard": "",
+        "sha256": "2f914dcec1276107b888557e2e33043396cff10adad9e7b6f6adf93cc011c08b",
+        "seconds": 1.7567,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/whoosh/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "whoosh"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/Whoosh Sounds effects No copyright.mp3",
+        "title": "Whoosh Sounds effects No copyright",
+        "heard": "air swipes",
+        "sha256": "91875288c26556c24d02b7a5a68bddbcb38119be0f6cbdba2e6609a3f0519e6b",
+        "seconds": 5.968,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "dash",
+          "minor_version": "0",
+          "compatible_brands": "iso6mp41",
+          "encoder": "Lavf58.29.100"
+        },
+        "matched": [
+          "whoosh",
+          "air swipe",
+          "swipe"
+        ]
+      }
+    ]
+  },
+  "referee whistle": {
+    "query": "referee whistle",
+    "family": "whistle",
+    "state": "missing",
+    "selected": null,
+    "search": "single referee whistle football short",
+    "discovery_only": "https://mixkit.co/free-sound-effects/whistle/",
+    "candidates": []
+  },
+  "Vine boom": {
+    "query": "vine boom",
+    "family": "vine boom",
+    "state": "missing",
+    "selected": null,
+    "search": "Vine boom",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "bruh": {
+    "query": "bruh",
+    "family": "bruh",
+    "state": "missing",
+    "selected": null,
+    "search": "bruh",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "dramatic boom": {
+    "query": "dramatic boom",
+    "family": "dramatic boom",
+    "state": "missing",
+    "selected": null,
+    "search": "dramatic boom",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Pop": {
+    "query": "pop",
+    "family": "pop",
+    "state": "missing",
+    "selected": null,
+    "search": "Pop",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "whip whoosh": {
+    "query": "whip whoosh",
+    "family": "whoosh",
+    "state": "audition",
+    "selected": "assets/sound-effects/ronaldo_pele/1490.wav",
+    "search": "single fast soft cloth air pass",
+    "discovery_only": null,
+    "candidates": [
+      {
+        "path": "assets/sound-effects/ronaldo_pele/1490.wav",
+        "title": "Fast whoosh transition",
+        "heard": "",
+        "sha256": "2f914dcec1276107b888557e2e33043396cff10adad9e7b6f6adf93cc011c08b",
+        "seconds": 1.7567,
+        "rights": "reusable effect",
+        "source": "https://mixkit.co/free-sound-effects/whoosh/",
+        "terms": "https://mixkit.co/license/modal/sfxFree/",
+        "author": "Mixkit, individual unlisted",
+        "license": "Mixkit Sound Effects Free License",
+        "evidence": null,
+        "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+        "kind": "effect",
+        "tags": [],
+        "matched": [
+          "whoosh"
+        ]
+      },
+      {
+        "path": "assets/audio/incoming/ronaldo_pele/Whoosh Sounds effects No copyright.mp3",
+        "title": "Whoosh Sounds effects No copyright",
+        "heard": "air swipes",
+        "sha256": "91875288c26556c24d02b7a5a68bddbcb38119be0f6cbdba2e6609a3f0519e6b",
+        "seconds": 5.968,
+        "rights": "unverified",
+        "source": null,
+        "terms": null,
+        "author": "unknown",
+        "license": "unverified",
+        "evidence": null,
+        "scope": null,
+        "kind": "effect",
+        "tags": {
+          "major_brand": "dash",
+          "minor_version": "0",
+          "compatible_brands": "iso6mp41",
+          "encoder": "Lavf58.29.100"
+        },
+        "matched": [
+          "whoosh",
+          "air swipe",
+          "swipe"
+        ]
+      }
+    ]
+  },
+  "swoosh": {
+    "query": "swoosh",
+    "family": "swoosh",
+    "state": "missing",
+    "selected": null,
+    "search": "swoosh",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "Sneaky pizzicato": {
+    "query": "sneaky pizzicato",
+    "family": "sneaky pizzicato",
+    "state": "missing",
+    "selected": null,
+    "search": "Sneaky pizzicato",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "playful orchestral comedy": {
+    "query": "playful orchestral comedy",
+    "family": "playful orchestral comedy",
+    "state": "missing",
+    "selected": null,
+    "search": "playful orchestral comedy",
+    "discovery_only": null,
+    "candidates": []
+  },
+  "light suspense": {
+    "query": "light suspense",
+    "family": "light suspense",
+    "state": "missing",
+    "selected": null,
+    "search": "light suspense",
+    "discovery_only": null,
+    "candidates": []
+  }
+}

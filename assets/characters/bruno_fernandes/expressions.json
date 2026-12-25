@@ -1,0 +1,11 @@
+{
+  "confident": "assets/characters/bruno_fernandes/aligned-sprites/confident.png",
+  "half_blink": "assets/characters/bruno_fernandes/aligned-sprites/half_blink.png",
+  "closed_blink": "assets/characters/bruno_fernandes/aligned-sprites/closed_blink.png",
+  "look_down_right": "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png",
+  "smile_fades": "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png",
+  "confused": "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+  "startled": "assets/characters/bruno_fernandes/aligned-sprites/startled.png",
+  "surprised": "assets/characters/bruno_fernandes/aligned-sprites/surprised.png",
+  "shock": "assets/characters/bruno_fernandes/aligned-sprites/shock.png"
+}

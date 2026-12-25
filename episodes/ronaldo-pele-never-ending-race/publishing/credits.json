@@ -1,0 +1,411 @@
+{
+  "sources": {
+    "pant": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/pant.wav",
+      "source": "assets/sound-effects/ronaldo_pele/2232.wav",
+      "source_sha256": "6780bbb99a70f3a208862b991f304406804be63b20afa95b2cc11d28fb9f18d8",
+      "sha256": "23d2a4c42a6cc393afad242aa4c8a9ff1f3e7537e16365fe31455841b9c8f30a",
+      "offset": 0,
+      "seconds": 3.0,
+      "tempo": 1,
+      "license": "Mixkit SFX Free"
+    },
+    "plant": {
+      "path": "assets/audio/incoming/ronaldo_pele/Person Jump Landing - Vault Sound Effect.mp3",
+      "sha256": "cc1879554139fa9d5f3576505d90644f5ef0e8a10a9aa714a847e6cf6cdb214b",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Person Jump Landing - Vault Sound Effect.mp3",
+        "sha256": "cc1879554139fa9d5f3576505d90644f5ef0e8a10a9aa714a847e6cf6cdb214b",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "buzz": {
+      "path": "assets/audio/incoming/ronaldo_pele/Mobile Phone Vibration Sound Effect Phone Ringing Vibrating Sound Effect.mp3",
+      "sha256": "adf72a8e333645a13a680ca6e3ff39dabc2b819cab7687dbfa398a4fb02bbe56",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Mobile Phone Vibration Sound Effect Phone Ringing Vibrating Sound Effect.mp3",
+        "sha256": "adf72a8e333645a13a680ca6e3ff39dabc2b819cab7687dbfa398a4fb02bbe56",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "ding": {
+      "path": "assets/audio/incoming/ronaldo_pele/IPHONE NOTIFICATION SOUND EFFECT (PING DING).mp3",
+      "sha256": "6a8d52368a6b78af36a89d2305746692f193727a9cedbbabfce2e1139c0800e4",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "IPHONE NOTIFICATION SOUND EFFECT (PING DING).mp3",
+        "sha256": "6a8d52368a6b78af36a89d2305746692f193727a9cedbbabfce2e1139c0800e4",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "harp": {
+      "path": "episodes/ronaldo-pele-never-ending-race/phase_c/music-6s-3fa5a5f28e9e.wav",
+      "sha256": "f9c3bf7102e9b8d1e4cb472dd86a0c02e6d016421b0ad0d00a3057e44cc784a0",
+      "author": "FootballShortsStudio via OpenAI Sound",
+      "license": "Sound output terms"
+    },
+    "wind": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/wind.wav",
+      "source": "assets/sound-effects/ronaldo_pele/2658.wav",
+      "source_sha256": "63e6d732995dfe4cc646ea1edc7d6352559e337b75106c72266a97edf0412d3f",
+      "sha256": "7d1eab3ae804a97fbcc81079d1671c5992274ebe447443ead2593e914fef107a",
+      "offset": 0,
+      "seconds": 7.9994,
+      "tempo": 1,
+      "license": "Mixkit SFX Free"
+    },
+    "kick": {
+      "path": "assets/audio/incoming/ronaldo_pele/FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP.mp3",
+      "sha256": "ac601d233a4bbd1704add7fca0504d83c7d50638bdebbe967df0326b54ebe5a9",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP.mp3",
+        "sha256": "ac601d233a4bbd1704add7fca0504d83c7d50638bdebbe967df0326b54ebe5a9",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "net": {
+      "path": "assets/audio/incoming/ronaldo_pele/Football Soccer Net Sound Effects Free Download Royalty Free.mp3",
+      "sha256": "35871fda9624fdd3330575dffa4b237e1c7dca18159a2dab7e38f7ee42d49ca0",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Football Soccer Net Sound Effects Free Download Royalty Free.mp3",
+        "sha256": "35871fda9624fdd3330575dffa4b237e1c7dca18159a2dab7e38f7ee42d49ca0",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "dive": {
+      "path": "assets/audio/incoming/ronaldo_pele/SFX Body Fall In Grass C L O S E - ROYALTY FREE.mp3",
+      "sha256": "82fc0f5c5a27144480105a7885d16a1536a73344d41a9da6889cdf4deaf60008",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "SFX Body Fall In Grass C L O S E - ROYALTY FREE.mp3",
+        "sha256": "82fc0f5c5a27144480105a7885d16a1536a73344d41a9da6889cdf4deaf60008",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "click": {
+      "path": "assets/audio/incoming/ronaldo_pele/Click Sound Effect.mp3",
+      "sha256": "c442185a0f0c90f3f16bb207ed987665ced109ce1d784c9e471da688143d6ad1",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Click Sound Effect.mp3",
+        "sha256": "c442185a0f0c90f3f16bb207ed987665ced109ce1d784c9e471da688143d6ad1",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "counts": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/counts.wav",
+      "source": "episodes/ronaldo-pele-never-ending-race/phase_b/music-6s-165ad2dfc433.wav",
+      "source_sha256": "fb5297287062b2bff42c685edc47bbd80ed6d368338719298abc9c13fdf76086",
+      "sha256": "45dc8b43c915cb4242a27a22e9b458f0e1b5d97cffc6041c19d6935464f28750",
+      "offset": 0.15,
+      "seconds": 1.9771,
+      "tempo": 1,
+      "license": "Sound output terms"
+    },
+    "cloud": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/cloud.wav",
+      "source": "assets/sound-effects/ronaldo_pele/534.wav",
+      "source_sha256": "6469aaa79a1c7e2437b73ee286e04585b1513d455469f19e9ef3db1ff5d21beb",
+      "sha256": "6301ced4853f6a36de8086b2cda287f824eaf95259beda2d27f0040a072fbbe0",
+      "offset": 0,
+      "seconds": 1.498,
+      "tempo": 1,
+      "license": "Mixkit SFX Free"
+    },
+    "steps": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/steps.wav",
+      "source": "assets/sound-effects/ronaldo_pele/1921.wav",
+      "source_sha256": "7f3437fc38af17b98f935a66218b9388dae85f9ca7ab542a92a98dd163ff0a95",
+      "sha256": "6dce780699796109c22af46763a440043cdfaf66366e6951f19cc607348e5de2",
+      "offset": 0,
+      "seconds": 1.9868,
+      "tempo": 1,
+      "license": "Mixkit SFX Free"
+    },
+    "day": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/day.wav",
+      "source": "episodes/after-you-001/audio/ambience_daylight.wav",
+      "source_sha256": "51c3965cd76191f2ba85a16a510b61bb095ad7431cbe2a95d885a1056c3d372e",
+      "sha256": "ca462581608e2f775ebb3132e526def5eabad33c5e4833c13d6ea5dece1f9d79",
+      "offset": 0,
+      "seconds": 6.0,
+      "tempo": 1,
+      "license": "studio original"
+    },
+    "montage": {
+      "path": "episodes/ronaldo-pele-never-ending-race/phase_c/music-11s-138f1fd94e36.wav",
+      "sha256": "75e07c8b8aacd8ae48a9d0753f4df9d5b3574dfce659a9082eaec562343ec66e",
+      "author": "FootballShortsStudio via OpenAI Sound",
+      "license": "Sound output terms"
+    },
+    "sip": {
+      "path": "assets/audio/incoming/ronaldo_pele/Drinking Through Straw Sound Effect.mp3",
+      "sha256": "e79030d6c919f79fe8ee186af3a0c725c2a67a1f6051f2e543ebffbdd2a77475",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Drinking Through Straw Sound Effect.mp3",
+        "sha256": "e79030d6c919f79fe8ee186af3a0c725c2a67a1f6051f2e543ebffbdd2a77475",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "drop": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/drop.wav",
+      "source": "assets/sound-effects/ronaldo_pele/534.wav",
+      "source_sha256": "6469aaa79a1c7e2437b73ee286e04585b1513d455469f19e9ef3db1ff5d21beb",
+      "sha256": "24b81eeb22c5ad9e063939cec1b1c9b32f970a2515d24acc31a2f4b43edaa9a3",
+      "offset": 0,
+      "seconds": 0.6388,
+      "tempo": 1,
+      "license": "Mixkit SFX Free"
+    },
+    "retired": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/retired.wav",
+      "source": "episodes/ronaldo-pele-never-ending-race/phase_b/music-6s-fb8b0af6f612.wav",
+      "source_sha256": "b16a3353e8645fbee4cfb89840a5ec29f704abf3b9b95b752a0d25adc715091c",
+      "sha256": "f4fe1ee9289766ddf24e60edcdacda4a4a9b79764f35da22f1eaab2d24b7de16",
+      "offset": 2.84,
+      "seconds": 2.4287,
+      "tempo": 1.16,
+      "license": "Sound output terms"
+    },
+    "earth": {
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/earth.wav",
+      "source": "episodes/ronaldo-pele-never-ending-race/phase_b/music-6s-165ad2dfc433.wav",
+      "source_sha256": "fb5297287062b2bff42c685edc47bbd80ed6d368338719298abc9c13fdf76086",
+      "sha256": "9503507d5221c06e67d08fdf4da79f34d8eae5d9f6d30ef3e99f8ae2695f714a",
+      "offset": 3.25,
+      "seconds": 2.4324,
+      "tempo": 1.11,
+      "license": "Sound output terms"
+    },
+    "cup": {
+      "path": "assets/audio/incoming/ronaldo_pele/Metal Rattling - Sound Effects.mp3",
+      "sha256": "239b611975886a5d86f4449f10716f5fe54cae80697a325e8e1de566bff8a3d3",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Metal Rattling - Sound Effects.mp3",
+        "sha256": "239b611975886a5d86f4449f10716f5fe54cae80697a325e8e1de566bff8a3d3",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "brass": {
+      "path": "assets/audio/incoming/ronaldo_pele/ytmp3free.cc_trumpet-fanfare-free-sound-effect-youtubemp3free.org.mp3",
+      "sha256": "f57713f4cd9f357ff3bedeede586d4eaae770bd590c5575c52a9b96d0b462c30",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "ytmp3free.cc_trumpet-fanfare-free-sound-effect-youtubemp3free.org.mp3",
+        "sha256": "f57713f4cd9f357ff3bedeede586d4eaae770bd590c5575c52a9b96d0b462c30",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "crowd": {
+      "path": "assets/audio/incoming/ronaldo_pele/Stadium Crowd Sound Effects 1 hour.mp3",
+      "sha256": "8c64b47518b5843300c6a7c2292fbfa93fc67ff7972ac53c54a2c0e50638e58a",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Stadium Crowd Sound Effects 1 hour.mp3",
+        "sha256": "8c64b47518b5843300c6a7c2292fbfa93fc67ff7972ac53c54a2c0e50638e58a",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "air": {
+      "path": "assets/audio/incoming/ronaldo_pele/Whoosh Sounds effects No copyright.mp3",
+      "sha256": "91875288c26556c24d02b7a5a68bddbcb38119be0f6cbdba2e6609a3f0519e6b",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Whoosh Sounds effects No copyright.mp3",
+        "sha256": "91875288c26556c24d02b7a5a68bddbcb38119be0f6cbdba2e6609a3f0519e6b",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "siuuu": {
+      "path": "assets/audio/incoming/ronaldo_pele/SIUUU SOUND EFFECT.mp3",
+      "sha256": "b47505fad083f3e8453d3141f3346b833c530b59994cc53a3ed455b6b2c41fa4",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "SIUUU SOUND EFFECT.mp3",
+        "sha256": "b47505fad083f3e8453d3141f3346b833c530b59994cc53a3ed455b6b2c41fa4",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "choir": {
+      "path": "assets/audio/incoming/ronaldo_pele/Heavenly choir Sound effects.mp3",
+      "sha256": "2abc91d6e5cf44b9e780ec3fc1243d859ed75b49514793e27f911d61c4286a66",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Heavenly choir Sound effects.mp3",
+        "sha256": "2abc91d6e5cf44b9e780ec3fc1243d859ed75b49514793e27f911d61c4286a66",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "grass_steps": {
+      "path": "assets/audio/incoming/ronaldo_pele/Footsteps Grass Sound Effect (HD).mp3",
+      "sha256": "06af23adad0f93f9bc9a74cccac0053cfedd471eed231d2e3bdeee500ca66f28",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Footsteps Grass Sound Effect (HD).mp3",
+        "sha256": "06af23adad0f93f9bc9a74cccac0053cfedd471eed231d2e3bdeee500ca66f28",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "walk": {
+      "path": "assets/audio/incoming/ronaldo_pele/Footsteps walking on grass sound clip.mp3",
+      "sha256": "99e8ca25625ab74ac838cef1b5189b3955ddb2ec53a9e42709cc1f7f12aa39bf",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Footsteps walking on grass sound clip.mp3",
+        "sha256": "99e8ca25625ab74ac838cef1b5189b3955ddb2ec53a9e42709cc1f7f12aa39bf",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "panting": {
+      "path": "assets/audio/incoming/ronaldo_pele/heavy breathing sound effect.mp3",
+      "sha256": "bebf7f67b4ce485bf87338a21c93e0e5f0be35d8888cad5bf0a5a63b18c8b3b4",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "heavy breathing sound effect.mp3",
+        "sha256": "bebf7f67b4ce485bf87338a21c93e0e5f0be35d8888cad5bf0a5a63b18c8b3b4",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    },
+    "sigh": {
+      "path": "assets/audio/incoming/ronaldo_pele/Male Sigh Sound Effect.mp3",
+      "sha256": "c7cd4d9f6c95212e932bf5d4c9db8d0e95fff97d1494468017ae5a7a40b81abd",
+      "license": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+      "authorization": {
+        "file": "Male Sigh Sound Effect.mp3",
+        "sha256": "c7cd4d9f6c95212e932bf5d4c9db8d0e95fff97d1494468017ae5a7a40b81abd",
+        "status": "USER-VERIFIED AND APPROVED FOR EPISODE USE",
+        "episode": "ronaldo-pele-never-ending-race",
+        "evidence": "Direct user authorization in the Phase C V3 brief, 24 December 2026. Supplied incoming/ronaldo_pele MP3s only.",
+        "conflict": null,
+        "independent_verification": false
+      }
+    }
+  },
+  "mixkit": [
+    {
+      "file": "assets/sound-effects/ronaldo_pele/1921.wav",
+      "title": "Walking on grass",
+      "source": "https://mixkit.co/free-sound-effects/footsteps/",
+      "download": "https://assets.mixkit.co/active_storage/sfx/1921/1921.wav",
+      "author": "Mixkit, individual unlisted",
+      "license": "Mixkit Sound Effects Free License",
+      "terms": "https://mixkit.co/license/",
+      "sha256": "7f3437fc38af17b98f935a66218b9388dae85f9ca7ab542a92a98dd163ff0a95",
+      "duration": "00:00:14.60",
+      "peak": "-6.6 dB\r"
+    },
+    {
+      "file": "assets/sound-effects/ronaldo_pele/2232.wav",
+      "title": "Strong breathing of a person",
+      "source": "https://mixkit.co/free-sound-effects/breathing/",
+      "download": "https://assets.mixkit.co/active_storage/sfx/2232/2232.wav",
+      "author": "Mixkit, individual unlisted",
+      "license": "Mixkit Sound Effects Free License",
+      "terms": "https://mixkit.co/license/",
+      "sha256": "6780bbb99a70f3a208862b991f304406804be63b20afa95b2cc11d28fb9f18d8",
+      "duration": "00:00:05.11",
+      "peak": "-12.2 dB\r"
+    },
+    {
+      "file": "assets/sound-effects/ronaldo_pele/2658.wav",
+      "title": "Wind blowing ambience",
+      "source": "https://mixkit.co/free-sound-effects/wind/",
+      "download": "https://assets.mixkit.co/active_storage/sfx/2658/2658.wav",
+      "author": "Mixkit, individual unlisted",
+      "license": "Mixkit Sound Effects Free License",
+      "terms": "https://mixkit.co/license/",
+      "sha256": "63e6d732995dfe4cc646ea1edc7d6352559e337b75106c72266a97edf0412d3f",
+      "duration": "00:01:01.84",
+      "peak": "-6.0 dB\r"
+    },
+    {
+      "file": "assets/sound-effects/ronaldo_pele/534.wav",
+      "title": "Footsteps on mattress loop",
+      "source": "https://mixkit.co/free-sound-effects/footsteps/",
+      "download": "https://assets.mixkit.co/active_storage/sfx/534/534.wav",
+      "author": "Mixkit, individual unlisted",
+      "license": "Mixkit Sound Effects Free License",
+      "terms": "https://mixkit.co/license/",
+      "sha256": "6469aaa79a1c7e2437b73ee286e04585b1513d455469f19e9ef3db1ff5d21beb",
+      "duration": "00:00:26.12",
+      "peak": "-12.0 dB\r"
+    }
+  ],
+  "incoming": "Episode use confirmed by user. Independent terms, origin and attribution unverified. See ../audio/user_rights.json.",
+  "generated": "FootballShortsStudio with OpenAI Sound under account terms. See ../AUDIO_LICENSES.md",
+  "picture": "../phase_b/README.md"
+}

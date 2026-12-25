@@ -1,0 +1,465 @@
+{
+  "id": "ft_f6da60c6b2764f68afc2b3b1bd51d15b",
+  "full_name": "Cody Gakpo",
+  "aliases": [
+    "Gakpo",
+    "cody_gakpo_cafe_2026"
+  ],
+  "fictional": false,
+  "nationality": "Dutch",
+  "clubs": [
+    "Liverpool"
+  ],
+  "role": "finisher",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T06:06:14+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "cody_gakpo_cafe_2026",
+      "status": "LEGACY",
+      "original_status": "approved",
+      "identity": "assets/characters/cody_gakpo_cafe_2026/identity.json",
+      "period": "December 2026"
+    }
+  ],
+  "sources": [
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_c/gakpo.jpg",
+      "sha256": "8f4929364fb7ad6c6ce10e7d70581159e949cab0188da29d14271bddbc1b5fd1",
+      "authorization": "study",
+      "provenance": "UEFA via user-selected ChatGPT shared image. Research and likeness only.",
+      "period": "2026/27",
+      "user_supplied": false
+    }
+  ],
+  "episodes": [
+    "never-pass-him-the-bill"
+  ],
+  "research": {
+    "identity": [
+      {
+        "finding": "Cody Gakpo",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Netherlands_v_Tunisia_2026_World_Cup_-_55373562032_(Cody_Gakpo).jpg",
+            "published": "2026-08-11",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_04012026_(1).jpg",
+            "published": "2026-01-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_06042025_(2)_(cropped).jpg",
+            "published": "2025-04-12",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          }
+        ],
+        "period": "December 2026",
+        "checked": "2026-12-24",
+        "confidence": "medium",
+        "club": "Liverpool"
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": {
+          "face_shape": "Long cheek plane and defined lower jaw",
+          "head_structure": "Confirm from supplied views",
+          "hairline": "Confirm from supplied views",
+          "hairstyle": "Dense short tight curls, sharp temple fade",
+          "hair_colour": "Very dark brown",
+          "forehead": "Confirm from supplied views",
+          "brow_shape": "Confirm from supplied views",
+          "brow_thickness": "Confirm from supplied views",
+          "eye_shape": "Narrowed in profile, front view required",
+          "eye_spacing": "Confirm from supplied views",
+          "nose_shape": "Strong projecting round tip",
+          "nose_size": "Confirm from supplied views",
+          "cheekbones": "Confirm from supplied views",
+          "jawline": "Confirm from supplied views",
+          "chin": "Confirm from supplied views",
+          "mouth": "Confirm from supplied views",
+          "smile": "Confirm from supplied views",
+          "teeth": "Confirm from supplied views",
+          "facial_hair": "Short dark beard weighted to chin",
+          "skin_tone": "Confirm from supplied views",
+          "distinctive_features": "Squarish hairline, long neck, chin beard"
+        },
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Netherlands_v_Tunisia_2026_World_Cup_-_55373562032_(Cody_Gakpo).jpg",
+            "published": "2026-08-11",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_04012026_(1).jpg",
+            "published": "2026-01-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_06042025_(2)_(cropped).jpg",
+            "published": "2025-04-12",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          }
+        ],
+        "period": "December 2026",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": "Liverpool"
+      }
+    ],
+    "kit": [
+      {
+        "finding": {
+          "number": null,
+          "shirt": "Petrol overshirt, ochre pocket welt",
+          "shorts": "",
+          "socks": "",
+          "accessories": ""
+        },
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Netherlands_v_Tunisia_2026_World_Cup_-_55373562032_(Cody_Gakpo).jpg",
+            "published": "2026-08-11",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_04012026_(1).jpg",
+            "published": "2026-01-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_06042025_(2)_(cropped).jpg",
+            "published": "2025-04-12",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          }
+        ],
+        "period": "December 2026",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": "Liverpool"
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [
+    "research/characters/cody_gakpo/2026-12.json"
+  ],
+  "missing": [
+    "Confirm period and intended use",
+    "V3 visual approval"
+  ],
+  "design": {
+    "cody_gakpo_cafe_2026": {
+      "appearance_period": "December 2026",
+      "face_characteristics": "Close curled top, square fade, high forehead, strong brow, rounded nose, dark angular beard.",
+      "rig": {
+        "stage": [
+          600,
+          760
+        ],
+        "head_canvas": [
+          344,
+          366
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "head_origin": [
+          129,
+          93
+        ],
+        "overrides": {
+          "eat": {
+            "head_origin": [
+              103,
+              93
+            ],
+            "front": "episodes/never-pass-him-the-bill/phase_c/fork_tip.png",
+            "xy": [
+              178,
+              356
+            ]
+          }
+        },
+        "origin": "Native pixels from upper left, active arm shoulder elbow wrist, whole drawings for grip changes.",
+        "body": {
+          "offer": {
+            "atlas": "poses",
+            "rect": [
+              522,
+              105,
+              564,
+              390
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                178,
+                450
+              ],
+              [
+                85,
+                620
+              ],
+              [
+                122,
+                609
+              ]
+            ],
+            "contact": [
+              169,
+              619
+            ]
+          },
+          "point": {
+            "atlas": "poses",
+            "rect": [
+              514,
+              548,
+              572,
+              392
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                161,
+                432
+              ],
+              [
+                82,
+                586
+              ],
+              [
+                159,
+                519
+              ]
+            ],
+            "contact": [
+              260,
+              601
+            ]
+          },
+          "salute": {
+            "atlas": "poses",
+            "rect": [
+              544,
+              971,
+              542,
+              440
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                445,
+                429
+              ],
+              [
+                541,
+                581
+              ],
+              [
+                538,
+                465
+              ]
+            ],
+            "contact": [
+              530,
+              355
+            ]
+          },
+          "eat": {
+            "atlas": "bridges",
+            "rect": [
+              515,
+              110,
+              571,
+              390
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                170,
+                441
+              ],
+              [
+                86,
+                610
+              ],
+              [
+                88,
+                520
+              ]
+            ],
+            "contact": [
+              110,
+              444
+            ]
+          },
+          "rest": {
+            "atlas": "bridges",
+            "rect": [
+              532,
+              539,
+              554,
+              377
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                177,
+                422
+              ],
+              [
+                108,
+                608
+              ],
+              [
+                201,
+                624
+              ]
+            ],
+            "contact": [
+              253,
+              622
+            ]
+          },
+          "lower": {
+            "atlas": "bridges",
+            "rect": [
+              530,
+              1000,
+              556,
+              415
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                437,
+                430
+              ],
+              [
+                530,
+                577
+              ],
+              [
+                505,
+                598
+              ]
+            ],
+            "contact": [
+              476,
+              639
+            ]
+          }
+        },
+        "overhead": {
+          "pin": {
+            "wrist": [
+              204,
+              136
+            ],
+            "tines": [
+              141,
+              377
+            ]
+          },
+          "carry": {
+            "wrist": [
+              303,
+              122
+            ],
+            "tines": [
+              146,
+              317
+            ]
+          },
+          "trap": {
+            "reader": [
+              538,
+              366
+            ],
+            "brace": [
+              138,
+              444
+            ],
+            "card": [
+              749,
+              471
+            ]
+          },
+          "tap": {
+            "reader": [
+              538,
+              366
+            ],
+            "brace": [
+              138,
+              444
+            ],
+            "card": [
+              589,
+              545
+            ]
+          },
+          "pay": {
+            "reader": [
+              538,
+              366
+            ],
+            "brace": [
+              138,
+              444
+            ],
+            "card": [
+              589,
+              545
+            ]
+          }
+        },
+        "depth": [
+          "room and chairs",
+          "seated body",
+          "table foreground",
+          "drawn arm and held prop contact",
+          "whole head",
+          "bite tip if eating",
+          "near salt"
+        ]
+      },
+      "reference": {
+        "link": "https://chatgpt.com/s/i_6b2d317f14d48191b749f39dc0b0b1bf",
+        "file": "episodes/never-pass-him-the-bill/phase_c/gakpo.jpg",
+        "sha256": "8f4929364fb7ad6c6ce10e7d70581159e949cab0188da29d14271bddbc1b5fd1",
+        "season": "2026/27",
+        "origin": "UEFA via user-selected ChatGPT shared image. Research and likeness only."
+      },
+      "review_scope": "Internal still-art review for the selected cafe pilot. No motion or release approval.",
+      "license": "Original generated artwork under applicable account terms. Portrait reference excluded from reuse. No release clearance."
+    }
+  },
+  "meme_ids": []
+}

@@ -1,0 +1,79 @@
+{
+  "id": "ft_9a7a8009285548dd9c212b293675f8a5",
+  "full_name": "Erling Haaland",
+  "aliases": [],
+  "fictional": false,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T12:00:21+00:00",
+  "modified": "2026-12-25T12:33:03+00:00",
+  "active_master": null,
+  "history": [],
+  "sources": [
+    {
+      "name": "Erling Haaland",
+      "kind": "reference",
+      "path": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/source_references/f4303ca34d632fcd18ba7db2eb3187112d9051b21e06dc3a16f647e6b193d04f.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator attached codex-clipboard-ba764a7f-7955-442a-a911-bf67c00a9fd6.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "f4303ca34d632fcd18ba7db2eb3187112d9051b21e06dc3a16f647e6b193d04f",
+      "created": "2026-12-25T12:00:21+00:00",
+      "id": "f68ddf57b492485883d8488cbed1df96",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [],
+  "research": {
+    "identity": [
+      {
+        "finding": "Erling Haaland as identified in creator materials. Haaland on the City scoresheet",
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "confidence": "high",
+        "sources": [
+          {
+            "url": "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/man-city-v-hull-19-dec-2026",
+            "published": "2026-12-19",
+            "context": "Haaland on the City scoresheet"
+          }
+        ]
+      }
+    ]
+  },
+  "studies": [
+    {
+      "subject": "Erling Haaland",
+      "frames": "R02 8,22",
+      "identity": "Pale hair, red snout, enormous crescent grin. Horns are metaphor",
+      "silhouette": "Heavy inverted head, long curved back",
+      "parody": "Lead with grin, fold at waist after reversal",
+      "evidence": "ref-depleted",
+      "reviewed": "2026-12-25",
+      "aliases": []
+    }
+  ],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "united-christmas-hotel-2026",
+          "choice": "High forehead and tied blond hair. Open the chin and lift both shoulders.",
+          "status": "candidate",
+          "evidence": "cast/brief.md and supplied reference"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "ref-depleted"
+  ]
+}

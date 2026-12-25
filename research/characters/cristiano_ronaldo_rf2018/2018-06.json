@@ -1,0 +1,68 @@
+{
+  "character_id": "cristiano_ronaldo_rf2018",
+  "name": "Cristiano Ronaldo",
+  "role": "player",
+  "aliases": [],
+  "nationality": "",
+  "club": "",
+  "national_team": "Portugal",
+  "career_context": "",
+  "period": "June 2018",
+  "research_date": "2026-12-24",
+  "kit": {
+    "number": 7,
+    "shirt": "Red, green collar, gold number",
+    "shorts": "",
+    "socks": "",
+    "accessories": ""
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Portugal.jpg",
+      "author": "Анна Нэсси",
+      "published": "2018-06-30 capture, publication unverified",
+      "retrieved": "2026-12-24",
+      "angle": "near front",
+      "inspected": true,
+      "rights": "CC BY-SA 3.0",
+      "observations": "Generation identity cues only. Clipped sides, defined jaw, long nose, gold 7."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Iran_vs_Portugal.jpg",
+      "author": "Mahdi Zare / Fars News Agency",
+      "published": "2018-06-26 Commons, capture 2018-06-25",
+      "retrieved": "2026-12-24",
+      "angle": "three-quarter",
+      "inspected": true,
+      "rights": "CC BY 4.0",
+      "observations": "Post-generation check only. Close crop, straight bridge and compact eyes. Test nose and eye shapes weaken likeness."
+    }
+  ],
+  "features": {
+    "face_shape": "",
+    "head_structure": "",
+    "hairline": "",
+    "hairstyle": "",
+    "hair_colour": "",
+    "forehead": "",
+    "brow_shape": "",
+    "brow_thickness": "",
+    "eye_shape": "",
+    "eye_spacing": "",
+    "nose_shape": "",
+    "nose_size": "",
+    "cheekbones": "",
+    "jawline": "",
+    "chin": "",
+    "mouth": "",
+    "smile": "",
+    "teeth": "",
+    "facial_hair": "",
+    "skin_tone": "",
+    "distinctive_features": ""
+  },
+  "description": "Short tightly curled top, high clipped sides, strong angled brows, long nose, pronounced chin and jaw.",
+  "uncertainties": [
+    "Shorts and sock colours in test are illustration choices."
+  ]
+}

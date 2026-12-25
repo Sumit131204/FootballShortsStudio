@@ -1,0 +1,6 @@
+Specialized skills verified: 30
+Workflow skills verified: 12
+Unique names verified: 42
+Relative links verified: 420
+AGENTS.md size: 9051 bytes
+ALL VALIDATION CHECKS PASSED.

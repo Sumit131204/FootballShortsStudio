@@ -1,0 +1,84 @@
+{
+  "fps": 30,
+  "frames": 300,
+  "acting_beats": [
+    {
+      "character": "Gakpo",
+      "trigger_frame": 207,
+      "delay": 18,
+      "transition": 10,
+      "hold": 65,
+      "drawing": "side",
+      "previous": "realization",
+      "state": "irritated disbelief",
+      "intensity": "moderate",
+      "trigger": "recognizes trick",
+      "knowledge": "deliberate pass",
+      "intent": "demand answer",
+      "significance": "outplayed",
+      "gaze": "left",
+      "head": "chin trails",
+      "body": "keep card low",
+      "reason": "silent accusation",
+      "personality": "quick to finish, slow to suspect",
+      "relationship": "trusts his provider",
+      "important": true,
+      "perception": 209,
+      "realization": 224,
+      "drawing_track": "gakpo_head",
+      "sync": []
+    },
+    {
+      "character": "Wirtz",
+      "trigger_frame": 225,
+      "delay": 18,
+      "transition": 12,
+      "hold": 45,
+      "drawing": "plot",
+      "previous": "mischief",
+      "state": "mischievous satisfaction",
+      "intensity": "subtle",
+      "trigger": "G looks over",
+      "knowledge": "trick worked",
+      "intent": "own assist",
+      "significance": "score settled",
+      "gaze": "right",
+      "head": "tilt",
+      "body": "press bottle",
+      "reason": "answer without words",
+      "personality": "dry and competitive",
+      "relationship": "provider to greedy teammate",
+      "important": true,
+      "perception": 227,
+      "realization": 242,
+      "drawing_track": "wirtz_head",
+      "sync": []
+    }
+  ],
+  "sync_frames": [
+    [
+      267,
+      267
+    ]
+  ],
+  "refinement": {
+    "beats": [
+      {
+        "character": "Gakpo",
+        "intent": "answer the request",
+        "trigger": 207,
+        "states": [
+          "recognition"
+        ],
+        "bridge": "glance before weight change",
+        "hold": 28
+      }
+    ],
+    "cuts": [],
+    "plants": [],
+    "strikes": [],
+    "swaps": [],
+    "holds": []
+  },
+  "creative_version": 3
+}

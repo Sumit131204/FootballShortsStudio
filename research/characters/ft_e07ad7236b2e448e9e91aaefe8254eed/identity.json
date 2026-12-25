@@ -1,0 +1,34 @@
+[
+  {
+    "checked": "2026-12-25",
+    "period": "2026-27",
+    "finding": "England forward, Arsenal FC. Left-footed, 178 cm. Verify season when casting.",
+    "sources": [
+      {
+        "url": "https://www.englandfootball.com/england/mens-senior-team/squad/bukayo-saka",
+        "published": "Undated live profile",
+        "context": "England Football roster and portrait. England debut 2020-10-08. Portrait capture date unknown."
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "finding": "Bukayo Saka · Arsenal winger",
+    "confidence": "high",
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "published": "2026-12-23",
+        "context": "Arsenal role and period context only. Individual visual observations from user portrait 5f5dbfebc74d"
+      },
+      {
+        "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+        "published": "2026-12-24",
+        "context": "Arsenal role and period context only. Individual visual observations from user portrait 5f5dbfebc74d"
+      }
+    ],
+    "checked": "2026-12-25",
+    "period": "2026-12",
+    "club": "Arsenal"
+  }
+]

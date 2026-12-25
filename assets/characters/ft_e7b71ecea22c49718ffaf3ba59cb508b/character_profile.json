@@ -1,0 +1,64 @@
+{
+  "id": "ft_e7b71ecea22c49718ffaf3ba59cb508b",
+  "full_name": "Santa Claus",
+  "aliases": [
+    "Santa",
+    "santa_claus"
+  ],
+  "fictional": true,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T12:00:23+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "santa_claus",
+      "status": "LEGACY",
+      "original_status": "legacy",
+      "identity": "assets/characters/santa_claus/identity.json",
+      "period": "Christmas 2026 fiction"
+    }
+  ],
+  "sources": [],
+  "episodes": [
+    "bruno-christmas-nightmare-001"
+  ],
+  "research": {},
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "santa_claus": {
+      "appearance_period": "Christmas 2026 fiction",
+      "face_characteristics": "White curled beard and moustache, pink round nose, wire spectacles and smiling blue eyes",
+      "rig": {
+        "canvas": [
+          613,
+          989
+        ],
+        "source_crop": [
+          453,
+          0,
+          1066,
+          989
+        ],
+        "head_mode": "intact"
+      },
+      "license": "Original episode artwork for internal use"
+    },
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "united-christmas-hotel-2026",
+          "choice": "Round beard, planted boots and green mittens. Lean away from the load.",
+          "status": "candidate",
+          "evidence": "original folklore"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "R01": {
+    "url": "https://www.reddit.com/r/ACMilan/comments/1xkmfi5/post_match_thread_milan_v_inter_3_1/",
+    "thread_date": "2026-10-31",
+    "precision": "discussion window",
+    "reading": "Officiating frustration coexists with derby pride.",
+    "checked": "2026-12-25"
+  },
+  "R02": {
+    "url": "https://www.reddit.com/r/Barca/comments/1yg9f9k/post_match_thread_barcelona_2_1_manchester_city/",
+    "thread_date": "2026-12-08",
+    "precision": "discussion window",
+    "reading": "A fan contrasts the substitute options and fatigue.",
+    "checked": "2026-12-25"
+  },
+  "R03": {
+    "url": "https://www.reddit.com/r/Barca/comments/1y2rbw5/post_match_thread_barcelona_3_2_villarreal_laliga/",
+    "thread_date": "2026-11-22",
+    "precision": "discussion window",
+    "reading": "Relief includes a wish for calmer games. The cartoon shifts attention to rivals.",
+    "checked": "2026-12-25"
+  },
+  "R04": {
+    "url": "https://www.reddit.com/r/soccer/comments/1yox9tr/gerard_martin_red_card_against_real_sociedad_38/",
+    "thread_date": "2026-12-19",
+    "precision": "discussion window",
+    "reading": "A lapse is mocked while others defend his broader form.",
+    "checked": "2026-12-25"
+  },
+  "R05": {
+    "url": "https://www.reddit.com/r/reddevils/comments/1mlmsgl",
+    "thread_date": "2025-08-09",
+    "precision": "discussion window",
+    "reading": "Applause and memories of saves accompany criticism of the manner of departure.",
+    "checked": "2026-12-25"
+  },
+  "R06": {
+    "url": "https://www.reddit.com/r/seriea/comments/1yrch86/lazio_are_the_supercoppa_champions/",
+    "thread_date": "2026-12-22",
+    "precision": "discussion window",
+    "reading": "Praise for the keeper and Gattuso’s intensity. The mascot struggle compresses a team win.",
+    "checked": "2026-12-25"
+  },
+  "R07": {
+    "url": "https://www.reddit.com/r/realmadrid/comments/1y4p8d5/real_madrid_21_psv_bellingham_60/",
+    "thread_date": "2026-11-24",
+    "precision": "discussion window",
+    "reading": "Supporters compare midfielders and describe timely intervention.",
+    "checked": "2026-12-25"
+  },
+  "R08": {
+    "url": "https://www.reddit.com/r/realmadrid/comments/1yogwz7/today_marks_exactly_two_years_since_madrid_last/",
+    "thread_date": "2026-12-18",
+    "precision": "discussion window",
+    "reading": "Debate concerns which prize would actually relieve the drought.",
+    "checked": "2026-12-25"
+  },
+  "R09": {
+    "url": "https://www.reddit.com/r/soccer/comments/1yk6can/post_match_thread_real_madrid_50_osasuna_laliga/",
+    "thread_date": "2026-12-13",
+    "precision": "discussion window",
+    "reading": "Reactions include title-race pressure despite a large win. See AS separately for crowd reaction.",
+    "checked": "2026-12-25"
+  },
+  "R10": {
+    "url": "https://www.reddit.com/r/soccercirclejerk/comments/1qabh11",
+    "thread_date": "2026-01-11",
+    "precision": "inferred from event or title",
+    "reading": "Repeated Raphinha pain appears as a fan joke. Exact goal call unresolved.",
+    "checked": "2026-12-25"
+  },
+  "R11": {
+    "url": "https://www.reddit.com/r/soccer/comments/1n7acf2/cnn_frank_llett_a_manchester_united_fan_vowed_not/",
+    "thread_date": "2025-09-03",
+    "precision": "inferred from event or title",
+    "reading": "Fans debate the difficulty of five consecutive wins. Date estimated from thread title.",
+    "checked": "2026-12-25"
+  },
+  "R12": {
+    "url": "https://www.reddit.com/r/ludistat/comments/1yrzwq2/full_time_alahli_13_alnassr_ronaldo_penalty_makes/",
+    "thread_date": "2026-12-23",
+    "precision": "discussion window",
+    "reading": "One post counts down to a thousand. Thin support for wider sentiment.",
+    "checked": "2026-12-25"
+  },
+  "R13": {
+    "url": "https://www.reddit.com/r/soccer/comments/1yh217w/post_match_thread_arsenal_24_real_madrid_uefa/",
+    "thread_date": "2026-12-09",
+    "precision": "inferred from event or title",
+    "reading": "One line of criticism concerns creativity after a substitution.",
+    "checked": "2026-12-25"
+  },
+  "R14": {
+    "url": "https://www.reddit.com/r/soccer/comments/1bz9upt",
+    "thread_date": "2024-04-08",
+    "precision": "discussion window",
+    "reading": "Debate over whether the incident deserved dismissal.",
+    "checked": "2026-12-25"
+  }
+}

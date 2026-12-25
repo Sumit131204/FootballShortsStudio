@@ -1,0 +1,9 @@
+{
+  "stand_neutral": "assets/characters/danny_welbeck/master/front.png",
+  "step_back_a": "assets/characters/danny_welbeck/poses/step_back_a.png",
+  "step_back_b": "assets/characters/danny_welbeck/poses/step_back_b.png",
+  "gesture_after_you": "assets/characters/danny_welbeck/poses/gesture_after_you.png",
+  "hesitate_freeze": "assets/characters/danny_welbeck/poses/hesitate_freeze.png",
+  "turn_to_goal": "assets/characters/danny_welbeck/poses/turn_to_goal.png",
+  "point_goal": "assets/characters/danny_welbeck/poses/point_goal.png"
+}

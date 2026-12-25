@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "file": "exports/ronaldo_pele_phase_b_source_artwork.zip",
+  "files": 85,
+  "sha256": "73fe763ee5b8b610d6770a0a1b7c26be712cb9fec7c41883fe5c6a2fe853b8d5",
+  "provider": "OpenAI assistant public-figure animation",
+  "cast": {
+    "pele_race_1970": {
+      "local_master": "assets/characters/pele_race_1970/master/front.png",
+      "registry_status": "candidate",
+      "production_approval": "User directs reuse of approved Phase B artwork for this preview. Registry remains candidate.",
+      "upload": "verified against ronaldo-pele-asset.zip"
+    },
+    "ronaldo_race_2026": {
+      "local_master": "assets/characters/ronaldo_race_2026/master/front.png",
+      "registry_status": "candidate",
+      "production_approval": "User directs reuse of approved Phase B artwork for this preview. Registry remains candidate.",
+      "upload": "verified against ronaldo-pele-asset.zip"
+    }
+  },
+  "render_authorized": false,
+  "attachment_sha256": "ad8fbd1bb2a12c8d7dce1a3ea8388209082c901669713e5e11b73e52df2eafbb"
+}

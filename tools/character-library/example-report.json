@@ -1,0 +1,231 @@
+{
+  "episode": null,
+  "rows": [
+    {
+      "request": {
+        "name": "CR7",
+        "period": "June 2018",
+        "kind": "expression",
+        "label": "doubtful sideways glance",
+        "gaze": "left"
+      },
+      "person_id": "ft_81c6561679094e6e97ae609acca3e29f",
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "appearance",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Cristiano Ronaldo June 2018 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Cristiano+Ronaldo+June+2018+dated+portrait+front+profile+haircut+beard"
+        },
+        {
+          "field": "anatomy",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Cristiano Ronaldo June 2018 match photos face smile full body walking three quarter",
+          "url": "https://www.google.com/search?q=Cristiano+Ronaldo+June+2018+match+photos+face+smile+full+body+walking+three+quarter"
+        }
+      ],
+      "studies": [
+        {
+          "subject": "Cristiano Ronaldo",
+          "frames": "R03 13 R12 9,18 R14 16",
+          "identity": "Hard hair step, square high jaw, taut narrowed lid, puckered muzzle",
+          "silhouette": "Long neck, shelf chest, high knees",
+          "parody": "Point under a carried weight. Keep the free wrist loose",
+          "evidence": "siu",
+          "reviewed": "2026-12-25",
+          "aliases": [
+            "CR7"
+          ]
+        }
+      ],
+      "cached": [
+        "research/characters/cristiano_ronaldo_rf2018/2018-06.json"
+      ],
+      "meme_ids": [
+        "cup",
+        "siu",
+        "ref-provocation"
+      ],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "refresh appearance, anatomy",
+      "path": null,
+      "asset_id": null
+    },
+    {
+      "request": {
+        "name": "Saka",
+        "period": "2026-27",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "anatomy"
+        ]
+      },
+      "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+      "source": null,
+      "cache_hit": true,
+      "research": [],
+      "studies": [],
+      "cached": [],
+      "meme_ids": [],
+      "action": "SOURCE_REFERENCE_REQUIRED",
+      "reason": "no intact user source for this use and period",
+      "path": null,
+      "asset_id": null
+    },
+    {
+      "request": {
+        "name": "Saka",
+        "period": "2026-27",
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance",
+          "anatomy"
+        ]
+      },
+      "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "appearance",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Bukayo Saka 2026-27 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Bukayo+Saka+2026-27+dated+portrait+front+profile+haircut+beard"
+        }
+      ],
+      "studies": [],
+      "cached": [],
+      "meme_ids": [],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "refresh appearance",
+      "path": null,
+      "asset_id": null
+    },
+    {
+      "request": {
+        "name": "Welbz",
+        "period": "2026-27",
+        "kind": "master"
+      },
+      "person_id": "ft_70c3fc6596ca42c6a34b8594f2e14bd2",
+      "source": "assets/characters/incoming/danny_welbeck_reference.png",
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "appearance",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Danny Welbeck 2026-27 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Danny+Welbeck+2026-27+dated+portrait+front+profile+haircut+beard"
+        },
+        {
+          "field": "anatomy",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Danny Welbeck 2026-27 match photos face smile full body walking three quarter",
+          "url": "https://www.google.com/search?q=Danny+Welbeck+2026-27+match+photos+face+smile+full+body+walking+three+quarter"
+        }
+      ],
+      "studies": [],
+      "cached": [
+        "research/characters/danny_welbeck/2026-27.json"
+      ],
+      "meme_ids": [],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "refresh appearance, anatomy",
+      "path": null,
+      "asset_id": null
+    },
+    {
+      "request": {
+        "name": "Nico Flint",
+        "kind": "master",
+        "label": "front"
+      },
+      "person_id": "ft_35445ca47e3249009023722c89becd71",
+      "source": null,
+      "cache_hit": false,
+      "research": [],
+      "studies": [],
+      "cached": [],
+      "meme_ids": [],
+      "action": "CREATE_NEW_CHARACTER",
+      "reason": "no active V3 design, preserve existing identity",
+      "path": null,
+      "asset_id": null
+    }
+  ],
+  "counts": {
+    "SOURCE_REFERENCE_REQUIRED": 1,
+    "CREATE_NEW_CHARACTER": 1,
+    "RESEARCH_REQUIRED": 3
+  },
+  "generation_requests": [
+    {
+      "name": "Nico Flint",
+      "kind": "master",
+      "period": null
+    }
+  ],
+  "research_requests": [
+    {
+      "field": "appearance",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Cristiano Ronaldo June 2018 dated portrait front profile haircut beard",
+      "url": "https://www.google.com/search?q=Cristiano+Ronaldo+June+2018+dated+portrait+front+profile+haircut+beard"
+    },
+    {
+      "field": "anatomy",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Cristiano Ronaldo June 2018 match photos face smile full body walking three quarter",
+      "url": "https://www.google.com/search?q=Cristiano+Ronaldo+June+2018+match+photos+face+smile+full+body+walking+three+quarter"
+    },
+    {
+      "field": "appearance",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Bukayo Saka 2026-27 dated portrait front profile haircut beard",
+      "url": "https://www.google.com/search?q=Bukayo+Saka+2026-27+dated+portrait+front+profile+haircut+beard"
+    },
+    {
+      "field": "appearance",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Danny Welbeck 2026-27 dated portrait front profile haircut beard",
+      "url": "https://www.google.com/search?q=Danny+Welbeck+2026-27+dated+portrait+front+profile+haircut+beard"
+    },
+    {
+      "field": "anatomy",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Danny Welbeck 2026-27 match photos face smile full body walking three quarter",
+      "url": "https://www.google.com/search?q=Danny+Welbeck+2026-27+match+photos+face+smile+full+body+walking+three+quarter"
+    }
+  ],
+  "metrics": {
+    "total": 5,
+    "reusable": 0,
+    "reused": 0,
+    "adapted": 0,
+    "generated": 0,
+    "missing": 5,
+    "cache_hits": 1,
+    "new_research_requests": 5,
+    "duplicate_generation_prevented": 0,
+    "failed_attempts": 0,
+    "reuse_percent": 0.0,
+    "planning_seconds": 0.0,
+    "stage_seconds": null,
+    "generation_calls": null,
+    "credits": null
+  }
+}

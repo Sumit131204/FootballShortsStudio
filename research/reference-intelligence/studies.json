@@ -1,0 +1,803 @@
+[
+  {
+    "id": "R01",
+    "name": "Derby leverage",
+    "ids": [
+      "ref-derby"
+    ],
+    "beats": [
+      [
+        0,
+        "Two backs share a shoulder line. #20 leans on #14"
+      ],
+      [
+        3,
+        "Pull back into orange negative space. A red silhouette develops behind them"
+      ],
+      [
+        6.7,
+        "The curled captive snake echoes the giant fist. Small heads turn toward a much bigger threat"
+      ],
+      [
+        11.63,
+        "A boot displaces #20 while #14 barely changes footing"
+      ],
+      [
+        15.9,
+        "A second red shirt joins the first. The giant grin stays fixed while the reduced figures claim the space"
+      ],
+      [
+        21.9,
+        "Fade"
+      ]
+    ],
+    "sound": "0 birds, 3 chime and creak, 4 rumble, 6 rising laugh, 11 hit and shriek, 15 pulsing strings and low laugh",
+    "lesson": "Keep the shadow owner off the initial axis. Hold one elbow on the other shoulder until the power shift. Flames inflate the motion count.",
+    "pattern": "scale",
+    "sha256": "6d04e7a6f9113e9b132a3b0f36f59795e6e88b374df8cad42d3e72364120f62c"
+  },
+  {
+    "id": "R02",
+    "name": "Apparent weakness",
+    "ids": [
+      "ref-depleted"
+    ],
+    "beats": [
+      [
+        0,
+        "A flag assigns sides to a ship and port"
+      ],
+      [
+        5.1,
+        "Crutches and casts lower the defenders. A horned upside-down grin invades from high left"
+      ],
+      [
+        12.13,
+        "Quick returns through wounded groups test whether anyone can stand"
+      ],
+      [
+        14.63,
+        "Pull out to isolate a seated opponent at the gate"
+      ],
+      [
+        17.07,
+        "Tighten on a covered lap against blurred architecture"
+      ],
+      [
+        19.5,
+        "Cover drops, boots emerge and the captain towers above his chair. The intruder is caught bent over"
+      ],
+      [
+        24.4,
+        "A strike sends him clear of the scene"
+      ],
+      [
+        26.9,
+        "Splash resolves the opening geography"
+      ],
+      [
+        30.3,
+        "Widen to a second audience around the cup. Their laughter makes the defeat public"
+      ],
+      [
+        36.6,
+        "Black"
+      ]
+    ],
+    "sound": "0.6 sustained rise, 12 group of impacts, 15 cackle, 18 low brass, 24 crack then scream, 27 splash, 29 deep chant and strings",
+    "lesson": "Split the blanket into front and rear shapes. Change torso length by replacing the seated drawing. The bent captive needs a new spine and hand occlusion.",
+    "pattern": "reversal",
+    "sha256": "9591a3b344e4be41567c2d91225eeea8fbdc1af25552cd9abbfc42a802bd61b3"
+  },
+  {
+    "id": "R03",
+    "name": "Premature party",
+    "ids": [
+      "ref-turnaround"
+    ],
+    "beats": [
+      [
+        0,
+        "Dance over piles of money beneath 0–2. A suited figure peeks over the mound"
+      ],
+      [
+        5.17,
+        "Blackout freezes the crowd as silhouettes"
+      ],
+      [
+        7.9,
+        "Only the screen can contradict them"
+      ],
+      [
+        9.1,
+        "3–2 relights a room full of stopped arms"
+      ],
+      [
+        11.07,
+        "First broad pose change. Knees separate and arms drop before the new screen image"
+      ],
+      [
+        11.37,
+        "Broadcast switches from numbers to a face. One neck telescopes as a hand goes slack"
+      ],
+      [
+        13.23,
+        "Thrown-back jaws, a kneeling body and a collapsed body have different thresholds"
+      ],
+      [
+        17.3,
+        "Fade"
+      ]
+    ],
+    "sound": "0 fast plucks and giggles, 5 clicks, 5.75 quiet, 8 buzz, 9.3 sung vocal, 11 pop and abrasive accent, 13 sustained vocal",
+    "lesson": "Retain the same crowded frame. Test the scene with silhouettes only. Let one face react later than the group.",
+    "pattern": "interruption",
+    "sha256": "ec9dc054a60be21e365c9315772f369a9611a5b717aeb0f41cb199144a5fa9ec"
+  },
+  {
+    "id": "R04",
+    "name": "Wrong discipline",
+    "ids": [
+      "ref-highboot"
+    ],
+    "beats": [
+      [
+        0,
+        "Suspended ball gives a common eye target"
+      ],
+      [
+        2.73,
+        "A second figure lifts clear of the collar"
+      ],
+      [
+        5.13,
+        "Arms extend while the opponent stays waiting"
+      ],
+      [
+        7.97,
+        "Reassembly promises normal play"
+      ],
+      [
+        11.2,
+        "Sole eclipses the face while the ball escapes. Teeth separate and the pupil pulls away"
+      ],
+      [
+        13.37,
+        "Card enters the edge while the kicking leg is still displayed"
+      ],
+      [
+        14.8,
+        "A lateral procession of handoffs turns the substitution into a relay"
+      ],
+      [
+        19.9,
+        "Cut"
+      ]
+    ],
+    "sound": "0 bright repeating tones, 7 low hit, 9 wind-up voice, 11 yell, 13 sharp snap, 14 beat returns, 18 laughter",
+    "lesson": "Do not treat the removable identity as everyday rigging. Use a perspective sole and redraw the receiving cheek. Hold the sanction beside the pose.",
+    "pattern": "impact",
+    "sha256": "62eb4f3183a5d0d8e0c4f5e60fd8eae7a21077e337d36667190c60ffbde14ef3"
+  },
+  {
+    "id": "R05",
+    "name": "Recognition through memory",
+    "ids": [
+      "ref-farewell"
+    ],
+    "beats": [
+      [
+        0,
+        "Red mascot watches the far goal across a diagonal barrier"
+      ],
+      [
+        4.5,
+        "Repeated diving failures draw laughter"
+      ],
+      [
+        9,
+        "The increasingly helpless keeper stays small against the net"
+      ],
+      [
+        17.3,
+        "Foreground turns away from the net"
+      ],
+      [
+        19.63,
+        "Yellow sleeve arrives. Mascot tears, drooping horns and downturned lip counter the keeper’s patient half-smile"
+      ],
+      [
+        24,
+        "White wash to a save"
+      ],
+      [
+        26.03,
+        "Second angle changes kit and direction"
+      ],
+      [
+        27.63,
+        "Spread stance blocks a close effort"
+      ],
+      [
+        29.67,
+        "Long recovery across blue space"
+      ],
+      [
+        31.9,
+        "Many arms compress a career into one image"
+      ],
+      [
+        34.27,
+        "Cup lift supplies an emotional summit"
+      ],
+      [
+        37.57,
+        "Wash back to the identical barrier"
+      ],
+      [
+        39.33,
+        "Trident drops and a two-arm hug replaces watching"
+      ],
+      [
+        42.7,
+        "Colour drains while contact lasts"
+      ],
+      [
+        44.85,
+        "Black"
+      ]
+    ],
+    "sound": "0 soft pad, 1–4 blunt taps, 5–16 staggered laughter, 17 low fall, 21 creak and sweep, 24 strings, 27 commentary and crowd, 37 crack and rumble, 39 whoosh, 43 sparse tap",
+    "lesson": "Keep the near face still enough to recognize. A hand across the shoulder and a discarded prop are more persuasive than another tear. Montage intervals are approximate.",
+    "pattern": "memory",
+    "sha256": "66370de7fdb8a575da8098e96847c964ce26071fbfc4b095f2bd17bf4f129f1b"
+  },
+  {
+    "id": "R06",
+    "name": "Control changes hands",
+    "ids": [
+      "ref-eagle"
+    ],
+    "beats": [
+      [
+        0,
+        "Broad bent coach approaches a seated pipe player"
+      ],
+      [
+        3.7,
+        "Fist and teeth compress over a basket"
+      ],
+      [
+        6.4,
+        "Pipe takes over the sound field"
+      ],
+      [
+        7.73,
+        "Snake interrupts the gap between faces"
+      ],
+      [
+        13,
+        "Side-to-side attraction delays the strike"
+      ],
+      [
+        18.73,
+        "Coach closes both hands high around the rising neck"
+      ],
+      [
+        20.73,
+        "Stretched capture appears to settle the duel"
+      ],
+      [
+        22.4,
+        "Eagle descends from the unused sky and changes ownership. Smaller player tips back"
+      ],
+      [
+        26.27,
+        "Fade"
+      ]
+    ],
+    "sound": "0 bass and isolated high notes, 3 growl, 6 pipe tune, 8 knock, 18 sting, 20 sweep and squeal, 22 laughing rhythm",
+    "lesson": "Pin feet and basket. Keep the pipe aligned to the lip. Replace fingers across the snake at contact. Do not stretch the human elbows with the animal.",
+    "pattern": "interruption",
+    "sha256": "5ac042d84aa0d0872af3773acf3f737c0d4c62f49c1ecd517b5645a9a224d1d2"
+  },
+  {
+    "id": "R07",
+    "name": "Praise becomes dependence",
+    "ids": [
+      "ref-praise"
+    ],
+    "beats": [
+      [
+        0,
+        "Vegas sign frames two drooping players under a compact coach"
+      ],
+      [
+        4.6,
+        "Voice cues a missing third party"
+      ],
+      [
+        5.03,
+        "Cupped palm, compressed brow and open jaw arrive together"
+      ],
+      [
+        7.43,
+        "Wide arms enter above the bowed pair"
+      ],
+      [
+        9.53,
+        "Track a run against stripes"
+      ],
+      [
+        12.33,
+        "Straighten leg into a volley with a bright boot accent"
+      ],
+      [
+        13.37,
+        "Cut behind defenders as the shot travels"
+      ],
+      [
+        19.5,
+        "Goalkeeper reaches beyond the near post"
+      ],
+      [
+        20.5,
+        "White V fills the vertical frame"
+      ],
+      [
+        22.67,
+        "Suit and tiny spectator echo the pose"
+      ],
+      [
+        25.93,
+        "Coach turns toward the bench"
+      ],
+      [
+        29.6,
+        "Crest and monitor turn support into a vital sign"
+      ],
+      [
+        33.4,
+        "Coach carries an angular support"
+      ],
+      [
+        35.43,
+        "Widen until player, team and support fit together. The held V becomes structural"
+      ],
+      [
+        44.6,
+        "Black"
+      ]
+    ],
+    "sound": "0 twang, 4 spoken call, 7 picking and pops, 12 kick into drums, 15–23 commentary, 26 sung response, 30 heartbeat, 34 picking returns, 44 final accent",
+    "lesson": "Retain the fingertip span as shot sizes change. Check plant, passing knee and toe clearance on the run. Witnesses repeat the pose at another scale.",
+    "pattern": "echo",
+    "sha256": "8f974c7a1ee9cab8ebaf29e9a87b5b17941e162fc8fe57e42e8aadbc3618b703"
+  },
+  {
+    "id": "R08",
+    "name": "Empty evidence",
+    "ids": [
+      "ref-cabinet"
+    ],
+    "beats": [
+      [
+        0,
+        "A packed celebration hides a quiet witness at the window"
+      ],
+      [
+        5.83,
+        "Tall cabinet interrupts from the right"
+      ],
+      [
+        7.2,
+        "Cobwebs occupy the prize space beside a stern official"
+      ],
+      [
+        10.47,
+        "Return to an accusing arm"
+      ],
+      [
+        12.4,
+        "White shirts launch together"
+      ],
+      [
+        14.23,
+        "A line of pumping legs breaks the indoor stillness"
+      ],
+      [
+        17.67,
+        "Enormous barren space reduces the pursuit to specks"
+      ],
+      [
+        20,
+        "An embrace below changes the apparent destination"
+      ],
+      [
+        22.87,
+        "A second group occupies the reverse side. Read as rival commentary, identities uncertain"
+      ],
+      [
+        26.6,
+        "Fade"
+      ]
+    ],
+    "sound": "0 fast laughter and plucks, 5 glitch, 6.5 gap, 7 sting, 10 thump, 12 laughter, 14 rapid strings, 18 rasp, 22 cackles",
+    "lesson": "Make the empty shelf brighter than the small witnesses. Preserve the direction of travel across the cut. Do not assign an exact location from colour alone.",
+    "pattern": "scale",
+    "sha256": "10e8eb2a1f5a24bdef903da67dd48cb6fa7c76c980f7a60d48939d09dbd37fd6"
+  },
+  {
+    "id": "R09",
+    "name": "Divided attention",
+    "ids": [
+      "ref-bench"
+    ],
+    "beats": [
+      [
+        0,
+        "Crest patient and monitor define the task"
+      ],
+      [
+        3.03,
+        "Paddles hit and recoil"
+      ],
+      [
+        6.7,
+        "Rhythm appears restored"
+      ],
+      [
+        10.7,
+        "Attention turns beyond frame"
+      ],
+      [
+        12.4,
+        "Slide to a laughing player and worried official in the next bed"
+      ],
+      [
+        17.03,
+        "Return proves the beds share space"
+      ],
+      [
+        18.8,
+        "Coach redirects the remedy"
+      ],
+      [
+        23.53,
+        "Both arms extend into the new contact"
+      ],
+      [
+        26.67,
+        "The grin persists"
+      ],
+      [
+        29.03,
+        "Reverse to the first patient’s flat trace"
+      ],
+      [
+        33.87,
+        "A Chelsea-clad TV viewer smiles with closed eyes. An outside observer owns the ending"
+      ],
+      [
+        40.15,
+        "Black"
+      ]
+    ],
+    "sound": "0 monitor ticks, 3 electrical crack, 6 gasp and pulse, 9 laugh, 11 squeak, 12.55 gap, 14 rising strings, 23 repeated cracks, 27 giggle, 29 sustained tone, 34 low chuckle",
+    "lesson": "Make one cable continuous across the pan. Reuse the same gesture in a changed context. The last observer is plausibly Alonso. The cartoon supplies no causal sporting evidence.",
+    "pattern": "reversal",
+    "sha256": "19526f4d14519593d3a6ab4f89d7c7b3000f0dc5b7dc5f15dc36639b550b869d"
+  },
+  {
+    "id": "R10",
+    "name": "Inescapable result",
+    "ids": [
+      "clasico",
+      "madrid"
+    ],
+    "beats": [
+      [
+        0,
+        "Remote and clock establish control"
+      ],
+      [
+        2.07,
+        "First screen switch"
+      ],
+      [
+        4.17,
+        "Some companions open into distress. Mbappé still faces the picture"
+      ],
+      [
+        5.87,
+        "Mbappé finally pivots back into the howl while the remote wrist stays extended"
+      ],
+      [
+        7.87,
+        "Night caps, floor sleeper and blanket reset attention"
+      ],
+      [
+        12.47,
+        "Cold screen wakes the group"
+      ],
+      [
+        14.83,
+        "Different heads lift at different rates"
+      ],
+      [
+        19.27,
+        "Toast and slippers make ordinary breakfast feel safe"
+      ],
+      [
+        24.07,
+        "Recurring screen interrupts the table"
+      ],
+      [
+        30.83,
+        "Sweaters and covered screen imply protection after a larger time skip"
+      ],
+      [
+        35.3,
+        "A pull exposes the same information"
+      ],
+      [
+        37,
+        "Necks tip back around the pointing arm"
+      ],
+      [
+        39.73,
+        "A single carrier tries a physical remedy"
+      ],
+      [
+        42.7,
+        "Empty hands project through release"
+      ],
+      [
+        45.67,
+        "High reverse through sill suspends the answer"
+      ],
+      [
+        47.8,
+        "Picture and call survive"
+      ],
+      [
+        49.37,
+        "Four radiating profiles turn the failure into a shared reaction"
+      ],
+      [
+        53.3,
+        "Dim capture tail"
+      ]
+    ],
+    "sound": "0–2 clicks, 2 goal call, 8 insects, 12.5 call, 19 rooster, 24 call, 31 festive plucks, 35 call, 40 foot taps, 42.6 sweep, 43.5 crash, 45–47.7 quiet, 48 last call and laughter",
+    "lesson": "Keep the irritant invariant. Each reset spends more effort on prevention and shortens the audience’s uncertainty. Delay the consequence after the most costly remedy. Vary witness tolerance. Do not reuse television, household route or throw.",
+    "pattern": "echo",
+    "sha256": "9b2b9c597db732e1c4173bd41654d41aa6ab0e549530d86ea2d1876e89956bee"
+  },
+  {
+    "id": "R11",
+    "name": "Rank becomes a gift",
+    "ids": [
+      "strand",
+      "drop",
+      "united",
+      "ensemble",
+      "portraits"
+    ],
+    "beats": [
+      [
+        0,
+        "Downward badge scan with cup at top"
+      ],
+      [
+        5.37,
+        "Profiles funnel the eye toward rank 20"
+      ],
+      [
+        8.63,
+        "Widen into giant soles and conflicting smiles"
+      ],
+      [
+        14.1,
+        "Soft background isolates a curly obstruction reaching into red bag"
+      ],
+      [
+        17.5,
+        "Paper covers giver"
+      ],
+      [
+        19.27,
+        "Turn the rectangle toward us"
+      ],
+      [
+        20.73,
+        "Mouth and cry supply delayed understanding"
+      ],
+      [
+        24.77,
+        "Wide group laughs at the private defeat"
+      ],
+      [
+        29.4,
+        "Replay at 29.83"
+      ]
+    ],
+    "sound": "0.4 buoyant dance beat, 8 low punctuation, 17.5 sweep and descending hollow notes, 20 drum fill then cry, 24 laughter, 29.4 cut",
+    "lesson": "Hair hides the face until the joke needs it. Let thumb overlap pale paper. An effect tail can create anticipation without digital silence. The ranking is fictional.",
+    "pattern": "delay",
+    "sha256": "48b07c6d6e2c54084278e73e059cd0d8bad5fe861a97643e74d8f3154eae1ea8"
+  },
+  {
+    "id": "R12",
+    "name": "Status through scale",
+    "ids": [
+      "cup",
+      "greens",
+      "siu"
+    ],
+    "beats": [
+      [
+        0,
+        "Inverted pair decorate a palm"
+      ],
+      [
+        3.77,
+        "Light falls and a mass approaches"
+      ],
+      [
+        7.7,
+        "Giant shoulders exceed trunk width"
+      ],
+      [
+        9.9,
+        "Two pursed profiles bend and clear foreground"
+      ],
+      [
+        12.13,
+        "Cut to a purple trophy hall"
+      ],
+      [
+        13.97,
+        "Bent knee passes a planted foot beneath a level cup"
+      ],
+      [
+        16.4,
+        "Stop and point at numbers"
+      ],
+      [
+        20.9,
+        "Resume gait"
+      ],
+      [
+        22.25,
+        "Opening returns at 22.37"
+      ]
+    ],
+    "sound": "0 comic babble, 4 rumble, 7 sweep, 9 vocal burst and shriek, 12 orchestral lift, 16 accent, 22 reprise",
+    "lesson": "Draw the bend as a new view. Leading chin, pursed lip and supporting neck must change together. Check the short companion’s lower eye line. Numbers are graphic claims requiring their own sources.",
+    "pattern": "scale",
+    "sha256": "d37404aa84a4709af1b74c89721f57d054136d60f28c0850e2dd5223a024c5cb"
+  },
+  {
+    "id": "R13",
+    "name": "Premature burial",
+    "ids": [
+      "ref-london"
+    ],
+    "beats": [
+      [
+        0,
+        "Mourners surround a crest-marked box"
+      ],
+      [
+        3.8,
+        "Lid moves before the spectators separate"
+      ],
+      [
+        9.37,
+        "Huge hand intrudes"
+      ],
+      [
+        12,
+        "Small manager recoils as another figure lifts"
+      ],
+      [
+        15.33,
+        "Pull back to crest-headed giant holding the miniature"
+      ],
+      [
+        21.43,
+        "Moving chase competes with scooter speed"
+      ],
+      [
+        27.4,
+        "Crutch, bandage and curls supply quick secondary silhouettes"
+      ],
+      [
+        31.77,
+        "Throne beside a cup reduces challenger to floor level"
+      ],
+      [
+        37,
+        "Distress outlasts action"
+      ],
+      [
+        40,
+        "Cut"
+      ]
+    ],
+    "sound": "0 laughs and knocks, 3.8 heavy hit, 5 sparse rise, 10 repeated notes, 15 bass, 18 crowd and deep laughter, 22 engine, 27 crash and sung entrance, 37 sob",
+    "lesson": "Offer a near-plane intrusion before disclosing its owner. Lock thumb overlap despite the camera pullback. The cup is a status symbol, not the match prize.",
+    "pattern": "scale",
+    "sha256": "1db2498183d45af297100cdd7bb379796d5898de8ff9442fe4d195484e1aa3fc"
+  },
+  {
+    "id": "R14",
+    "name": "Argument interrupted",
+    "ids": [
+      "ref-provocation"
+    ],
+    "beats": [
+      [
+        0,
+        "Two benches and unequal legs establish opposition"
+      ],
+      [
+        4,
+        "Trophy appears above one claim"
+      ],
+      [
+        6.7,
+        "A competing award answers"
+      ],
+      [
+        9.37,
+        "Badges and pointing fingers trade turns"
+      ],
+      [
+        12,
+        "Labels keep the dispute going"
+      ],
+      [
+        15.8,
+        "Green #5 enters above the gap"
+      ],
+      [
+        19,
+        "Two opposed noses meet before attention shifts"
+      ],
+      [
+        21.37,
+        "The rivals break the face-off and look up together"
+      ],
+      [
+        22.77,
+        "An abrupt alliance begins a slapstick sequence"
+      ],
+      [
+        27.23,
+        "New low poses reverse relative height"
+      ],
+      [
+        31.9,
+        "The pair pauses above a prone figure"
+      ],
+      [
+        33.2,
+        "Simultaneous lifted legs suspend both silhouettes"
+      ],
+      [
+        36.2,
+        "Landing recreates the seated opening with one shared support"
+      ],
+      [
+        41.7,
+        "Cut"
+      ]
+    ],
+    "sound": "0 sparse ticks and bass, 4–14 paired swishes and hits, 16 laugh, 18.1 gap, 19 falling tone and rise, 23 rhythmic smacks, 32 brass, 34 two voices, 36 hit and squeak",
+    "lesson": "Measure each eye target against the other nose before redirecting both. Use separate seated, airborne and weight-bearing shapes. Shared orientation explains the alliance even without labels.",
+    "pattern": "interruption",
+    "sha256": "302855fe51f3e81e33c2ee98b382afdfa7275acd3d34da657afde313dd0b9efe"
+  }
+]

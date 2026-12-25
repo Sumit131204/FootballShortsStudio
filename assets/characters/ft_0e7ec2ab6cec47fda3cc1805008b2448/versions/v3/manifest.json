@@ -1,0 +1,42 @@
+{
+  "requests": 1,
+  "record": {
+    "name": "Yan Diomande",
+    "kind": "original",
+    "label": "A - deadpan feint",
+    "version": "v3_a",
+    "period": "2026/27",
+    "author": "FootyToons via OpenAI ImageGen",
+    "license": "Internal still candidate. No endorsement, release or animation clearance.",
+    "provenance": "Text only. See brief.md and prompt_a.txt in assets/characters/ft_0e7ec2ab6cec47fda3cc1805008b2448/versions/v3",
+    "path": "assets/characters/ft_0e7ec2ab6cec47fda3cc1805008b2448/versions/v3_a/originals/727c453b8cad8012f63a8651e9067df2fbb1306be04d1e5c15040a5641e0e4de.png",
+    "sha256": "727c453b8cad8012f63a8651e9067df2fbb1306be04d1e5c15040a5641e0e4de",
+    "created": "2026-12-25T08:40:01+00:00",
+    "id": "95e3a1e8923a4d41b09f6f4891e9e3c4",
+    "status": "V3_CANDIDATE"
+  },
+  "study": "research.json",
+  "review": {
+    "version": "v3_a",
+    "date": "2026-12-25",
+    "evidence": "assets/characters/ft_0e7ec2ab6cec47fda3cc1805008b2448/versions/v3/research.json",
+    "confidence": "medium",
+    "contour": "High forehead and narrow chin framed by chunky twists, low lids",
+    "body": "Dipped shoulder, gaze left boots right",
+    "temporary": "Gold tips exaggerated. Madrid 25.",
+    "review": "Phone glance and silhouette clear. Tight vertical margins. Stylized badge, shoulder stripe count uneven."
+  },
+  "brief_score": 44,
+  "still_score": [
+    17,
+    14,
+    9,
+    9,
+    8,
+    9,
+    9,
+    8,
+    4
+  ],
+  "feasibility": 5
+}

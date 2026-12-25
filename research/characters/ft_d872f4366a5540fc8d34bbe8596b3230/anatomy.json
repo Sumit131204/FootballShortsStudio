@@ -1,0 +1,48 @@
+[
+  {
+    "finding": {
+      "face_shape": "Narrow cheek to tapered chin",
+      "head_structure": "Confirm from supplied views",
+      "hairline": "Confirm from supplied views",
+      "hairstyle": "Short forward fringe, broken central curl, close sides",
+      "hair_colour": "Brown",
+      "forehead": "Confirm from supplied views",
+      "brow_shape": "Confirm from supplied views",
+      "brow_thickness": "Confirm from supplied views",
+      "eye_shape": "Deep set under low brows",
+      "eye_spacing": "Confirm from supplied views",
+      "nose_shape": "Straight narrow bridge",
+      "nose_size": "Confirm from supplied views",
+      "cheekbones": "Confirm from supplied views",
+      "jawline": "Confirm from supplied views",
+      "chin": "Confirm from supplied views",
+      "mouth": "Confirm from supplied views",
+      "smile": "Confirm from supplied views",
+      "teeth": "Confirm from supplied views",
+      "facial_hair": "Light shadow only",
+      "skin_tone": "Confirm from supplied views",
+      "distinctive_features": "High fringe break, fine lips and small pointed chin"
+    },
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181.jpg",
+        "published": "2026-07-07",
+        "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-006.jpg",
+        "published": "2026-07-07",
+        "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-140.jpg",
+        "published": "2026-07-07",
+        "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+      }
+    ],
+    "period": "December 2026",
+    "checked": "2026-12-24",
+    "confidence": "low",
+    "club": "Liverpool"
+  }
+]

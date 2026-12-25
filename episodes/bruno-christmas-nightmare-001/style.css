@@ -1,0 +1,8 @@
+body{margin:0;background:#0c1830}
+main{width:540px;height:960px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 56%,#347382,#142f53 54%,#09162d 95%);font-family:Arial}
+div{position:absolute;left:0;top:0;box-sizing:border-box}
+.player{width:1024px;height:1536px;background-size:100% 100%}
+.glint{border-radius:100%;background:#fffada;box-shadow:0 0 9px #b4eafa}
+.gift{width:191px;height:143px;background:linear-gradient(90deg,#ad1432 8%,#f94843 10% 41%,#ffdf5a 41% 58%,#d62c37 58%);border:5px solid #451833;border-radius:10px;box-shadow:inset 0 12px #871839}
+.phone{background:linear-gradient(#05a6a4,#154a66);width:258px;height:451px;border:10px solid #071225;box-shadow:0 0 0 4px #97bbce,12px 14px #08142b64;overflow:hidden;border-radius:36px}
+.map{width:339px;height:232px;border:5px solid #66362f;background:linear-gradient(95deg,#ffefab 33%,#efcf82 33% 66%,#fff1b9 66%);box-shadow:0 12px 0 #1115294d;border-radius:6px}

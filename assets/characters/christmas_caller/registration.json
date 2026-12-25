@@ -1,0 +1,45 @@
+{
+  "character_id": "christmas_caller",
+  "character_name": "Fictional caller",
+  "master": "assets/characters/christmas_caller/master/front.png",
+  "role": "Fictional caller",
+  "status": "legacy",
+  "face_characteristics": "Copper curls, freckled face, broad grin, green eyes and square jaw",
+  "appearance_period": "Christmas 2026 fiction",
+  "hairstyle": "Copper curls, freckled face, broad grin, green eyes and square jaw",
+  "outfit": "Green training top",
+  "colour_palette": "Sample isolated master. Keep original warm ink and shading.",
+  "body_proportions": "Upper torso only. Full height and boots unavailable.",
+  "author": "FootballShortsStudio with ImageGen",
+  "license": "Original episode artwork for internal use",
+  "generation_prompt": "Single original hand-inked football cartoon bust. Copper curls, freckled face, broad grin, green eyes and square jaw. Green training top. Transparent background.",
+  "generation_method": "Crop from existing episode cast atlas",
+  "sources": [
+    "episodes/bruno-christmas-nightmare-001/art/cast.png"
+  ],
+  "research_date": null,
+  "expression_library": {
+    "smile": "assets/characters/christmas_caller/master/front.png"
+  },
+  "pose_library": {
+    "bust": "assets/characters/christmas_caller/master/front.png"
+  },
+  "sequences": {},
+  "rig": {
+    "canvas": [
+      464,
+      989
+    ],
+    "source_crop": [
+      1072,
+      0,
+      1536,
+      989
+    ],
+    "head_mode": "intact"
+  },
+  "quality": "Partial bust. No new expression accepted.",
+  "animation_readiness": "Position and rotation only",
+  "design_standard": "legacy",
+  "style_reference": false
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ft_40c33f8a41ca47d39869f47890033e7b",
+  "full_name": "Mauricio Pochettino",
+  "aliases": [],
+  "fictional": false,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T12:00:21+00:00",
+  "modified": "2026-12-25T12:33:03+00:00",
+  "active_master": null,
+  "history": [],
+  "sources": [
+    {
+      "name": "Mauricio Pochettino",
+      "kind": "reference",
+      "path": "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/source_references/63d6583e12c3722a8a2ff96ac7420a07b4b61e0b12e7f61cabe56aa6e22ece09.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator attached codex-clipboard-4a924258-d87f-40a6-8a40-266457d99924.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "63d6583e12c3722a8a2ff96ac7420a07b4b61e0b12e7f61cabe56aa6e22ece09",
+      "created": "2026-12-25T12:00:21+00:00",
+      "id": "a478d25449a64629b371987b6c3cafbd",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [],
+  "research": {
+    "identity": [
+      {
+        "finding": "Mauricio Pochettino as identified in creator materials. 20 December match, Christmas bottom, Pochettino, 1936 comparison",
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "confidence": "high",
+        "sources": [
+          {
+            "url": "https://www.premierleague.com/en/news/4802729/how-many-teams-in-premier-league-bottom-three-at-christmas-avoid-relegation",
+            "published": "2026-12-23",
+            "context": "20 December match, Christmas bottom, Pochettino, 1936 comparison"
+          }
+        ]
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "united-christmas-hotel-2026",
+          "choice": "Curtained fringe and a broad stubbled jaw. Knees fold away from the rat.",
+          "status": "candidate",
+          "evidence": "cast/brief.md and supplied reference"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "hotel-20261225-cold"
+  ]
+}

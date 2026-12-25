@@ -1,0 +1,279 @@
+{
+  "stage": "draft",
+  "score": 88,
+  "checks": {
+    "assets": "PASS",
+    "technical": "PASS",
+    "facts": "PASS",
+    "identity": "PASS",
+    "rights": "PASS",
+    "audio": "PASS",
+    "captions": "PASS",
+    "contacts": "PASS",
+    "parody": "PASS",
+    "disclosure": "PASS",
+    "file": "PASS"
+  },
+  "corrections": [],
+  "status": "PASS",
+  "scope": "private screening only",
+  "sha256": "f4babda53500a34c72544715b9844fac5a3e59bf4953e58ceb86737dd3d8f2a0",
+  "review": {
+    "reference_checks": {
+      "duplicate features": {
+        "test": "Count one functioning face per visible plane at the swap",
+        "example": "R09",
+        "status": "PASS",
+        "second": 8.87,
+        "evidence": "Single coherent smirk"
+      },
+      "identity drift": {
+        "test": "Compare silhouette and profile between distances",
+        "example": "R12",
+        "status": "PASS",
+        "second": 1.6,
+        "evidence": "Same coach hair and jacket"
+      },
+      "unmotivated change": {
+        "test": "Identify the information the actor acquired",
+        "example": "R10",
+        "status": "PASS",
+        "second": 12.53,
+        "evidence": "Point motivates turn"
+      },
+      "excess motion": {
+        "test": "Find distracting movement during the read",
+        "example": "R11",
+        "status": "PASS",
+        "second": 19.5,
+        "evidence": "Glare stays still"
+      },
+      "stiff acting": {
+        "test": "Inspect compression and recovery in different joints",
+        "example": "R04",
+        "status": "NEEDS_CORRECTION",
+        "second": 23.3,
+        "evidence": "Abrupt shoe change remains"
+      },
+      "contact loss": {
+        "test": "Check palm, weight, occlusion and release across adjacent frames",
+        "example": "R05",
+        "status": "PASS",
+        "second": 0.4,
+        "evidence": "No ankle gap"
+      },
+      "eye line": {
+        "test": "Trace pupils to the same depth as the target",
+        "example": "R14",
+        "status": "PASS",
+        "second": 8.4,
+        "evidence": "Saka looks down"
+      },
+      "neck": {
+        "test": "Check collar attachment as jaw tilts",
+        "example": "R10",
+        "status": "PASS",
+        "second": 10.8,
+        "evidence": "Head attached through point"
+      },
+      "weak joke": {
+        "test": "Retell the reversal muted",
+        "example": "R03",
+        "status": "PASS",
+        "second": 15.67,
+        "evidence": "Ball visible between feet"
+      },
+      "repeated structure": {
+        "test": "Compare the causal device against previous batch and opening",
+        "example": "R08",
+        "status": "PASS",
+        "second": 23.3,
+        "evidence": "Closed stance reverses first block"
+      },
+      "missing cue": {
+        "test": "Hear impact or justify withholding it",
+        "example": "R06",
+        "status": "PASS",
+        "second": 8.4,
+        "evidence": "Ding audible"
+      },
+      "music conflict": {
+        "test": "Check score ducking and planned silence",
+        "example": "R03",
+        "status": "PASS",
+        "second": 15.4,
+        "evidence": "Chase dips under tap"
+      },
+      "generic art": {
+        "test": "Recognize from negative space and posture without kit text",
+        "example": "R07",
+        "status": "PASS",
+        "second": 1.6,
+        "evidence": "Bucket seats and rear witnesses"
+      }
+    },
+    "acting_review": "Rice breaks before Saka. Saliba holds his mouth while Arteta scans the empty grass. The last shoe swap is intentionally fast.",
+    "sha256": "f4babda53500a34c72544715b9844fac5a3e59bf4953e58ceb86737dd3d8f2a0",
+    "threshold": 85,
+    "target": -12.0,
+    "tolerance": 4,
+    "peak_limit": -1.0,
+    "feasibility": [
+      3,
+      "Local playback verified. A native project rebuild and permission for public use are still required for release."
+    ],
+    "scores": {
+      "concept": [
+        18,
+        15.67,
+        "The forbidden touch becomes a nutmeg. The closed stance answers it without words."
+      ],
+      "hook": [
+        13,
+        0.4,
+        "Black trainer, white sock and yellow ball read immediately. The first framing crops part of the coach."
+      ],
+      "identity": [
+        14,
+        1.6,
+        "Four distinct approved silhouettes and hairlines. Small rear faces lose some detail."
+      ],
+      "impact": [
+        14,
+        15.4,
+        "The sock meets the left rim, the near shoe briefly hides the ball and both heels clear."
+      ],
+      "animation": [
+        11,
+        23.3,
+        "Knee arc and staggered reactions read. The handoff and final foot close still switch drawings abruptly."
+      ],
+      "cinema": [
+        9,
+        15.67,
+        "The pan keeps both shoes visible at the reveal. Brief tight crops during the turn."
+      ],
+      "world": [
+        4,
+        8.4,
+        "Layered bucket seats preserve both witnesses. Ground texture remains stylized."
+      ],
+      "sound": [
+        5,
+        24.7,
+        "The group laugh follows the giggle. A short music break preserves the stare."
+      ]
+    },
+    "perspectives": {
+      "casual": "Immediate shoe stop",
+      "expert": "Sock touch through the legs",
+      "international": "Wordless football gag",
+      "newcomer": "Boot confiscation gives context",
+      "animation": "Check stepped changes at the hip",
+      "comedy": "Hold the stare before release",
+      "editor": "Keep the gap visible through 16.07",
+      "mobile": "Limit UI overlap at the far right"
+    },
+    "coverage": {
+      "motion": "Full decode and sampled frames around seven contacts. No uninterrupted human playback assessment.",
+      "listening": "Full decoded mono audition in overlapping segments, compared with frame clock. Checked audio byte-identical to audition.",
+      "muted": "Opening, point, nutmeg and closed stance read in a silent sequence.",
+      "retention_plan": "Action at 0.4 s, visual reveal at 15.67 s and second payoff at 23.30 s. No audience metrics.",
+      "mobile": "122 by 217 contact strip and contact crops. No physical handset test."
+    },
+    "gates": {
+      "assets": [
+        "PASS",
+        "126 live private assets passed. Additional sound sources logged separately."
+      ],
+      "technical": [
+        "PASS",
+        "780 decoded frames and aligned AAC."
+      ],
+      "facts": [
+        "PASS",
+        "Invented dugout incident. No claim of a match result."
+      ],
+      "identity": [
+        "PASS",
+        "Uses the four approved drawings in private scope."
+      ],
+      "rights": [
+        "PASS",
+        "User authorized private review of this exact cast. No public use. See cast/draft-approval.md."
+      ],
+      "audio": [
+        "PASS",
+        "53 windows aligned with the encoded mix."
+      ],
+      "captions": [
+        "PASS",
+        "No dialogue or captions required."
+      ],
+      "contacts": [
+        "PASS",
+        "Seven frame triplets inspected."
+      ],
+      "parody": [
+        "PASS",
+        "Original fictional reaction scene."
+      ],
+      "disclosure": [
+        "PASS",
+        "Internal viewing of fictional parody only. No publication or external metadata."
+      ],
+      "file": [
+        "PASS",
+        "Private Pillow/FFmpeg reconstruction verified by matching the full MP4 digest to the reviewed cut and checking all inputs in 720.json. No HyperFrames or publication signoff."
+      ]
+    },
+    "policy_date": "",
+    "checked_urls": [],
+    "issues": [],
+    "metadata": {
+      "titles": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "recommended": "",
+      "description": "",
+      "hashtags": [],
+      "tags": [],
+      "cover_second": null,
+      "pinned": "",
+      "topic": "",
+      "audience": "",
+      "timing": null,
+      "sources": [],
+      "attribution": "",
+      "disclosure": "",
+      "published": null
+    },
+    "creative": {
+      "footballers": null,
+      "clubs": null,
+      "category": null,
+      "incident": null,
+      "hook": null,
+      "comedy": null,
+      "emotion": null,
+      "scenes": null,
+      "dialogue": null,
+      "animation": null,
+      "camera": null,
+      "punchline": null,
+      "loop": null,
+      "sound": null,
+      "complexity": null,
+      "freshness": null,
+      "editing": null,
+      "rivalry": null
+    },
+    "events": []
+  },
+  "source_receipt": "720.json",
+  "release": "BLOCKED pending native pipeline and public rights"
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Bukayo Saka",
+  "aliases": [
+    "Saka"
+  ],
+  "nationality": "England",
+  "role": "Forward",
+  "birth_date": "2001-09-05",
+  "clubs": [
+    "Arsenal FC"
+  ],
+  "missing": [
+    "Right and left three-quarter views, true profile, walking, current kit and exact haircut date",
+    "Verify celebrations and fan associations before use",
+    "User-supplied animation material",
+    "V3 design"
+  ],
+  "research": {
+    "identity": {
+      "checked": "2026-12-25",
+      "period": "2026-27",
+      "finding": "England forward, Arsenal FC. Left-footed, 178 cm. Verify season when casting.",
+      "sources": [
+        {
+          "url": "https://www.englandfootball.com/england/mens-senior-team/squad/bukayo-saka",
+          "published": "Undated live profile",
+          "context": "England Football roster and portrait. England debut 2020-10-08. Portrait capture date unknown."
+        }
+      ],
+      "confidence": "high"
+    },
+    "appearance": {
+      "checked": "2026-12-25",
+      "period": "2026-27",
+      "finding": "Visible portrait has short dark curls, closely cropped sides, faint upper lip hair and a small chin patch. The 2024 photo shows a higher squared crown. No date for the portrait haircut.",
+      "sources": [
+        {
+          "url": "https://www.englandfootball.com/england/mens-senior-team/squad/bukayo-saka",
+          "published": "Undated live profile",
+          "context": "England Football roster and portrait. England debut 2020-10-08. Portrait capture date unknown."
+        },
+        {
+          "url": "https://www.englandfootball.com/articles/2024/Jul/06/bukayo-saka-reaction-euro-2024-england-switzerland-20240607",
+          "published": "2024-07-06",
+          "context": "Switzerland quarter-final 2024-07-06. Adam Drury, England Football. On-field photograph and post-match interview."
+        }
+      ],
+      "confidence": "low"
+    },
+    "anatomy": {
+      "checked": "2026-12-25",
+      "period": "2026-27",
+      "finding": "Near-front tilted head. Wide forehead, rounded jaw taper, visible ear rim, gently arched brows, half-lowered lids, broad rounded nose tip, closed lips with fuller lower contour. Chin lifted above a clearly exposed neck. Light and tilt preclude reliable asymmetry or tooth measurements.",
+      "sources": [
+        {
+          "url": "https://www.englandfootball.com/england/mens-senior-team/squad/bukayo-saka",
+          "published": "Undated live profile",
+          "context": "England Football roster and portrait. England debut 2020-10-08. Portrait capture date unknown."
+        }
+      ],
+      "confidence": "medium"
+    },
+    "personality": {
+      "checked": "2026-12-25",
+      "period": "2024",
+      "finding": "Against Switzerland he equalised and converted in the shootout. His interview emphasizes facing another penalty. A pause before commitment is an acting interpretation only.",
+      "sources": [
+        {
+          "url": "https://www.englandfootball.com/articles/2024/Jul/06/bukayo-saka-reaction-euro-2024-england-switzerland-20240607",
+          "published": "2024-07-06",
+          "context": "Switzerland quarter-final 2024-07-06. Adam Drury, England Football. On-field photograph and post-match interview."
+        }
+      ],
+      "confidence": "high"
+    },
+    "gestures": {
+      "checked": "2026-12-25",
+      "period": "2024",
+      "finding": "Match image shows downward focus, right forearm raised, left arm out for balance and left knee forward. One action, no claim of a habitual gesture.",
+      "sources": [
+        {
+          "url": "https://www.englandfootball.com/articles/2024/Jul/06/bukayo-saka-reaction-euro-2024-england-switzerland-20240607",
+          "published": "2024-07-06",
+          "context": "Switzerland quarter-final 2024-07-06. Adam Drury, England Football. On-field photograph and post-match interview."
+        }
+      ],
+      "confidence": "high"
+    }
+  },
+  "design": {
+    "interpretation": "Test the crown versus chin contour and unequal arm heights. Preserve the pose-dependent lid angle. No drawing approved."
+  }
+}

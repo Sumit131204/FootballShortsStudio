@@ -1,0 +1,172 @@
+{
+  "acting_review": "See episode qa_report.md and phase_d/motion.json",
+  "sha256": "e9595ac221d9570b3041cb92f272e9697dec382cefe920bd8fe9ef3040583af0",
+  "threshold": 85,
+  "target": -12.0,
+  "tolerance": 4,
+  "peak_limit": -1.0,
+  "feasibility": [
+    3,
+    "Approved drawings, discrete grip and gait changes"
+  ],
+  "scores": {
+    "concept": [
+      18,
+      3,
+      "Phone defeats the trophy moment"
+    ],
+    "hook": [
+      13,
+      0.57,
+      "Dated numbers, small credit"
+    ],
+    "identity": [
+      13,
+      2.6,
+      "Asymmetric shout"
+    ],
+    "impact": [
+      12,
+      35.5,
+      "Alert interrupts again"
+    ],
+    "animation": [
+      9,
+      17.2,
+      "Strike lands, limited gait and grip drawings"
+    ],
+    "cinema": [
+      9,
+      21.47,
+      "Recovery close-up"
+    ],
+    "world": [
+      4,
+      18,
+      "Distinct pitch and clouds"
+    ],
+    "sound": [
+      4,
+      3,
+      "Hard cut after SIUUU"
+    ]
+  },
+  "perspectives": {
+    "casual": "Alert explains stakes",
+    "expert": "Trophy totals disputed",
+    "international": "Pictures carry the chase",
+    "newcomer": "First card dense",
+    "animation": "Visible pose switches",
+    "comedy": "Sip undercuts effort",
+    "editor": "Clear cut at alert",
+    "mobile": "Credit small"
+  },
+  "coverage": {
+    "motion": "NOT_VERIFIED continuous synchronized viewing. Frame sequences and timeline audit only.",
+    "listening": "Four ten-second sections",
+    "muted": "Two samples per second plus contact detail",
+    "retention_plan": "Inspect 3s interruption, 24s exit and 36s hold after publication",
+    "mobile": "Reduced contact sheets, physical handset untested"
+  },
+  "gates": {
+    "assets": [
+      "PASS",
+      "Live V4 media and source hashes"
+    ],
+    "technical": [
+      "PASS",
+      "FFmpeg decode"
+    ],
+    "facts": [
+      "PASS",
+      "38 attributed, 37 alternative documented"
+    ],
+    "identity": [
+      "PASS",
+      "Whole drawings preserved"
+    ],
+    "rights": [
+      "NOT_VERIFIED",
+      "Incoming author and credit terms unverified"
+    ],
+    "audio": [
+      "PASS",
+      "Original mix and cue review"
+    ],
+    "captions": [
+      "PASS",
+      "Small opening source, inside frame"
+    ],
+    "contacts": [
+      "PASS",
+      "17 solved contacts, hand release implied"
+    ],
+    "parody": [
+      "PASS",
+      "Imaginary match and dialogue"
+    ],
+    "disclosure": [
+      "PASS",
+      "AI use recommended"
+    ],
+    "file": [
+      "PASS",
+      "V4 fingerprint"
+    ]
+  },
+  "policy_date": "2026-12-24",
+  "checked_urls": [
+    "https://support.google.com/youtube/answer/1311392?hl=en",
+    "https://support.google.com/youtube/answer/6162278?hl=en",
+    "https://support.google.com/youtube/answer/2797466?hl=en",
+    "https://support.google.com/youtube/answer/14328491?hl=en",
+    "https://support.google.com/youtube/answer/2801973?hl=en",
+    "https://support.google.com/youtube/answer/2802268?hl=en",
+    "https://support.google.com/youtube/answer/15424877?hl=en",
+    "https://support.google.com/youtube/answer/72431?hl=en"
+  ],
+  "issues": [],
+  "metadata": {
+    "titles": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recommended": "",
+    "description": "",
+    "hashtags": [],
+    "tags": [],
+    "cover_second": null,
+    "pinned": "",
+    "topic": "",
+    "audience": "",
+    "timing": null,
+    "sources": [],
+    "attribution": "",
+    "disclosure": "",
+    "published": null
+  },
+  "creative": {
+    "footballers": null,
+    "clubs": null,
+    "category": null,
+    "incident": null,
+    "hook": null,
+    "comedy": null,
+    "emotion": null,
+    "scenes": null,
+    "dialogue": null,
+    "animation": null,
+    "camera": null,
+    "punchline": null,
+    "loop": null,
+    "sound": null,
+    "complexity": null,
+    "freshness": null,
+    "editing": null,
+    "rivalry": null
+  },
+  "events": []
+}

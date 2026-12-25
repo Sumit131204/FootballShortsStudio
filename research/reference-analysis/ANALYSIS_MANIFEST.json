@@ -1,0 +1,73 @@
+{
+  "analysis_date": "2026-12-24",
+  "status": "complete",
+  "references": [
+    {
+      "id": "reference-01",
+      "url": "https://www.youtube.com/shorts/4bBnj1b2TZc",
+      "youtube_id": "4bBnj1b2TZc",
+      "channel": "hamid sahari",
+      "upload_date": "2023-09-30",
+      "duration_sec": 29.024943,
+      "resolution": "1080x1920",
+      "fps": 29.97,
+      "total_frames": 868,
+      "public_views": 15894539,
+      "public_likes": 586791,
+      "public_comments": 3100,
+      "local_video": "references/videos/reference-01.mp4",
+      "contact_sheets": [
+        "research/reference-analysis/reference-01/contact_sheet_1fps.png",
+        "research/reference-analysis/reference-01/contact_sheet_scenes.png"
+      ],
+      "measured_metrics": "research/reference-analysis/reference-01/measured_metrics.json",
+      "analysis_doc": "research/reference-analysis/REFERENCE_01_ANALYSIS.md"
+    },
+    {
+      "id": "reference-02",
+      "url": "https://www.youtube.com/shorts/46HyC80EBvA",
+      "youtube_id": "46HyC80EBvA",
+      "channel": "Football_Editzz",
+      "upload_date": "2026-10-18",
+      "duration_sec": 48.994104,
+      "resolution": "1080x1920",
+      "fps": 30.0,
+      "total_frames": 1468,
+      "public_views": 687773,
+      "public_likes": 10374,
+      "public_comments": 121,
+      "content_note": "Hybrid edit: 0-31.2s 2D cartoon + 31.2-49.0s real broadcast footage (broadcast portion excluded from studio reuse)",
+      "local_video": "references/videos/reference-02.mp4",
+      "contact_sheets": [
+        "research/reference-analysis/reference-02/contact_sheet_1fps.png",
+        "research/reference-analysis/reference-02/contact_sheet_scenes.png"
+      ],
+      "measured_metrics": "research/reference-analysis/reference-02/measured_metrics.json",
+      "analysis_doc": "research/reference-analysis/REFERENCE_02_ANALYSIS.md"
+    }
+  ],
+  "deliverables": [
+    "research/reference-analysis/REFERENCE_01_ANALYSIS.md",
+    "research/reference-analysis/REFERENCE_02_ANALYSIS.md",
+    "research/reference-analysis/REFERENCE_COMPARISON.md",
+    "research/reference-analysis/CHARACTER_ANALYSIS.md",
+    "research/reference-analysis/ANIMATION_TECHNIQUES.md",
+    "research/reference-analysis/STORYTELLING_PATTERNS.md",
+    "research/reference-analysis/COMEDY_AND_EMOTION_ANALYSIS.md",
+    "research/reference-analysis/CAMERA_AND_EDITING_ANALYSIS.md",
+    "research/reference-analysis/AUDIO_ANALYSIS.md",
+    "research/reference-analysis/AUDIENCE_ENGAGEMENT_ANALYSIS.md",
+    "research/reference-analysis/TECHNICAL_PIPELINE_COMPARISON.md",
+    "research/reference-analysis/REFERENCE_ANALYSIS_SUMMARY.md",
+    "research/reference-analysis/ANALYSIS_MANIFEST.json"
+  ],
+  "recommended_pipeline": {
+    "primary": "HyperFrames + Modular SVG / Layered-PNG Puppet Rigs + Sprite FX",
+    "fallback": "Python (.venv Pillow/OpenCV/NumPy) + FFmpeg Layered Compositor"
+  },
+  "limitations": [
+    "Audio track names, lyrics, and exact SFX identities were not played back or transcribed; audio analysis is based on FFmpeg volumedetect, silencedetect, and 1s RMS dBFS envelopes.",
+    "Private YouTube Studio retention graphs and CTR are unavailable and not fabricated.",
+    "Original creator software stack is not verified and is distinguished as inferred."
+  ]
+}

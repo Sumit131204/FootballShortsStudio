@@ -1,0 +1,2 @@
+# Yan Diomande standalone still A | 2026/27 Real Madrid 25
+Full figure in three-quarter view. The eyes sell a fake while the planted boots betray it. Cheek-length twist rhythm frames a deadpan face. Thin limbs and a dropped shoulder. R10 arm separation and R07 weight shift from the 14 studies, no direct player match. White backdrop, check both hands and boots at phone scale. Text only, no source pixels, no animation. Written 44/50, hair period and small markings uncertain. Feasibility 5/5.

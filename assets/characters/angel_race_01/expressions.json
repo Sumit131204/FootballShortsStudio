@@ -1,0 +1,52 @@
+{
+  "set": {
+    "complete_drawing": "assets/characters/angel_race_01/poses/set.png",
+    "shots": [
+      "S04"
+    ]
+  },
+  "dive": {
+    "complete_drawing": "assets/characters/angel_race_01/poses/dive.png",
+    "shots": [
+      "S04",
+      "S05",
+      "S09"
+    ]
+  },
+  "nod": {
+    "complete_drawing": "assets/characters/angel_race_01/poses/nod.png",
+    "shots": [
+      "S05"
+    ]
+  },
+  "kneel": {
+    "complete_drawing": "assets/characters/angel_race_01/poses/kneel.png",
+    "shots": [
+      "S11"
+    ]
+  },
+  "peel": {
+    "complete_drawing": "assets/characters/angel_race_01/poses/peel.png",
+    "shots": [
+      "S12"
+    ]
+  },
+  "walk": {
+    "complete_drawing": "assets/characters/angel_race_01/poses/walk.png",
+    "shots": [
+      "S12"
+    ]
+  },
+  "first": {
+    "complete_drawing": "assets/characters/angel_race_01/poses/first.png",
+    "shots": [
+      "S12"
+    ]
+  },
+  "drop": {
+    "complete_drawing": "assets/characters/angel_race_01/poses/drop.png",
+    "shots": [
+      "S12"
+    ]
+  }
+}

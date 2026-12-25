@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "scope": "On 19 December 2026 Liverpool beat Tottenham 2–1 at Anfield. Cody Gakpo scored both. Florian Wirtz set up the first. Checked 24 December against the [Premier League analysis by Tom Hancock](https://www.premierleague.com/en/news/4798163/matchweek-16-saturday-what-we-learned/) and [Liverpool match centre](https://www.liverpoolfc.com/matches/mens-team/liverpool-v-tottenham-hotspur-english-premier-league-20261219?tab=post-match), both dated 19 December 2026. The league identifies the assist. The club confirms the brace and result. No second Wirtz assist implied.",
+      "path": "episodes\\never-pass-him-the-bill\\story.md"
+    },
+    {
+      "scope": "Entire breakfast and all gestures invented. No quotations.",
+      "path": "episodes\\never-pass-him-the-bill\\rights.md"
+    }
+  ],
+  "cast": {
+    "Florian Wirtz": {
+      "research": [
+        "Florian Wirtz  December 2026 Liverpool official profile",
+        "Florian Wirtz  December 2026 Liverpool portrait",
+        "Florian Wirtz  December 2026 Liverpool three quarter",
+        "Florian Wirtz  December 2026 Liverpool side profile",
+        "Florian Wirtz  December 2026 Liverpool match kit"
+      ],
+      "matches": [],
+      "missing": {}
+    },
+    "Cody Gakpo": {
+      "research": [
+        "Cody Gakpo  December 2026 Liverpool official profile",
+        "Cody Gakpo  December 2026 Liverpool portrait",
+        "Cody Gakpo  December 2026 Liverpool three quarter",
+        "Cody Gakpo  December 2026 Liverpool side profile",
+        "Cody Gakpo  December 2026 Liverpool match kit"
+      ],
+      "matches": [],
+      "missing": {}
+    }
+  },
+  "cache": [
+    "assets/characters/asset_manifest.json",
+    "episodes/after-you-001/asset_manifest.json",
+    "episodes/bruno-christmas-nightmare-001/asset_manifest.json"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "roll": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/roll.png",
+    "shots": [
+      "S04",
+      "S05"
+    ]
+  },
+  "play": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/play.png",
+    "shots": [
+      "S05"
+    ]
+  },
+  "sip": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/sip.png",
+    "shots": [
+      "S09",
+      "S12"
+    ]
+  },
+  "tap": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/tap.png",
+    "shots": [
+      "S09"
+    ]
+  },
+  "heel": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/heel.png",
+    "shots": [
+      "S11"
+    ]
+  },
+  "seat": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/seat.png",
+    "shots": [
+      "S14"
+    ]
+  },
+  "seatedkick": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/seatedkick.png",
+    "shots": [
+      "S15"
+    ]
+  },
+  "watch": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/watch.png",
+    "shots": [
+      "S12"
+    ]
+  },
+  "reply": {
+    "complete_drawing": "assets/characters/pele_race_1970/poses/reply.png",
+    "shots": [
+      "S14"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "neutral": {
+    "file": "assets/expressions/nico_flint/nico_flint_expr_neutral.png",
+    "features": "Relaxed brows, forward gaze, closed smile"
+  },
+  "determined": {
+    "file": "assets/expressions/nico_flint/nico_flint_expr_determined.png",
+    "features": "Low inward brows, narrowed eyes, clenched white teeth"
+  },
+  "shocked": {
+    "file": "assets/expressions/nico_flint/nico_flint_expr_shocked.png",
+    "features": "Raised brows, wide whites, pinpoint pupils, tall O mouth. Pop in 2 frames and hold 18."
+  },
+  "crying": {
+    "file": "assets/expressions/nico_flint/nico_flint_expr_crying.png",
+    "features": "Pinched brows, closed eyes, two tears, wail"
+  },
+  "smirking": {
+    "file": "assets/expressions/nico_flint/nico_flint_expr_smirking.png",
+    "features": "Uneven brows, half lids, crooked grin"
+  },
+  "furious": {
+    "file": "assets/expressions/nico_flint/nico_flint_expr_furious.png",
+    "features": "V brows, wide eyes, open shout"
+  }
+}

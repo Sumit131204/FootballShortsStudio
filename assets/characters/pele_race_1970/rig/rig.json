@@ -1,0 +1,681 @@
+{
+  "canvas": [
+    418,
+    418
+  ],
+  "head_mode": "replace",
+  "neck": [],
+  "feet": [],
+  "character_id": "pele_race_1970",
+  "status": "candidate",
+  "units": "source PNG pixels, top left. Whole pose unless a mask is listed. Anchors only where measured.",
+  "poses": {
+    "roll": {
+      "path": "assets/characters/pele_race_1970/poses/roll.png",
+      "canvas": [
+        418,
+        418
+      ],
+      "anchors": {
+        "ankle": [
+          251,
+          362
+        ],
+        "ball": [
+          330,
+          382,
+          36
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_roll180",
+          "pivot": [
+            198,
+            409
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              275
+            ],
+            [
+              274,
+              295
+            ],
+            [
+              237,
+              304
+            ],
+            [
+              226,
+              341
+            ],
+            [
+              226,
+              418
+            ],
+            [
+              0,
+              418
+            ]
+          ]
+        },
+        {
+          "track": "cast_roll307",
+          "pivot": [
+            198,
+            409
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              275
+            ],
+            [
+              274,
+              295
+            ],
+            [
+              237,
+              304
+            ],
+            [
+              226,
+              341
+            ],
+            [
+              226,
+              418
+            ],
+            [
+              0,
+              418
+            ]
+          ]
+        },
+        {
+          "track": "cast_roll180bend",
+          "pivot": [
+            253,
+            291
+          ],
+          "parent": "cast_roll180",
+          "mask": [
+            [
+              232,
+              281
+            ],
+            [
+              335,
+              276
+            ],
+            [
+              418,
+              418
+            ],
+            [
+              227,
+              418
+            ],
+            [
+              226,
+              339
+            ]
+          ]
+        },
+        {
+          "track": "cast_roll307bend",
+          "pivot": [
+            253,
+            291
+          ],
+          "parent": "cast_roll307",
+          "mask": [
+            [
+              232,
+              281
+            ],
+            [
+              335,
+              276
+            ],
+            [
+              418,
+              418
+            ],
+            [
+              227,
+              418
+            ],
+            [
+              226,
+              339
+            ]
+          ]
+        }
+      ]
+    },
+    "play": {
+      "path": "assets/characters/pele_race_1970/poses/play.png",
+      "canvas": [
+        418,
+        418
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_play240",
+          "pivot": [
+            213.5,
+            411
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              84
+            ],
+            [
+              268,
+              84
+            ],
+            [
+              257,
+              149
+            ],
+            [
+              244,
+              166
+            ],
+            [
+              227,
+              205
+            ],
+            [
+              226,
+              246
+            ],
+            [
+              418,
+              260
+            ],
+            [
+              418,
+              418
+            ],
+            [
+              0,
+              418
+            ]
+          ]
+        },
+        {
+          "track": "cast_play240joint",
+          "pivot": [
+            245,
+            190
+          ],
+          "parent": "cast_play240",
+          "mask": [
+            [
+              225,
+              197
+            ],
+            [
+              244,
+              160
+            ],
+            [
+              257,
+              149
+            ],
+            [
+              268,
+              84
+            ],
+            [
+              418,
+              84
+            ],
+            [
+              418,
+              260
+            ],
+            [
+              226,
+              246
+            ]
+          ]
+        }
+      ]
+    },
+    "sip": {
+      "path": "assets/characters/pele_race_1970/poses/sip.png",
+      "canvas": [
+        418,
+        418
+      ],
+      "anchors": {
+        "straw": [
+          212,
+          120
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_sip540",
+          "pivot": [
+            188.0,
+            411
+          ],
+          "parent": null,
+          "mask": null
+        },
+        {
+          "track": "cast_sip660",
+          "pivot": [
+            188.0,
+            411
+          ],
+          "parent": null,
+          "mask": null
+        },
+        {
+          "track": "cast_sip720",
+          "pivot": [
+            188.0,
+            411
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "tap": {
+      "path": "assets/characters/pele_race_1970/poses/tap.png",
+      "canvas": [
+        418,
+        420
+      ],
+      "anchors": {
+        "hip": [
+          221,
+          238
+        ],
+        "knee": [
+          276,
+          291
+        ],
+        "ankle": [
+          310,
+          353
+        ],
+        "ball": [
+          393,
+          333,
+          39
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_tap562",
+          "pivot": [
+            184,
+            411
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              269
+            ],
+            [
+              285,
+              283
+            ],
+            [
+              256,
+              310
+            ],
+            [
+              218,
+              420
+            ],
+            [
+              0,
+              420
+            ]
+          ]
+        },
+        {
+          "track": "cast_tap562joint",
+          "pivot": [
+            276,
+            295
+          ],
+          "parent": "cast_tap562",
+          "mask": [
+            [
+              251,
+              303
+            ],
+            [
+              285,
+              283
+            ],
+            [
+              418,
+              269
+            ],
+            [
+              418,
+              420
+            ],
+            [
+              221,
+              420
+            ]
+          ]
+        }
+      ]
+    },
+    "heel": {
+      "path": "assets/characters/pele_race_1970/poses/heel.png",
+      "canvas": [
+        418,
+        420
+      ],
+      "anchors": {
+        "hip": [
+          201,
+          227
+        ],
+        "knee": [
+          185,
+          296
+        ],
+        "ankle": [
+          247,
+          308
+        ],
+        "ball": [
+          307,
+          329,
+          39
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_heel680",
+          "pivot": [
+            165,
+            410
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              273
+            ],
+            [
+              208,
+              284
+            ],
+            [
+              208,
+              316
+            ],
+            [
+              202,
+              333
+            ],
+            [
+              202,
+              420
+            ],
+            [
+              0,
+              420
+            ]
+          ]
+        },
+        {
+          "track": "cast_heel680joint",
+          "pivot": [
+            202,
+            302
+          ],
+          "parent": "cast_heel680",
+          "mask": [
+            [
+              194,
+              290
+            ],
+            [
+              418,
+              273
+            ],
+            [
+              418,
+              420
+            ],
+            [
+              204,
+              420
+            ],
+            [
+              204,
+              330
+            ]
+          ]
+        }
+      ]
+    },
+    "seat": {
+      "path": "assets/characters/pele_race_1970/poses/seat.png",
+      "canvas": [
+        418,
+        416
+      ],
+      "anchors": {
+        "support": [
+          205,
+          281
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_seat975",
+          "pivot": [
+            205,
+            281
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "seatedkick": {
+      "path": "assets/characters/pele_race_1970/poses/seatedkick.png",
+      "canvas": [
+        418,
+        416
+      ],
+      "anchors": {
+        "support": [
+          174,
+          280
+        ],
+        "knee": [
+          246,
+          256
+        ],
+        "ankle": [
+          293,
+          308
+        ],
+        "ball": [
+          375,
+          275,
+          39
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_seatedkick984",
+          "pivot": [
+            174,
+            280
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              250
+            ],
+            [
+              232,
+              250
+            ],
+            [
+              222,
+              282
+            ],
+            [
+              216,
+              416
+            ],
+            [
+              0,
+              416
+            ]
+          ]
+        },
+        {
+          "track": "cast_seatedkick984joint",
+          "pivot": [
+            232,
+            278
+          ],
+          "parent": "cast_seatedkick984",
+          "mask": [
+            [
+              212,
+              269
+            ],
+            [
+              234,
+              250
+            ],
+            [
+              418,
+              250
+            ],
+            [
+              418,
+              416
+            ],
+            [
+              213,
+              416
+            ]
+          ]
+        }
+      ]
+    },
+    "watch": {
+      "path": "assets/characters/pele_race_1970/poses/watch.png",
+      "canvas": [
+        627,
+        639
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_watch792",
+          "pivot": [
+            323.0,
+            631
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "reply": {
+      "path": "assets/characters/pele_race_1970/poses/reply.png",
+      "canvas": [
+        627,
+        639
+      ],
+      "anchors": {
+        "support": [
+          268,
+          417
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_reply900",
+          "pivot": [
+            268,
+            417
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    }
+  }
+}

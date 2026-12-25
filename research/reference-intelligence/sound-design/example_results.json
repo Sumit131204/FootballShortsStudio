@@ -1,0 +1,265 @@
+{
+  "episode": "example-only",
+  "fps": 30,
+  "stage": "scouting only",
+  "cues": [
+    {
+      "scene": "S01",
+      "frame": 0,
+      "end_frame": 28,
+      "intent": "breakthrough",
+      "sound": "crowd",
+      "role": "support",
+      "cause": "The far stand is visible",
+      "listener": "Keeper",
+      "tail": "Run down before boot contact",
+      "start_sec": 0.0,
+      "end_sec": 0.9333,
+      "evidence": "R07",
+      "effect_direction": "Lead with boot contact and let the distant audience answer. Isolate one witness before the final swell.",
+      "score": "Move from light picking to a short original percussion lift after contact. Strip to a pulse for the witness.",
+      "search": {
+        "query": "crowd",
+        "family": "crowd",
+        "state": "audition",
+        "selected": "assets/sound-effects/ronaldo_pele/3022.wav",
+        "search": "distant stadium reaction no commentary",
+        "discovery_only": "https://mixkit.co/free-sound-effects/soccer/",
+        "candidates": [
+          {
+            "path": "assets/sound-effects/ronaldo_pele/3022.wav",
+            "title": "Stadium joy shouting crowd",
+            "heard": "",
+            "sha256": "f289617541c8ba4027345a3b30a277f4be42bb036135847b1e1076ddc981f27c",
+            "seconds": 15.7667,
+            "rights": "reusable effect",
+            "source": "https://mixkit.co/free-sound-effects/soccer/",
+            "terms": "https://mixkit.co/license/modal/sfxFree/",
+            "author": "Mixkit, individual unlisted",
+            "license": "Mixkit Sound Effects Free License",
+            "evidence": null,
+            "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+            "kind": "effect",
+            "tags": [],
+            "matched": [
+              "stadium"
+            ],
+            "duration_check": "check offset and tail"
+          },
+          {
+            "path": "assets/audio/incoming/ronaldo_pele/Stadium Crowd Sound Effects 1 hour.mp3",
+            "title": "Stadium Crowd Sound Effects 1 hour",
+            "heard": "sustained crowd roar",
+            "sha256": "8c64b47518b5843300c6a7c2292fbfa93fc67ff7972ac53c54a2c0e50638e58a",
+            "seconds": 4200.002,
+            "rights": "unverified",
+            "source": null,
+            "terms": null,
+            "author": "unknown",
+            "license": "unverified",
+            "evidence": null,
+            "scope": null,
+            "kind": "effect",
+            "tags": {
+              "major_brand": "mp42",
+              "minor_version": "0",
+              "compatible_brands": "isommp42",
+              "encoder": "Lavf58.29.100"
+            },
+            "matched": [
+              "stadium",
+              "stadium crowd"
+            ],
+            "duration_check": "check offset and tail"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "S01",
+      "frame": 28,
+      "end_frame": 39,
+      "intent": "breakthrough",
+      "sound": "kick",
+      "role": "lead",
+      "cause": "Boot meets ball",
+      "listener": "Keeper",
+      "tail": "Keep the attack and short body",
+      "start_sec": 0.9333,
+      "end_sec": 1.3,
+      "evidence": "R07",
+      "effect_direction": "Lead with boot contact and let the distant audience answer. Isolate one witness before the final swell.",
+      "score": "Move from light picking to a short original percussion lift after contact. Strip to a pulse for the witness.",
+      "search": {
+        "query": "kick",
+        "family": "kick",
+        "state": "audition",
+        "selected": "assets/sound-effects/ronaldo_pele/2108.wav",
+        "search": "single boot leather strike close dry",
+        "discovery_only": "https://mixkit.co/free-sound-effects/soccer/",
+        "candidates": [
+          {
+            "path": "assets/sound-effects/ronaldo_pele/2108.wav",
+            "title": "Soccer ball quick kick",
+            "heard": "",
+            "sha256": "ab761dc7126ca1f0425dbd1b0cea3ccbab71ff156602d0a6953a140b8c55f659",
+            "seconds": 0.93,
+            "rights": "reusable effect",
+            "source": "https://mixkit.co/free-sound-effects/soccer/",
+            "terms": "https://mixkit.co/license/modal/sfxFree/",
+            "author": "Mixkit, individual unlisted",
+            "license": "Mixkit Sound Effects Free License",
+            "evidence": null,
+            "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+            "kind": "effect",
+            "tags": [],
+            "matched": [
+              "soccer ball quick kick"
+            ],
+            "duration_check": "check offset and tail"
+          },
+          {
+            "path": "assets/audio/incoming/ronaldo_pele/FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP.mp3",
+            "title": "FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP",
+            "heard": "low impact with air",
+            "sha256": "ac601d233a4bbd1704add7fca0504d83c7d50638bdebbe967df0326b54ebe5a9",
+            "seconds": 5.596,
+            "rights": "unverified",
+            "source": null,
+            "terms": null,
+            "author": "unknown",
+            "license": "unverified",
+            "evidence": null,
+            "scope": null,
+            "kind": "effect",
+            "tags": {
+              "major_brand": "dash",
+              "minor_version": "0",
+              "compatible_brands": "iso6mp41",
+              "encoder": "Lavf58.29.100"
+            },
+            "matched": [
+              "football kick"
+            ],
+            "duration_check": "check offset and tail"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "S01",
+      "frame": 43,
+      "end_frame": 59,
+      "intent": "contact",
+      "sound": "post",
+      "role": "lead",
+      "cause": "Ball strikes the upright",
+      "listener": "Keeper",
+      "tail": "Ring decays before the glance",
+      "start_sec": 1.4333,
+      "end_sec": 1.9667,
+      "evidence": "R04",
+      "effect_direction": "Distinguish anticipation, contact and the later ruling. Only the actual contact gets the main transient.",
+      "score": "Playful light pulse between attempts. Duck it through contact. Resume only when a new action starts.",
+      "search": {
+        "query": "post",
+        "family": "post",
+        "state": "missing",
+        "selected": null,
+        "search": "hollow goal frame metallic ring",
+        "discovery_only": null,
+        "candidates": []
+      }
+    },
+    {
+      "scene": "S01",
+      "frame": 59,
+      "end_frame": 73,
+      "intent": "alliance",
+      "sound": "quiet",
+      "role": "quiet",
+      "cause": "Keeper and striker notice the rebound together",
+      "listener": "Keeper",
+      "tail": "No carry across the glance",
+      "start_sec": 1.9667,
+      "end_sec": 2.4333,
+      "evidence": "R14",
+      "effect_direction": "Alternate the two answers. Make space at the shared glance. Let a single landing confirm the change.",
+      "score": "Mute all layers",
+      "search": {
+        "query": "quiet",
+        "state": "intentional quiet",
+        "candidates": []
+      }
+    },
+    {
+      "scene": "S01",
+      "frame": 73,
+      "end_frame": 92,
+      "intent": "misfire",
+      "sound": "squeak",
+      "role": "lead",
+      "cause": "Both brake on the indoor floor",
+      "listener": "Keeper",
+      "tail": "End before the cut",
+      "start_sec": 2.4333,
+      "end_sec": 3.0667,
+      "evidence": "R09",
+      "effect_direction": "Introduce one exact object sound and reuse it. Replace it with an unmistakably different state when the fix fails.",
+      "score": "Start dry. Add a small rising texture only when the cost grows. Remove it for the changed signal.",
+      "search": {
+        "query": "squeak",
+        "family": "squeak",
+        "state": "audition",
+        "selected": "assets/sound-effects/bill_pilot/1013.wav",
+        "search": "brief rubber friction squeak",
+        "discovery_only": null,
+        "candidates": [
+          {
+            "path": "assets/sound-effects/bill_pilot/1013.wav",
+            "title": "Rubber fast squeak",
+            "heard": "",
+            "sha256": "508e9476fedec4d8f11126aa92929cafb19e53f00ee6faabc84484db13ea0e46",
+            "seconds": 1.6511,
+            "rights": "reusable effect",
+            "source": "https://mixkit.co/free-sound-effects/squeak/",
+            "terms": "https://mixkit.co/license/modal/sfxFree/",
+            "author": "Mixkit, individual unlisted",
+            "license": "Mixkit Sound Effects Free License",
+            "evidence": null,
+            "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+            "kind": "effect",
+            "tags": [],
+            "matched": [
+              "squeak"
+            ],
+            "duration_check": "check offset and tail"
+          },
+          {
+            "path": "assets/sound-effects/bill_pilot/1016.wav",
+            "title": "Chair seat wood squeak",
+            "heard": "",
+            "sha256": "fd14797733457494de10dfddca8ae4a9a246c1e955656a99ed1dd4ec137558c8",
+            "seconds": 0.6458,
+            "rights": "reusable effect",
+            "source": "https://mixkit.co/free-sound-effects/squeak/",
+            "terms": "https://mixkit.co/license/modal/sfxFree/",
+            "author": "Mixkit, individual unlisted",
+            "license": "Mixkit Sound Effects Free License",
+            "evidence": null,
+            "scope": "Incorporated into finished Shorts only. No standalone redistribution, source bundle or rights registration.",
+            "kind": "effect",
+            "tags": [],
+            "matched": [
+              "squeak"
+            ],
+            "duration_check": "check offset and tail"
+          }
+        ]
+      }
+    }
+  ],
+  "gaps": [
+    43
+  ]
+}

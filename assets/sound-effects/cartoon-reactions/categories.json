@@ -1,0 +1,82 @@
+{
+  "Facial reactions": [
+    "Cartoon gasp",
+    "gulp",
+    "jaw drop",
+    "eye pop"
+  ],
+  "Realization": [
+    "Cartoon realization ding",
+    "surprise sting"
+  ],
+  "Suspicion": [
+    "Suspense pluck",
+    "curious pizzicato"
+  ],
+  "Head movement": [
+    "Short cartoon swish",
+    "quick whoosh"
+  ],
+  "Neck movement": [
+    "Rubber stretch",
+    "elastic stretch",
+    "spring boing"
+  ],
+  "Awkward moments": [
+    "Cricket chirping",
+    "awkward silence"
+  ],
+  "Disappointment": [
+    "Sad trombone",
+    "descending slide whistle"
+  ],
+  "Shock": [
+    "Record scratch",
+    "dramatic sting",
+    "orchestral hit"
+  ],
+  "Anger": [
+    "Cartoon steam whistle",
+    "angry grunt"
+  ],
+  "Movement": [
+    "Cartoon footsteps",
+    "running feet",
+    "skid stop"
+  ],
+  "Physical comedy": [
+    "Bonk",
+    "slap",
+    "cartoon thud",
+    "rubber impact"
+  ],
+  "Falling": [
+    "Descending whistle",
+    "cartoon crash"
+  ],
+  "Celebration": [
+    "Crowd cheer",
+    "party horn",
+    "victory fanfare"
+  ],
+  "Football": [
+    "Ball kick",
+    "net swish",
+    "referee whistle"
+  ],
+  "Meme reactions": [
+    "Vine boom",
+    "bruh",
+    "dramatic boom"
+  ],
+  "Transitions": [
+    "Pop",
+    "whip whoosh",
+    "swoosh"
+  ],
+  "Background music": [
+    "Sneaky pizzicato",
+    "playful orchestral comedy",
+    "light suspense"
+  ]
+}

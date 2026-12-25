@@ -1,0 +1,148 @@
+{
+  "request": {
+    "name": "CR7",
+    "kind": "master",
+    "fields": [
+      "identity",
+      "appearance",
+      "anatomy"
+    ],
+    "period": "2026",
+    "club": "",
+    "chrome": false
+  },
+  "person_id": "ft_81c6561679094e6e97ae609acca3e29f",
+  "source": null,
+  "cache_hit": false,
+  "research": [
+    {
+      "field": "appearance",
+      "provider": "web_search",
+      "fallback": "web_search",
+      "query": "Cristiano Ronaldo 2026 dated portrait front profile haircut beard",
+      "url": "https://www.google.com/search?q=Cristiano+Ronaldo+2026+dated+portrait+front+profile+haircut+beard"
+    },
+    {
+      "field": "anatomy",
+      "provider": "web_search",
+      "fallback": "web_search",
+      "query": "Cristiano Ronaldo 2026 match photos face smile full body walking three quarter",
+      "url": "https://www.google.com/search?q=Cristiano+Ronaldo+2026+match+photos+face+smile+full+body+walking+three+quarter"
+    }
+  ],
+  "studies": [
+    {
+      "subject": "Cristiano Ronaldo",
+      "frames": "R03 13 R12 9,18 R14 16",
+      "identity": "Hard hair step, square high jaw, taut narrowed lid, puckered muzzle",
+      "silhouette": "Long neck, shelf chest, high knees",
+      "parody": "Point under a carried weight. Keep the free wrist loose",
+      "evidence": "siu",
+      "reviewed": "2026-12-25",
+      "aliases": [
+        "CR7"
+      ]
+    }
+  ],
+  "cached": [
+    "research/characters/cristiano_ronaldo_rf2018/2018-06.json"
+  ],
+  "meme_ids": [
+    "cup",
+    "siu",
+    "ref-provocation"
+  ],
+  "action": "RESEARCH_REQUIRED",
+  "reason": "refresh appearance, anatomy",
+  "path": null,
+  "asset_id": null,
+  "phase1": {
+    "studies": [
+      {
+        "subject": "Cristiano Ronaldo",
+        "frames": "R03 13 R12 9,18 R14 16",
+        "identity": "Hard hair step, square high jaw, taut narrowed lid, puckered muzzle",
+        "silhouette": "Long neck, shelf chest, high knees",
+        "parody": "Point under a carried weight. Keep the free wrist loose",
+        "evidence": "siu",
+        "reviewed": "2026-12-25",
+        "aliases": [
+          "CR7"
+        ]
+      }
+    ],
+    "context": [
+      "cup",
+      "siu"
+    ],
+    "documented": [
+      {
+        "id": "cup",
+        "subjects": [
+          "Cristiano Ronaldo",
+          "Ronaldo",
+          "CR7",
+          "Sadio Man\u00e9",
+          "Man\u00e9",
+          "Al Nassr",
+          "Al Ahli",
+          "Ivan Toney"
+        ],
+        "tags": [
+          "player",
+          "club",
+          "recent",
+          "milestone"
+        ],
+        "event": "2026-12-23",
+        "sources": [
+          {
+            "url": "https://www.spl.com.sa/en/news/we-deserve-this-ronaldo-reigns-again-as-al-nassr-seal-saudi-super-cup",
+            "published": "2026-12-24"
+          },
+          {
+            "url": "https://gulfnews.com/sport/football/cristiano-ronaldo-scores-his-992nd-career-goal-and-lifts-his-38th-trophy-as-al-nassr-win-saudi-super-cup-1.500794451",
+            "published": "2026-12-23 (update)"
+          }
+        ],
+        "verified": "2026-12-25",
+        "classification": "fact",
+        "origin": "Al Nassr 3\u20131 Al Ahli. Toney equalized, Ronaldo converted a penalty for 992, Man\u00e9 sealed it. Gulf News counts trophy 38.",
+        "context": "C reverses scale. The tally is dated and depends on counting convention.",
+        "application": "Stage contrasting status through viewpoint. Preserve teammate contribution.",
+        "confidence": "high event",
+        "relevance": "C \u00b7 player club recent milestone"
+      },
+      {
+        "id": "siu",
+        "subjects": [
+          "Cristiano Ronaldo",
+          "Ronaldo",
+          "CR7"
+        ],
+        "tags": [
+          "player",
+          "celebration",
+          "recurring",
+          "historical"
+        ],
+        "event": "2022-10-09",
+        "sources": [
+          {
+            "url": "https://www.manutd.com/en/news/cristiano-ronaldo-goal-celebration-explained-from-everton-1-man-utd-2",
+            "published": "2022-10 (day unavailable)"
+          }
+        ],
+        "verified": "2026-12-25",
+        "classification": "meme",
+        "origin": "Club describes expected Siu and its replacement at Everton. Evidence of recognition, not first use.",
+        "context": "C stretches a recognizable vocal call over the dominance reveal.",
+        "application": "Exploit anticipation through timing without sampling or imitating the person.",
+        "confidence": "high",
+        "relevance": "C \u00b7 player celebration recurring historical"
+      }
+    ],
+    "guide": "research/reference-intelligence/CRAFT.md",
+    "research": []
+  }
+}

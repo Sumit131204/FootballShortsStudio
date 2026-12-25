@@ -1,0 +1,58 @@
+{
+  "id": "ft_d7201dd581b04288b3c33a71635ec1b4",
+  "active_master": null,
+  "assets": [
+    {
+      "name": "Pep Guardiola",
+      "version": "hotel_01",
+      "kind": "pose",
+      "path": "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_01/poses/6df781d2d322a0372d4f74ee49e56591e95ea1d1ea28a9b33f6bd0201367ccae.png",
+      "label": "amusement",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Episode casting studies from supplied sources and prior approved Arsenal designs. See cast/sources.json.",
+      "period": "2026-12",
+      "candidate_original": true,
+      "episode": "united-christmas-hotel-2026",
+      "sha256": "6df781d2d322a0372d4f74ee49e56591e95ea1d1ea28a9b33f6bd0201367ccae",
+      "created": "2026-12-25T12:00:22+00:00",
+      "id": "b3a3797343d54dcb9208d789bbb13662",
+      "status": "V3_CANDIDATE"
+    },
+    {
+      "path": "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_full_02/poses/fd769477d9a6cfcf9fa52ab5235ff8aef849564ecc38916350015ec110d1ce18.png",
+      "sha256": "fd769477d9a6cfcf9fa52ab5235ff8aef849564ecc38916350015ec110d1ce18",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private episode only. No rights to publish inferred.",
+      "source": "cast.png",
+      "name": "Pep Guardiola",
+      "version": "hotel_full_02",
+      "kind": "pose",
+      "label": "amusement",
+      "episode": "united-christmas-hotel-2026",
+      "period": "2026-12",
+      "candidate_original": true,
+      "provenance": "Full length extension of private hotel_01, same creator-supplied source. See cast/sources.json",
+      "created": "2026-12-25T12:33:03+00:00",
+      "id": "0e54697158ac426b8b479a750e4bb38c",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pep Guardiola",
+      "kind": "reference",
+      "path": "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_01/source_references/6b3927e2b34b2d14464193ecdaa191dc5e32f10149fdccfd2afda7f28c014306.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator attached codex-clipboard-0292b069-42bb-45f2-9c92-7ba94f13aed6.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "6b3927e2b34b2d14464193ecdaa191dc5e32f10149fdccfd2afda7f28c014306",
+      "created": "2026-12-25T12:00:21+00:00",
+      "id": "e314c70ef44940aba4f68c42cb683f96",
+      "status": "V3_CANDIDATE"
+    }
+  ]
+}

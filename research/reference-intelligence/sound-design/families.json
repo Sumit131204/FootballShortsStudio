@@ -1,0 +1,245 @@
+{
+  "kick": {
+    "matches": [
+      "soccer ball quick kick",
+      "football kick",
+      "ball strike",
+      "boot strike",
+      "soccer kick",
+      "ball kick",
+      "boot strike"
+    ],
+    "search": "single boot leather strike close dry",
+    "lead": "https://mixkit.co/free-sound-effects/soccer/"
+  },
+  "net": {
+    "matches": [
+      "mesh rustle",
+      "soccer net",
+      "net ripple",
+      "goal net"
+    ],
+    "search": "ball into net short mesh flutter"
+  },
+  "post": {
+    "matches": [
+      "goalpost",
+      "goal post",
+      "crossbar",
+      "post clang",
+      "goalpost clang"
+    ],
+    "search": "hollow goal frame metallic ring"
+  },
+  "whistle": {
+    "matches": [
+      "referee whistle",
+      "ref whistle"
+    ],
+    "search": "single referee whistle football short",
+    "lead": "https://mixkit.co/free-sound-effects/whistle/"
+  },
+  "footstep": {
+    "matches": [
+      "footstep",
+      "grass step",
+      "walking on grass",
+      "running impacts",
+      "running grass",
+      "shoe step",
+      "footsteps",
+      "footfalls"
+    ],
+    "search": "football boots grass steps isolated dry"
+  },
+  "landing": {
+    "matches": [
+      "jump landing",
+      "body fall",
+      "body impact",
+      "falling hit",
+      "landing thump"
+    ],
+    "search": "two feet turf landing short"
+  },
+  "impact": {
+    "matches": [
+      "body impact",
+      "falling hit",
+      "thud",
+      "thump",
+      "landing thump",
+      "body fall"
+    ],
+    "search": "short dry slapstick thud"
+  },
+  "whoosh": {
+    "matches": [
+      "whoosh",
+      "swish",
+      "air swipe",
+      "swipe"
+    ],
+    "search": "single fast soft cloth air pass"
+  },
+  "rumble": {
+    "matches": [
+      "rumble",
+      "low vibration",
+      "deep tremor"
+    ],
+    "search": "distant low rumble building"
+  },
+  "crash": {
+    "matches": [
+      "crash",
+      "glass break",
+      "shatter"
+    ],
+    "search": "isolated brittle object break short decay",
+    "lead": "https://mixkit.co/free-sound-effects/glass/"
+  },
+  "splash": {
+    "matches": [
+      "splash",
+      "water plunge"
+    ],
+    "search": "single medium water splash",
+    "lead": "https://mixkit.co/free-sound-effects/splash/"
+  },
+  "crowd": {
+    "matches": [
+      "stadium",
+      "soccer crowd",
+      "stadium crowd",
+      "football crowd",
+      "stadium roar"
+    ],
+    "search": "distant stadium reaction no commentary",
+    "lead": "https://mixkit.co/free-sound-effects/soccer/"
+  },
+  "gasp": {
+    "matches": [
+      "gasp",
+      "crowd shock"
+    ],
+    "search": "small group gasp nonverbal"
+  },
+  "laugh": {
+    "matches": [
+      "laugh",
+      "cackle",
+      "giggle",
+      "laughter"
+    ],
+    "search": "short natural chuckle isolated",
+    "lead": "https://mixkit.co/free-sound-effects/laugh/"
+  },
+  "sob": {
+    "matches": [
+      "sob",
+      "crying",
+      "whimper"
+    ],
+    "search": "short wordless disappointed sob"
+  },
+  "breath": {
+    "matches": [
+      "breathing",
+      "panting",
+      "exhalation",
+      "sigh",
+      "sigh"
+    ],
+    "search": "exertion breath short close"
+  },
+  "cloth": {
+    "matches": [
+      "cloth",
+      "jersey rustle",
+      "fabric"
+    ],
+    "search": "fabric brush short close"
+  },
+  "paper": {
+    "matches": [
+      "paper slide",
+      "paper rustle",
+      "page turn"
+    ],
+    "search": "thin paper turn dry"
+  },
+  "click": {
+    "matches": [
+      "click",
+      "switch tap"
+    ],
+    "search": "plastic button click dry"
+  },
+  "buzz": {
+    "matches": [
+      "motor buzz",
+      "phone vibration",
+      "electrical buzz"
+    ],
+    "search": "short mechanical vibration"
+  },
+  "beep": {
+    "matches": [
+      "scanner beep",
+      "notification sound",
+      "electronic ping",
+      "notification"
+    ],
+    "search": "single neutral electronic beep"
+  },
+  "knock": {
+    "matches": [
+      "knock",
+      "hard clunk",
+      "wood tap"
+    ],
+    "search": "small hollow wooden knock"
+  },
+  "squeak": {
+    "matches": [
+      "squeak",
+      "creak"
+    ],
+    "search": "brief rubber friction squeak"
+  },
+  "engine": {
+    "matches": [
+      "engine",
+      "motorbike",
+      "scooter"
+    ],
+    "search": "small engine passing outdoor",
+    "lead": "https://mixkit.co/free-sound-effects/engine/"
+  },
+  "ambience": {
+    "matches": [
+      "ambience",
+      "ambient",
+      "room tone"
+    ],
+    "search": "quiet location room tone clean loop"
+  },
+  "commentary": {
+    "matches": [
+      "original commentary"
+    ],
+    "search": "original fictional commentator reaction"
+  },
+  "music": {
+    "matches": [
+      "original score",
+      "original music"
+    ],
+    "search": "original instrumental underscore"
+  },
+  "quiet": {
+    "matches": [],
+    "search": "intentional gap"
+  }
+}

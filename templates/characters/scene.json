@@ -1,0 +1,67 @@
+{
+  "story": "story.md",
+  "fps": 30,
+  "clock": "absolute zero-based frames, held until next event",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0,
+      "end_sec": 0,
+      "camera": "",
+      "interaction": "",
+      "props": [],
+      "characters": [
+        {
+          "name": "",
+          "master": "",
+          "expression_sequence": [
+            [
+              0,
+              "<expression>"
+            ]
+          ],
+          "action_sequence": [
+            [
+              0,
+              "<pose>"
+            ]
+          ],
+          "action": "",
+          "head_direction": "",
+          "eye_gaze": "",
+          "blink": "",
+          "mouth": "",
+          "missing_assets": [],
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "",
+              "path": "",
+              "prompt": ""
+            }
+          ],
+          "expression_states": {
+            "initial": "",
+            "intermediate": [],
+            "final": ""
+          },
+          "action_states": {
+            "initial": "",
+            "intermediate": [],
+            "final": ""
+          },
+          "facial_acting": {
+            "thought": "",
+            "leading_side": "",
+            "connected_response": "",
+            "visible_or_hidden": "",
+            "release": "",
+            "reference_frames": []
+          }
+        }
+      ],
+      "prop_source": ""
+    }
+  ],
+  "blocking_assets": []
+}

@@ -1,0 +1,349 @@
+{
+  "character_id": "cody_gakpo_cafe_2026",
+  "character_name": "Cody Gakpo",
+  "aliases": [
+    "Gakpo"
+  ],
+  "design_standard": "reference-first",
+  "recording_frames": [
+    "A11",
+    "B9"
+  ],
+  "status": "approved",
+  "review_scope": "Internal still-art review for the selected cafe pilot. No motion or release approval.",
+  "master": "assets/characters/cody_gakpo_cafe_2026/master/front.png",
+  "appearance_period": "December 2026",
+  "face_characteristics": "Close curled top, square fade, high forehead, strong brow, rounded nose, dark angular beard.",
+  "outfit": "Teal overshirt with ochre pocket trim and white undershirt",
+  "generation_prompt": "Long cheek plane and defined lower jaw. Dense short tight curls, sharp temple fade. Squarish hairline, long neck, chin beard  held for supplied references\n\nUse supplied player material for identity. Use recording A for legible limbs and silhouette, B for connected cheeks and asymmetrical eyes. Use the approved Ronaldo organic still for confident exterior line and minimal cloth folds, Mbappé for uneven eye compression. A finished seated master becomes the only continuity source. Draw whole heads on a consistent skull and neck pivot with lively tapered ink, flat lit planes and no extra face layers. Travel clothing, no badges, avoid smoothing, perfect symmetry and extra limbs. No full body poses or speech.\n\n**Wirtz / M** · Draw Florian Wirtz, chest-up three-quarter inward right, compact raised shoulders in a claret cream-trimmed zip jacket. Lock the thin bridge, angular chin and irregular fringe. F45–95 left thumb tilts rim, fingers below, one raised left brow then suspicious lower lid, mouth pinches opposite as eyes lift at 79. F96–140 left fingers shield the leather edge, eyes catch card first, shoulder unlocks and palm turns to pass. F243–299 right hand at bottle waist, elbow drives lift by 264, compress at 267. Left cheek lifts into a narrow victorious grin toward his teammate.\n\n**Gakpo / M and G** · Draw Cody Gakpo, taller upright neck and rolled shoulders, three-quarter inward left, deep petrol overshirt with ochre pocket trim. Preserve the dark crown contour and beard taper. F45–95 shift food into right cheek, compress right lid and settle the jaw in three keys while left hand offers the bottle. F96–140 right index touches cup and left fingers draw blue card. G close F198–242 drop eyes, arrest half chew at 205, stagger lid close at 218, eyes left at 228, chin after at 235. Preserve trapped cheek volume through disbelief. M return, concede with a nod at 278, lift card by left wrist at 286 into a reluctant half-smile.\n\n**T / hands only** · W left sleeve and hand push at 6 and release folder at 156. G right fork arrives at 18, lifts at 23, later right fingertips brake folder at 171. Left card meets lower reader at 180. Separate rear palm and front fingertips. Draw contact, compression and release with distinct wrist angles. Check handedness at each cut. No people or player artwork generated for this package apart from the anonymous server sleeve and hand accessory.\n",
+  "author": "FootballShortsStudio using OpenAI imagegen",
+  "generation_method": "Shared UEFA portrait as likeness guide, original drawn heads, seated contact sheets and transparent sprite packing",
+  "license": "Original generated artwork under applicable account terms. Portrait reference excluded from reuse. No release clearance.",
+  "reference": {
+    "link": "https://chatgpt.com/s/i_6b2d317f14d48191b749f39dc0b0b1bf",
+    "file": "episodes/never-pass-him-the-bill/phase_c/gakpo.jpg",
+    "sha256": "8f4929364fb7ad6c6ce10e7d70581159e949cab0188da29d14271bddbc1b5fd1",
+    "season": "2026/27",
+    "origin": "UEFA via user-selected ChatGPT shared image. Research and likeness only."
+  },
+  "expression_library": {
+    "bite": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/bite.png",
+    "chew": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/chew.png",
+    "heavy": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/heavy.png",
+    "polite": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/polite.png",
+    "sheepish": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/sheepish.png",
+    "shock": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/shock.png",
+    "side": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/side.png",
+    "smug": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/smug.png",
+    "squeeze": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/squeeze.png"
+  },
+  "pose_library": {
+    "carry": "assets/characters/cody_gakpo_cafe_2026/poses/carry.png",
+    "eat": "assets/characters/cody_gakpo_cafe_2026/poses/eat.png",
+    "lower": "assets/characters/cody_gakpo_cafe_2026/poses/lower.png",
+    "offer": "assets/characters/cody_gakpo_cafe_2026/poses/offer.png",
+    "pay": "assets/characters/cody_gakpo_cafe_2026/poses/pay.png",
+    "pin": "assets/characters/cody_gakpo_cafe_2026/poses/pin.png",
+    "point": "assets/characters/cody_gakpo_cafe_2026/poses/point.png",
+    "rest": "assets/characters/cody_gakpo_cafe_2026/poses/rest.png",
+    "salute": "assets/characters/cody_gakpo_cafe_2026/poses/salute.png",
+    "tap": "assets/characters/cody_gakpo_cafe_2026/poses/tap.png",
+    "trap": "assets/characters/cody_gakpo_cafe_2026/poses/trap.png"
+  },
+  "sequences": {
+    "pilot": "assets/characters/cody_gakpo_cafe_2026/rig/pilot.json"
+  },
+  "rig": {
+    "stage": [
+      600,
+      760
+    ],
+    "head_canvas": [
+      344,
+      366
+    ],
+    "neck": [
+      300,
+      365
+    ],
+    "head_origin": [
+      129,
+      93
+    ],
+    "overrides": {
+      "eat": {
+        "head_origin": [
+          103,
+          93
+        ],
+        "front": "episodes/never-pass-him-the-bill/phase_c/fork_tip.png",
+        "xy": [
+          178,
+          356
+        ]
+      }
+    },
+    "origin": "Native pixels from upper left, active arm shoulder elbow wrist, whole drawings for grip changes.",
+    "body": {
+      "offer": {
+        "atlas": "poses",
+        "rect": [
+          522,
+          105,
+          564,
+          390
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            178,
+            450
+          ],
+          [
+            85,
+            620
+          ],
+          [
+            122,
+            609
+          ]
+        ],
+        "contact": [
+          169,
+          619
+        ]
+      },
+      "point": {
+        "atlas": "poses",
+        "rect": [
+          514,
+          548,
+          572,
+          392
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            161,
+            432
+          ],
+          [
+            82,
+            586
+          ],
+          [
+            159,
+            519
+          ]
+        ],
+        "contact": [
+          260,
+          601
+        ]
+      },
+      "salute": {
+        "atlas": "poses",
+        "rect": [
+          544,
+          971,
+          542,
+          440
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            445,
+            429
+          ],
+          [
+            541,
+            581
+          ],
+          [
+            538,
+            465
+          ]
+        ],
+        "contact": [
+          530,
+          355
+        ]
+      },
+      "eat": {
+        "atlas": "bridges",
+        "rect": [
+          515,
+          110,
+          571,
+          390
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            170,
+            441
+          ],
+          [
+            86,
+            610
+          ],
+          [
+            88,
+            520
+          ]
+        ],
+        "contact": [
+          110,
+          444
+        ]
+      },
+      "rest": {
+        "atlas": "bridges",
+        "rect": [
+          532,
+          539,
+          554,
+          377
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            177,
+            422
+          ],
+          [
+            108,
+            608
+          ],
+          [
+            201,
+            624
+          ]
+        ],
+        "contact": [
+          253,
+          622
+        ]
+      },
+      "lower": {
+        "atlas": "bridges",
+        "rect": [
+          530,
+          1000,
+          556,
+          415
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            437,
+            430
+          ],
+          [
+            530,
+            577
+          ],
+          [
+            505,
+            598
+          ]
+        ],
+        "contact": [
+          476,
+          639
+        ]
+      }
+    },
+    "overhead": {
+      "pin": {
+        "wrist": [
+          204,
+          136
+        ],
+        "tines": [
+          141,
+          377
+        ]
+      },
+      "carry": {
+        "wrist": [
+          303,
+          122
+        ],
+        "tines": [
+          146,
+          317
+        ]
+      },
+      "trap": {
+        "reader": [
+          538,
+          366
+        ],
+        "brace": [
+          138,
+          444
+        ],
+        "card": [
+          749,
+          471
+        ]
+      },
+      "tap": {
+        "reader": [
+          538,
+          366
+        ],
+        "brace": [
+          138,
+          444
+        ],
+        "card": [
+          589,
+          545
+        ]
+      },
+      "pay": {
+        "reader": [
+          538,
+          366
+        ],
+        "brace": [
+          138,
+          444
+        ],
+        "card": [
+          589,
+          545
+        ]
+      }
+    },
+    "depth": [
+      "room and chairs",
+      "seated body",
+      "table foreground",
+      "drawn arm and held prop contact",
+      "whole head",
+      "bite tip if eating",
+      "near salt"
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+[
+  {
+    "id": "clasico",
+    "subjects": [
+      "Raphinha",
+      "Real Madrid",
+      "Barcelona",
+      "FC Barcelona",
+      "El Clásico"
+    ],
+    "tags": [
+      "rivalry",
+      "player",
+      "club",
+      "historical"
+    ],
+    "event": "2025-01-12 and 2026-01-11",
+    "sources": [
+      {
+        "url": "https://www.fcbarcelona.com/en/news/4197675/o-rei-raphinha-man-of-the-match-in-the-final",
+        "published": "2025-01-12"
+      },
+      {
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4432663/raphinha-super-cup-final-man-of-the-match/featured",
+        "published": "2026-01-11"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "fact",
+    "origin": "Two goals in each of two Super Cup finals against Madrid.",
+    "context": "A makes an opponent’s recurring success inescapable. No match date inferred from the screen.",
+    "application": "Let a rival anticipate bad news from an innocuous cue.",
+    "confidence": "high",
+    "relevance": "A · rivalry player club historical"
+  },
+  {
+    "id": "madrid",
+    "subjects": [
+      "Kylian Mbappé",
+      "Mbappé",
+      "Jude Bellingham",
+      "Bellingham",
+      "Antonio Rüdiger",
+      "Rüdiger",
+      "Vinícius Júnior",
+      "Vini Jr",
+      "Real Madrid"
+    ],
+    "tags": [
+      "player",
+      "club",
+      "historical"
+    ],
+    "event": "2025-04-08 and 2025-12-07",
+    "sources": [
+      {
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-contra-el-arsenal-08-04-2025",
+        "published": "2025-04-08"
+      },
+      {
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-contra-el-celta-07-12-2025",
+        "published": "2025-12-07"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "fact",
+    "origin": "All four named together in April XI. December XI shows the attacking trio.",
+    "context": "A shirt backs and silhouette support recognition. The domestic scenes and crying are invented.",
+    "application": "Assign distinct resistance thresholds to teammates.",
+    "confidence": "high roster, medium scene inference",
+    "relevance": "A · player club historical"
+  },
+  {
+    "id": "strand",
+    "subjects": [
+      "Frank Ilett",
+      "The United Strand",
+      "Manchester United"
+    ],
+    "tags": [
+      "supporter",
+      "recurring",
+      "viral",
+      "historical"
+    ],
+    "event": "2024-10",
+    "sources": [
+      {
+        "url": "https://prod.beinsports.com/en-us/soccer/premier-league/articles/who-is-the-united-strand-2026-08-25",
+        "published": "2026-08-25"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "meme",
+    "origin": "Fan pledged to avoid haircuts until five consecutive United wins.",
+    "context": "Hair length visualizes waiting. Challenge status requires a fresh check. B identification probable.",
+    "application": "Use accumulated change as a timekeeper. Avoid copying the ticket device.",
+    "confidence": "high origin",
+    "relevance": "Hair · supporter recurring viral historical"
+  },
+  {
+    "id": "drop",
+    "subjects": [
+      "Ruben Amorim",
+      "Manchester United",
+      "Man United"
+    ],
+    "tags": [
+      "manager",
+      "club",
+      "interview",
+      "historical"
+    ],
+    "event": "2024-12-30",
+    "sources": [
+      {
+        "url": "https://www.premierleague.com/en/news/4213811",
+        "published": "2024-12-31"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "fact",
+    "origin": "After the Newcastle defeat Amorim acknowledged relegation danger.",
+    "context": "Context for B anxiety only. Twentieth place and a Championship ticket are fictional.",
+    "application": "Make status anxiety visible in who avoids a public result.",
+    "confidence": "high",
+    "relevance": "Context · manager club interview historical"
+  },
+  {
+    "id": "united",
+    "subjects": [
+      "Bruno Fernandes",
+      "Diogo Dalot",
+      "Matheus Cunha",
+      "Manchester United"
+    ],
+    "tags": [
+      "player",
+      "club",
+      "historical"
+    ],
+    "event": "2025-07 and 2025-12-08",
+    "sources": [
+      {
+        "url": "https://www.manutd.com/en/news/lineups-wolves-v-man-utd-8-december-2025",
+        "published": "2025-12-08"
+      },
+      {
+        "url": "https://www.manutd.com/en/news/diogo-dalot-changes-shirt-numbers-at-man-utd",
+        "published": "2025-07 (day unavailable)"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "fact",
+    "origin": "Dalot switched to 2. Fernandes captained the side against Wolves. Cunha assigned 10.",
+    "context": "B central teeth suggest Bruno, shorts strengthen Dalot reading. Other likenesses need corroboration.",
+    "application": "Contrast the spokesperson’s posture with the crowd’s.",
+    "confidence": "high context",
+    "relevance": "B · player club historical"
+  },
+  {
+    "id": "ensemble",
+    "subjects": [
+      "Joshua Zirkzee",
+      "Lisandro Martínez",
+      "Harry Maguire",
+      "Manchester United"
+    ],
+    "tags": [
+      "player",
+      "historical"
+    ],
+    "event": "2026-01-11",
+    "sources": [
+      {
+        "url": "https://www.manutd.com/en/news/match-report-man-utd-v-brighton-emirates-fa-cup-11-january-2026",
+        "published": "2026-01-11"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "uncertain",
+    "origin": "Brighton tie provides squad context, including Martínez and Zirkzee.",
+    "context": "B horned, compact and broad figures are hypotheses. No confirmation of these three IDs.",
+    "application": "Use different weight and height responses. Do not treat inferred gags as player lore.",
+    "confidence": "low",
+    "relevance": "B · player historical"
+  },
+  {
+    "id": "portraits",
+    "subjects": [
+      "Erik ten Hag",
+      "Jim Ratcliffe",
+      "Glazer family",
+      "Manchester United"
+    ],
+    "tags": [
+      "manager",
+      "club",
+      "historical"
+    ],
+    "event": "2024-10-28 and 2023-12-24",
+    "sources": [
+      {
+        "url": "https://www.manutd.com/en/news/man-utd-official-club-statement-on-erik-ten-hag-28-oct",
+        "published": "2024-10-28"
+      },
+      {
+        "url": "https://www.manutd.com/en/news/man-utd-reaches-agreement-for-sir-jim-ratcliffe-to-acquire-25-per-cent-shareholding?os=io",
+        "published": "2023-12-24"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "uncertain",
+    "origin": "Manager departure and ownership agreement give context.",
+    "context": "B bald portrait may be Ten Hag and G marked pair may be Glazers. Santa identity unresolved.",
+    "application": "Quiet hierarchy cues for repeat viewers.",
+    "confidence": "low",
+    "relevance": "B · manager club historical"
+  },
+  {
+    "id": "cup",
+    "subjects": [
+      "Cristiano Ronaldo",
+      "Ronaldo",
+      "CR7",
+      "Sadio Mané",
+      "Mané",
+      "Al Nassr",
+      "Al Ahli",
+      "Ivan Toney"
+    ],
+    "tags": [
+      "player",
+      "club",
+      "recent",
+      "milestone"
+    ],
+    "event": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://www.spl.com.sa/en/news/we-deserve-this-ronaldo-reigns-again-as-al-nassr-seal-saudi-super-cup",
+        "published": "2026-12-24"
+      },
+      {
+        "url": "https://gulfnews.com/sport/football/cristiano-ronaldo-scores-his-992nd-career-goal-and-lifts-his-38th-trophy-as-al-nassr-win-saudi-super-cup-1.500794451",
+        "published": "2026-12-23 (update)"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "fact",
+    "origin": "Al Nassr 3–1 Al Ahli. Toney equalized, Ronaldo converted a penalty for 992, Mané sealed it. Gulf News counts trophy 38.",
+    "context": "C reverses scale. The tally is dated and depends on counting convention.",
+    "application": "Stage contrasting status through viewpoint. Preserve teammate contribution.",
+    "confidence": "high event",
+    "relevance": "C · player club recent milestone"
+  },
+  {
+    "id": "greens",
+    "subjects": [
+      "Francisco Trincão",
+      "Ivan Toney",
+      "Galeno",
+      "Al Ahli"
+    ],
+    "tags": [
+      "player",
+      "recent"
+    ],
+    "event": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://www.101greatgoals.com/football/al-ahli-v-al-nassr-confirmed-team-news-stream-line-ups-as-ronaldo-starts-seeking-goal-992/",
+        "published": "2026-12-23"
+      },
+      {
+        "url": "https://www.spl.com.sa/en/news/we-deserve-this-ronaldo-reigns-again-as-al-nassr-seal-saudi-super-cup",
+        "published": "2026-12-24"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "uncertain",
+    "origin": "Line-up reporting and opponent context.",
+    "context": "Two green figures could include Toney and Trincão. No legible names.",
+    "application": "Use group identity only until confirmed.",
+    "confidence": "low",
+    "relevance": "Two · player recent"
+  },
+  {
+    "id": "siu",
+    "subjects": [
+      "Cristiano Ronaldo",
+      "Ronaldo",
+      "CR7"
+    ],
+    "tags": [
+      "player",
+      "celebration",
+      "recurring",
+      "historical"
+    ],
+    "event": "2022-10-09",
+    "sources": [
+      {
+        "url": "https://www.manutd.com/en/news/cristiano-ronaldo-goal-celebration-explained-from-everton-1-man-utd-2",
+        "published": "2022-10 (day unavailable)"
+      }
+    ],
+    "verified": "2026-12-25",
+    "classification": "meme",
+    "origin": "Club describes expected Siu and its replacement at Everton. Evidence of recognition, not first use.",
+    "context": "C stretches a recognizable vocal call over the dominance reveal.",
+    "application": "Exploit anticipation through timing without sampling or imitating the person.",
+    "confidence": "high",
+    "relevance": "C · player celebration recurring historical"
+  }
+]

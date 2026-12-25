@@ -1,0 +1,1051 @@
+{
+  "title": "Ronaldo vs Pelé • The Never-Ending Race",
+  "fps": 30,
+  "duration_sec": 40,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0.0,
+      "end_sec": 1.2,
+      "duration_sec": 1.2,
+      "start_frame": 0,
+      "end_frame_exclusive": 36,
+      "duration_frames": 36,
+      "background_id": "room",
+      "direction": {
+        "composition": "9:16 medium shelf · both handles stop at gap, eyes to lens",
+        "positions": "R centre, gaze up right",
+        "angles": "medium shelf locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "both handles stop at gap, eyes to lens",
+        "expressions": "R:lift",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "cup board cabinet",
+        "reveal": "F18 One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up.",
+        "transition": "Cut F36 on  eyes to lens",
+        "cues": "cup:16 / speech captions only, top clear",
+        "purpose": "One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up."
+      },
+      "keys": "R:lift",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up.",
+          "keys": [
+            [
+              0,
+              "lift"
+            ]
+          ],
+          "cause": "both handles stop at gap, eyes to lens",
+          "passing_frame": 9,
+          "response_frame": 18,
+          "hold": [
+            30,
+            36
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S02",
+      "start_sec": 1.2,
+      "end_sec": 3.0,
+      "duration_sec": 1.8,
+      "start_frame": 36,
+      "end_frame_exclusive": 90,
+      "duration_frames": 54,
+      "background_id": "room",
+      "direction": {
+        "composition": "9:16 low full · bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+        "positions": "R centre, gaze up right",
+        "angles": "low full locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+        "expressions": "R:dip jump siuuu hero",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "cup board",
+        "reveal": "F61 Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell.",
+        "transition": "Cut F90 on  asymmetric jaw drops",
+        "cues": "brass:0 crowd:0 air:7 siuuu:8 plant:25 cup:30 / speech captions only, top clear",
+        "purpose": "Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell."
+      },
+      "keys": "R:dip jump siuuu hero",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell.",
+          "keys": [
+            [
+              36,
+              "dip"
+            ],
+            [
+              47,
+              "jump"
+            ],
+            [
+              61,
+              "siuuu"
+            ],
+            [
+              71,
+              "hero"
+            ]
+          ],
+          "cause": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+          "passing_frame": 48,
+          "response_frame": 61,
+          "hold": [
+            84,
+            90
+          ],
+          "intensity": "exaggerated"
+        }
+      ]
+    },
+    {
+      "scene_id": "S03",
+      "start_sec": 3.0,
+      "end_sec": 6.0,
+      "duration_sec": 3.0,
+      "start_frame": 90,
+      "end_frame_exclusive": 180,
+      "duration_frames": 90,
+      "background_id": "room",
+      "direction": {
+        "composition": "9:16 insert to chest · buzz freezes wrists, set base flat then release, phone to sky",
+        "positions": "R centre, gaze up right",
+        "angles": "insert to chest locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "buzz freezes wrists, set base flat then release, phone to sky",
+        "expressions": "R:lower confusion up",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "phone cup bench",
+        "reveal": "F106 BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there.",
+        "transition": "Cut F180 on  phone to sky",
+        "cues": "buzz:0 cup:22 / speech captions only, top clear",
+        "purpose": "BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there."
+      },
+      "keys": "R:lower confusion up",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there.",
+          "keys": [
+            [
+              90,
+              "lower"
+            ],
+            [
+              122,
+              "confusion"
+            ],
+            [
+              151,
+              "up"
+            ]
+          ],
+          "cause": "buzz freezes wrists, set base flat then release, phone to sky",
+          "passing_frame": 98,
+          "response_frame": 106,
+          "hold": [
+            174,
+            180
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S04",
+      "start_sec": 6.0,
+      "end_sec": 8.0,
+      "duration_sec": 2.0,
+      "start_frame": 180,
+      "end_frame_exclusive": 240,
+      "duration_frames": 60,
+      "background_id": "heaven",
+      "direction": {
+        "composition": "9:16 wide low · inside boot nudges right, glove misses low, turn 1 to 2",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "wide low locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "inside boot nudges right, glove misses low, turn 1 to 2",
+        "expressions": "P:roll G:set dive",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "football practice_goal counter two wisp",
+        "reveal": "F225 Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+        "transition": "Cut F240 on  turn 1 to 2",
+        "cues": "wind:0 kick:9 dive:24 net:30 click:45 / speech captions only, top clear",
+        "purpose": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2."
+      },
+      "keys": "P:roll G:set dive",
+      "acting_beats": [
+        {
+          "actor": "Pelé",
+          "intent": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+          "keys": [
+            [
+              180,
+              "roll"
+            ]
+          ],
+          "cause": "inside boot nudges right, glove misses low, turn 1 to 2",
+          "passing_frame": 202,
+          "response_frame": 225,
+          "hold": [
+            234,
+            240
+          ],
+          "intensity": "moderate"
+        },
+        {
+          "actor": "Angel goalkeeper",
+          "intent": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+          "keys": [
+            [
+              180,
+              "set"
+            ],
+            [
+              202,
+              "dive"
+            ]
+          ],
+          "cause": "inside boot nudges right, glove misses low, turn 1 to 2",
+          "passing_frame": 202,
+          "response_frame": 225,
+          "hold": [
+            234,
+            240
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S05",
+      "start_sec": 8.0,
+      "end_sec": 11.0,
+      "duration_sec": 3.0,
+      "start_frame": 240,
+      "end_frame_exclusive": 330,
+      "duration_frames": 90,
+      "background_id": "heaven",
+      "direction": {
+        "composition": "9:16 medium two · smile at keeper, chin dips to line, second pass exits right",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "medium two locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "smile at keeper, chin dips to line, second pass exits right",
+        "expressions": "P:play roll G:dive nod",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "football practice_goal two",
+        "reveal": "F300 Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+        "transition": "Cut F330 on  second pass exits right",
+        "cues": "counts:0 cloud:55 kick:77 / speech captions only, top clear",
+        "purpose": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame."
+      },
+      "keys": "P:play roll G:dive nod",
+      "acting_beats": [
+        {
+          "actor": "Pelé",
+          "intent": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+          "keys": [
+            [
+              240,
+              "play"
+            ],
+            [
+              307,
+              "roll"
+            ]
+          ],
+          "cause": "smile at keeper, chin dips to line, second pass exits right",
+          "passing_frame": 270,
+          "response_frame": 300,
+          "hold": [
+            324,
+            330
+          ],
+          "intensity": "moderate"
+        },
+        {
+          "actor": "Angel goalkeeper",
+          "intent": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+          "keys": [
+            [
+              240,
+              "dive"
+            ],
+            [
+              294,
+              "nod"
+            ]
+          ],
+          "cause": "smile at keeper, chin dips to line, second pass exits right",
+          "passing_frame": 270,
+          "response_frame": 300,
+          "hold": [
+            324,
+            330
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S06",
+      "start_sec": 11.0,
+      "end_sec": 12.6,
+      "duration_sec": 1.6,
+      "start_frame": 330,
+      "end_frame_exclusive": 378,
+      "duration_frames": 48,
+      "background_id": "room",
+      "direction": {
+        "composition": "9:16 phone insert · thumb arrests below 23 DEC 2026 on hat trick alert",
+        "positions": "R centre, gaze up right",
+        "angles": "phone insert locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "thumb arrests below 23 DEC 2026 on hat trick alert",
+        "expressions": "R:phone",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "hat",
+        "reveal": "F352 Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date.",
+        "transition": "Cut F378 on thumb arrests below 23 DEC 2026 on hat trick alert",
+        "cues": "buzz:0 / speech captions only, top clear",
+        "purpose": "Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date."
+      },
+      "keys": "R:phone",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date.",
+          "keys": [
+            [
+              330,
+              "phone"
+            ]
+          ],
+          "cause": "thumb arrests below 23 DEC 2026 on hat trick alert",
+          "passing_frame": 341,
+          "response_frame": 352,
+          "hold": [
+            372,
+            378
+          ],
+          "intensity": "subtle"
+        }
+      ]
+    },
+    {
+      "scene_id": "S07",
+      "start_sec": 12.6,
+      "end_sec": 16.0,
+      "duration_sec": 3.4,
+      "start_frame": 378,
+      "end_frame_exclusive": 480,
+      "duration_frames": 102,
+      "background_id": "room",
+      "direction": {
+        "composition": "9:16 chest to full · portrait to ceiling, pocket then hook laces and exit right",
+        "positions": "R centre, gaze up right",
+        "angles": "chest to full locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "portrait to ceiling, pocket then hook laces and exit right",
+        "expressions": "R:up pocket boots",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "portrait phone boots",
+        "reveal": "F422 He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out.",
+        "transition": "Cut F480 on  pocket then hook laces and exit right",
+        "cues": "steps:75 / speech captions only, top clear",
+        "purpose": "He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out."
+      },
+      "keys": "R:up pocket boots",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out.",
+          "keys": [
+            [
+              378,
+              "up"
+            ],
+            [
+              426,
+              "pocket"
+            ],
+            [
+              449,
+              "boots"
+            ]
+          ],
+          "cause": "portrait to ceiling, pocket then hook laces and exit right",
+          "passing_frame": 400,
+          "response_frame": 422,
+          "hold": [
+            474,
+            480
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S08",
+      "start_sec": 16.0,
+      "end_sec": 18.0,
+      "duration_sec": 2.0,
+      "start_frame": 480,
+      "end_frame_exclusive": 540,
+      "duration_frames": 60,
+      "background_id": "training",
+      "direction": {
+        "composition": "9:16 wide side · left plant, right instep drives through centre, net bows",
+        "positions": "R centre, gaze up right",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "left plant, right instep drives through centre, net bows",
+        "expressions": "R:run shoot",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "cones football practice_goal",
+        "reveal": "F525 Training cones. Ronaldo runs hard and drives a ball into the practice net.",
+        "transition": "Cut F540 on  net bows",
+        "cues": "day:0 steps:0 kick:36 net:45 / speech captions only, top clear",
+        "purpose": "Training cones. Ronaldo runs hard and drives a ball into the practice net."
+      },
+      "keys": "R:run shoot",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "Training cones. Ronaldo runs hard and drives a ball into the practice net.",
+          "keys": [
+            [
+              480,
+              "run"
+            ],
+            [
+              516,
+              "shoot"
+            ]
+          ],
+          "cause": "left plant, right instep drives through centre, net bows",
+          "passing_frame": 502,
+          "response_frame": 525,
+          "hold": [
+            534,
+            540
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S09",
+      "start_sec": 18.0,
+      "end_sec": 20.0,
+      "duration_sec": 2.0,
+      "start_frame": 540,
+      "end_frame_exclusive": 600,
+      "duration_frames": 60,
+      "background_id": "heaven",
+      "direction": {
+        "composition": "9:16 wide side · straw stays at lip as open boot redirects right, gloves extend, four",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "straw stays at lip as open boot redirects right, gloves extend, four",
+        "expressions": "P:sip tap G:dive",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "coconut football practice_goal two four",
+        "reveal": "F586 Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+        "transition": "Cut F600 on  four",
+        "cues": "sip:0 kick:22 dive:31 ding:46 / speech captions only, top clear",
+        "purpose": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding."
+      },
+      "keys": "P:sip tap G:dive",
+      "acting_beats": [
+        {
+          "actor": "Pelé",
+          "intent": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+          "keys": [
+            [
+              540,
+              "sip"
+            ],
+            [
+              562,
+              "tap"
+            ]
+          ],
+          "cause": "straw stays at lip as open boot redirects right, gloves extend, four",
+          "passing_frame": 563,
+          "response_frame": 586,
+          "hold": [
+            594,
+            600
+          ],
+          "intensity": "exaggerated"
+        },
+        {
+          "actor": "Angel goalkeeper",
+          "intent": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+          "keys": [
+            [
+              540,
+              "dive"
+            ]
+          ],
+          "cause": "straw stays at lip as open boot redirects right, gloves extend, four",
+          "passing_frame": 563,
+          "response_frame": 586,
+          "hold": [
+            594,
+            600
+          ],
+          "intensity": "exaggerated"
+        }
+      ]
+    },
+    {
+      "scene_id": "S10",
+      "start_sec": 20.0,
+      "end_sec": 22.0,
+      "duration_sec": 2.0,
+      "start_frame": 600,
+      "end_frame_exclusive": 660,
+      "duration_frames": 60,
+      "background_id": "training",
+      "direction": {
+        "composition": "9:16 wide side · weight over planted foot, second strike then hands on knees",
+        "positions": "R centre, gaze up right",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "weight over planted foot, second strike then hands on knees",
+        "expressions": "R:shoot spent",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "cones football practice_goal",
+        "reveal": "F645 A soaked Ronaldo drags himself upright and hammers another. He folds over his knees.",
+        "transition": "Cut F660 on  second strike then hands on knees",
+        "cues": "kick:18 net:27 pant:33 / speech captions only, top clear",
+        "purpose": "A soaked Ronaldo drags himself upright and hammers another. He folds over his knees."
+      },
+      "keys": "R:shoot spent",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "A soaked Ronaldo drags himself upright and hammers another. He folds over his knees.",
+          "keys": [
+            [
+              600,
+              "shoot"
+            ],
+            [
+              636,
+              "spent"
+            ]
+          ],
+          "cause": "weight over planted foot, second strike then hands on knees",
+          "passing_frame": 622,
+          "response_frame": 645,
+          "hold": [
+            654,
+            660
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S11",
+      "start_sec": 22.0,
+      "end_sec": 24.0,
+      "duration_sec": 2.0,
+      "start_frame": 660,
+      "end_frame_exclusive": 720,
+      "duration_frames": 60,
+      "background_id": "heaven",
+      "direction": {
+        "composition": "9:16 wide side · heel flick right, keeper down, five with straw still",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "heel flick right, keeper down, five with straw still",
+        "expressions": "P:heel G:kneel",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "coconut football practice_goal four five",
+        "reveal": "F705 Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+        "transition": "Cut F720 on  five with straw still",
+        "cues": "sip:0 kick:20 ding:45 / speech captions only, top clear",
+        "purpose": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved."
+      },
+      "keys": "P:heel G:kneel",
+      "acting_beats": [
+        {
+          "actor": "Pelé",
+          "intent": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+          "keys": [
+            [
+              660,
+              "heel"
+            ]
+          ],
+          "cause": "heel flick right, keeper down, five with straw still",
+          "passing_frame": 682,
+          "response_frame": 705,
+          "hold": [
+            714,
+            720
+          ],
+          "intensity": "moderate"
+        },
+        {
+          "actor": "Angel goalkeeper",
+          "intent": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+          "keys": [
+            [
+              660,
+              "kneel"
+            ]
+          ],
+          "cause": "heel flick right, keeper down, five with straw still",
+          "passing_frame": 682,
+          "response_frame": 705,
+          "hold": [
+            714,
+            720
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S12",
+      "start_sec": 24.0,
+      "end_sec": 27.0,
+      "duration_sec": 3.0,
+      "start_frame": 720,
+      "end_frame_exclusive": 810,
+      "duration_frames": 90,
+      "background_id": "heaven",
+      "direction": {
+        "composition": "9:16 medium line · pull cuffs one by one, drop at line, leave right, eyes follow late",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "medium line locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+        "expressions": "G:first peel drop walk P:sip watch",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "gloves practice_goal five",
+        "reveal": "F792 The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+        "transition": "Cut F810 on  eyes follow late",
+        "cues": "drop:30 drop:43 cloud:56 / speech captions only, top clear",
+        "purpose": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes."
+      },
+      "keys": "G:first peel drop walk P:sip watch",
+      "acting_beats": [
+        {
+          "actor": "Angel goalkeeper",
+          "intent": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+          "keys": [
+            [
+              720,
+              "first"
+            ],
+            [
+              752,
+              "peel"
+            ],
+            [
+              763,
+              "drop"
+            ],
+            [
+              776,
+              "walk"
+            ]
+          ],
+          "cause": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+          "passing_frame": 756,
+          "response_frame": 792,
+          "hold": [
+            804,
+            810
+          ],
+          "intensity": "moderate"
+        },
+        {
+          "actor": "Pelé",
+          "intent": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+          "keys": [
+            [
+              720,
+              "sip"
+            ],
+            [
+              792,
+              "watch"
+            ]
+          ],
+          "cause": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+          "passing_frame": 756,
+          "response_frame": 792,
+          "hold": [
+            804,
+            810
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S13",
+      "start_sec": 27.0,
+      "end_sec": 30.0,
+      "duration_sec": 3.0,
+      "start_frame": 810,
+      "end_frame_exclusive": 900,
+      "duration_frames": 90,
+      "background_id": "training",
+      "direction": {
+        "composition": "9:16 low close · raise chin to clouds while knees support hands, hold last 15",
+        "positions": "R centre, gaze up right",
+        "angles": "low close locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "raise chin to clouds while knees support hands, hold last 15",
+        "expressions": "R:call",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "cones",
+        "reveal": "F818 Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty.",
+        "transition": "Cut F900 on  hold last 15",
+        "cues": "retired:0 / speech captions only, top clear",
+        "purpose": "Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty."
+      },
+      "keys": "R:call",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty.",
+          "keys": [
+            [
+              810,
+              "call"
+            ]
+          ],
+          "cause": "raise chin to clouds while knees support hands, hold last 15",
+          "passing_frame": 814,
+          "response_frame": 818,
+          "hold": [
+            894,
+            900
+          ],
+          "intensity": "exaggerated"
+        }
+      ]
+    },
+    {
+      "scene_id": "S14",
+      "start_sec": 30.0,
+      "end_sec": 32.5,
+      "duration_sec": 2.5,
+      "start_frame": 900,
+      "end_frame_exclusive": 975,
+      "duration_frames": 75,
+      "background_id": "seat",
+      "direction": {
+        "composition": "9:16 high medium · look down left, corner curls up, cloud supports thighs",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "high medium locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "look down left, corner curls up, cloud supports thighs",
+        "expressions": "P:reply seat",
+        "foreground": "cloud lip",
+        "midground": "seated ledge",
+        "background": "distant mint pitch",
+        "props": "football practice_goal gloves",
+        "reveal": "F916 On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**",
+        "transition": "Cut F975 on  cloud supports thighs",
+        "cues": "earth:0 / speech captions only, top clear",
+        "purpose": "On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**"
+      },
+      "keys": "P:reply seat",
+      "acting_beats": [
+        {
+          "actor": "Pelé",
+          "intent": "On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**",
+          "keys": [
+            [
+              900,
+              "reply"
+            ],
+            [
+              971,
+              "seat"
+            ]
+          ],
+          "cause": "look down left, corner curls up, cloud supports thighs",
+          "passing_frame": 908,
+          "response_frame": 916,
+          "hold": [
+            969,
+            975
+          ],
+          "intensity": "subtle"
+        }
+      ]
+    },
+    {
+      "scene_id": "S15",
+      "start_sec": 32.5,
+      "end_sec": 34.0,
+      "duration_sec": 1.5,
+      "start_frame": 975,
+      "end_frame_exclusive": 1020,
+      "duration_frames": 45,
+      "background_id": "seat",
+      "direction": {
+        "composition": "9:16 wide side · knee hinge sends ball off lip, six after line",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "knee hinge sends ball off lip, six after line",
+        "expressions": "P:seatedkick",
+        "foreground": "cloud lip",
+        "midground": "seated ledge",
+        "background": "distant mint pitch",
+        "props": "football practice_goal five gloves last",
+        "reveal": "F1009 Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six.",
+        "transition": "Cut F1020 on  six after line",
+        "cues": "kick:9 net:26 click:34 / speech captions only, top clear",
+        "purpose": "Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six."
+      },
+      "keys": "P:seatedkick",
+      "acting_beats": [
+        {
+          "actor": "Pelé",
+          "intent": "Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six.",
+          "keys": [
+            [
+              975,
+              "seatedkick"
+            ]
+          ],
+          "cause": "knee hinge sends ball off lip, six after line",
+          "passing_frame": 992,
+          "response_frame": 1009,
+          "hold": [
+            1014,
+            1020
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S16",
+      "start_sec": 34.0,
+      "end_sec": 35.5,
+      "duration_sec": 1.5,
+      "start_frame": 1020,
+      "end_frame_exclusive": 1065,
+      "duration_frames": 45,
+      "background_id": "training",
+      "direction": {
+        "composition": "9:16 wide low · right boot strike then both heels planted wide, arms back",
+        "positions": "R centre, gaze up right",
+        "angles": "wide low locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "right boot strike then both heels planted wide, arms back",
+        "expressions": "R:shoot inhale",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "football cones practice_goal",
+        "reveal": "F1050 Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air.",
+        "transition": "Cut F1065 on  arms back",
+        "cues": "kick:5 net:13 plant:27 / speech captions only, top clear",
+        "purpose": "Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air."
+      },
+      "keys": "R:shoot inhale",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air.",
+          "keys": [
+            [
+              1020,
+              "shoot"
+            ],
+            [
+              1047,
+              "inhale"
+            ]
+          ],
+          "cause": "right boot strike then both heels planted wide, arms back",
+          "passing_frame": 1035,
+          "response_frame": 1050,
+          "hold": [
+            1059,
+            1065
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S17",
+      "start_sec": 35.5,
+      "end_sec": 36.5,
+      "duration_sec": 1.0,
+      "start_frame": 1065,
+      "end_frame_exclusive": 1095,
+      "duration_frames": 30,
+      "background_id": "training",
+      "direction": {
+        "composition": "9:16 insert · cloud badge six interrupts before shout, thumb clear",
+        "positions": "R centre, gaze up right",
+        "angles": "insert locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "cloud badge six interrupts before shout, thumb clear",
+        "expressions": "R:phone",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "six",
+        "reveal": "F1068 BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6.",
+        "transition": "Cut F1095 on  thumb clear",
+        "cues": "buzz:0 / speech captions only, top clear",
+        "purpose": "BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6."
+      },
+      "keys": "R:phone",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6.",
+          "keys": [
+            [
+              1065,
+              "phone"
+            ]
+          ],
+          "cause": "cloud badge six interrupts before shout, thumb clear",
+          "passing_frame": 1066,
+          "response_frame": 1068,
+          "hold": [
+            1089,
+            1095
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    },
+    {
+      "scene_id": "S18",
+      "start_sec": 36.5,
+      "end_sec": 38.8,
+      "duration_sec": 2.3,
+      "start_frame": 1095,
+      "end_frame_exclusive": 1164,
+      "duration_frames": 69,
+      "background_id": "training",
+      "direction": {
+        "composition": "9:16 tight face · jaw closes, eyes alone move upward then freeze",
+        "positions": "R centre, gaze up right",
+        "angles": "tight face locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "jaw closes, eyes alone move upward then freeze",
+        "expressions": "R:deadpan",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "none",
+        "reveal": "F1116 His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence.",
+        "transition": "Cut F1164 on  eyes alone move upward then freeze",
+        "cues": "silent / speech captions only, top clear",
+        "purpose": "His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence."
+      },
+      "keys": "R:deadpan",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence.",
+          "keys": [
+            [
+              1095,
+              "deadpan"
+            ]
+          ],
+          "cause": "jaw closes, eyes alone move upward then freeze",
+          "passing_frame": 1105,
+          "response_frame": 1116,
+          "hold": [
+            1158,
+            1164
+          ],
+          "intensity": "subtle"
+        }
+      ]
+    },
+    {
+      "scene_id": "S19",
+      "start_sec": 38.8,
+      "end_sec": 40.0,
+      "duration_sec": 1.2,
+      "start_frame": 1164,
+      "end_frame_exclusive": 1200,
+      "duration_frames": 36,
+      "background_id": "training",
+      "direction": {
+        "composition": "9:16 medium low · inhale, fingers cup ball from below, lean into next step",
+        "positions": "R centre, gaze up right",
+        "angles": "medium low locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "inhale, fingers cup ball from below, lean into next step",
+        "expressions": "R:pickup carry",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "football cones",
+        "reveal": "F1186 A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick.",
+        "transition": "Cut F1200 on  lean into next step",
+        "cues": "pant:0 steps:22 / speech captions only, top clear",
+        "purpose": "A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick."
+      },
+      "keys": "R:pickup carry",
+      "acting_beats": [
+        {
+          "actor": "Cristiano Ronaldo",
+          "intent": "A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick.",
+          "keys": [
+            [
+              1164,
+              "pickup"
+            ],
+            [
+              1186,
+              "carry"
+            ]
+          ],
+          "cause": "inhale, fingers cup ball from below, lean into next step",
+          "passing_frame": 1175,
+          "response_frame": 1186,
+          "hold": [
+            1194,
+            1200
+          ],
+          "intensity": "moderate"
+        }
+      ]
+    }
+  ]
+}

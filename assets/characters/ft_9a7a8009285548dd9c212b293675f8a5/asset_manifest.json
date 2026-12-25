@@ -1,0 +1,93 @@
+{
+  "id": "ft_9a7a8009285548dd9c212b293675f8a5",
+  "active_master": null,
+  "assets": [
+    {
+      "name": "Erling Haaland",
+      "version": "hotel_01",
+      "kind": "pose",
+      "path": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/poses/d0a7c34763335ce6896d5dd076364842c580102b5d4a7a9c8947438ea825e31f.png",
+      "label": "anticipation",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Episode casting studies from supplied sources and prior approved Arsenal designs. See cast/sources.json.",
+      "period": "2026-12",
+      "candidate_original": true,
+      "episode": "united-christmas-hotel-2026",
+      "sha256": "d0a7c34763335ce6896d5dd076364842c580102b5d4a7a9c8947438ea825e31f",
+      "created": "2026-12-25T12:00:22+00:00",
+      "id": "5e7c3296a40e450d99746bc47c33f83e",
+      "status": "V3_CANDIDATE"
+    },
+    {
+      "name": "Erling Haaland",
+      "version": "hotel_01",
+      "kind": "pose",
+      "path": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/poses/41f2a3d4497045d61c4aad813b6861fcfbde553e7d66cede82c09adaa07bfde6.png",
+      "label": "laughter",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Episode casting studies from supplied sources and prior approved Arsenal designs. See cast/sources.json.",
+      "period": "2026-12",
+      "candidate_original": true,
+      "episode": "united-christmas-hotel-2026",
+      "sha256": "41f2a3d4497045d61c4aad813b6861fcfbde553e7d66cede82c09adaa07bfde6",
+      "created": "2026-12-25T12:00:22+00:00",
+      "id": "b1bac0d7ad704894933e1752cef7aaf3",
+      "status": "V3_CANDIDATE"
+    },
+    {
+      "path": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_full_02/poses/bb3c70078932d6cb1e1e995db4ed7ba6f6d643bd8ad320b03db030f63b3ceebf.png",
+      "sha256": "bb3c70078932d6cb1e1e995db4ed7ba6f6d643bd8ad320b03db030f63b3ceebf",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private episode only. No rights to publish inferred.",
+      "source": "third.png",
+      "name": "Erling Haaland",
+      "version": "hotel_full_02",
+      "kind": "pose",
+      "label": "anticipation",
+      "episode": "united-christmas-hotel-2026",
+      "period": "2026-12",
+      "candidate_original": true,
+      "provenance": "Full length extension of private hotel_01, same creator-supplied source. See cast/sources.json",
+      "created": "2026-12-25T12:33:03+00:00",
+      "id": "26c868577ae442f78341073d19846ffa",
+      "status": "V3_CANDIDATE"
+    },
+    {
+      "path": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_full_02/poses/7a310bdaa9d41c792d0d573a17d2e99c50580696607ee14f6785579949454bff.png",
+      "sha256": "7a310bdaa9d41c792d0d573a17d2e99c50580696607ee14f6785579949454bff",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private episode only. No rights to publish inferred.",
+      "source": "third.png",
+      "name": "Erling Haaland",
+      "version": "hotel_full_02",
+      "kind": "pose",
+      "label": "laughter",
+      "episode": "united-christmas-hotel-2026",
+      "period": "2026-12",
+      "candidate_original": true,
+      "provenance": "Full length extension of private hotel_01, same creator-supplied source. See cast/sources.json",
+      "created": "2026-12-25T12:33:03+00:00",
+      "id": "b505e688dd3f4104af8e1d1de298a763",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Erling Haaland",
+      "kind": "reference",
+      "path": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/source_references/f4303ca34d632fcd18ba7db2eb3187112d9051b21e06dc3a16f647e6b193d04f.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator attached codex-clipboard-ba764a7f-7955-442a-a911-bf67c00a9fd6.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "f4303ca34d632fcd18ba7db2eb3187112d9051b21e06dc3a16f647e6b193d04f",
+      "created": "2026-12-25T12:00:21+00:00",
+      "id": "f68ddf57b492485883d8488cbed1df96",
+      "status": "V3_CANDIDATE"
+    }
+  ]
+}

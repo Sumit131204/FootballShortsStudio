@@ -1,0 +1,383 @@
+[
+  {
+    "id": "ref-derby",
+    "subjects": [
+      "AC Milan",
+      "Inter",
+      "Luka Modrić",
+      "Modrić",
+      "Hakan Çalhanoğlu",
+      "Çalhanoğlu",
+      "Christian Pulisic"
+    ],
+    "event": "2026-10-31",
+    "origin": "Milan won 3–1 and reported four successive derby wins. Shirt backs identify the foreground pair. The giant is symbolic.",
+    "context": "Derby dominance survives uneven form. The smaller player barely needs to intervene.",
+    "application": "The smaller player barely needs to intervene.",
+    "reference": "R01",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "derby"
+    ],
+    "sources": [
+      {
+        "url": "https://www.acmilan.com/en/news/articles/serie_a/2026-10-31/ac-milan-wins-the-derby",
+        "published": "2026-10-31"
+      },
+      {
+        "url": "https://www.inter.it/en/news/ac-milan-inter-serie-a-2026-27",
+        "published": "2026-10-31"
+      }
+    ]
+  },
+  {
+    "id": "ref-depleted",
+    "subjects": [
+      "Barcelona",
+      "Manchester City",
+      "Erling Haaland",
+      "Haaland",
+      "Raphinha",
+      "Hansi Flick",
+      "Pedri",
+      "Lamine Yamal"
+    ],
+    "event": "2026-12-08",
+    "origin": "Barcelona won 2–1 after reported injury problems. Do not map the depicted injuries to diagnoses.",
+    "context": "Apparent vulnerability makes the confident invader look foolish. Support equipment conceals agency.",
+    "application": "Support equipment conceals agency.",
+    "reference": "R02",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "depleted"
+    ],
+    "sources": [
+      {
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4620669/fc-barcelona-21-manchester-city-tabletoppers",
+        "published": "2026-12-08"
+      },
+      {
+        "url": "https://www.uefa.com/newsfiles/UCL/2027/2049644_FR.pdf#page=1",
+        "published": "2026-12-08"
+      },
+      {
+        "url": "https://en.as.com/soccer/pedri-injury-update-will-the-barcelona-midfielder-play-against-manchester-city-f202612-n/",
+        "published": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "ref-turnaround",
+    "subjects": [
+      "Barcelona",
+      "Villarreal",
+      "Hansi Flick",
+      "Real Madrid",
+      "Pedri"
+    ],
+    "event": "2026-11-22",
+    "origin": "Barcelona recovered from 0–2 at half time against Villarreal to win 3–2. A similar Levante comeback makes the particular attribution probable.",
+    "context": "Rival fans celebrate too early. The party and banknotes are inventions. Let the world change while witnesses cannot see.",
+    "application": "Let the world change while witnesses cannot see.",
+    "reference": "R03",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "turnaround"
+    ],
+    "sources": [
+      {
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4612769/an-almost-unheard-of-comeback",
+        "published": "2026-11-22"
+      },
+      {
+        "url": "https://www.lavanguardia.com/deportes/futbol/20261122/11690368/barcelona-villarreal-laliga-ea-sports-partido-futbol-hoy-en-directo.html",
+        "published": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "ref-highboot",
+    "subjects": [
+      "Gerard Martín",
+      "Barcelona",
+      "Real Sociedad"
+    ],
+    "event": "2026-12-19",
+    "origin": "A high boot brought a red card after review. No evidence of deliberate martial arts.",
+    "context": "Fan nickname wordplay trades defensive prestige for absurd technique. Contrast preparation with the wrong skill.",
+    "application": "Contrast preparation with the wrong skill.",
+    "reference": "R04",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "highboot"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265090/expulsion-gerard-martin-pierde-derbi.html",
+        "published": "2026-12-19"
+      },
+      {
+        "url": "https://www.mundodeportivo.com/en/20261220/1004265233/gerard-martin-will-receive-only-one-match-ban.html",
+        "published": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "ref-farewell",
+    "subjects": [
+      "David de Gea",
+      "De Gea",
+      "Manchester United",
+      "Fiorentina"
+    ],
+    "event": "2023-07-08 and 2025-08-09",
+    "origin": "United announced his departure after twelve years. A later friendly brought an Old Trafford farewell. No single trigger established.",
+    "context": "Supporter nostalgia makes a former protector recognizable through work. Switch from ridicule to gratitude.",
+    "application": "Switch from ridicule to gratitude.",
+    "reference": "R05",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "farewell"
+    ],
+    "sources": [
+      {
+        "url": "https://www.manutd.com/en/news/david-de-gea-leaves-man-utd-after-12-years-as-number-one-goalkeeper-8-july-2023",
+        "published": "2023-07-08"
+      },
+      {
+        "url": "https://football-italia.net/de-gea-finally-given-old-trafford-farewell/",
+        "published": "2025-08-09"
+      }
+    ]
+  },
+  {
+    "id": "ref-eagle",
+    "subjects": [
+      "Lazio",
+      "Inter",
+      "Gennaro Gattuso",
+      "Gattuso",
+      "Gustav Isaksen",
+      "Lautaro Martínez"
+    ],
+    "event": "2026-12-22",
+    "origin": "Isaksen scored twice as Lazio beat Inter 2–1 in the Supercoppa. Gattuso expressed joy.",
+    "context": "Club animals let a change in power read without speech. The eagle supplies a second answer to the snake.",
+    "application": "The eagle supplies a second answer to the snake.",
+    "reference": "R06",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "eagle"
+    ],
+    "sources": [
+      {
+        "url": "https://images.legaseriea.it/image/private/fl_attachment/prd/yqp93zxvsqmnkktylr9o.pdf#page=1",
+        "published": "2026-12-23"
+      },
+      {
+        "url": "https://www.beinsports.com/en-us/soccer/super-cup-italy/articles/gattuso-filled-with-immense-joy-after-lazio-win-supercoppa-italiana-2026-12-23?v=LK9zBYqTX5Q",
+        "published": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ref-praise",
+    "subjects": [
+      "Jude Bellingham",
+      "Bellingham",
+      "José Mourinho",
+      "Mourinho",
+      "Real Madrid",
+      "PSV"
+    ],
+    "event": "2026-11-24",
+    "origin": "Mourinho rated Bellingham the best midfielder after the PSV match. The commentary montage may span events.",
+    "context": "Turn praise into dependence. The arms-wide stance is readable at both player and monument scales.",
+    "application": "The arms-wide stance is readable at both player and monument scales.",
+    "reference": "R07",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "praise"
+    ],
+    "sources": [
+      {
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-real-madrid-psv-j5-champions-24-11-2026",
+        "published": "2026-11-24"
+      },
+      {
+        "url": "https://www.uefa.com/newsfiles/UCL/2027/2049625_FR.pdf#page=1",
+        "published": "2026-11-24"
+      }
+    ]
+  },
+  {
+    "id": "ref-cabinet",
+    "subjects": [
+      "Real Madrid",
+      "Florentino Pérez",
+      "Barcelona"
+    ],
+    "event": "2026-12-18",
+    "origin": "Reporting marked two years since the last title. The date is a reporting checkpoint. The institutional panic is invented.",
+    "context": "An empty space rebuts an expectation of prizes. Use wear or dust to express elapsed time.",
+    "application": "Use wear or dust to express elapsed time.",
+    "reference": "R08",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "cabinet"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261218/1004264642/real-madrid-cumple-dos-anos-titulos.html?facet=amp",
+        "published": "2026-12-18"
+      },
+      {
+        "url": "https://www.elgrafico.com/futbol/dos-tecnicos-26-partidos-y-ningun-titulo-asi-fue-el-2026-del-real-madrid-en-el-bernabeu-20261214-0001.html",
+        "published": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "ref-bench",
+    "subjects": [
+      "Real Madrid",
+      "Vinícius Júnior",
+      "Vini Jr",
+      "José Mourinho",
+      "Mourinho",
+      "Xabi Alonso",
+      "Florentino Pérez"
+    ],
+    "event": "2026-12-13 and 2026-12-20",
+    "origin": "Crowd reaction and subsequent selection decisions were reported. The Chelsea observer suggests Alonso. No evidence of a medical episode or blame for team results.",
+    "context": "A split in fan opinion becomes competing priorities. Let a witness outside the situation reinterpret it.",
+    "application": "Let a witness outside the situation reinterpret it.",
+    "reference": "R09",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "bench"
+    ],
+    "sources": [
+      {
+        "url": "https://en.as.com/soccer/mourinho-defends-vinicius-after-bernabeu-reaction-its-time-to-leave-him-alone-f202612-n/",
+        "published": "2026-12-14"
+      },
+      {
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-deportivo-real-madrid-j17-liga-20-12-2026",
+        "published": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "ref-london",
+    "subjects": [
+      "Real Madrid",
+      "Arsenal",
+      "Mikel Arteta",
+      "Kylian Mbappé",
+      "Jude Bellingham",
+      "José Mourinho"
+    ],
+    "event": "2026-12-09",
+    "origin": "Madrid won 4–2 at Arsenal. Fan comments discuss lost creativity. The funeral, chase and trophy are fictional.",
+    "context": "European pedigree trumps a premature verdict. Perspective makes the confident host seem tiny.",
+    "application": "Perspective makes the confident host seem tiny.",
+    "reference": "R13",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "london"
+    ],
+    "sources": [
+      {
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-arsenal-real-madrid-j6-champions-09-12-2026",
+        "published": "2026-12-09"
+      },
+      {
+        "url": "https://www.thestar.com.my/sport/football/2026/12/10/soccer-mbappe-double-helps-real-madrid-beat-arsenal-and-seal-last-16-place",
+        "published": "2026-12-10"
+      },
+      {
+        "url": "https://www.reddit.com/r/soccer/comments/1yh217w/post_match_thread_arsenal_24_real_madrid_uefa/",
+        "published": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "ref-provocation",
+    "subjects": [
+      "Ali Al-Bulayhi",
+      "Al Bulayhi",
+      "Lionel Messi",
+      "Messi",
+      "Cristiano Ronaldo",
+      "Ronaldo"
+    ],
+    "event": "2022-11-22 and 2024-04-08",
+    "origin": "Al-Bulayhi confronted Messi at the World Cup and clashed with Ronaldo in the Saudi Super Cup. A Reuters image caption dates the latter April 9. Monday match reporting supports April 8.",
+    "context": "A shared antagonist interrupts the GOAT debate. The alliance and retaliation are entirely fictional.",
+    "application": "The alliance and retaliation are entirely fictional.",
+    "reference": "R14",
+    "classification": "fact",
+    "confidence": "High for documented anchor only. Character motives and clip attribution inferred.",
+    "relevance": "Historical context. Check lineup and current supporter response before use.",
+    "verified": "2026-12-25",
+    "tags": [
+      "reference",
+      "provocation"
+    ],
+    "sources": [
+      {
+        "url": "https://ge.globo.com/futebol/selecoes/argentina/noticia/2022/11/22/jogador-da-arabia-saudita-parte-para-cima-de-messi-no-gol-da-virada-video.ghtml",
+        "published": "2022-11-22"
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/saudi-super-cup-semi-final-al-hilal-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjQ6bmV3c21sX1VQMUVLNDgxT0haRUY",
+        "published": "2024-04-09"
+      },
+      {
+        "url": "https://gulfnews.com/sport/football/al-nassrs-cristiano-ronaldo-red-carded-as-al-hilal-win-saudi-super-cup-semi-final-1.102079976",
+        "published": "2024-04-09"
+      }
+    ]
+  }
+]

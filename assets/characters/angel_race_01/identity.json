@@ -1,0 +1,10 @@
+{
+  "character_id": "angel_race_01",
+  "character_name": "Angel goalkeeper",
+  "appearance_period": "fiction",
+  "status": "candidate",
+  "description": "Stocky, freckled, ginger forelock, violet kit, cream gloves with orange cuffs, gold halo.",
+  "master": "assets/characters/angel_race_01/master/front.png",
+  "reference": "original",
+  "inspection": "episodes/ronaldo-pele-never-ending-race/phase_b/README.md"
+}

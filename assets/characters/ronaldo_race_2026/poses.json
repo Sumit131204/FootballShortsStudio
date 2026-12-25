@@ -1,0 +1,481 @@
+{
+  "lift": {
+    "path": "assets/characters/ronaldo_race_2026/poses/lift.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r1.png",
+    "crop": [
+      0,
+      0,
+      512,
+      479
+    ],
+    "sha256": "f5425e4cc0e580abfda7e2a8755bd9061e01364a6fa2f2cf70ee04c2a66e6f07",
+    "bounds": [
+      157,
+      6,
+      369,
+      467
+    ],
+    "base": [
+      318,
+      466
+    ],
+    "shots": [
+      "S01"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "dip": {
+    "path": "assets/characters/ronaldo_race_2026/poses/dip.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r1.png",
+    "crop": [
+      512,
+      0,
+      1024,
+      479
+    ],
+    "sha256": "ca2fbfa6c5c6963af6beae8a3828de984b86b84f7bb9ff8b6d137864f525968f",
+    "bounds": [
+      107,
+      41,
+      373,
+      452
+    ],
+    "base": [
+      133,
+      451
+    ],
+    "shots": [
+      "S02"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "jump": {
+    "path": "assets/characters/ronaldo_race_2026/poses/jump.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r1.png",
+    "crop": [
+      0,
+      479,
+      512,
+      1025
+    ],
+    "sha256": "e162914423418701581733f6f3f1be90156399ed5358434eb3c1a7c9225c7a8c",
+    "bounds": [
+      141,
+      16,
+      348,
+      524
+    ],
+    "base": [
+      241,
+      523
+    ],
+    "shots": [
+      "S02"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "siuuu": {
+    "path": "assets/characters/ronaldo_race_2026/poses/siuuu.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r1.png",
+    "crop": [
+      512,
+      479,
+      1024,
+      1025
+    ],
+    "sha256": "29654a5b0675bd53c9248f7b2e54bde69a84778c589837886fe181ea8f3c30de",
+    "bounds": [
+      46,
+      10,
+      419,
+      543
+    ],
+    "base": [
+      93,
+      542
+    ],
+    "shots": [
+      "S02"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "lower": {
+    "path": "assets/characters/ronaldo_race_2026/poses/lower.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r1.png",
+    "crop": [
+      0,
+      1025,
+      512,
+      1536
+    ],
+    "sha256": "f50b0c9a1cf226bcb179eabf503a10c811131cd3ea89b229657d1a5cf18f8cc1",
+    "bounds": [
+      123,
+      15,
+      379,
+      498
+    ],
+    "base": [
+      148,
+      497
+    ],
+    "shots": [
+      "S03"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "phone": {
+    "path": "assets/characters/ronaldo_race_2026/poses/phone.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r1.png",
+    "crop": [
+      512,
+      1025,
+      1024,
+      1536
+    ],
+    "sha256": "0e2abe96de2cce4d38a2d0203a69d8138b6f4338dc8bf0676ce2da0d1abf2a38",
+    "bounds": [
+      84,
+      4,
+      327,
+      498
+    ],
+    "base": [
+      143,
+      497
+    ],
+    "shots": [
+      "S06",
+      "S17"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "up": {
+    "path": "assets/characters/ronaldo_race_2026/poses/up.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r2.png",
+    "crop": [
+      0,
+      0,
+      418,
+      416
+    ],
+    "sha256": "d70ec83d287f52c1f4792afa7e886f702ff5c7e3248c4381979d64e6d5de2051",
+    "bounds": [
+      112,
+      18,
+      331,
+      408
+    ],
+    "base": [
+      174,
+      407
+    ],
+    "shots": [
+      "S03",
+      "S07"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "run": {
+    "path": "assets/characters/ronaldo_race_2026/poses/run.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r2.png",
+    "crop": [
+      836,
+      0,
+      1254,
+      416
+    ],
+    "sha256": "e5c4e9d69435c23dbca50c23e216084207212fc84fd5e842afe5016d553edf42",
+    "bounds": [
+      28,
+      34,
+      354,
+      392
+    ],
+    "base": [
+      294,
+      391
+    ],
+    "shots": [
+      "S08"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "shoot": {
+    "path": "assets/characters/ronaldo_race_2026/poses/shoot.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r2.png",
+    "crop": [
+      0,
+      416,
+      418,
+      821
+    ],
+    "sha256": "1405803e0952ac8728b7b1ff96e8e8740925448070a086e62266360ef5433a38",
+    "bounds": [
+      29,
+      22,
+      380,
+      393
+    ],
+    "base": [
+      137,
+      392
+    ],
+    "shots": [
+      "S08",
+      "S10",
+      "S16"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "spent": {
+    "path": "assets/characters/ronaldo_race_2026/poses/spent.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r2.png",
+    "crop": [
+      418,
+      416,
+      836,
+      821
+    ],
+    "sha256": "208d04dfdd9b79b4d9a39b2c3f59cebafb260c66d9b4b6f19d7357304194c0b9",
+    "bounds": [
+      82,
+      56,
+      312,
+      389
+    ],
+    "base": [
+      123,
+      388
+    ],
+    "shots": [
+      "S10"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "call": {
+    "path": "assets/characters/ronaldo_race_2026/poses/call.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r2.png",
+    "crop": [
+      836,
+      416,
+      1254,
+      821
+    ],
+    "sha256": "8e1b9aa6e64b53ad04ecf7ea47ef5d02e62e3e4c5c847bdc3381c2b5b28e994c",
+    "bounds": [
+      56,
+      11,
+      268,
+      390
+    ],
+    "base": [
+      95,
+      389
+    ],
+    "shots": [
+      "S13"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "inhale": {
+    "path": "assets/characters/ronaldo_race_2026/poses/inhale.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r2.png",
+    "crop": [
+      0,
+      821,
+      418,
+      1254
+    ],
+    "sha256": "ca5910294446e322a7f3755821f0f5604c3cfab22a8ee3b92478aec4593502ea",
+    "bounds": [
+      61,
+      18,
+      378,
+      418
+    ],
+    "base": [
+      90,
+      417
+    ],
+    "shots": [
+      "S16"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "deadpan": {
+    "path": "assets/characters/ronaldo_race_2026/poses/deadpan.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r2.png",
+    "crop": [
+      418,
+      821,
+      836,
+      1254
+    ],
+    "sha256": "28d8497e61526f3dbbb1e91b9b56506f29f32767ba4ec846382fa79401e626dd",
+    "bounds": [
+      52,
+      15,
+      328,
+      418
+    ],
+    "base": [
+      81,
+      417
+    ],
+    "shots": [
+      "S18"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "carry": {
+    "path": "assets/characters/ronaldo_race_2026/poses/carry.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/r2.png",
+    "crop": [
+      836,
+      821,
+      1254,
+      1254
+    ],
+    "sha256": "57fd710d73ba68e7211b5533a221b4f0c4064b629cf9ad17f52710908ba5d95c",
+    "bounds": [
+      59,
+      20,
+      305,
+      419
+    ],
+    "base": [
+      236,
+      418
+    ],
+    "shots": [
+      "S19"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "hero": {
+    "path": "assets/characters/ronaldo_race_2026/poses/hero.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/extra.png",
+    "crop": [
+      0,
+      0,
+      512,
+      424
+    ],
+    "sha256": "19d4fad8e8bec893cd107463f1835a0442091b62bb6d43e4cef0ba3120caa210",
+    "bounds": [
+      83,
+      30,
+      459,
+      413
+    ],
+    "base": [
+      271,
+      412
+    ],
+    "shots": [
+      "S02"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "confusion": {
+    "path": "assets/characters/ronaldo_race_2026/poses/confusion.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/extra.png",
+    "crop": [
+      512,
+      0,
+      1024,
+      424
+    ],
+    "sha256": "3ec8d85f588aedc8513667df415e6b1f9b850306e8c868f39561c2098a1f7ed4",
+    "bounds": [
+      76,
+      24,
+      365,
+      415
+    ],
+    "base": [
+      220,
+      414
+    ],
+    "shots": [
+      "S03"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "pocket": {
+    "path": "assets/characters/ronaldo_race_2026/poses/pocket.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/extra.png",
+    "crop": [
+      0,
+      424,
+      512,
+      1007
+    ],
+    "sha256": "a0d4261ca5c9ce5d19f4117d9e9a87e8bbc06cf34048de62efacc840ebb630b3",
+    "bounds": [
+      147,
+      10,
+      384,
+      576
+    ],
+    "base": [
+      181,
+      575
+    ],
+    "shots": [
+      "S07"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "boots": {
+    "path": "assets/characters/ronaldo_race_2026/poses/boots.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/continuity.png",
+    "crop": [
+      0,
+      0,
+      627,
+      615
+    ],
+    "sha256": "8f3f3c6c8e0a6ae96f0ce9ede35b31b1c2bd69e8739a51c2ab22c485510c16f5",
+    "bounds": [
+      90,
+      12,
+      519,
+      605
+    ],
+    "base": [
+      431,
+      604
+    ],
+    "shots": [
+      "S07"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "pickup": {
+    "path": "assets/characters/ronaldo_race_2026/poses/pickup.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/continuity.png",
+    "crop": [
+      627,
+      0,
+      1254,
+      615
+    ],
+    "sha256": "35b26c46885cc1c348c8450647164277c27577e6bc9df97397d8ef9353297ca1",
+    "bounds": [
+      80,
+      60,
+      477,
+      590
+    ],
+    "base": [
+      278,
+      589
+    ],
+    "shots": [
+      "S19"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  }
+}

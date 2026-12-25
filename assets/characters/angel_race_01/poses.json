@@ -1,0 +1,204 @@
+{
+  "set": {
+    "path": "assets/characters/angel_race_01/poses/set.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/keeper.png",
+    "crop": [
+      0,
+      0,
+      428,
+      478
+    ],
+    "sha256": "241985d49cca0d575175076ab4f8d9567af58d797efd2b5aa1d72997b8971da4",
+    "bounds": [
+      29,
+      25,
+      398,
+      467
+    ],
+    "base": [
+      345,
+      466
+    ],
+    "shots": [
+      "S04"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "dive": {
+    "path": "assets/characters/angel_race_01/poses/dive.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/keeper.png",
+    "crop": [
+      428,
+      0,
+      1080,
+      478
+    ],
+    "sha256": "eac6ed7e87af2800efe903788564af10be84f236398e4f43438909747a6419b7",
+    "bounds": [
+      7,
+      41,
+      616,
+      392
+    ],
+    "base": [
+      575,
+      391
+    ],
+    "shots": [
+      "S04",
+      "S05",
+      "S09"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "nod": {
+    "path": "assets/characters/angel_race_01/poses/nod.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/keeper.png",
+    "crop": [
+      1080,
+      0,
+      1536,
+      478
+    ],
+    "sha256": "31a6becd827e6b706bbe33c7a55b7e3025a6b1bf0d1825eb49d3df9fe49f1273",
+    "bounds": [
+      53,
+      18,
+      397,
+      455
+    ],
+    "base": [
+      85,
+      454
+    ],
+    "shots": [
+      "S05"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "kneel": {
+    "path": "assets/characters/angel_race_01/poses/kneel.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/keeper.png",
+    "crop": [
+      0,
+      478,
+      428,
+      1024
+    ],
+    "sha256": "482eda4bee4cf30a4cfa6809ca519abe03b47b5d62ca05a032f3c94a56b99648",
+    "bounds": [
+      73,
+      121,
+      420,
+      524
+    ],
+    "base": [
+      246,
+      523
+    ],
+    "shots": [
+      "S11"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "peel": {
+    "path": "assets/characters/angel_race_01/poses/peel.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/keeper.png",
+    "crop": [
+      428,
+      478,
+      1080,
+      1024
+    ],
+    "sha256": "ce5d869b746daeeed6e3455a6508060eadae79a8c4dadea06164b9fd222cbd77",
+    "bounds": [
+      165,
+      11,
+      500,
+      526
+    ],
+    "base": [
+      209,
+      525
+    ],
+    "shots": [
+      "S12"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "walk": {
+    "path": "assets/characters/angel_race_01/poses/walk.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/keeper.png",
+    "crop": [
+      1080,
+      478,
+      1536,
+      1024
+    ],
+    "sha256": "2b6a82d67d17d3d120ee30a7335411c4f9c3a0967d959dbc5222020e1314de38",
+    "bounds": [
+      40,
+      21,
+      341,
+      526
+    ],
+    "base": [
+      113,
+      525
+    ],
+    "shots": [
+      "S12"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "first": {
+    "path": "assets/characters/angel_race_01/poses/first.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/extra.png",
+    "crop": [
+      0,
+      1007,
+      512,
+      1536
+    ],
+    "sha256": "650b54828bcefb374bb61d0616d872707af1657c9ae9af2b107cc96deef0d2b5",
+    "bounds": [
+      93,
+      8,
+      448,
+      520
+    ],
+    "base": [
+      140,
+      519
+    ],
+    "shots": [
+      "S12"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  },
+  "drop": {
+    "path": "assets/characters/angel_race_01/poses/drop.png",
+    "source": "episodes/ronaldo-pele-never-ending-race/phase_b/extra.png",
+    "crop": [
+      512,
+      1007,
+      1024,
+      1536
+    ],
+    "sha256": "cc73b6939b30a9fbce73968d6a395f8364e0f84ecf97fb552a2dc2e114c1de8c",
+    "bounds": [
+      83,
+      7,
+      398,
+      523
+    ],
+    "base": [
+      358,
+      522
+    ],
+    "shots": [
+      "S12"
+    ],
+    "anchor_space": "local pixels, whole replacement"
+  }
+}

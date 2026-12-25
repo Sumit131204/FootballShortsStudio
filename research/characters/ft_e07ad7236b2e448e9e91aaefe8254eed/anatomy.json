@@ -1,0 +1,34 @@
+[
+  {
+    "checked": "2026-12-25",
+    "period": "2026-27",
+    "finding": "Near-front tilted head. Wide forehead, rounded jaw taper, visible ear rim, gently arched brows, half-lowered lids, broad rounded nose tip, closed lips with fuller lower contour. Chin lifted above a clearly exposed neck. Light and tilt preclude reliable asymmetry or tooth measurements.",
+    "sources": [
+      {
+        "url": "https://www.englandfootball.com/england/mens-senior-team/squad/bukayo-saka",
+        "published": "Undated live profile",
+        "context": "England Football roster and portrait. England debut 2020-10-08. Portrait capture date unknown."
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "finding": "Dark complexion, close narrow cornrows along the scalp, rounded cheeks, clean chin, compact nose and full lips. Compact forward lean from seated hips. Left palm braces while left sock reaches.",
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "published": "2026-12-23",
+        "context": "Arsenal role and period context only. Individual visual observations from user portrait 5f5dbfebc74d"
+      },
+      {
+        "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+        "published": "2026-12-24",
+        "context": "Arsenal role and period context only. Individual visual observations from user portrait 5f5dbfebc74d"
+      }
+    ],
+    "checked": "2026-12-25",
+    "period": "2026-12",
+    "club": "Arsenal"
+  }
+]

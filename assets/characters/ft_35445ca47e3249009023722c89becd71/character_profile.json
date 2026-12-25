@@ -1,0 +1,35 @@
+{
+  "id": "ft_35445ca47e3249009023722c89becd71",
+  "full_name": "Nico Flint",
+  "aliases": [
+    "nico_flint"
+  ],
+  "fictional": true,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T06:06:14+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "nico_flint",
+      "status": "LEGACY",
+      "original_status": "legacy",
+      "identity": "assets/characters/nico_flint/identity.json",
+      "period": null
+    }
+  ],
+  "sources": [],
+  "episodes": [],
+  "research": {},
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "nico_flint": {
+      "face_characteristics": "Rounded jaw, angular nose, heavy brows, three freckles per cheek"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "episode": null,
+    "rows": [
+      {
+        "request": {
+          "name": "Lionel Messi",
+          "kind": "master",
+          "period": "2023",
+          "club": "Inter Miami",
+          "animation": false,
+          "fields": [
+            "identity",
+            "appearance",
+            "anatomy",
+            "kit"
+          ]
+        },
+        "person_id": "ft_231df3535c044aed8348d3de6611a6eb",
+        "source": null,
+        "cache_hit": true,
+        "research": [],
+        "studies": [
+          {
+            "subject": "Lionel Messi",
+            "frames": "R14 16,20,38",
+            "identity": "Soft tall tuft, huge rounded pink nose, brown jaw mass and protruding ear",
+            "silhouette": "Short seated trunk, visible boot studs",
+            "parody": "Thumb to self then nose-first confrontation",
+            "evidence": "ref-provocation",
+            "reviewed": "2026-12-25",
+            "aliases": []
+          }
+        ],
+        "cached": [],
+        "meme_ids": [
+          "ref-provocation"
+        ],
+        "action": "CREATE_NEW_CHARACTER",
+        "reason": "no active V3 design, preserve existing identity",
+        "path": null,
+        "asset_id": null,
+        "player_design": {
+          "subject": "Lionel Messi",
+          "studies": [
+            {
+              "subject": "Lionel Messi",
+              "frames": "R14 16,20,38",
+              "identity": "Soft tall tuft, huge rounded pink nose, brown jaw mass and protruding ear",
+              "silhouette": "Short seated trunk, visible boot studs",
+              "parody": "Thumb to self then nose-first confrontation",
+              "evidence": "ref-provocation",
+              "reviewed": "2026-12-25",
+              "aliases": []
+            }
+          ],
+          "direction": {
+            "basis": "Design proposal informed by R14 16,20,38. Check the period before use.",
+            "compare": "R14 29",
+            "aliases": [
+              "Messi",
+              "Leo Messi",
+              "LM10"
+            ],
+            "direction": "Balance the forelock against the round nose and compact beard. Expose a little ear behind the cheek. Set the elbows close and let the torso follow a nose-led lean. Avoid a stretched upright stance.",
+            "confidence": "study attribution"
+          },
+          "unverified_leads": [],
+          "method": null,
+          "next_step": "Inspect cited frames and verify identity for the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        }
+      }
+    ],
+    "counts": {
+      "CREATE_NEW_CHARACTER": 1
+    },
+    "generation_requests": [
+      {
+        "name": "Lionel Messi",
+        "kind": "master",
+        "period": "2023",
+        "player_design": {
+          "subject": "Lionel Messi",
+          "studies": [
+            {
+              "subject": "Lionel Messi",
+              "frames": "R14 16,20,38",
+              "identity": "Soft tall tuft, huge rounded pink nose, brown jaw mass and protruding ear",
+              "silhouette": "Short seated trunk, visible boot studs",
+              "parody": "Thumb to self then nose-first confrontation",
+              "evidence": "ref-provocation",
+              "reviewed": "2026-12-25",
+              "aliases": []
+            }
+          ],
+          "direction": {
+            "basis": "Design proposal informed by R14 16,20,38. Check the period before use.",
+            "compare": "R14 29",
+            "aliases": [
+              "Messi",
+              "Leo Messi",
+              "LM10"
+            ],
+            "direction": "Balance the forelock against the round nose and compact beard. Expose a little ear behind the cheek. Set the elbows close and let the torso follow a nose-led lean. Avoid a stretched upright stance.",
+            "confidence": "study attribution"
+          },
+          "unverified_leads": [],
+          "method": null,
+          "next_step": "Inspect cited frames and verify identity for the period",
+          "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+        }
+      }
+    ],
+    "research_requests": [],
+    "metrics": {
+      "total": 1,
+      "reusable": 0,
+      "reused": 0,
+      "adapted": 0,
+      "generated": 0,
+      "missing": 1,
+      "cache_hits": 1,
+      "new_research_requests": 0,
+      "duplicate_generation_prevented": 0,
+      "failed_attempts": 0,
+      "reuse_percent": 0.0,
+      "planning_seconds": 0.015,
+      "stage_seconds": null,
+      "generation_calls": null,
+      "credits": null
+    }
+  },
+  {
+    "identity": {
+      "finding": "Lionel Messi, supplied subject",
+      "period": "2023",
+      "club": "Inter Miami",
+      "checked": "2026-12-25",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://www.intermiamicf.com/club/about",
+          "published": "undated club history",
+          "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+        }
+      ]
+    },
+    "appearance": {
+      "finding": "High brushed quiff, cropped sides, close brown beard, right sleeve tattoo",
+      "period": "2023",
+      "club": "Inter Miami",
+      "checked": "2026-12-25",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://www.intermiamicf.com/club/about",
+          "published": "undated club history",
+          "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+        }
+      ]
+    },
+    "anatomy": {
+      "finding": "Compact torso, close elbows and bent legs are caricature choices from R14 16/20/38",
+      "period": "2023",
+      "club": "Inter Miami",
+      "checked": "2026-12-25",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://www.intermiamicf.com/club/about",
+          "published": "undated club history",
+          "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+        }
+      ]
+    },
+    "kit": {
+      "finding": "Pale pink polo, black shoulder stripes, XBTO, Miami badge",
+      "period": "2023",
+      "club": "Inter Miami",
+      "checked": "2026-12-25",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://www.intermiamicf.com/club/about",
+          "published": "undated club history",
+          "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+        }
+      ]
+    }
+  }
+]

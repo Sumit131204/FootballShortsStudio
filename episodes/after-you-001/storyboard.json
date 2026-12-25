@@ -1,0 +1,163 @@
+{
+  "title": "After You",
+  "episode_slug": "after-you-001",
+  "batch": "20261224-170125-459f64",
+  "choice": 5,
+  "aspect_ratio": "9:16",
+  "resolution_preview": [540, 960],
+  "resolution_final": [1080, 1920],
+  "fps": 30,
+  "duration_sec": 29,
+  "total_frames": 870,
+  "fictional_parody": true,
+  "verified_sources": [
+    "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+    "https://www.premierleague.com/en/news/4797670"
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0,
+      "end_sec": 3,
+      "duration_sec": 3,
+      "start_frame": 0,
+      "end_frame": 90,
+      "location": "training_pitch_day",
+      "shot_type": "medium_wide_two_shot",
+      "camera_motion": "steady settle with subtle 1.0->1.04 push",
+      "characters": ["danny_welbeck", "joao_pedro"],
+      "poses": {
+        "danny_welbeck": "step_back_a -> step_back_b",
+        "joao_pedro": "step_back_a -> step_back_b"
+      },
+      "expressions": {
+        "danny_welbeck": "alert -> nervous",
+        "joao_pedro": "alert -> nervous"
+      },
+      "props": ["football", "mannequin_row", "chalk_line"],
+      "caption": "",
+      "audio": "Daylight birds/breeze ambience, turf back-step scuffs, tiny brake squeak",
+      "action_note": "Rolling football splits yellow mannequin line; both Chelsea forwards throw hands up and creep backwards checking boots."
+    },
+    {
+      "scene_id": "S02",
+      "start_sec": 3,
+      "end_sec": 7,
+      "duration_sec": 4,
+      "start_frame": 90,
+      "end_frame": 210,
+      "location": "flashback_blue_wash",
+      "shot_type": "graphic_card_insert",
+      "camera_motion": "card slap-in + micro impact shake at 4.0s and 6.0s",
+      "characters": ["danny_welbeck", "joao_pedro"],
+      "poses": {
+        "danny_welbeck": "flashback_card_48",
+        "joao_pedro": "flashback_card_74"
+      },
+      "expressions": {
+        "danny_welbeck": "silhouette_celebrate_frozen",
+        "joao_pedro": "silhouette_celebrate_frozen"
+      },
+      "props": ["offside_card_welbeck", "offside_card_joao"],
+      "caption": "21 DEC 2026 · CHELSEA 0-2 VILLA",
+      "audio": "Whoosh in, VAR double-beep + stamp thud (4.0s), flip, higher VAR beep + thud (6.0s)",
+      "action_note": "Card 1 stamps WELBECK 48' OFFSIDE! (3-5s); Card 2 stamps JOAO PEDRO 74' OFFSIDE! (5-7s) with red horizontal VAR scanlines."
+    },
+    {
+      "scene_id": "S03",
+      "start_sec": 7,
+      "end_sec": 13,
+      "duration_sec": 6,
+      "start_frame": 210,
+      "end_frame": 390,
+      "location": "training_pitch_day",
+      "shot_type": "medium_two_shot",
+      "camera_motion": "locked two-shot preserving chalk line and both boots",
+      "characters": ["danny_welbeck", "joao_pedro"],
+      "poses": {
+        "danny_welbeck": "stand_neutral -> gesture_after_you",
+        "joao_pedro": "stand_neutral -> hesitate_freeze -> gesture_after_you"
+      },
+      "expressions": {
+        "danny_welbeck": "awkward -> amused",
+        "joao_pedro": "suspicious -> awkward"
+      },
+      "props": ["mannequin_row", "chalk_line"],
+      "caption": "7.5-9.6s: After you. | 10.3-12.6s: No, no — you!",
+      "audio": "0.3s silence (7.0-7.3s), cheeky plucked bass enters, light fabric swooshes",
+      "action_note": "Danny sweeps arm politely offering the run; João blinks, waves off nervously, bows back, and offers Danny the run instead."
+    },
+    {
+      "scene_id": "S04",
+      "start_sec": 13,
+      "end_sec": 20,
+      "duration_sec": 7,
+      "start_frame": 390,
+      "end_frame": 600,
+      "location": "training_pitch_day",
+      "shot_type": "tight_two_shot_to_ball_reveal",
+      "camera_motion": "slight punch-in on 14.9s freeze, gentle tilt/pan tracking departing ball (18-20s)",
+      "characters": ["danny_welbeck", "joao_pedro"],
+      "poses": {
+        "danny_welbeck": "lean_anticipate -> hesitate_freeze -> step_back_a -> step_back_b",
+        "joao_pedro": "lean_anticipate -> hesitate_freeze -> step_back_a -> step_back_b"
+      },
+      "expressions": {
+        "danny_welbeck": "alert -> shocked -> suspicious",
+        "joao_pedro": "alert -> nervous -> awkward"
+      },
+      "props": ["football", "mannequin_row", "chalk_line", "sweat_drop"],
+      "caption": "",
+      "audio": "Ball roll, double brake skid (14.8s), music drop freeze (14.9-15.6s), sneaky pizzicato tiptoes",
+      "action_note": "Both lunge slightly at pass, brake nose-to-nose (sweat drop pops 15.2s), then tiptoe backwards in sync while ball rolls past mannequins."
+    },
+    {
+      "scene_id": "S05",
+      "start_sec": 20,
+      "end_sec": 25,
+      "duration_sec": 5,
+      "start_frame": 600,
+      "end_frame": 750,
+      "location": "training_pitch_goal",
+      "shot_type": "tracking_goal_to_reaction_close",
+      "camera_motion": "track ball into empty net (20-22.5s), whip-cut to close two-shot (22.5-25s)",
+      "characters": ["danny_welbeck", "joao_pedro"],
+      "poses": {
+        "danny_welbeck": "turn_to_goal",
+        "joao_pedro": "turn_to_goal"
+      },
+      "expressions": {
+        "danny_welbeck": "surprised -> shocked -> confused",
+        "joao_pedro": "surprised -> shocked -> confused"
+      },
+      "props": ["football", "practice_goal", "onside_badge"],
+      "caption": "",
+      "audio": "Net swish/plop (21.6s), 0.45s dead silence (22.5-22.95s), gentle ding on ONSIDE stamp (23.6s)",
+      "action_note": "Unattended football calmly enters empty practice net; whip-cut to stunned double-take + playful parody ONSIDE check badge."
+    },
+    {
+      "scene_id": "S06",
+      "start_sec": 25,
+      "end_sec": 29,
+      "duration_sec": 4,
+      "start_frame": 750,
+      "end_frame": 870,
+      "location": "training_pitch_day",
+      "shot_type": "close_medium_two_shot",
+      "camera_motion": "gentle settle holding faces inside mobile safe zone",
+      "characters": ["danny_welbeck", "joao_pedro"],
+      "poses": {
+        "danny_welbeck": "point_goal",
+        "joao_pedro": "applaud_open -> applaud_clap"
+      },
+      "expressions": {
+        "danny_welbeck": "embarrassed -> amused",
+        "joao_pedro": "shocked -> amused"
+      },
+      "props": ["football", "practice_goal"],
+      "caption": "25.2-27.1s: At least he's onside.",
+      "audio": "Dry sting under line, three crisp isolated hand claps (27.3, 27.8, 28.3s), warm tag fade",
+      "action_note": "Danny proudly points at the motionless ball ('At least he's onside.'); João Pedro gives solemn slow applause with approving nod."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file:; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'">
+<title>FootyToons · Character library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#192827;font:15px/1.5 'Segoe UI',sans-serif}header,nav,.row,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{padding:19px 5%;background:#122927;color:white}header strong{font:italic 900 24px Arial;letter-spacing:-1px;color:#d5ff63}header span{margin-left:auto;color:#d9e7e2;font-size:13px}main{width:90%;max-width:1520px;margin:34px auto}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4vw,56px);letter-spacing:-2px;line-height:1.15}h2{letter-spacing:-1px;font-size:28px;margin-top:18px}h3{font-size:17px}p,small{color:#526660}small,.tag{font-size:12px;font-weight:600}
+nav{margin:25px 0 12px;gap:9px}button,select,input{font:inherit;background:white;color:inherit;border:1px solid #cbd4cf;border-radius:9px;padding:10px 13px;max-width:100%}button,select{cursor:pointer}button:hover,a:hover,button.on{background:#d5ff63;color:#112826}input{flex:1;min-width:175px}select{max-width:180px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(224px,100%),1fr));gap:18px;margin:17px 0 30px}
+.card{padding:0;overflow:hidden;text-align:left;border:1px solid #d9dfda;background:white;border-radius:15px;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:box-shadow .15s}
+.card:hover{box-shadow:0 8px 24px #23423a1f;border-color:#83a391;background:white}.pic{width:100%;height:218px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(#fff9,#fff2),#dbe8dd}.card:nth-child(3n+2) .pic{background-color:#ebe1d4}.card:nth-child(3n) .pic{background-color:#dbe4ee}.pic img{width:100%;height:218px;object-fit:contain;padding:12px}.pic b{font:800 21px Arial;color:#62776c}.info{width:100%;padding:14px 16px;overflow-wrap:anywhere}.tag{display:inline-block;background:#eef1eb;padding:3px 8px;border-radius:6px;letter-spacing:.4px;text-transform:uppercase;font-size:10px}.approved{background:#d5ff63}.bad{background:#ffddd1}footer{justify-content:space-between;margin-top:10px}.panel{background:white;border:1px solid #d9dfda;border-radius:14px;padding:20px;margin:14px 0;overflow-wrap:anywhere}.panel p{margin:6px 0}.row{margin:12px 0}a{color:#196653}.detail .pic,.detail img{height:270px}summary{cursor:pointer;font-weight:650}details{margin-top:12px}pre{white-space:pre-wrap;word-break:break-word}.warn{color:#943b1c}.empty{padding:23px 0}#count{font-variant-numeric:tabular-nums}
+</style>
+<header><strong>FOOTYTOONS</strong> Character library <span id="stats">Offline · Loading registry</span></header>
+<main><section id="home"><h1>Studio cast</h1><p>Browse by identity. Open a character to compare designs, check sources or inspect files.</p>
+<nav><input id="search" placeholder="Find a name or alias" aria-label="Find a name or alias"><select id="club" aria-label="Club"></select><select id="nation" aria-label="Nationality"></select><select id="status" aria-label="Approval"></select><select id="expression" aria-label="Expression"></select><select id="version" aria-label="Version"></select><button id="reset">Reset</button></nav>
+<footer><small id="count"></small><small>Legacy designs retain their original review scope.</small></footer><div class="grid" id="cards"></div></section>
+<section id="detail" hidden><button id="back">← All characters</button><div id="bio"></div>
+<nav><select id="type" aria-label="Asset type"></select><select id="edition" aria-label="Design version"></select><button id="compare">Compare masters</button><button id="all">All files</button></nav><div id="results" class="grid detail"></div></section>
+</main><script src="registry.js"></script><script src="browser.js"></script></html>

@@ -1,0 +1,390 @@
+{
+  "id": "20261224-170125-459f64",
+  "status": "selected",
+  "learning": {
+    "updated": "2026-12-24T10:43:55+00:00",
+    "experiments": [],
+    "evidence": []
+  },
+  "stories": [
+    {
+      "title": "You Can Have the Celebration",
+      "category": "Comedy",
+      "incident": "E5",
+      "cast": "Erling Haaland and Enzo Fernández",
+      "leads": [
+        "Erling Haaland",
+        "Enzo Fernández"
+      ],
+      "interaction": "Enzo starts a knee slide for a goal already credited to Haaland. He brakes, walks Erling through the unused finish and sets up the next goal. This time Erling steps aside and lets Enzo finish his slide.",
+      "fan_led": false,
+      "relevance": "Who owns the celebration?",
+      "hook": "Enzo skids on his knees. A giant HAALAND flashes above his puzzled face.",
+      "storyline": "Enzo starts a knee slide for a goal already credited to Haaland. He brakes, walks Erling through the unused finish and sets up the next goal. This time Erling steps aside and lets Enzo finish his slide.",
+      "scenes": [
+        [
+          2,
+          "Enzo skids on his knees. A giant HAALAND flashes above his puzzled face."
+        ],
+        [
+          8,
+          "A tight replay shows the whole ball over the line before Enzo taps it back in. One goal. Enzo looks down at his half-finished slide."
+        ],
+        [
+          15,
+          "Enzo traces the two skid marks and shows Erling the missing bit, a double fist pump. Erling tries it. Enzo adjusts one elbow."
+        ],
+        [
+          23,
+          "Later, Enzo squares across goal. Erling slides in at the back post. HAALAND again. Enzo starts a polite clap."
+        ],
+        [
+          30,
+          "Erling waves the applause away, points to the empty grass and takes up position as a corner flag."
+        ],
+        [
+          34,
+          "“Your slide.” Enzo roars past on both knees. Erling copies the fist pump, checks his elbow and corrects it."
+        ]
+      ],
+      "fiction": "Fictional parody. All dialogue and staged action are invented.",
+      "exaggeration": "Treats a celebration as transferable",
+      "payoff": "The scorer gives his teammate the one part of a goal he can share.",
+      "punchline": "“Your slide.” Then the elbow correction.",
+      "realism": "3 · Exaggerated public football situation",
+      "seconds": 34,
+      "requirements": "New art for both leads. Goal mouth, score graphic, grass tracks, sliding poses, bent elbows and the switch from disbelief to delight. Use short captions for lines and original match ambience if cleared. No voice imitation.",
+      "difficulty": "High",
+      "images": "14–19",
+      "reuse": "No approved lead matches in roster. Reuse timing conventions only.",
+      "blockers": "Public-figure animation requires relevant user-supplied source material for both leads and provider clearance. Check the ball fully clears the line. Separate the fictional slide from the factual finish.",
+      "score": [
+        20,
+        19,
+        15,
+        15,
+        10,
+        10,
+        5,
+        2
+      ],
+      "reasons": [
+        "Wrong name mid-slide",
+        "A celebration needs coaching",
+        "Two distinct touches matter",
+        "Elbow rewards a replay",
+        "Each sets up the other",
+        "Tracks explain the interruption",
+        "Treats a celebration as transferable",
+        "Two slides and a tight line replay"
+      ],
+      "appeal": "Tag the teammate who celebrates every assist like a winner.",
+      "youtube": "You Can Have the Celebration"
+    },
+    {
+      "title": "Save Me a Panel",
+      "category": "Warm comedy",
+      "incident": "E14",
+      "cast": "Alessia Russo and Stina Blackstenius",
+      "leads": [
+        "Alessia Russo",
+        "Stina Blackstenius"
+      ],
+      "interaction": "Russo wants a signature on her hat-trick ball. Blackstenius tries to leave the best space for the scorer. Russo keeps turning it back until Stina sees whose goal the space is for.",
+      "fan_led": false,
+      "relevance": "A hat-trick ball doubles as a comeback souvenir.",
+      "hook": "A marker hovers over a white panel. Russo spins the ball out from under it.",
+      "storyline": "Russo wants a signature on her hat-trick ball. Blackstenius tries to leave the best space for the scorer. Russo keeps turning it back until Stina sees whose goal the space is for.",
+      "scenes": [
+        [
+          2,
+          "A marker hovers over a white panel. Russo spins the ball out from under it."
+        ],
+        [
+          8,
+          "In the tunnel, Blackstenius spots three little goal marks under RUSSO and aims for a narrow seam instead."
+        ],
+        [
+          15,
+          "Russo rotates the big blank panel back. Stina tries the other seam. Another quarter-turn. They exchange a dare-you look."
+        ],
+        [
+          22,
+          "Stina holds the ball still with both palms. Russo lifts her thumb. Beside the big blank panel she’s written GOAL 6."
+        ],
+        [
+          28,
+          "A glimpse of the final kick, then Stina points at herself. Russo nods. Stina signs across the whole panel."
+        ],
+        [
+          32,
+          "Russo studies the enormous signature. Stina offers her the tiny seam."
+        ]
+      ],
+      "fiction": "Fictional parody. All dialogue and staged action are invented.",
+      "exaggeration": "A signature becomes a fight for space",
+      "payoff": "The last goal gets the biggest space on the hat-trick souvenir.",
+      "punchline": "Stina taps the seam. “Plenty of room.”",
+      "realism": "3 · Exaggerated public football situation",
+      "seconds": 32,
+      "requirements": "New art for both leads. Tunnel, rotating ball with legible marks, marker grips, knowing smiles and one scoring silhouette. Use short captions for lines and original match ambience if cleared. No voice imitation.",
+      "difficulty": "Medium",
+      "images": "10–14",
+      "reuse": "No approved lead matches in roster. Reuse timing conventions only.",
+      "blockers": "Public-figure animation requires relevant user-supplied source material for both leads and provider clearance. Keep panel orientation and handwritten numbers clear on mobile.",
+      "score": [
+        18,
+        19,
+        13,
+        15,
+        10,
+        10,
+        5,
+        4
+      ],
+      "reasons": [
+        "Pen keeps missing",
+        "Teasing turns affectionate",
+        "Older European fixture",
+        "Seam switches owners",
+        "Both negotiate credit",
+        "Readable hand blocking",
+        "A signature becomes a fight for space",
+        "One location with hand inserts"
+      ],
+      "appeal": "A comeback goal matters as much as a treble to a teammate.",
+      "youtube": "Save Me a Panel"
+    },
+    {
+      "title": "How Hard Did You Hit It?",
+      "category": "Manager comedy",
+      "incident": "E4",
+      "cast": "Gennaro Gattuso and Gustav Isaksen",
+      "leads": [
+        "Gennaro Gattuso",
+        "Gustav Isaksen"
+      ],
+      "interaction": "Gattuso asks Isaksen to teach him the chip. Every explanation makes the coach swing harder. Isaksen finally gets the touch he wants by asking for the ball back.",
+      "fan_led": false,
+      "relevance": "Can a coach teach the tiny touch that beat a keeper?",
+      "hook": "A ball sails over a tiny practice goal. Isaksen slowly lowers the phone he was filming with.",
+      "storyline": "Gattuso asks Isaksen to teach him the chip. Every explanation makes the coach swing harder. Isaksen finally gets the touch he wants by asking for the ball back.",
+      "scenes": [
+        [
+          2,
+          "A ball sails over a tiny practice goal. Isaksen slowly lowers the phone he was filming with."
+        ],
+        [
+          7,
+          "Gattuso points at a sketch of Isaksen’s cup-final chip on a 2–1 tactics board. “Show me.” Isaksen props the phone up to record."
+        ],
+        [
+          14,
+          "Isaksen slips a ball over a flat keeper cutout. Gattuso copies his feet, winds up and sends the ball out of frame."
+        ],
+        [
+          21,
+          "Isaksen pinches two fingers together. The coach takes a tiny run-up and still blasts it. Both watch it climb."
+        ],
+        [
+          27,
+          "Isaksen gives up and holds out a hand. “Ball, please.” Without looking, Gattuso scoops the spare gently into it."
+        ],
+        [
+          31,
+          "Gattuso freezes. “You got that?” Isaksen checks the phone. Selfie mode. A close-up of his own stunned face."
+        ]
+      ],
+      "fiction": "Fictional parody. All dialogue and staged action are invented.",
+      "exaggeration": "A lesson works by accident",
+      "payoff": "The coach finds the delicate touch the moment the lesson ends.",
+      "punchline": "“You got that?” Isaksen shows the phone in selfie mode. Only his own stunned face.",
+      "realism": "3 · Exaggerated public football situation",
+      "seconds": 31,
+      "requirements": "New art for both leads. Practice goal, keeper cutout, training board, phone screen, ankle inserts and opposing eyebrow beats. Use short captions for lines and original match ambience if cleared. No voice imitation.",
+      "difficulty": "Medium",
+      "images": "12–16",
+      "reuse": "No approved lead matches in roster. Reuse timing conventions only.",
+      "blockers": "Public-figure animation requires relevant user-supplied source material for both leads and provider clearance. Keep the last chip and phone reveal in separate beats.",
+      "score": [
+        19,
+        18,
+        15,
+        13,
+        9,
+        9,
+        4,
+        4
+      ],
+      "reasons": [
+        "Instant overshoot",
+        "Effort defeats finesse",
+        "Cup-winning chip",
+        "Selfie makes a second joke",
+        "Coach becomes pupil",
+        "Ball arcs contrast",
+        "A lesson works by accident",
+        "Match hand and ball positions"
+      ],
+      "appeal": "Every player knows the perfect touch that only happens after the drill.",
+      "youtube": "How Hard Did You Hit It?"
+    },
+    {
+      "title": "One More Minute",
+      "category": "Emotional",
+      "incident": "E10",
+      "cast": "Nadia Nadim and Chandra Davidson",
+      "leads": [
+        "Nadia Nadim",
+        "Chandra Davidson"
+      ],
+      "interaction": "Davidson wants to swap shirts. Nadim needs a minute before she can let go of hers. Davidson waits beside her, still holding out the offer long after the celebrations move away.",
+      "fan_led": false,
+      "relevance": "The winner of the individual award goes out.",
+      "hook": "Two hands grip the same Benfica shirt. Neither pulls.",
+      "storyline": "Davidson wants to swap shirts. Nadim needs a minute before she can let go of hers. Davidson waits beside her, still holding out the offer long after the celebrations move away.",
+      "scenes": [
+        [
+          2,
+          "Two hands grip the same Benfica shirt. Neither pulls."
+        ],
+        [
+          8,
+          "Back at 3–2, Nadim raises two fingers for her two goals. A play-off arrow points to Køge."
+        ],
+        [
+          14,
+          "At 90+5 Davidson’s header makes it 3–3. The arrow changes sides. Nadim’s two fingers slowly close."
+        ],
+        [
+          20,
+          "After the whistle, Davidson offers her shirt. Nadim reaches, then grips her own badge. “One minute?”"
+        ],
+        [
+          27,
+          "Davidson sits down beside her on the grass. The celebrations drift out of focus. The two hands from the opening are still there."
+        ],
+        [
+          34,
+          "Nadim offers her shirt in return. They stand. This time it’s Davidson who holds up one finger. “One more?” Nadim nods. They sit back down, shirts exchanged."
+        ]
+      ],
+      "fiction": "Fictional parody. All dialogue and staged action are invented.",
+      "exaggeration": "The play-off arrow moves instantly to show what a draw means.",
+      "payoff": "The equaliser left them on opposite sides of the draw. Each now asks the other to stay.",
+      "punchline": "“One more?” Nadim nods.",
+      "realism": "4 · An imagined gesture after the final whistle",
+      "seconds": 34,
+      "requirements": "New art for both leads. Two kit layers over base shirts, changing qualification arrow, header silhouette, badge grip, seated profiles and hand close-ups. Use short captions for lines and original match ambience if cleared. No voice imitation.",
+      "difficulty": "High",
+      "images": "14–18",
+      "reuse": "No approved lead matches in roster. Reuse timing conventions only.",
+      "blockers": "Public-figure animation requires relevant user-supplied source material for both leads and provider clearance. Make the qualification change readable. Never imply this exchange actually occurred.",
+      "score": [
+        18,
+        20,
+        13,
+        14,
+        8,
+        9,
+        5,
+        2
+      ],
+      "reasons": [
+        "Unresolved grip",
+        "A pause changes meaning",
+        "Older but decisive qualifier",
+        "Second request closes the loop",
+        "An opponent chooses to wait",
+        "Arrow explains the draw",
+        "Time becomes a gift",
+        "Cloth continuity and restrained acting"
+      ],
+      "appeal": "For anyone who has watched the other team celebrate a draw.",
+      "youtube": "One More Minute"
+    },
+    {
+      "title": "After You",
+      "category": "Training comedy",
+      "incident": "E1",
+      "cast": "Danny Welbeck and João Pedro",
+      "leads": [
+        "Danny Welbeck",
+        "João Pedro"
+      ],
+      "interaction": "After two offside calls Welbeck and João Pedro each insist the other should make the first run in training. Their impeccable manners give the ball a clear path to goal.",
+      "fan_led": false,
+      "relevance": "Two forwards try to stay out of each other’s offside trap.",
+      "hook": "A perfect through ball splits two Chelsea forwards. Both take a step backwards.",
+      "storyline": "After two offside calls Welbeck and João Pedro each insist the other should make the first run in training. Their impeccable manners give the ball a clear path to goal.",
+      "scenes": [
+        [
+          2,
+          "A perfect through ball splits two Chelsea forwards. Both take a step backwards."
+        ],
+        [
+          8,
+          "Two quick memories. WELBECK 48′ and JOÃO PEDRO 74′ each get the same OFFSIDE stamp. Back to training."
+        ],
+        [
+          15,
+          "Behind the mannequin line Danny waves João through. João bows and points Danny forward. Neither crosses."
+        ],
+        [
+          21,
+          "Another pass rolls between them. Both start, catch each other moving and brake nose to nose."
+        ],
+        [
+          26,
+          "They shuffle backwards together as the unattended ball trickles into the empty practice net."
+        ],
+        [
+          29,
+          "Danny points at the ball. “He timed it.” João applauds."
+        ]
+      ],
+      "fiction": "Fictional parody. All dialogue and staged action are invented.",
+      "exaggeration": "Etiquette replaces a VAR rant",
+      "payoff": "The only runner brave enough to go through is the ball.",
+      "punchline": "“He timed it.”",
+      "realism": "3 · Exaggerated public football situation",
+      "seconds": 29,
+      "requirements": "New art for both leads. Training pitch, mannequin line, two memory cards, matched backward steps, braking poses and deadpan applause. Use short captions for lines and original match ambience if cleared. No voice imitation.",
+      "difficulty": "Medium",
+      "images": "10–13",
+      "reuse": "No approved lead matches in roster. Reuse timing conventions only.",
+      "blockers": "Public-figure animation requires relevant user-supplied source material for both leads and provider clearance. Show the ball already travelling when they retreat. The joke is overcaution, not an offside ruling at training.",
+      "score": [
+        18,
+        17,
+        14,
+        13,
+        8,
+        9,
+        4,
+        4
+      ],
+      "reasons": [
+        "Forwards retreat",
+        "Excessive politeness",
+        "Two documented decisions",
+        "Ball takes the credit",
+        "Mutual hesitation",
+        "Backsteps play on mute",
+        "Etiquette replaces a VAR rant",
+        "Simple paired poses"
+      ],
+      "appeal": "Send it to the striker who always wants someone else to go first.",
+      "youtube": "After You"
+    }
+  ],
+  "recommendations": {
+    "overall": "1 · Both goals matter and the elbow correction rewards a second viewing.",
+    "comedy": "1 · Enzo coaches his own replacement.",
+    "emotional": "4 · The second request to stay changes the first.",
+    "easiest": "5 · A locked training angle and two short inserts."
+  },
+  "notes": "**Fictional parody** · Only the dated incidents are factual. All exchanges, props and acting are invented. Scores are subjective creative judgments, never viral probabilities. Five real duos, no fan leads. No channel experiment has sufficient evidence. Cached comparison informed the immediate visual question and reaction timing. No new competitor playback. The earlier fan gestures, chair, captaincy, photo save and sticker collection were excluded. Image counts are planning ranges for new art only.",
+  "rubric": 2,
+  "choice": 5
+}

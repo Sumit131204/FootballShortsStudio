@@ -1,0 +1,45 @@
+{
+  "character_id": "christmas_reporter",
+  "character_name": "Reporter",
+  "master": "assets/characters/christmas_reporter/master/front.png",
+  "role": "Reporter",
+  "status": "legacy",
+  "face_characteristics": "Dark braided high bun, raised brow, brown eyes, hoop earrings and questioning smile",
+  "appearance_period": "Christmas 2026 fiction",
+  "hairstyle": "Dark braided high bun, raised brow, brown eyes, hoop earrings and questioning smile",
+  "outfit": "Yellow jacket, dark shirt",
+  "colour_palette": "Sample isolated master. Keep original warm ink and shading.",
+  "body_proportions": "Upper torso only. Full height and boots unavailable.",
+  "author": "FootballShortsStudio with ImageGen",
+  "license": "Original episode artwork for internal use",
+  "generation_prompt": "Single original hand-inked football cartoon bust. Dark braided high bun, raised brow, brown eyes, hoop earrings and questioning smile. Yellow jacket, dark shirt. Transparent background.",
+  "generation_method": "Crop from existing episode cast atlas",
+  "sources": [
+    "episodes/bruno-christmas-nightmare-001/art/cast.png"
+  ],
+  "research_date": null,
+  "expression_library": {
+    "questioning": "assets/characters/christmas_reporter/master/front.png"
+  },
+  "pose_library": {
+    "bust": "assets/characters/christmas_reporter/master/front.png"
+  },
+  "sequences": {},
+  "rig": {
+    "canvas": [
+      450,
+      989
+    ],
+    "source_crop": [
+      0,
+      0,
+      450,
+      989
+    ],
+    "head_mode": "intact"
+  },
+  "quality": "Partial bust. No new expression accepted.",
+  "animation_readiness": "Position and rotation only",
+  "design_standard": "legacy",
+  "style_reference": false
+}

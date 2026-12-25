@@ -1,0 +1,195 @@
+{
+  "sha256": "af26dc5cd6b9764c3123d8fb4b10f7c4867fe34f86c76a00949be0744539b216",
+  "threshold": 85,
+  "target": -12.0,
+  "tolerance": 4,
+  "peak_limit": -1.0,
+  "scores": {
+    "hook": [
+      6,
+      0,
+      "The red 8 reads against blue snow, but no gift or problem is visible for the first second."
+    ],
+    "story_payoff": [
+      7,
+      3.5,
+      "CHAMPIONSHIP sets up alarm without explaining the stakes. This insert supplies no full resolution."
+    ],
+    "retention": [
+      7,
+      6.33,
+      "The final open mouth persists through 7.97s after the last sound fades. No visible loop cue."
+    ],
+    "animation": [
+      10,
+      2.1,
+      "The box settles by the boot across frames 60-64. The hand connection at release is unclear."
+    ],
+    "identity": [
+      8,
+      4.9,
+      "Brows, beard and red kit carry across the cut. The pose changes sharply."
+    ],
+    "impact": [
+      6,
+      5.4,
+      "The jump to wide eyes sells surprise. The English label carries much of the joke."
+    ],
+    "sound": [
+      3,
+      2.036,
+      "Object transient aligns closely with frame 61. Balance on speakers remains unknown."
+    ],
+    "camera": [
+      4,
+      4.867,
+      "Cut isolates the face effectively but loses the printed cue entirely."
+    ],
+    "originality": [
+      3,
+      3.6,
+      "A league label as a gift is specific. Surprise-box staging is familiar."
+    ],
+    "publishing": [
+      0,
+      7.967,
+      "An eight-second internal test cannot serve as a cleared complete episode."
+    ]
+  },
+  "perspectives": {
+    "casual": "0.00s red kit signals football but leaves the conflict unclear.",
+    "expert": "3.50s the league name suggests a relegation joke without a specific match.",
+    "international": "3.50s English-only text limits the joke across languages.",
+    "newcomer": "4.80s a newcomer sees concern without knowing why this gift matters.",
+    "animation": "2.00-2.13s check whether the fingers visibly release the box.",
+    "comedy": "5.4-7.97s same shocked pose risks holding past the laugh.",
+    "editor": "4.83-4.87s cut lands between the downturned gaze and raised brows.",
+    "mobile": "3.5s small label competes with right-side controls. Test on a phone."
+  },
+  "coverage": {
+    "motion": "NOT_VERIFIED real-time. OpenCV consecutive frame differences over 240 frames peak at frame 146. Inspected frames 0,60-64,144-147,180,239 and 16 samples.",
+    "listening": "NOT_VERIFIED listening. Waveform and decoded levels only.",
+    "retention_plan": "NOT_VERIFIED archived insert has no complete episode comparison.",
+    "mobile": "NOT_VERIFIED hardware playback. Small contact sheet only.",
+    "muted": "NOT_VERIFIED continuous mute playback. Sampled frames show surprise without full context."
+  },
+  "gates": {
+    "assets": [
+      "NOT_VERIFIED",
+      "Legacy isolated test has no live selected package."
+    ],
+    "technical": [
+      "PASS",
+      "Decoded 240 frames 540x960 30 fps AVC AAC. Preview only."
+    ],
+    "facts": [
+      "NOT_VERIFIED",
+      "No real relegation claim verified."
+    ],
+    "identity": [
+      "NOT_VERIFIED",
+      "Sampled identity stable. Full transition review outstanding."
+    ],
+    "rights": [
+      "BLOCKED",
+      "exports/bruno_direction_v3/LICENSES.md restricts this test to internal use."
+    ],
+    "audio": [
+      "NOT_VERIFIED",
+      "No measured overrun. Speaker review and intent of quiet tail unknown."
+    ],
+    "captions": [
+      "NOT_VERIFIED",
+      "Label present. No supplied caption transcript."
+    ],
+    "contacts": [
+      "NOT_VERIFIED",
+      "Release and planted foot need motion review."
+    ],
+    "parody": [
+      "PASS",
+      "Proposed description explicitly marks a fictional gift."
+    ],
+    "disclosure": [
+      "NOT_VERIFIED",
+      "Non-realistic animated imagery. Final audio and disclosure decision pending."
+    ],
+    "file": [
+      "BLOCKED",
+      "Fixture only. 540x960 and 8 seconds."
+    ]
+  },
+  "policy_date": "2026-12-24",
+  "checked_urls": [
+    "https://support.google.com/youtube/answer/1311392?hl=en",
+    "https://support.google.com/youtube/answer/14328491?hl=en",
+    "https://support.google.com/youtube/answer/2801973?hl=en",
+    "https://support.google.com/youtube/answer/2802268?hl=en",
+    "https://support.google.com/youtube/answer/2797466?hl=en",
+    "https://support.google.com/youtube/answer/6162278?hl=en"
+  ],
+  "issues": [
+    {
+      "kind": "hook",
+      "second": 0,
+      "shot": 1,
+      "fix": "For a future analogous shot, show the mystery object in the opening pose."
+    },
+    {
+      "kind": "edit",
+      "second": 6.33,
+      "shot": 2,
+      "fix": "In a future edit compare a cut on the cue decay with the held reaction."
+    }
+  ],
+  "metadata": {
+    "titles": [
+      "Bruno Opens the Wrong Christmas Gift",
+      "A Championship Surprise for Bruno",
+      "What Did Bruno Get for Christmas?",
+      "Bruno vs. the Mystery Box",
+      "The Gift That Wiped Away Bruno's Smile"
+    ],
+    "recommended": "Bruno Opens the Wrong Christmas Gift",
+    "description": "Fictional football parody. Bruno opens a gift with a league label. No real event or quotation is depicted.",
+    "hashtags": [
+      "#FootballParody",
+      "#FootballAnimation"
+    ],
+    "tags": [
+      "Bruno Fernandes"
+    ],
+    "cover_second": 5.4,
+    "pinned": "What should have been in the box?",
+    "topic": "Fictional football holiday comedy",
+    "audience": "Fans familiar with English league football",
+    "timing": null,
+    "sources": [
+      "Fiction only. Internal source exports/bruno_direction_v3/LICENSES.md"
+    ],
+    "attribution": "Internal test only. Portrait and effects clearance unresolved.",
+    "disclosure": "Clearly stylized parody. Recheck realistic alterations and AI audio before any real upload.",
+    "published": null
+  },
+  "creative": {
+    "footballers": null,
+    "clubs": null,
+    "category": null,
+    "incident": null,
+    "hook": null,
+    "comedy": null,
+    "emotion": null,
+    "scenes": null,
+    "dialogue": null,
+    "animation": null,
+    "camera": null,
+    "punchline": null,
+    "loop": null,
+    "sound": null,
+    "complexity": null,
+    "freshness": null,
+    "editing": null,
+    "rivalry": null
+  },
+  "events": []
+}

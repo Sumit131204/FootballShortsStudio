@@ -1,0 +1,447 @@
+{
+  "canvas": [
+    428,
+    478
+  ],
+  "head_mode": "replace",
+  "neck": [],
+  "feet": [],
+  "character_id": "angel_race_01",
+  "status": "candidate",
+  "units": "source PNG pixels, top left. Whole pose unless a mask is listed. Anchors only where measured.",
+  "poses": {
+    "set": {
+      "path": "assets/characters/angel_race_01/poses/set.png",
+      "canvas": [
+        428,
+        478
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_set180",
+          "pivot": [
+            213.5,
+            466
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              302
+            ],
+            [
+              428,
+              302
+            ],
+            [
+              428,
+              478
+            ],
+            [
+              0,
+              478
+            ]
+          ]
+        },
+        {
+          "track": "cast_set540",
+          "pivot": [
+            213.5,
+            466
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              302
+            ],
+            [
+              428,
+              302
+            ],
+            [
+              428,
+              478
+            ],
+            [
+              0,
+              478
+            ]
+          ]
+        },
+        {
+          "track": "cast_set180bend",
+          "pivot": [
+            214,
+            313
+          ],
+          "parent": "cast_set180",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              428,
+              0
+            ],
+            [
+              428,
+              313
+            ],
+            [
+              0,
+              313
+            ]
+          ]
+        },
+        {
+          "track": "cast_set540bend",
+          "pivot": [
+            214,
+            313
+          ],
+          "parent": "cast_set540",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              428,
+              0
+            ],
+            [
+              428,
+              313
+            ],
+            [
+              0,
+              313
+            ]
+          ]
+        }
+      ]
+    },
+    "dive": {
+      "path": "assets/characters/angel_race_01/poses/dive.png",
+      "canvas": [
+        652,
+        478
+      ],
+      "anchors": {
+        "fingertips": [
+          10,
+          230
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_dive195",
+          "pivot": [
+            311.5,
+            392
+          ],
+          "parent": null,
+          "mask": null
+        },
+        {
+          "track": "cast_dive240",
+          "pivot": [
+            311.5,
+            392
+          ],
+          "parent": null,
+          "mask": null
+        },
+        {
+          "track": "cast_dive562",
+          "pivot": [
+            311.5,
+            392
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "nod": {
+      "path": "assets/characters/angel_race_01/poses/nod.png",
+      "canvas": [
+        456,
+        478
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_nod294",
+          "pivot": [
+            225.0,
+            455
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "kneel": {
+      "path": "assets/characters/angel_race_01/poses/kneel.png",
+      "canvas": [
+        428,
+        546
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_kneel660",
+          "pivot": [
+            247.0,
+            524
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              302
+            ],
+            [
+              428,
+              302
+            ],
+            [
+              428,
+              546
+            ],
+            [
+              0,
+              546
+            ]
+          ]
+        },
+        {
+          "track": "cast_kneel660bend",
+          "pivot": [
+            214,
+            313
+          ],
+          "parent": "cast_kneel660",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              428,
+              0
+            ],
+            [
+              428,
+              313
+            ],
+            [
+              0,
+              313
+            ]
+          ]
+        }
+      ]
+    },
+    "peel": {
+      "path": "assets/characters/angel_race_01/poses/peel.png",
+      "canvas": [
+        652,
+        546
+      ],
+      "anchors": {
+        "cuff": [
+          389,
+          241
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_peel746",
+          "pivot": [
+            332.5,
+            526
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "walk": {
+      "path": "assets/characters/angel_race_01/poses/walk.png",
+      "canvas": [
+        456,
+        546
+      ],
+      "anchors": {
+        "hip": [
+          170,
+          319
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_walk776",
+          "pivot": [
+            190.5,
+            526
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              456,
+              0
+            ],
+            [
+              456,
+              304
+            ],
+            [
+              240,
+              304
+            ],
+            [
+              196,
+              333
+            ],
+            [
+              197,
+              385
+            ],
+            [
+              195,
+              546
+            ],
+            [
+              0,
+              546
+            ]
+          ]
+        },
+        {
+          "track": "cast_walk776joint",
+          "pivot": [
+            200,
+            338
+          ],
+          "parent": "cast_walk776",
+          "mask": [
+            [
+              186,
+              330
+            ],
+            [
+              245,
+              304
+            ],
+            [
+              456,
+              304
+            ],
+            [
+              456,
+              546
+            ],
+            [
+              199,
+              546
+            ],
+            [
+              196,
+              396
+            ],
+            [
+              186,
+              380
+            ]
+          ]
+        }
+      ]
+    },
+    "first": {
+      "path": "assets/characters/angel_race_01/poses/first.png",
+      "canvas": [
+        512,
+        529
+      ],
+      "anchors": {
+        "cuff": [
+          318,
+          202
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_first720",
+          "pivot": [
+            270.5,
+            519
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "drop": {
+      "path": "assets/characters/angel_race_01/poses/drop.png",
+      "canvas": [
+        512,
+        529
+      ],
+      "anchors": {
+        "glove": [
+          140,
+          439
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_drop758",
+          "pivot": [
+            240.5,
+            523
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              512,
+              0
+            ],
+            [
+              512,
+              529
+            ],
+            [
+              190,
+              529
+            ],
+            [
+              190,
+              443
+            ],
+            [
+              207,
+              381
+            ],
+            [
+              0,
+              375
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

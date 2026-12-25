@@ -1,0 +1,282 @@
+{
+  "0alarm": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0alarm.png",
+    "sha256": "5386f19a88050b06eca9afbe11653611cf9f21da423150d75673d087d29b87fb",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/5386f19a88050b06eca9afbe11653611cf9f21da423150d75673d087d29b87fb.png"
+  },
+  "0disbelief": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0disbelief.png",
+    "sha256": "464ec2b6820f080f7ecf0473020867c02908628204b7700622fe4093332d34e8",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/464ec2b6820f080f7ecf0473020867c02908628204b7700622fe4093332d34e8.png"
+  },
+  "0dread": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0dread.png",
+    "sha256": "4f64b9c033ef6189c9d9a8073ff83cf06fcdf81d3c6cf70481918c59366492bd",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/4f64b9c033ef6189c9d9a8073ff83cf06fcdf81d3c6cf70481918c59366492bd.png"
+  },
+  "0hope": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0hope.png",
+    "sha256": "716fa912cae3857af0861d0c9cce23b5f7ed165902b51aa05457eb429b7b0896",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/716fa912cae3857af0861d0c9cce23b5f7ed165902b51aa05457eb429b7b0896.png"
+  },
+  "0deflation": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0deflation.png",
+    "sha256": "d5bc6880042e7419b9433936a3ef350c556bad2d4cbc2d8dc52e1f2ec3fc5697",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/d5bc6880042e7419b9433936a3ef350c556bad2d4cbc2d8dc52e1f2ec3fc5697.png"
+  },
+  "0resolve": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0resolve.png",
+    "sha256": "3b540cb45cb1a8d2bbc7cc9d76afb93c94b812edb59a1788afc4b9d893339b2e",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/3b540cb45cb1a8d2bbc7cc9d76afb93c94b812edb59a1788afc4b9d893339b2e.png"
+  },
+  "0relief": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0relief.png",
+    "sha256": "92225241bcb1c6a75ba6a87e93e1f48ed83b106ac5b3be0b31689945f9a06e7b",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/92225241bcb1c6a75ba6a87e93e1f48ed83b106ac5b3be0b31689945f9a06e7b.png"
+  },
+  "0defiance": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0defiance.png",
+    "sha256": "fd124bcc3742c1c0b7adbf6790893a22f31996cc17a4b8cbddc03b1123991e70",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/fd124bcc3742c1c0b7adbf6790893a22f31996cc17a4b8cbddc03b1123991e70.png"
+  },
+  "0desperation": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0desperation.png",
+    "sha256": "2afa24d9460fef2052bdedb018d62c8bd4a435d77b492d66001aeb6cab6c226d",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "br.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/2afa24d9460fef2052bdedb018d62c8bd4a435d77b492d66001aeb6cab6c226d.png"
+  },
+  "2sly-focus": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/2sly-focus.png",
+    "sha256": "7765d341ca9e1d54ef0c17117afe0b0baf08b097fef314696615f0db5c093d31",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_full_02/poses/7765d341ca9e1d54ef0c17117afe0b0baf08b097fef314696615f0db5c093d31.png"
+  },
+  "2curiosity": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/2curiosity.png",
+    "sha256": "15bf212d6262a28e54be7423cc67a4027798fdcc6ed3566265709620b38393d5",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_full_02/poses/15bf212d6262a28e54be7423cc67a4027798fdcc6ed3566265709620b38393d5.png"
+  },
+  "2laugh": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/2laugh.png",
+    "sha256": "0c69bf464221fae50c26090984f25cbfc775a79983bae7535c7320c723abdea4",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_full_02/poses/0c69bf464221fae50c26090984f25cbfc775a79983bae7535c7320c723abdea4.png"
+  },
+  "3mischief": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/3mischief.png",
+    "sha256": "96102551efb28d931302a10dbc60102edad17d1fb2f00f6489290d519e65c3dc",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/hotel_full_02/poses/96102551efb28d931302a10dbc60102edad17d1fb2f00f6489290d519e65c3dc.png"
+  },
+  "3snicker": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/3snicker.png",
+    "sha256": "12e11e912f9cad98029bb62cb8ea715e996b2a12757008b5fbf75d5587c95749",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/hotel_full_02/poses/12e11e912f9cad98029bb62cb8ea715e996b2a12757008b5fbf75d5587c95749.png"
+  },
+  "4amusement": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/4amusement.png",
+    "sha256": "fd769477d9a6cfcf9fa52ab5235ff8aef849564ecc38916350015ec110d1ce18",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_full_02/poses/fd769477d9a6cfcf9fa52ab5235ff8aef849564ecc38916350015ec110d1ce18.png"
+  },
+  "7pleasure": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/7pleasure.png",
+    "sha256": "2aa63c8e2549e999cb7801187f2dfacc118e332749741421058237f813e93a6b",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_full_02/poses/2aa63c8e2549e999cb7801187f2dfacc118e332749741421058237f813e93a6b.png"
+  },
+  "7realization": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/7realization.png",
+    "sha256": "aaf13517f9a2e84f35c9b3cbbabd811e4fe06d18e5bf945ae60324ddb8a3982e",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_full_02/poses/aaf13517f9a2e84f35c9b3cbbabd811e4fe06d18e5bf945ae60324ddb8a3982e.png"
+  },
+  "7deadpan": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/7deadpan.png",
+    "sha256": "09b7e033ac074d73480111ae122cbb2429bffc245ca0ac9719a63fa3aa0a99f6",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "cast.png",
+    "vault": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_full_02/poses/09b7e033ac074d73480111ae122cbb2429bffc245ca0ac9719a63fa3aa0a99f6.png"
+  },
+  "0look-up": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0look-up.png",
+    "sha256": "50ce11be21c5579a87ac6f3bc740fb5a0b65fc680f2c05dc069e1b30f533fc52",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/50ce11be21c5579a87ac6f3bc740fb5a0b65fc680f2c05dc069e1b30f533fc52.png"
+  },
+  "0look-down": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0look-down.png",
+    "sha256": "d16e80e6b07a13bc1dc126fcb22611f30cbcc85365324884d262b91007cc40c8",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/d16e80e6b07a13bc1dc126fcb22611f30cbcc85365324884d262b91007cc40c8.png"
+  },
+  "0hug": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0hug.png",
+    "sha256": "2e02c1a2c59b63aa31c13fd22e52ee1b5efc5d223c1ba5e12d8ce58d7bc2fe95",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/2e02c1a2c59b63aa31c13fd22e52ee1b5efc5d223c1ba5e12d8ce58d7bc2fe95.png"
+  },
+  "5anticipation": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/5anticipation.png",
+    "sha256": "bb3c70078932d6cb1e1e995db4ed7ba6f6d643bd8ad320b03db030f63b3ceebf",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_full_02/poses/bb3c70078932d6cb1e1e995db4ed7ba6f6d643bd8ad320b03db030f63b3ceebf.png"
+  },
+  "5laughter": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/5laughter.png",
+    "sha256": "7a310bdaa9d41c792d0d573a17d2e99c50580696607ee14f6785579949454bff",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_full_02/poses/7a310bdaa9d41c792d0d573a17d2e99c50580696607ee14f6785579949454bff.png"
+  },
+  "1cold": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/1cold.png",
+    "sha256": "58f6a7b81e04eb1ee1bf4e0a1cfd5660273476e71aee12d8d9155086c2d1c835",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_full_02/poses/58f6a7b81e04eb1ee1bf4e0a1cfd5660273476e71aee12d8d9155086c2d1c835.png"
+  },
+  "1worry": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/1worry.png",
+    "sha256": "c1cd390cdf83f5b5df435b9f97e4acad002c9cba7bd3399fa0eb6fd89049c0dc",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_full_02/poses/c1cd390cdf83f5b5df435b9f97e4acad002c9cba7bd3399fa0eb6fd89049c0dc.png"
+  },
+  "0pull": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0pull.png",
+    "sha256": "2f72473f9ebcfa384fd10ada3cc0a090f5e98362cb5b50687ac7cd48ff69d475",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/2f72473f9ebcfa384fd10ada3cc0a090f5e98362cb5b50687ac7cd48ff69d475.png"
+  },
+  "0crash": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/0crash.png",
+    "sha256": "671bddb10cc495d652341928070d86aedb1b6acb244dbb11e1b457da83fb951f",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "third.png",
+    "vault": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_full_02/poses/671bddb10cc495d652341928070d86aedb1b6acb244dbb11e1b457da83fb951f.png"
+  },
+  "united": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/united.png",
+    "sha256": "67ac8ad27eab324a11ac28551431088eba1db892fe024156388abdd9661165ce",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "icons.png",
+    "vault": "assets/props/league_hotel_badges_v2/united.png"
+  },
+  "arsenal": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/arsenal.png",
+    "sha256": "e99d9353edfe5fd06b4ebd153c0031e5fc88be3334d6f9a47aea688ee2d74835",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "icons.png",
+    "vault": "assets/props/league_hotel_badges_v2/arsenal.png"
+  },
+  "city": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/city.png",
+    "sha256": "9352c1991e4844b8f5493bfd6c15fc3a5195e4c4169ac45dc2455489afc0c7b0",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "icons.png",
+    "vault": "assets/props/league_hotel_badges_v2/city.png"
+  },
+  "lion": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/lion.png",
+    "sha256": "67fe7c7173168b8b6c48d55c1f566d8e13c1bc985935af06d1938d026302ae63",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "icons.png",
+    "vault": "assets/props/league_hotel_badges_v2/lion.png"
+  },
+  "plblue": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/plblue.png",
+    "sha256": "a996c0d5bb2e68b790d9636b41f6e6f81cd975f5be9988c4c8928b4ace99be3b",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "icons.png",
+    "vault": "assets/props/league_hotel_badges_v2/plblue.png"
+  },
+  "fa": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/fa.png",
+    "sha256": "5016b3668ebc8912d3d9d6d4c3b323f848719c487edeea8290e67dedb55ec56c",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "icons.png",
+    "vault": "assets/props/league_hotel_badges_v2/fa.png"
+  },
+  "euro": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/euro.png",
+    "sha256": "f576037342deec53cb103c34b95dac8c469a4ded4c890b0a30483e76d2b470be",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "icons.png",
+    "vault": "assets/props/league_hotel_badges_v2/euro.png"
+  },
+  "plred": {
+    "path": "episodes/united-christmas-hotel-2026/reframe/plred.png",
+    "sha256": "069f874b624d2aa627db8cc13af283a961df0a33af3d8f3cf9e0a920d8df837e",
+    "author": "FootballShortsStudio via ImageGen",
+    "license": "Private episode only. No rights to publish inferred.",
+    "source": "icons.png",
+    "vault": "assets/props/league_hotel_badges_v2/plred.png"
+  }
+}

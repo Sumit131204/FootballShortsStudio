@@ -1,0 +1,3 @@
+## User preference for future Shorts | 25 December 2026
+
+Use the [17-category, 46-entry library](../../../assets/sound-effects/cartoon-reactions/README.md) and [search names](../../../assets/sound-effects/cartoon-reactions/categories.json) for future searches. Look up the precise cue by name in sound_finder. Check the use and provenance in effects.json first. Save laughter for a visible change in composure. The user preferred the energetic cartoon version with pitch contrast, short musical gestures, a clear contact sound and room for a delayed laugh. Pick cues by the action, never fill every beat. Treat awkward silence as a hold. The boom is original and the bruh alternative is a nonverbal groan. Keep source study files outside production. Recheck rights for each use.

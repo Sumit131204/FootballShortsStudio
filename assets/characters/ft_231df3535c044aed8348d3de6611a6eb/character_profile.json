@@ -1,0 +1,143 @@
+{
+  "id": "ft_231df3535c044aed8348d3de6611a6eb",
+  "full_name": "Lionel Messi",
+  "aliases": [
+    "LM10",
+    "Leo Messi",
+    "Messi"
+  ],
+  "fictional": false,
+  "nationality": "",
+  "clubs": [],
+  "role": "Footballer",
+  "birth_date": "",
+  "created": "2026-12-25T06:48:30+00:00",
+  "modified": "2026-12-25T08:41:26+00:00",
+  "active_master": null,
+  "history": [],
+  "sources": [],
+  "episodes": [],
+  "research": {
+    "identity": [
+      {
+        "period": "2025/26",
+        "checked": "2026-12-25",
+        "confidence": "high",
+        "finding": "Lionel Messi, Inter Miami captain.",
+        "sources": [
+          {
+            "url": "https://www.intermiamicf.com/news/inter-miami-cf-captain-leo-messi-named-2025-landon-donovan-mls-most-valuable-player",
+            "context": "Club announcement, 2025 season",
+            "published": "2025, exact date unverified"
+          }
+        ]
+      },
+      {
+        "finding": "Lionel Messi, supplied subject",
+        "period": "2023",
+        "club": "Inter Miami",
+        "checked": "2026-12-25",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.intermiamicf.com/club/about",
+            "published": "undated club history",
+            "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+          }
+        ]
+      }
+    ],
+    "kit": [
+      {
+        "period": "2025/26",
+        "checked": "2026-12-25",
+        "confidence": "high",
+        "finding": "Two shades of pink with vertical stripes. Interpret as 25/26.",
+        "sources": [
+          {
+            "url": "https://www.adidas.com/qa/en/inter-miami-cf-25-26-messi-home-jersey/JI6817.html",
+            "context": "adidas 25/26",
+            "published": "Product page undated"
+          }
+        ]
+      },
+      {
+        "finding": "Pale pink polo, black shoulder stripes, XBTO, Miami badge",
+        "period": "2023",
+        "club": "Inter Miami",
+        "checked": "2026-12-25",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.intermiamicf.com/club/about",
+            "published": "undated club history",
+            "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+          }
+        ]
+      }
+    ],
+    "appearance": [
+      {
+        "period": "2025/26",
+        "checked": "2026-12-25",
+        "confidence": "medium",
+        "finding": "Caricature direction based on supplied R14 at 16 seconds. Dark lifted forelock, short neck, big nose, brown beard and compact limbs. Photo metadata as identity context only.",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File%3ALionel_Messi_NYCFC_Miami_24_Sep_2025-007.jpg",
+            "context": "Bryan Berlin CC BY-SA 4.0, NYCFC Miami Sep 24 2025",
+            "published": "2025-10-11"
+          }
+        ]
+      },
+      {
+        "finding": "High brushed quiff, cropped sides, close brown beard, right sleeve tattoo",
+        "period": "2023",
+        "club": "Inter Miami",
+        "checked": "2026-12-25",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.intermiamicf.com/club/about",
+            "published": "undated club history",
+            "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+          }
+        ]
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": "Compact torso, close elbows and bent legs are caricature choices from R14 16/20/38",
+        "period": "2023",
+        "club": "Inter Miami",
+        "checked": "2026-12-25",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.intermiamicf.com/club/about",
+            "published": "undated club history",
+            "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+          }
+        ]
+      }
+    ]
+  },
+  "studies": [
+    {
+      "subject": "Lionel Messi",
+      "frames": "R14 16,20,38",
+      "identity": "Soft tall tuft, huge rounded pink nose, brown jaw mass and protruding ear",
+      "silhouette": "Short seated trunk, visible boot studs",
+      "parody": "Thumb to self then nose-first confrontation",
+      "evidence": "ref-provocation",
+      "reviewed": "2026-12-25",
+      "aliases": []
+    }
+  ],
+  "legacy_research": [],
+  "missing": [],
+  "design": {},
+  "meme_ids": [
+    "ref-provocation"
+  ]
+}

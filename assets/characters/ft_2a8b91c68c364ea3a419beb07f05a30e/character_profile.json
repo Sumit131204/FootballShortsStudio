@@ -1,0 +1,422 @@
+{
+  "id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+  "full_name": "Mikel Arteta",
+  "aliases": [],
+  "fictional": false,
+  "nationality": "Spain",
+  "clubs": [
+    "Arsenal"
+  ],
+  "role": "manager",
+  "birth_date": "",
+  "created": "2026-12-25T09:39:27+00:00",
+  "modified": "2026-12-25T12:33:03+00:00",
+  "active_master": "d3ef7775e58c40c6aa2e02bc5bf830e9",
+  "history": [
+    {
+      "name": "Mikel Arteta",
+      "id": "2bb893d064924e678d858720ef3edc21",
+      "status": "V3_APPROVED",
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:07+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "01295c54e3f940cbb1aeb02550e16e59",
+      "status": "V3_APPROVED",
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:07+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "d3ef7775e58c40c6aa2e02bc5bf830e9",
+      "status": "V3_APPROVED",
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:07+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "03e14826c6cc4746b21eca49e76e1c72",
+      "status": "V3_APPROVED",
+      "sha256": "29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:07+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "a23d33d142fb4573be83f26e28def401",
+      "status": "V3_APPROVED",
+      "sha256": "29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:07+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "7a51346916dd46899c241f20dd17368b",
+      "status": "V3_APPROVED",
+      "sha256": "b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:07+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "04c1d12bd4cd4b399cabb5273e77395b",
+      "status": "V3_APPROVED",
+      "sha256": "b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:07+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "e4920b727b0b4d71a8d40bcadd9151b4",
+      "status": "V3_APPROVED",
+      "sha256": "8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "f40003ea34b7421180b3807b6ffe1a0d",
+      "status": "V3_APPROVED",
+      "sha256": "8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "01469c17b79e4a1fbc58613e5cdf9c92",
+      "status": "V3_APPROVED",
+      "sha256": "4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "23e7919ba1ed40deacf9891048cf6287",
+      "status": "V3_APPROVED",
+      "sha256": "4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "e61f62dabc7a486bab69ad20ce67d90f",
+      "status": "V3_APPROVED",
+      "sha256": "beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "74393838c3044890bb394d7e6c9a41a8",
+      "status": "V3_APPROVED",
+      "sha256": "beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "a3aaa26bc7374cc1afabbf25a51b42e0",
+      "status": "V3_APPROVED",
+      "sha256": "d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "fe41be840d824e2d8e6ff46fccddaa23",
+      "status": "V3_APPROVED",
+      "sha256": "d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "d57ae7ad85cf419c9db149b02adc1e69",
+      "status": "V3_APPROVED",
+      "sha256": "e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "412ac678ee224a559e9bd25f740f3f6a",
+      "status": "V3_APPROVED",
+      "sha256": "e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "06821783d7d3405c894ca4aa4614a6f0",
+      "status": "V3_APPROVED",
+      "sha256": "894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Mikel Arteta",
+      "id": "106ea84175ed46538a08569d28cf859b",
+      "status": "V3_APPROVED",
+      "sha256": "894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mikel Arteta",
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3/source_references/75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4.png",
+      "version": "v3",
+      "kind": "reference",
+      "period": "2026-12",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "User attached codex-clipboard-71e64490-76af-4ed4-9ba4-92f832d8e30e.png to this episode for Step 4. Original publication rights unverified.",
+      "sha256": "75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4",
+      "created": "2026-12-25T09:39:27+00:00",
+      "id": "e182e985665b43ba8907fa613469566b",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [
+    "both-feet-on-the-floor"
+  ],
+  "research": {
+    "identity": [
+      {
+        "finding": "Mikel Arteta · Arsenal manager",
+        "confidence": "high",
+        "sources": [
+          {
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+            "published": "2026-12-23",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          },
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "appearance": [
+      {
+        "finding": "Straight dark close crop with grey temples, low angular brows beside deep eyes, defined jaw and short stubble.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+            "published": "2026-12-23",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          },
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": "Straight dark close crop with grey temples, low angular brows beside deep eyes, defined jaw and short stubble. Rigid upright shoulders, weight on left leg. Hands behind back at the finish.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+            "published": "2026-12-23",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          },
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "kit": [
+      {
+        "finding": "Black quarter-zip jacket and charcoal trousers. Supplied top, proposed lower kit. Photo date unverified.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+            "published": "2026-12-23",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          },
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "personality": [
+      {
+        "finding": "Fictional reaction only. Right brow tightens first. Mouth resists a smile.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+            "published": "2026-12-23",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          },
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 75874c14832c"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ]
+  },
+  "studies": [
+    {
+      "subject": "Mikel Arteta",
+      "frames": "R13 12",
+      "identity": "Probable dark straight hair cap and converging brows",
+      "silhouette": "Small black top, legs wide",
+      "parody": "Recoil below an intruding hand",
+      "evidence": "ref-london",
+      "reviewed": "2026-12-25",
+      "aliases": []
+    }
+  ],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "face": "Straight dark close crop with grey temples, low angular brows beside deep eyes, defined jaw and short stubble.",
+          "body": "Rigid upright shoulders, weight on left leg. Hands behind back at the finish.",
+          "contrast": "Rice has a wavier crown and sloping shoulders.",
+          "lead": "Right brow tightens first. Mouth resists a smile.",
+          "reference": "assets/characters/incoming/mikel_arteta_reference.png",
+          "rights": "User supplied for internal animation work. No public photo licence assumed.",
+          "view": "three-quarter left",
+          "status": "candidate brief"
+        },
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "revision": "02",
+          "direction": "Black squared hair cap, tilted block of brows, one stiff shoulder and shoes pressed together.",
+          "user_feedback": "Retain likeness and introduce hand-drawn asymmetry from the 14 studies.",
+          "status": "Candidate only"
+        },
+        {
+          "date": "2026-12-25",
+          "episode": "united-christmas-hotel-2026",
+          "choice": "Rigid hairline and angled brows. Keep the pointing wrist relaxed.",
+          "status": "candidate",
+          "evidence": "cast/brief.md and supplied reference"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "dec25-e2-2026",
+    "ref-london"
+  ]
+}

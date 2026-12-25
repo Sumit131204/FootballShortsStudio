@@ -1,0 +1,11 @@
+{
+  "stand_neutral": "assets/characters/joao_pedro/master/front.png",
+  "step_back_a": "assets/characters/joao_pedro/poses/step_back_a.png",
+  "step_back_b": "assets/characters/joao_pedro/poses/step_back_b.png",
+  "gesture_after_you": "assets/characters/joao_pedro/poses/gesture_after_you.png",
+  "hesitate_freeze": "assets/characters/joao_pedro/poses/hesitate_freeze.png",
+  "turn_to_goal": "assets/characters/joao_pedro/poses/turn_to_goal.png",
+  "point_goal": "assets/characters/joao_pedro/poses/point_goal.png",
+  "applaud_clap": "assets/characters/joao_pedro/poses/applaud_clap.png",
+  "shrug_smirk": "assets/characters/joao_pedro/poses/shrug_smirk.png"
+}

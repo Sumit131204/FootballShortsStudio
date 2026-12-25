@@ -1,0 +1,11 @@
+{
+  "blink": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/blink.png",
+  "glare": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/glare.png",
+  "hope": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/hope.png",
+  "laugh": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/laugh.png",
+  "narrow": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/narrow.png",
+  "notice": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/notice.png",
+  "plot": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/plot.png",
+  "puzzled": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/puzzled.png",
+  "spark": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/spark.png"
+}

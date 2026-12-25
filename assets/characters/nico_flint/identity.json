@@ -1,0 +1,73 @@
+{
+  "character_id": "nico_flint",
+  "character_name": "Nico Flint",
+  "role": "striker",
+  "status": "legacy",
+  "archetype": "medium_athletic",
+  "face_characteristics": "Rounded jaw, angular nose, heavy brows, three freckles per cheek",
+  "hairstyle": "Six dark plum curls with mauve highlights",
+  "body_proportions": {
+    "head_to_body_ratio": "1:2.82 measured, slightly below 2.9 target",
+    "height_px_at_1080p": 952,
+    "outline_px": 4
+  },
+  "outfit": {
+    "number": 7,
+    "kit": "Teal V jersey, gold and cream chevrons, navy shorts",
+    "socks": "Cream with two stripes",
+    "boots": "Navy with gold soles",
+    "accessories": [
+      "gold sweatbands",
+      "gold headband with cream stripe"
+    ]
+  },
+  "colour_palette": {
+    "skin": "#C87247",
+    "skin_shadow": "#95442E",
+    "hair": "#302037",
+    "highlight": "#5D3950",
+    "kit_main": "#08616A",
+    "kit_accent": "#FFCA38",
+    "boots": "#103545",
+    "cream": "#FFF6DF",
+    "outline": "#181412"
+  },
+  "expression_library": {
+    "neutral": {
+      "file": "assets/expressions/nico_flint/nico_flint_expr_neutral.png",
+      "features": "Relaxed brows, forward gaze, closed smile"
+    },
+    "determined": {
+      "file": "assets/expressions/nico_flint/nico_flint_expr_determined.png",
+      "features": "Low inward brows, narrowed eyes, clenched white teeth"
+    },
+    "shocked": {
+      "file": "assets/expressions/nico_flint/nico_flint_expr_shocked.png",
+      "features": "Raised brows, wide whites, pinpoint pupils, tall O mouth. Pop in 2 frames and hold 18."
+    },
+    "crying": {
+      "file": "assets/expressions/nico_flint/nico_flint_expr_crying.png",
+      "features": "Pinched brows, closed eyes, two tears, wail"
+    },
+    "smirking": {
+      "file": "assets/expressions/nico_flint/nico_flint_expr_smirking.png",
+      "features": "Uneven brows, half lids, crooked grin"
+    },
+    "furious": {
+      "file": "assets/expressions/nico_flint/nico_flint_expr_furious.png",
+      "features": "V brows, wide eyes, open shout"
+    }
+  },
+  "pose_library": "poses.json",
+  "asset_paths": {
+    "rig_file": "rig/rig.json",
+    "parts_dir": "rig/parts",
+    "turnaround": "turnaround_front.png"
+  },
+  "animation_capabilities": [
+    "front face swap",
+    "static arm and head rotation checks"
+  ],
+  "design_standard": "legacy",
+  "style_reference": false
+}

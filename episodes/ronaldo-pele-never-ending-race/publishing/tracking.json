@@ -1,0 +1,160 @@
+{
+  "episode_id": "ronaldo-pele-never-ending-race",
+  "creative": {
+    "footballers": [
+      "Cristiano Ronaldo",
+      "Pelé"
+    ],
+    "clubs": [
+      "Al Nassr"
+    ],
+    "category": "Football parody",
+    "incident": "Saudi Super Cup, 23 December 2026",
+    "hook": "Trophy milestone into interrupted SIUUU",
+    "comedy": "Escalation and deadpan reversal",
+    "emotion": "Pride to panic to exhausted resolve versus effortless amusement",
+    "scenes": 19,
+    "dialogue": "Fictional English exchange",
+    "animation": "Asymmetric whole-pose swaps and anchored kicks",
+    "camera": "Reaction punches, match cuts and close inserts",
+    "punchline": "Second interruption and silent stare",
+    "loop": "Return to training, no seamless loop",
+    "sound": "Ducked fanfare, recurring alerts, timed kicks, silence",
+    "complexity": "Three characters, two worlds, training montage",
+    "freshness": "Heavenly score alerts during the 1,000 chase",
+    "editing": "Hard cuts, parallel montage, delayed reaction",
+    "rivalry": "Imaginary cross-era scoring contest"
+  },
+  "duration_seconds": 40.0,
+  "assessment": "45/50 written, 82/100 inspected, 3/5 feasibility. Strong interruption and contrasting effort. Limited gait, jaw and grip detail.",
+  "file": "E:\\FootballShortsStudio\\exports\\final\\ronaldo_pele_never_ending_race_FINAL.mp4",
+  "sha256": "dc36b0cd53231b908cb9d04b02db7c169911dd526d3768c2e63bceb332759d77",
+  "recommended_title": "Ronaldo Starts a SIUUU. Then Pelé Strikes ⚽",
+  "status": "UNPUBLISHED_APPROVAL_HOLD",
+  "youtube_url": null,
+  "published_at_utc": null,
+  "metrics": {
+    "views": null,
+    "engagedViews": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "estimatedMinutesWatched": null,
+    "averageViewDuration": null,
+    "averageViewPercentage": null,
+    "subscribersGained": null,
+    "subscribersLost": null,
+    "returningViewers": null,
+    "stayedToWatch": null,
+    "swipedAway": null,
+    "traffic": null,
+    "retention": null
+  },
+  "definitions": {
+    "views": "Short starts/replays since 2025-03-31",
+    "engagedViews": "continued watching",
+    "likes": "likes",
+    "comments": "comments",
+    "shares": "shares",
+    "estimatedMinutesWatched": "minutes watched",
+    "averageViewDuration": "mean seconds",
+    "averageViewPercentage": "mean percent",
+    "subscribersGained": "subscriptions gained",
+    "subscribersLost": "subscriptions lost",
+    "returningViewers": "Studio returning viewers",
+    "stayedToWatch": "Studio stayed percent",
+    "swipedAway": "Studio swipe percent",
+    "traffic": "views by source",
+    "retention": "watch ratio by elapsed fraction"
+  },
+  "checkpoints": [
+    {
+      "hours_after_publication": 24,
+      "due_utc": null,
+      "observed_utc": null,
+      "metrics": {
+        "views": null,
+        "engagedViews": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "estimatedMinutesWatched": null,
+        "averageViewDuration": null,
+        "averageViewPercentage": null,
+        "subscribersGained": null,
+        "subscribersLost": null,
+        "returningViewers": null,
+        "stayedToWatch": null,
+        "swipedAway": null,
+        "traffic": null,
+        "retention": null
+      }
+    },
+    {
+      "hours_after_publication": 72,
+      "due_utc": null,
+      "observed_utc": null,
+      "metrics": {
+        "views": null,
+        "engagedViews": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "estimatedMinutesWatched": null,
+        "averageViewDuration": null,
+        "averageViewPercentage": null,
+        "subscribersGained": null,
+        "subscribersLost": null,
+        "returningViewers": null,
+        "stayedToWatch": null,
+        "swipedAway": null,
+        "traffic": null,
+        "retention": null
+      }
+    },
+    {
+      "hours_after_publication": 168,
+      "due_utc": null,
+      "observed_utc": null,
+      "metrics": {
+        "views": null,
+        "engagedViews": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "estimatedMinutesWatched": null,
+        "averageViewDuration": null,
+        "averageViewPercentage": null,
+        "subscribersGained": null,
+        "subscribersLost": null,
+        "returningViewers": null,
+        "stayedToWatch": null,
+        "swipedAway": null,
+        "traffic": null,
+        "retention": null
+      }
+    },
+    {
+      "hours_after_publication": 672,
+      "due_utc": null,
+      "observed_utc": null,
+      "metrics": {
+        "views": null,
+        "engagedViews": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "estimatedMinutesWatched": null,
+        "averageViewDuration": null,
+        "averageViewPercentage": null,
+        "subscribersGained": null,
+        "subscribersLost": null,
+        "returningViewers": null,
+        "stayedToWatch": null,
+        "swipedAway": null,
+        "traffic": null,
+        "retention": null
+      }
+    }
+  ]
+}

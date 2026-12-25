@@ -1,0 +1,79 @@
+{
+  "batch": "20261224-170125-459f64",
+  "choice": 5,
+  "when": "2026-12-24T17:13:38.634105+05:30",
+  "concept": {
+    "title": "After You",
+    "category": "Training comedy",
+    "incident": "E1",
+    "cast": "Danny Welbeck and João Pedro",
+    "leads": [
+      "Danny Welbeck",
+      "João Pedro"
+    ],
+    "interaction": "After two offside calls Welbeck and João Pedro each insist the other should make the first run in training. Their impeccable manners give the ball a clear path to goal.",
+    "fan_led": false,
+    "relevance": "Two forwards try to stay out of each other’s offside trap.",
+    "hook": "A perfect through ball splits two Chelsea forwards. Both take a step backwards.",
+    "storyline": "After two offside calls Welbeck and João Pedro each insist the other should make the first run in training. Their impeccable manners give the ball a clear path to goal.",
+    "scenes": [
+      [
+        2,
+        "A perfect through ball splits two Chelsea forwards. Both take a step backwards."
+      ],
+      [
+        8,
+        "Two quick memories. WELBECK 48′ and JOÃO PEDRO 74′ each get the same OFFSIDE stamp. Back to training."
+      ],
+      [
+        15,
+        "Behind the mannequin line Danny waves João through. João bows and points Danny forward. Neither crosses."
+      ],
+      [
+        21,
+        "Another pass rolls between them. Both start, catch each other moving and brake nose to nose."
+      ],
+      [
+        26,
+        "They shuffle backwards together as the unattended ball trickles into the empty practice net."
+      ],
+      [
+        29,
+        "Danny points at the ball. “He timed it.” João applauds."
+      ]
+    ],
+    "fiction": "Fictional parody. All dialogue and staged action are invented.",
+    "exaggeration": "Etiquette replaces a VAR rant",
+    "payoff": "The only runner brave enough to go through is the ball.",
+    "punchline": "“He timed it.”",
+    "realism": "3 · Exaggerated public football situation",
+    "seconds": 29,
+    "requirements": "New art for both leads. Training pitch, mannequin line, two memory cards, matched backward steps, braking poses and deadpan applause. Use short captions for lines and original match ambience if cleared. No voice imitation.",
+    "difficulty": "Medium",
+    "images": "10–13",
+    "reuse": "No approved lead matches in roster. Reuse timing conventions only.",
+    "blockers": "Public-figure animation requires relevant user-supplied source material for both leads and provider clearance. Show the ball already travelling when they retreat. The joke is overcaution, not an offside ruling at training.",
+    "score": [
+      18,
+      17,
+      14,
+      13,
+      8,
+      9,
+      4,
+      4
+    ],
+    "reasons": [
+      "Forwards retreat",
+      "Excessive politeness",
+      "Two documented decisions",
+      "Ball takes the credit",
+      "Mutual hesitation",
+      "Backsteps play on mute",
+      "Etiquette replaces a VAR rant",
+      "Simple paired poses"
+    ],
+    "appeal": "Send it to the striker who always wants someone else to go first.",
+    "youtube": "After You"
+  }
+}

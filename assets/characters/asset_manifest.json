@@ -1,0 +1,1516 @@
+{
+  "version": 1,
+  "imports": [],
+  "demo": "nico_flint",
+  "characters": [
+    {
+      "id": "nico_flint",
+      "identity": "assets/characters/nico_flint/identity.json",
+      "author": "FootballShortsStudio with Codex",
+      "source": "Original local procedural Pillow illustration, 2026-12-24",
+      "license": "Studio-created demo artwork. Release review pending.",
+      "files": [
+        {
+          "path": "assets/characters/contact_sheet.png",
+          "size": [
+            1200,
+            1060
+          ],
+          "mode": "RGB",
+          "sha256": "bb532cd42a2390ae951235a058808b9b0a946c2c200baf69bd381b54d5782f62"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/boot_l.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "137ca4983a75aec700ebca4ec2b346df4bf5cf34d9427febc9bae9187967460e"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/boot_r.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "de796bcdfc74f181eec41a79e52235ea44ab9fc128ce4ef8a82ab765b67fe506"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/forearm_l.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "2b21abb96f899cbdd5c54bb3a7208682716f95d08c8c44c361ef8aedfbd24c8f"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/forearm_r.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "3c70ea889e6dac88812096c7229ac7fa12186bbd5720e6b761c18f9b5a9f549d"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/head_base.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "76bf0acbb27244a15f9bc25936cf86b418fe7113d063d14b1ee9690a92c4781a"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/pelvis.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "b03803fe88850f63550c6969dea28885227cecb937f8b55c9bdefff6791b732f"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/shin_l.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "2568b49c1c0e36ad651e4ed76e2f6c3b8f10c8dcdf0f0cf4346df841ecec5348"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/shin_r.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "0d3058b226901afe25a8287b72070398645d2a72007a35334bb17d54e8762ded"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/thigh_l.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "a63ab486ce52ed378651dfb1c2fdadf1ac56911ab2500f237803b18b063e8ac6"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/thigh_r.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "1f83a1cab522a5cc6a1c21588a731340906135aada3fca4f322ee27f74e63c45"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/torso.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "8583aca73ae37b1b3635fad96e7fc331cbba3f767e6f32a14e425eda8667bd18"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/upper_arm_l.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "4bcd540f0458f60f0600fb647514509e96cd2a4ff388cd5cac0794c868e6988d"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/parts/upper_arm_r.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "007c0e2fe875812539b3230942f5c3c1adc507fbe9c827caaccdbc6251fdc87e"
+        },
+        {
+          "path": "assets/characters/nico_flint/rig/pivot_check.png",
+          "size": [
+            980,
+            700
+          ],
+          "mode": "RGB",
+          "sha256": "8b1b492545f7dd94a84bc9a751ce73d5c0b07accdddf7d449d5ebcd753e45dce"
+        },
+        {
+          "path": "assets/characters/nico_flint/turnaround_front.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "91025b20b1339ca3b0486bc6d08ccc952f3ca8e7707a84f47d566d116db4591e"
+        },
+        {
+          "path": "assets/expressions/nico_flint/nico_flint_expr_crying.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "997bb06b1cd6944f29b5873237ee119da74ec6fee7eeef1f2a9e4dd289a80780"
+        },
+        {
+          "path": "assets/expressions/nico_flint/nico_flint_expr_determined.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "21aa569868e3310e61926747ae9b40ef24ad3f66e7cb057b9c98e0931c02b0c1"
+        },
+        {
+          "path": "assets/expressions/nico_flint/nico_flint_expr_furious.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "63218e72bfcd84b5cb72cd61a9bfcec61c650da6c323ae74c3dba4977888104c"
+        },
+        {
+          "path": "assets/expressions/nico_flint/nico_flint_expr_neutral.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "b2c09e57a12a1a6a18589ad85c48a8fa81c45ec01d18e4ab8665a05c7fb75f3f"
+        },
+        {
+          "path": "assets/expressions/nico_flint/nico_flint_expr_shocked.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "e9541c61d7ddfa9d61b687500f5dea63e37c8b3dd02e1f66bcf7e98db66bd50f"
+        },
+        {
+          "path": "assets/expressions/nico_flint/nico_flint_expr_smirking.png",
+          "size": [
+            600,
+            1000
+          ],
+          "mode": "RGBA",
+          "sha256": "3303981b83fc4ca5c0c909d7c35be8ef9e9c9709542554dc24c638e12e27c150"
+        }
+      ],
+      "status": "legacy",
+      "design_standard": "legacy"
+    },
+    {
+      "id": "bruno_fernandes",
+      "identity": "assets/characters/bruno_fernandes/identity.json",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "source": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+      "master_sha256": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea",
+      "files": [
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/closed_blink.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "5fb7345272c572245175936372cfbaaeae1a6c55254577c9d900816d8dc59bd9"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/confident.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "a454378a526fee0514dca0f4eb0b7a35f1bf07b98067bb783c59ddacf46a5470"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "f8217294f38ac8cadd35694977e5ac88b4716861528bb9d76cd77e95ac9cbf65"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/half_blink.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "3d98a55b1079a44456d3a7219eed735a3ef64abf92feae59cc9dc92cada4e29b"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "0b8bc55c6306c84169e1baf67ea3a7631d09bd727d63341d40629f1564826a50"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/shock.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "e7f1d873c784382cbd8c3a9c559e5f909917fb9944c6f5ac86a226862d6462c1"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "a39aadc139ee8b4ee2a2f57104f38840b06eca8f7b3f223a53269465f83282c7"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/startled.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "1babf4ecc984666eac7e9d71e21e936a53805c8c8de035dee08281b2e6f7850a"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/aligned-sprites/surprised.png",
+          "size": [
+            320,
+            438
+          ],
+          "mode": "RGBA",
+          "sha256": "5a97b63408c5b0b39e2a85a4756f37456f0b256132a930f0cbf240ba2840bb87"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/master/front.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "sha256": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/originals/climb.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "mode": "RGBA",
+          "sha256": "7c7fdc6fdecbf0da5a3f96d75b0f88e1323ce6346faf89b60427629b5a27dec8"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/originals/heads.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA",
+          "sha256": "39a13cbee133627f21d281d171217d5757e9f495c64d682f2613674f54fd0f2f"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/poses/brace.png",
+          "size": [
+            720,
+            1320
+          ],
+          "mode": "RGBA",
+          "sha256": "7cc1e176b3a64b5d2b7ee6529aee43bbd5b85ee62a1fb01e7c377b0b0a5e55a7"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/poses/reach.png",
+          "size": [
+            720,
+            1320
+          ],
+          "mode": "RGBA",
+          "sha256": "483803245a7a72e1b428d8fd4a997e6703fc65af67f468a2509fdac5dff96d7f"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/poses/slip.png",
+          "size": [
+            720,
+            1320
+          ],
+          "mode": "RGBA",
+          "sha256": "a8a5bd3ae3017c3c7c30b1c219b659c78023dcc2b7736e85b0581fa80b0383cf"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/previews/climb.png",
+          "size": [
+            720,
+            268
+          ],
+          "mode": "RGB",
+          "sha256": "4df3ea9b3d38e95b3484355de870ce1ef9e23419119da11d9977cb21bb2d7132"
+        },
+        {
+          "path": "assets/characters/bruno_fernandes/previews/heads.png",
+          "size": [
+            720,
+            804
+          ],
+          "mode": "RGB",
+          "sha256": "d6ba1b6fb08116b2793537328792eb42094b7bb5a362df52377657b86b2929b3"
+        }
+      ],
+      "status": "legacy",
+      "design_standard": "legacy"
+    },
+    {
+      "id": "christmas_reporter",
+      "identity": "assets/characters/christmas_reporter/identity.json",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "source": "Crop from existing episode cast atlas",
+      "master_sha256": "885398a5e004967e64852562d400d5014ab723db4d41b04212edcef52ed8f2bc",
+      "files": [
+        {
+          "path": "assets/characters/christmas_reporter/master/front.png",
+          "size": [
+            450,
+            989
+          ],
+          "mode": "RGBA",
+          "sha256": "885398a5e004967e64852562d400d5014ab723db4d41b04212edcef52ed8f2bc"
+        }
+      ],
+      "status": "legacy",
+      "design_standard": "legacy"
+    },
+    {
+      "id": "santa_claus",
+      "identity": "assets/characters/santa_claus/identity.json",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "source": "Crop from existing episode cast atlas",
+      "master_sha256": "74007b2e7f134d89a27615bc4e38a3ae3bf937e4b88fc4cd6ba468afe6eaf409",
+      "files": [
+        {
+          "path": "assets/characters/santa_claus/master/front.png",
+          "size": [
+            613,
+            989
+          ],
+          "mode": "RGBA",
+          "sha256": "74007b2e7f134d89a27615bc4e38a3ae3bf937e4b88fc4cd6ba468afe6eaf409"
+        }
+      ],
+      "status": "legacy",
+      "design_standard": "legacy"
+    },
+    {
+      "id": "christmas_caller",
+      "identity": "assets/characters/christmas_caller/identity.json",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "source": "Crop from existing episode cast atlas",
+      "master_sha256": "da7810c8f4e44ad68bdb6c450d740962f3bc1e5ffe44411a29de123b1a41cc6c",
+      "files": [
+        {
+          "path": "assets/characters/christmas_caller/master/front.png",
+          "size": [
+            464,
+            989
+          ],
+          "mode": "RGBA",
+          "sha256": "da7810c8f4e44ad68bdb6c450d740962f3bc1e5ffe44411a29de123b1a41cc6c"
+        }
+      ],
+      "status": "legacy",
+      "design_standard": "legacy"
+    },
+    {
+      "id": "danny_welbeck",
+      "identity": "assets/characters/danny_welbeck/identity.json",
+      "author": "FootballShortsStudio (master via image-generator; atlases user-supplied external ImageGen)",
+      "license": "User-supplied portrait reference and externally generated sprite atlases for internal studio production. Original reference photography rights not independently cleared for redistribution.",
+      "source": "Master via Antigravity image-generator; 2 atlases user-supplied, sliced/cleaned/normalized via episodes/after-you-001/process_atlases.py & polish_poses.py.",
+      "master_sha256": "595c04843d1468c94db194e29ae6737b7387647e5ab1f0fbb65b306271051511",
+      "files": [
+        {
+          "path": "assets/characters/danny_welbeck/aligned-sprites/alert.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "2a4f14c0233d03f701d97e21643cdb383edfc8242b4ee0121d02d5f4d9f7203d"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/aligned-sprites/amused.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "65ea06f81d56de6794fe364149e56af6b7393f1f57961136fa87c2ee5b59e32f"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/aligned-sprites/awkward.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "08df23dc8adb9b2cd09211f48186e97caaa5cf74bea1cdb064c61414fecf4e61"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/aligned-sprites/confused.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "d2a85728ab3dc0c962cea6696be1c083b04d3c158872c1a3d0cc1ba6b6188c4b"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/aligned-sprites/embarrassed.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "82b93f58da7a83aec9ac74a169626170c22a1968081fc7f0ddfabdb36af4a491"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/aligned-sprites/nervous.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "5614271e8fe35b583a4133a381accbbb561aa9ff5c8b17b6e96e6878051e8d7f"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/aligned-sprites/shocked.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "ac1fe2ac2d36e475ca02c2467e104a56c0b642ff7c227b83103b8c41d69b1e16"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/aligned-sprites/suspicious.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "230c8ff0f0e4646239a982298a4d01420ebd17692a7b74a356027c0a7da34715"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/master/front.png",
+          "size": [
+            832,
+            1248
+          ],
+          "mode": "RGBA",
+          "sha256": "595c04843d1468c94db194e29ae6737b7387647e5ab1f0fbb65b306271051511"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/poses/gesture_after_you.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "bf2178ed64ca3d0b7fe37d6f0de8efc830efa20a3daa836567e411e58f9db238"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/poses/hesitate_freeze.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "b7a296f6159cdc060b47a79fb83af64d1bfe7924db76a5e26dcea2e6484bebf2"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/poses/point_goal.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "dd66c65a3b967230b9de5f0ce1bb5c52c21a4dc80b9eeb8cf9f78e2a3266b2e1"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/poses/step_back_a.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "2d8cdb5663c00ad3d351946340f24440114c243b9865b89f6f713d674648e295"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/poses/step_back_b.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "d7e5e6edcb8db8e16786fa18bed087a62a5646863b9b8ea3e0803bb0a5cf4c95"
+        },
+        {
+          "path": "assets/characters/danny_welbeck/poses/turn_to_goal.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "6c61352347581951f15c0fd2d966cae4b5dc216e3e77fdd84ae7db0472c820b9"
+        }
+      ],
+      "status": "legacy",
+      "design_standard": "legacy"
+    },
+    {
+      "id": "joao_pedro",
+      "identity": "assets/characters/joao_pedro/identity.json",
+      "author": "FootballShortsStudio (user-supplied master & externally generated atlases)",
+      "license": "User-supplied portrait reference, master, and externally generated sprite atlases for internal studio production. Original reference photography rights not independently cleared for redistribution.",
+      "source": "User-supplied master & 2 atlases, sliced/cleaned/flipped-LEFT with upright #9 restoration via episodes/after-you-001/process_atlases.py & polish_poses.py.",
+      "master_sha256": "d66fe67a2796246edc1848d0878b23ef2b10592d0f1fa7812b6818627d55e723",
+      "files": [
+        {
+          "path": "assets/characters/joao_pedro/aligned-sprites/alert.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "7826cc4a99d0a242353bc19b505abe7fc9edd709dbf2c2dec086bbfef72a7cac"
+        },
+        {
+          "path": "assets/characters/joao_pedro/aligned-sprites/amused.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "10081ed85b8aedb3fa13ad540b84347ab46827eab8d476331510f99ad18ea69d"
+        },
+        {
+          "path": "assets/characters/joao_pedro/aligned-sprites/awkward.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "6127989d58ba45247bfc351b2c8a794704f103d7d83dda49356a4d4d07c3c9c9"
+        },
+        {
+          "path": "assets/characters/joao_pedro/aligned-sprites/confused.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "339c227b3c73ab2eeb3c9a6a4161b65d6980b914e96b7661b69006f167ba9c51"
+        },
+        {
+          "path": "assets/characters/joao_pedro/aligned-sprites/laugh.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "60624e9ba9126d9b48b63640b3d7f7bfac9064d2ae88d51c21bbb3b7d63bbcd4"
+        },
+        {
+          "path": "assets/characters/joao_pedro/aligned-sprites/nervous.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "448b3dc2fa4a06c0847f5404c5defbbd7002242a0fcf67a06ecfc6141e1d0d4a"
+        },
+        {
+          "path": "assets/characters/joao_pedro/aligned-sprites/shocked.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "20f9af06ef534972182eeec2f2fad1bfaa3992cdf3bc6d997b43d1e010062897"
+        },
+        {
+          "path": "assets/characters/joao_pedro/aligned-sprites/suspicious.png",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "sha256": "23dd95c3c97ca77a1c3c395e6e51bab6a00560a06f33b9b8896c8043b2a5889e"
+        },
+        {
+          "path": "assets/characters/joao_pedro/master/front.png",
+          "size": [
+            682,
+            1024
+          ],
+          "mode": "RGBA",
+          "sha256": "d66fe67a2796246edc1848d0878b23ef2b10592d0f1fa7812b6818627d55e723"
+        },
+        {
+          "path": "assets/characters/joao_pedro/originals/master_raw.png",
+          "size": [
+            682,
+            1024
+          ],
+          "mode": "RGBA",
+          "sha256": "d66fe67a2796246edc1848d0878b23ef2b10592d0f1fa7812b6818627d55e723"
+        },
+        {
+          "path": "assets/characters/joao_pedro/poses/applaud_clap.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "b9cb456e1abafcdb94da7a82524c755876b1c9ef4b53d99cdd8245dc25d4cc54"
+        },
+        {
+          "path": "assets/characters/joao_pedro/poses/gesture_after_you.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "eac7ae985e53ab8449361214d3a55fb661ce3927c213d4c97c6a914813509c6b"
+        },
+        {
+          "path": "assets/characters/joao_pedro/poses/hesitate_freeze.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "606997362d3f301286628834d8cff7f793a5e46fa876662ca17b250eb763da79"
+        },
+        {
+          "path": "assets/characters/joao_pedro/poses/point_goal.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "e12bd0c3e6fa524b6e311d7f8ce24c06f6a1e83ef6285be421bb8181f63d7a23"
+        },
+        {
+          "path": "assets/characters/joao_pedro/poses/shrug_smirk.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "12ec8592b755619dac465a407431d274ff34a322decfd6864b1a295ffaa5503f"
+        },
+        {
+          "path": "assets/characters/joao_pedro/poses/step_back_a.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "ca21398a370927a14364dc6455b885d86d50a3c0fe1cbc0e934a83b43864aea3"
+        },
+        {
+          "path": "assets/characters/joao_pedro/poses/step_back_b.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "06162f3a7fd470ef2c5a142e486c568b6fe2f94e07205532ca347706715ea49f"
+        },
+        {
+          "path": "assets/characters/joao_pedro/poses/turn_to_goal.png",
+          "size": [
+            640,
+            800
+          ],
+          "mode": "RGBA",
+          "sha256": "3aae8a17463093838753991e2667d1055e7de085c9f5a75d7dd5c26d5432c340"
+        }
+      ],
+      "status": "legacy",
+      "design_standard": "legacy"
+    },
+    {
+      "id": "cristiano_ronaldo_rf2018",
+      "status": "superseded",
+      "design_standard": "reference-first",
+      "recording_frames": [
+        "A17",
+        "B2",
+        "B9",
+        "B28"
+      ],
+      "identity": "assets/characters/cristiano_ronaldo_rf2018/identity.json",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+      "source": "OpenAI ImageGen, reference-first refinement",
+      "master_sha256": "c0d37fc904ad807cbd6eb4b9ebfb3d24beafbc5f1bfa60f0457917feec643567",
+      "files": [
+        {
+          "path": "assets/characters/cristiano_ronaldo_rf2018/master/front.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "sha256": "c0d37fc904ad807cbd6eb4b9ebfb3d24beafbc5f1bfa60f0457917feec643567"
+        }
+      ],
+      "replaced_by": "cristiano_ronaldo_organic_2018"
+    },
+    {
+      "id": "kylian_mbappe_rf2018",
+      "status": "approved",
+      "design_standard": "reference-first",
+      "recording_frames": [
+        "A17",
+        "B7"
+      ],
+      "identity": "assets/characters/kylian_mbappe_rf2018/identity.json",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+      "source": "OpenAI ImageGen, reference-first organic acting study",
+      "master_sha256": "60ef80dcec6076c91b1195b22b21f205a92f1d54bd3d6bc0be2fcd2e30f8ca63",
+      "files": [
+        {
+          "path": "assets/characters/kylian_mbappe_rf2018/master/front.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "sha256": "60ef80dcec6076c91b1195b22b21f205a92f1d54bd3d6bc0be2fcd2e30f8ca63"
+        }
+      ]
+    },
+    {
+      "id": "cristiano_ronaldo_organic_2018",
+      "status": "approved",
+      "design_standard": "reference-first",
+      "recording_frames": [
+        "A17",
+        "B2",
+        "B7"
+      ],
+      "identity": "assets/characters/cristiano_ronaldo_organic_2018/identity.json",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+      "source": "OpenAI ImageGen, organic caricature refinement",
+      "master_sha256": "a782aa950456661673a0ba3ff849eb37a1af9c62e029de1a93518013244251c2",
+      "files": [
+        {
+          "path": "assets/characters/cristiano_ronaldo_organic_2018/master/front.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "sha256": "a782aa950456661673a0ba3ff849eb37a1af9c62e029de1a93518013244251c2"
+        }
+      ]
+    },
+    {
+      "id": "florian_wirtz_cafe_2026",
+      "status": "approved",
+      "design_standard": "reference-first",
+      "recording_frames": [
+        "A11",
+        "B9"
+      ],
+      "identity": "assets/characters/florian_wirtz_cafe_2026/identity.json",
+      "author": "FootballShortsStudio using OpenAI imagegen",
+      "license": "Original generated artwork under applicable account terms. Portrait reference excluded from reuse. No release clearance.",
+      "source": "Shared UEFA portrait as likeness guide, original drawn heads, seated contact sheets and transparent sprite packing",
+      "master_sha256": "b1a48af85683ac8e5d54aa9f4f3177100c9f5c9336e87da39178ad42416975a8",
+      "files": [
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/blink.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "156c47a94eea151f17f44237ee9d41c4ebbf1c3d86cb8a15774ef1874da3c993"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/glare.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "666620816a0fb4ccb3057df16cd118b195d6e2a01e899d751f47f3a1bed130e5"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/hope.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "a5df95d15a459001a2b6ccfb44813c99baa2288f73532f11a1636299c09561de"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/laugh.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "30832ddd3621ce2589fdbaf19fdbd4021136cf253ec76b70323b7befd8fc005d"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/narrow.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "a86ba0990929ac67b308d95bddb80f1838762dbe0dad021af6a862ae9a497677"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/notice.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "38ce8f35c4a8d92bc5281ffe683526967b229d636583178ce7e8c472dfe02daa"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/plot.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "9db2d1c95ddf0afc37f5991e8c8e9df0f4798367e6e5113a1feb6ba21652bf1f"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/puzzled.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "7dd2fa524d72ac2059c831e273a2b2f4aacf533af27a8268218901120096cd86"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/spark.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "3612b44b8d43a74d62c1ef0fb3d11109d2a18b98f0d2d454bddb452d28e23ff4"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/master/front.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "b1a48af85683ac8e5d54aa9f4f3177100c9f5c9336e87da39178ad42416975a8"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/grip.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "9dd689b9c4cf78d0c19d283a7185ec8a98f5ef3f0f0c1184f0e86c6c5c6bbceb"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/guard.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "3ce62ba9642040c1eb18a813bb676feb1ac1cf6b1b94349d1cb2e20e2b817b28"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/lift.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "d36f8c1bbb106dd3b034ef9341866653927ca2a1a98f333ccac25f9fc397f178"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/pass.png",
+          "size": [
+            476,
+            447
+          ],
+          "mode": "RGBA",
+          "sha256": "a003047e2757a3eb598292be85918a3a0848d2e3be3ae4e412e470a493cb3964"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/reach.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "ca7b386d4963882a2de0348d2cd35eed7d5f6800d3680d669aa98fdc7de33313"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/return.png",
+          "size": [
+            490,
+            456
+          ],
+          "mode": "RGBA",
+          "sha256": "5b8826e2bd0aff4e4d30b6bbc625287fb1c55f627f956e9332c212ea4650771e"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/serve.png",
+          "size": [
+            490,
+            496
+          ],
+          "mode": "RGBA",
+          "sha256": "e31ff83c0dbaa10e735c360a34cb34d898a868863b7b3ef54b8a94ffe00bdeb1"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/steady.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "cf29e2c61c56737b56e52d8d1c03774c498e1e4d0b0eebb5649436c4ee1ef8ef"
+        },
+        {
+          "path": "assets/characters/florian_wirtz_cafe_2026/poses/tilt.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "5eae49ab527cf0b6724cd0a29732028a249ac2ef3609fe0f7014776d892c1a0d"
+        }
+      ]
+    },
+    {
+      "id": "cody_gakpo_cafe_2026",
+      "status": "approved",
+      "design_standard": "reference-first",
+      "recording_frames": [
+        "A11",
+        "B9"
+      ],
+      "identity": "assets/characters/cody_gakpo_cafe_2026/identity.json",
+      "author": "FootballShortsStudio using OpenAI imagegen",
+      "license": "Original generated artwork under applicable account terms. Portrait reference excluded from reuse. No release clearance.",
+      "source": "Shared UEFA portrait as likeness guide, original drawn heads, seated contact sheets and transparent sprite packing",
+      "master_sha256": "0f740878b452d922ab8d11f4ae483b0bcbc9c56f9bf34a3278ccd767949a6b29",
+      "files": [
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/bite.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "c125756c934c29350e6d3f3ef0b91ec313e85d0843b8db405e57e254595224d9"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/chew.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "27f385325454a2e22dac065d045f10b9987bdf298b2bd0f11f8c99d79255fe3e"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/heavy.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "13c484c66b0993ac542fe4dab88b6876f64b1fe0ee6e34c87a729c79b9ecb348"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/polite.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "98bff3d4b58330ff0dafed4230cdb6cf88ffcf455f36892cc077daa0b1e5cfce"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/sheepish.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "9c2af0a8acbe0a8279493efa54540c8a1d5a4e1bda03db12bba19e565ad7fccb"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/shock.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "9f6ed4c77c708e72718dea4c4552906257c404d2b81f5bbdf846513b767a23b1"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/side.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "f34a4eacc24d25ebc3c77d01f143c7a8a2d04799e7885f1b94416be342a6af33"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/smug.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "79ef37cf832974180987969557bf10ff5fd7b0d18bbcaa2c99af39ae5b1c3ee7"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/aligned-sprites/squeeze.png",
+          "size": [
+            344,
+            366
+          ],
+          "mode": "RGBA",
+          "sha256": "dfe49bc57bf67e86c93903c1bd852f39a555eaab6ca0dcced837c9a2aa3c0ae0"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/master/front.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "0f740878b452d922ab8d11f4ae483b0bcbc9c56f9bf34a3278ccd767949a6b29"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/carry.png",
+          "size": [
+            455,
+            430
+          ],
+          "mode": "RGBA",
+          "sha256": "b131a038a7b8e07cb15426feb6084be1830682cc02aac6766880a6efcf1218e6"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/eat.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "fcdb3e0694c4e2cef214a325fe1063131cde44e75c841997dcb79bbcbf9b33d2"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/lower.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "26bfd49ebddd7baa2ed930f6f5f193e93c1e6772caa3acc38df9b831ea095d8a"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/offer.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "792f80777ef674ba1e0ffa92e3875846295bbe307fb5df29d169d1c306cfedcb"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/pay.png",
+          "size": [
+            1000,
+            700
+          ],
+          "mode": "RGBA",
+          "sha256": "a5fac01952f75e8a8b451dcf5e36fd083296bfc5c562029983694718d057524f"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/pin.png",
+          "size": [
+            375,
+            495
+          ],
+          "mode": "RGBA",
+          "sha256": "a056eb34c38e1a200100cb4d6afa0f823ab4b21ccc10fee77f7d78d4a25280c8"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/point.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "4cf32c0fc236f646c5615689f74ae9e1da17a396623b909d089dfb70b710466c"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/rest.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "5b602afc6249a3521f6851fa31a5f1810b8d83d355a851c4209f85e2644d70f1"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/salute.png",
+          "size": [
+            600,
+            760
+          ],
+          "mode": "RGBA",
+          "sha256": "976b3ebe496eadbdf949d14a42fd38318742582a2de500d66e636a2f50a80775"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/tap.png",
+          "size": [
+            1000,
+            700
+          ],
+          "mode": "RGBA",
+          "sha256": "bc433bc1069c8de2cd843f194dd2b4fb3e28de7215e33260f677199f5033ed06"
+        },
+        {
+          "path": "assets/characters/cody_gakpo_cafe_2026/poses/trap.png",
+          "size": [
+            1000,
+            700
+          ],
+          "mode": "RGBA",
+          "sha256": "bba583ee530d6b8353d03a7d51a5fff39bfb1ec8651ba4fcc5c76676028a0aea"
+        }
+      ]
+    },
+    {
+      "id": "ronaldo_race_2026",
+      "identity": "assets/characters/ronaldo_race_2026/identity.json",
+      "status": "candidate",
+      "design_standard": "reference-first",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "source": "episodes/ronaldo-pele-never-ending-race/phase_b",
+      "license": "Account output terms, approval pending",
+      "files": [
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/lift.png",
+          "sha256": "f5425e4cc0e580abfda7e2a8755bd9061e01364a6fa2f2cf70ee04c2a66e6f07"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/dip.png",
+          "sha256": "ca2fbfa6c5c6963af6beae8a3828de984b86b84f7bb9ff8b6d137864f525968f"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/jump.png",
+          "sha256": "e162914423418701581733f6f3f1be90156399ed5358434eb3c1a7c9225c7a8c"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/siuuu.png",
+          "sha256": "29654a5b0675bd53c9248f7b2e54bde69a84778c589837886fe181ea8f3c30de"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/lower.png",
+          "sha256": "f50b0c9a1cf226bcb179eabf503a10c811131cd3ea89b229657d1a5cf18f8cc1"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/phone.png",
+          "sha256": "0e2abe96de2cce4d38a2d0203a69d8138b6f4338dc8bf0676ce2da0d1abf2a38"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/up.png",
+          "sha256": "d70ec83d287f52c1f4792afa7e886f702ff5c7e3248c4381979d64e6d5de2051"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/run.png",
+          "sha256": "e5c4e9d69435c23dbca50c23e216084207212fc84fd5e842afe5016d553edf42"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/shoot.png",
+          "sha256": "1405803e0952ac8728b7b1ff96e8e8740925448070a086e62266360ef5433a38"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/spent.png",
+          "sha256": "208d04dfdd9b79b4d9a39b2c3f59cebafb260c66d9b4b6f19d7357304194c0b9"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/call.png",
+          "sha256": "8e1b9aa6e64b53ad04ecf7ea47ef5d02e62e3e4c5c847bdc3381c2b5b28e994c"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/inhale.png",
+          "sha256": "ca5910294446e322a7f3755821f0f5604c3cfab22a8ee3b92478aec4593502ea"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/deadpan.png",
+          "sha256": "28d8497e61526f3dbbb1e91b9b56506f29f32767ba4ec846382fa79401e626dd"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/carry.png",
+          "sha256": "57fd710d73ba68e7211b5533a221b4f0c4064b629cf9ad17f52710908ba5d95c"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/hero.png",
+          "sha256": "19d4fad8e8bec893cd107463f1835a0442091b62bb6d43e4cef0ba3120caa210"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/confusion.png",
+          "sha256": "3ec8d85f588aedc8513667df415e6b1f9b850306e8c868f39561c2098a1f7ed4"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/pocket.png",
+          "sha256": "a0d4261ca5c9ce5d19f4117d9e9a87e8bbc06cf34048de62efacc840ebb630b3"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/boots.png",
+          "sha256": "8f3f3c6c8e0a6ae96f0ce9ede35b31b1c2bd69e8739a51c2ab22c485510c16f5"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/poses/pickup.png",
+          "sha256": "35b26c46885cc1c348c8450647164277c27577e6bc9df97397d8ef9353297ca1"
+        },
+        {
+          "path": "assets/characters/ronaldo_race_2026/master/front.png",
+          "sha256": "d70ec83d287f52c1f4792afa7e886f702ff5c7e3248c4381979d64e6d5de2051"
+        }
+      ]
+    },
+    {
+      "id": "pele_race_1970",
+      "identity": "assets/characters/pele_race_1970/identity.json",
+      "status": "candidate",
+      "design_standard": "reference-first",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "source": "episodes/ronaldo-pele-never-ending-race/phase_b",
+      "license": "Account output terms, approval pending",
+      "files": [
+        {
+          "path": "assets/characters/pele_race_1970/poses/roll.png",
+          "sha256": "93cc09fa72e4dc4aa5fcdd981afe8d405bf8813f9746c69bff093401a1654f26"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/poses/play.png",
+          "sha256": "c2fed45557cedc0132a1ccf7429e0528645cdd2482009bb4c990e1a2c9f9ac08"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/poses/sip.png",
+          "sha256": "18a03726f0fb593f1e7df50ae28bfb05caafce3e9ca04229062eae5d84821bc4"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/poses/tap.png",
+          "sha256": "e788388bb7983d6974c34eb58c0eb7fca1e51eb2d47b3f6436e9a86970f90ba0"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/poses/heel.png",
+          "sha256": "d587259765d44b9178ae23f2ca8fd615aac96f2189a955708d6350e0960acd60"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/poses/seat.png",
+          "sha256": "668d77dcd497dd88b539448280e1f80374a47cf6883365e620b29b96ea7f1c91"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/poses/seatedkick.png",
+          "sha256": "a1cbef6c2a46ebb575a69dc16fc34c70748aafa30090b0d3b7267f42545f6ea6"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/poses/watch.png",
+          "sha256": "3e96ebc0c58f38c9b5a15c5e1388225c489305d058571e25fe02e77a86505517"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/poses/reply.png",
+          "sha256": "5d503bf0f4054463d5289001aaa9cbba173921160e353caa480f80c615d7fa7e"
+        },
+        {
+          "path": "assets/characters/pele_race_1970/master/front.png",
+          "sha256": "c2fed45557cedc0132a1ccf7429e0528645cdd2482009bb4c990e1a2c9f9ac08"
+        }
+      ]
+    },
+    {
+      "id": "angel_race_01",
+      "identity": "assets/characters/angel_race_01/identity.json",
+      "status": "candidate",
+      "design_standard": "reference-first",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "source": "episodes/ronaldo-pele-never-ending-race/phase_b",
+      "license": "Account output terms, approval pending",
+      "files": [
+        {
+          "path": "assets/characters/angel_race_01/poses/set.png",
+          "sha256": "241985d49cca0d575175076ab4f8d9567af58d797efd2b5aa1d72997b8971da4"
+        },
+        {
+          "path": "assets/characters/angel_race_01/poses/dive.png",
+          "sha256": "eac6ed7e87af2800efe903788564af10be84f236398e4f43438909747a6419b7"
+        },
+        {
+          "path": "assets/characters/angel_race_01/poses/nod.png",
+          "sha256": "31a6becd827e6b706bbe33c7a55b7e3025a6b1bf0d1825eb49d3df9fe49f1273"
+        },
+        {
+          "path": "assets/characters/angel_race_01/poses/kneel.png",
+          "sha256": "482eda4bee4cf30a4cfa6809ca519abe03b47b5d62ca05a032f3c94a56b99648"
+        },
+        {
+          "path": "assets/characters/angel_race_01/poses/peel.png",
+          "sha256": "ce5d869b746daeeed6e3455a6508060eadae79a8c4dadea06164b9fd222cbd77"
+        },
+        {
+          "path": "assets/characters/angel_race_01/poses/walk.png",
+          "sha256": "2b6a82d67d17d3d120ee30a7335411c4f9c3a0967d959dbc5222020e1314de38"
+        },
+        {
+          "path": "assets/characters/angel_race_01/poses/first.png",
+          "sha256": "650b54828bcefb374bb61d0616d872707af1657c9ae9af2b107cc96deef0d2b5"
+        },
+        {
+          "path": "assets/characters/angel_race_01/poses/drop.png",
+          "sha256": "cc73b6939b30a9fbce73968d6a395f8364e0f84ecf97fb552a2dc2e114c1de8c"
+        },
+        {
+          "path": "assets/characters/angel_race_01/master/front.png",
+          "sha256": "241985d49cca0d575175076ab4f8d9567af58d797efd2b5aa1d72997b8971da4"
+        }
+      ]
+    }
+  ],
+  "preview_font": "Arial Bold, Monotype, installed Windows font, internal preview only. Font file excluded.",
+  "character_standard": "reference-first",
+  "legacy_art_sha256": {
+    "assets/characters/contact_sheet.png": "bb532cd42a2390ae951235a058808b9b0a946c2c200baf69bd381b54d5782f62",
+    "assets/characters/incoming/bruno_fernandes_front_08.png": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea",
+    "assets/characters/incoming/danny_welbeck_reference.png": "a13cdc7f5e5611b40e858b83b2bc695aa4a79d3b1d00204fb1b3a7a29647e3cf",
+    "assets/characters/incoming/joao_pedro_reference.png": "6889b48720455408baa6593f82b8117abfdc063309125bc26303918e6edec87c",
+    "assets/characters/incoming/joao_pedro_reference_3q.png": "0ab8c30c1396316ea0f2d282f14e5d44268cbaac765b103867643874edced57a",
+    "assets/characters/nico_flint/turnaround_front.png": "91025b20b1339ca3b0486bc6d08ccc952f3ca8e7707a84f47d566d116db4591e",
+    "assets/characters/bruno_fernandes/aligned-sprites/closed_blink.png": "5fb7345272c572245175936372cfbaaeae1a6c55254577c9d900816d8dc59bd9",
+    "assets/characters/bruno_fernandes/aligned-sprites/confident.png": "a454378a526fee0514dca0f4eb0b7a35f1bf07b98067bb783c59ddacf46a5470",
+    "assets/characters/bruno_fernandes/aligned-sprites/confused.png": "f8217294f38ac8cadd35694977e5ac88b4716861528bb9d76cd77e95ac9cbf65",
+    "assets/characters/bruno_fernandes/aligned-sprites/half_blink.png": "3d98a55b1079a44456d3a7219eed735a3ef64abf92feae59cc9dc92cada4e29b",
+    "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png": "0b8bc55c6306c84169e1baf67ea3a7631d09bd727d63341d40629f1564826a50",
+    "assets/characters/bruno_fernandes/aligned-sprites/shock.png": "e7f1d873c784382cbd8c3a9c559e5f909917fb9944c6f5ac86a226862d6462c1",
+    "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png": "a39aadc139ee8b4ee2a2f57104f38840b06eca8f7b3f223a53269465f83282c7",
+    "assets/characters/bruno_fernandes/aligned-sprites/startled.png": "1babf4ecc984666eac7e9d71e21e936a53805c8c8de035dee08281b2e6f7850a",
+    "assets/characters/bruno_fernandes/aligned-sprites/surprised.png": "5a97b63408c5b0b39e2a85a4756f37456f0b256132a930f0cbf240ba2840bb87",
+    "assets/characters/bruno_fernandes/master/front.png": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea",
+    "assets/characters/bruno_fernandes/originals/climb.png": "7c7fdc6fdecbf0da5a3f96d75b0f88e1323ce6346faf89b60427629b5a27dec8",
+    "assets/characters/bruno_fernandes/originals/heads.png": "39a13cbee133627f21d281d171217d5757e9f495c64d682f2613674f54fd0f2f",
+    "assets/characters/bruno_fernandes/poses/brace.png": "7cc1e176b3a64b5d2b7ee6529aee43bbd5b85ee62a1fb01e7c377b0b0a5e55a7",
+    "assets/characters/bruno_fernandes/poses/reach.png": "483803245a7a72e1b428d8fd4a997e6703fc65af67f468a2509fdac5dff96d7f",
+    "assets/characters/bruno_fernandes/poses/slip.png": "a8a5bd3ae3017c3c7c30b1c219b659c78023dcc2b7736e85b0581fa80b0383cf",
+    "assets/characters/bruno_fernandes/previews/climb.png": "4df3ea9b3d38e95b3484355de870ce1ef9e23419119da11d9977cb21bb2d7132",
+    "assets/characters/bruno_fernandes/previews/heads.png": "d6ba1b6fb08116b2793537328792eb42094b7bb5a362df52377657b86b2929b3",
+    "assets/characters/christmas_caller/master/front.png": "da7810c8f4e44ad68bdb6c450d740962f3bc1e5ffe44411a29de123b1a41cc6c",
+    "assets/characters/christmas_reporter/master/front.png": "885398a5e004967e64852562d400d5014ab723db4d41b04212edcef52ed8f2bc",
+    "assets/characters/danny_welbeck/aligned-sprites/alert.png": "2a4f14c0233d03f701d97e21643cdb383edfc8242b4ee0121d02d5f4d9f7203d",
+    "assets/characters/danny_welbeck/aligned-sprites/amused.png": "65ea06f81d56de6794fe364149e56af6b7393f1f57961136fa87c2ee5b59e32f",
+    "assets/characters/danny_welbeck/aligned-sprites/awkward.png": "08df23dc8adb9b2cd09211f48186e97caaa5cf74bea1cdb064c61414fecf4e61",
+    "assets/characters/danny_welbeck/aligned-sprites/confused.png": "d2a85728ab3dc0c962cea6696be1c083b04d3c158872c1a3d0cc1ba6b6188c4b",
+    "assets/characters/danny_welbeck/aligned-sprites/embarrassed.png": "82b93f58da7a83aec9ac74a169626170c22a1968081fc7f0ddfabdb36af4a491",
+    "assets/characters/danny_welbeck/aligned-sprites/nervous.png": "5614271e8fe35b583a4133a381accbbb561aa9ff5c8b17b6e96e6878051e8d7f",
+    "assets/characters/danny_welbeck/aligned-sprites/shocked.png": "ac1fe2ac2d36e475ca02c2467e104a56c0b642ff7c227b83103b8c41d69b1e16",
+    "assets/characters/danny_welbeck/aligned-sprites/suspicious.png": "230c8ff0f0e4646239a982298a4d01420ebd17692a7b74a356027c0a7da34715",
+    "assets/characters/danny_welbeck/master/front.png": "595c04843d1468c94db194e29ae6737b7387647e5ab1f0fbb65b306271051511",
+    "assets/characters/danny_welbeck/originals/heads_atlas.jpg": "4fc2a311e8829129bd6daa717f2bbe4dafdfc9de0ff4b29bbe8cfe5c4929ac18",
+    "assets/characters/danny_welbeck/originals/master_raw.jpg": "ec61b057019991d28ccdde798696ba10f18df829d99bb82bbd1e7a1294113a3e",
+    "assets/characters/danny_welbeck/originals/poses_atlas.jpg": "fbb1e18d0e148a7e4745d476379c340d53ae956e0f31f61d4259e1fa0efad384",
+    "assets/characters/danny_welbeck/poses/gesture_after_you.png": "bf2178ed64ca3d0b7fe37d6f0de8efc830efa20a3daa836567e411e58f9db238",
+    "assets/characters/danny_welbeck/poses/hesitate_freeze.png": "b7a296f6159cdc060b47a79fb83af64d1bfe7924db76a5e26dcea2e6484bebf2",
+    "assets/characters/danny_welbeck/poses/point_goal.png": "dd66c65a3b967230b9de5f0ce1bb5c52c21a4dc80b9eeb8cf9f78e2a3266b2e1",
+    "assets/characters/danny_welbeck/poses/step_back_a.png": "2d8cdb5663c00ad3d351946340f24440114c243b9865b89f6f713d674648e295",
+    "assets/characters/danny_welbeck/poses/step_back_b.png": "d7e5e6edcb8db8e16786fa18bed087a62a5646863b9b8ea3e0803bb0a5cf4c95",
+    "assets/characters/danny_welbeck/poses/turn_to_goal.png": "6c61352347581951f15c0fd2d966cae4b5dc216e3e77fdd84ae7db0472c820b9",
+    "assets/characters/incoming/v2-validation/comparison.png": "7e15846a256b9b1e607001b8fda7680013fb4092e3f59e4a38949f1f9035182b",
+    "assets/characters/incoming/v2-validation/cristiano_ronaldo.png": "d9e7a399d8cd629fc597907fc5cb97e594d85f8f7d9ef32a1847a7e8cb418c9d",
+    "assets/characters/incoming/v2-validation/kylian_mbappe.png": "99dfff537b0d5716020a668991eba6948e3d982edbca7ae63f39eb0bb9506d29",
+    "assets/characters/joao_pedro/aligned-sprites/alert.png": "7826cc4a99d0a242353bc19b505abe7fc9edd709dbf2c2dec086bbfef72a7cac",
+    "assets/characters/joao_pedro/aligned-sprites/amused.png": "10081ed85b8aedb3fa13ad540b84347ab46827eab8d476331510f99ad18ea69d",
+    "assets/characters/joao_pedro/aligned-sprites/awkward.png": "6127989d58ba45247bfc351b2c8a794704f103d7d83dda49356a4d4d07c3c9c9",
+    "assets/characters/joao_pedro/aligned-sprites/confused.png": "339c227b3c73ab2eeb3c9a6a4161b65d6980b914e96b7661b69006f167ba9c51",
+    "assets/characters/joao_pedro/aligned-sprites/laugh.png": "60624e9ba9126d9b48b63640b3d7f7bfac9064d2ae88d51c21bbb3b7d63bbcd4",
+    "assets/characters/joao_pedro/aligned-sprites/nervous.png": "448b3dc2fa4a06c0847f5404c5defbbd7002242a0fcf67a06ecfc6141e1d0d4a",
+    "assets/characters/joao_pedro/aligned-sprites/shocked.png": "20f9af06ef534972182eeec2f2fad1bfaa3992cdf3bc6d997b43d1e010062897",
+    "assets/characters/joao_pedro/aligned-sprites/suspicious.png": "23dd95c3c97ca77a1c3c395e6e51bab6a00560a06f33b9b8896c8043b2a5889e",
+    "assets/characters/joao_pedro/master/front.png": "d66fe67a2796246edc1848d0878b23ef2b10592d0f1fa7812b6818627d55e723",
+    "assets/characters/joao_pedro/originals/heads_atlas.jpg": "134dc16cf0c52ff3dcb6e9c7194bc1f1af9cf421cbb7fb9f606706bfcea0850a",
+    "assets/characters/joao_pedro/originals/master_raw.png": "d66fe67a2796246edc1848d0878b23ef2b10592d0f1fa7812b6818627d55e723",
+    "assets/characters/joao_pedro/originals/poses_atlas.jpg": "eb44d20fa5616cf330387ec98c2568741cd2aa3036c735a2bccd2ad0018b69fd",
+    "assets/characters/joao_pedro/poses/applaud_clap.png": "b9cb456e1abafcdb94da7a82524c755876b1c9ef4b53d99cdd8245dc25d4cc54",
+    "assets/characters/joao_pedro/poses/gesture_after_you.png": "eac7ae985e53ab8449361214d3a55fb661ce3927c213d4c97c6a914813509c6b",
+    "assets/characters/joao_pedro/poses/hesitate_freeze.png": "606997362d3f301286628834d8cff7f793a5e46fa876662ca17b250eb763da79",
+    "assets/characters/joao_pedro/poses/point_goal.png": "e12bd0c3e6fa524b6e311d7f8ce24c06f6a1e83ef6285be421bb8181f63d7a23",
+    "assets/characters/joao_pedro/poses/shrug_smirk.png": "12ec8592b755619dac465a407431d274ff34a322decfd6864b1a295ffaa5503f",
+    "assets/characters/joao_pedro/poses/step_back_a.png": "ca21398a370927a14364dc6455b885d86d50a3c0fe1cbc0e934a83b43864aea3",
+    "assets/characters/joao_pedro/poses/step_back_b.png": "06162f3a7fd470ef2c5a142e486c568b6fe2f94e07205532ca347706715ea49f",
+    "assets/characters/joao_pedro/poses/turn_to_goal.png": "3aae8a17463093838753991e2667d1055e7de085c9f5a75d7dd5c26d5432c340",
+    "assets/characters/nico_flint/rig/pivot_check.png": "8b1b492545f7dd94a84bc9a751ce73d5c0b07accdddf7d449d5ebcd753e45dce",
+    "assets/characters/nico_flint/rig/parts/boot_l.png": "137ca4983a75aec700ebca4ec2b346df4bf5cf34d9427febc9bae9187967460e",
+    "assets/characters/nico_flint/rig/parts/boot_r.png": "de796bcdfc74f181eec41a79e52235ea44ab9fc128ce4ef8a82ab765b67fe506",
+    "assets/characters/nico_flint/rig/parts/forearm_l.png": "2b21abb96f899cbdd5c54bb3a7208682716f95d08c8c44c361ef8aedfbd24c8f",
+    "assets/characters/nico_flint/rig/parts/forearm_r.png": "3c70ea889e6dac88812096c7229ac7fa12186bbd5720e6b761c18f9b5a9f549d",
+    "assets/characters/nico_flint/rig/parts/head_base.png": "76bf0acbb27244a15f9bc25936cf86b418fe7113d063d14b1ee9690a92c4781a",
+    "assets/characters/nico_flint/rig/parts/pelvis.png": "b03803fe88850f63550c6969dea28885227cecb937f8b55c9bdefff6791b732f",
+    "assets/characters/nico_flint/rig/parts/shin_l.png": "2568b49c1c0e36ad651e4ed76e2f6c3b8f10c8dcdf0f0cf4346df841ecec5348",
+    "assets/characters/nico_flint/rig/parts/shin_r.png": "0d3058b226901afe25a8287b72070398645d2a72007a35334bb17d54e8762ded",
+    "assets/characters/nico_flint/rig/parts/thigh_l.png": "a63ab486ce52ed378651dfb1c2fdadf1ac56911ab2500f237803b18b063e8ac6",
+    "assets/characters/nico_flint/rig/parts/thigh_r.png": "1f83a1cab522a5cc6a1c21588a731340906135aada3fca4f322ee27f74e63c45",
+    "assets/characters/nico_flint/rig/parts/torso.png": "8583aca73ae37b1b3635fad96e7fc331cbba3f767e6f32a14e425eda8667bd18",
+    "assets/characters/nico_flint/rig/parts/upper_arm_l.png": "4bcd540f0458f60f0600fb647514509e96cd2a4ff388cd5cac0794c868e6988d",
+    "assets/characters/nico_flint/rig/parts/upper_arm_r.png": "007c0e2fe875812539b3230942f5c3c1adc507fbe9c827caaccdbc6251fdc87e",
+    "assets/characters/santa_claus/master/front.png": "74007b2e7f134d89a27615bc4e38a3ae3bf937e4b88fc4cd6ba468afe6eaf409",
+    "assets/expressions/nico_flint/nico_flint_expr_crying.png": "997bb06b1cd6944f29b5873237ee119da74ec6fee7eeef1f2a9e4dd289a80780",
+    "assets/expressions/nico_flint/nico_flint_expr_determined.png": "21aa569868e3310e61926747ae9b40ef24ad3f66e7cb057b9c98e0931c02b0c1",
+    "assets/expressions/nico_flint/nico_flint_expr_furious.png": "63218e72bfcd84b5cb72cd61a9bfcec61c650da6c323ae74c3dba4977888104c",
+    "assets/expressions/nico_flint/nico_flint_expr_neutral.png": "b2c09e57a12a1a6a18589ad85c48a8fa81c45ec01d18e4ab8665a05c7fb75f3f",
+    "assets/expressions/nico_flint/nico_flint_expr_shocked.png": "e9541c61d7ddfa9d61b687500f5dea63e37c8b3dd02e1f66bcf7e98db66bd50f",
+    "assets/expressions/nico_flint/nico_flint_expr_smirking.png": "3303981b83fc4ca5c0c909d7c35be8ef9e9c9709542554dc24c638e12e27c150"
+  }
+}

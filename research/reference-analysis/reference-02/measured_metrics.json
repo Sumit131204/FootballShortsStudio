@@ -1,0 +1,371 @@
+{
+  "reference": "reference-02",
+  "video_path": "references\\videos\\reference-02.mp4",
+  "ffprobe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "vp9",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "1468000/48933",
+        "bit_rate": "2436926",
+        "nb_read_frames": "1468"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "bit_rate": "128018",
+        "nb_read_frames": "2110"
+      }
+    ],
+    "format": {
+      "duration": "48.994104",
+      "size": "15740539",
+      "bit_rate": "2570193"
+    }
+  },
+  "one_fps_frame_count": 49,
+  "scene_cuts_threshold_0_22": [],
+  "scene_cut_count": 14,
+  "audio_analysis": {
+    "mean_volume_db": -14.3,
+    "max_volume_db": -4.5,
+    "silence_intervals_below_minus35db_ge_0_2s": [
+      {
+        "start_sec": 0.0,
+        "end_sec": 0.268503,
+        "duration_sec": 0.268503
+      }
+    ]
+  },
+  "scene_cuts_opencv_hist": [
+    {
+      "index": 1,
+      "frame": 0,
+      "timestamp_sec": 0.0,
+      "diff_score": 1.0,
+      "file": "cut_001_t0.00s.png"
+    },
+    {
+      "index": 2,
+      "frame": 16,
+      "timestamp_sec": 0.533,
+      "diff_score": 0.325,
+      "file": "cut_002_t0.53s.png"
+    },
+    {
+      "index": 3,
+      "frame": 537,
+      "timestamp_sec": 17.9,
+      "diff_score": 0.893,
+      "file": "cut_003_t17.90s.png"
+    },
+    {
+      "index": 4,
+      "frame": 885,
+      "timestamp_sec": 29.5,
+      "diff_score": 0.945,
+      "file": "cut_004_t29.50s.png"
+    },
+    {
+      "index": 5,
+      "frame": 937,
+      "timestamp_sec": 31.233,
+      "diff_score": 1.013,
+      "file": "cut_005_t31.23s.png"
+    },
+    {
+      "index": 6,
+      "frame": 999,
+      "timestamp_sec": 33.3,
+      "diff_score": 1.016,
+      "file": "cut_006_t33.30s.png"
+    },
+    {
+      "index": 7,
+      "frame": 1051,
+      "timestamp_sec": 35.033,
+      "diff_score": 1.013,
+      "file": "cut_007_t35.03s.png"
+    },
+    {
+      "index": 8,
+      "frame": 1108,
+      "timestamp_sec": 36.933,
+      "diff_score": 1.012,
+      "file": "cut_008_t36.93s.png"
+    },
+    {
+      "index": 9,
+      "frame": 1160,
+      "timestamp_sec": 38.666,
+      "diff_score": 1.012,
+      "file": "cut_009_t38.67s.png"
+    },
+    {
+      "index": 10,
+      "frame": 1221,
+      "timestamp_sec": 40.7,
+      "diff_score": 1.012,
+      "file": "cut_010_t40.70s.png"
+    },
+    {
+      "index": 11,
+      "frame": 1271,
+      "timestamp_sec": 42.366,
+      "diff_score": 1.016,
+      "file": "cut_011_t42.37s.png"
+    },
+    {
+      "index": 12,
+      "frame": 1331,
+      "timestamp_sec": 44.366,
+      "diff_score": 1.006,
+      "file": "cut_012_t44.37s.png"
+    },
+    {
+      "index": 13,
+      "frame": 1380,
+      "timestamp_sec": 46.0,
+      "diff_score": 0.913,
+      "file": "cut_013_t46.00s.png"
+    },
+    {
+      "index": 14,
+      "frame": 1437,
+      "timestamp_sec": 47.9,
+      "diff_score": 0.482,
+      "file": "cut_014_t47.90s.png"
+    }
+  ],
+  "audio_1s_rms_db": [
+    {
+      "sec": 0,
+      "rms_db": -20.8
+    },
+    {
+      "sec": 1,
+      "rms_db": -17.6
+    },
+    {
+      "sec": 2,
+      "rms_db": -17.4
+    },
+    {
+      "sec": 3,
+      "rms_db": -17.8
+    },
+    {
+      "sec": 4,
+      "rms_db": -17.6
+    },
+    {
+      "sec": 5,
+      "rms_db": -17.1
+    },
+    {
+      "sec": 6,
+      "rms_db": -16.8
+    },
+    {
+      "sec": 7,
+      "rms_db": -17.2
+    },
+    {
+      "sec": 8,
+      "rms_db": -16.7
+    },
+    {
+      "sec": 9,
+      "rms_db": -17.5
+    },
+    {
+      "sec": 10,
+      "rms_db": -17.4
+    },
+    {
+      "sec": 11,
+      "rms_db": -17.1
+    },
+    {
+      "sec": 12,
+      "rms_db": -16.9
+    },
+    {
+      "sec": 13,
+      "rms_db": -16.4
+    },
+    {
+      "sec": 14,
+      "rms_db": -17.8
+    },
+    {
+      "sec": 15,
+      "rms_db": -13.4
+    },
+    {
+      "sec": 16,
+      "rms_db": -14.3
+    },
+    {
+      "sec": 17,
+      "rms_db": -16.0
+    },
+    {
+      "sec": 18,
+      "rms_db": -15.5
+    },
+    {
+      "sec": 19,
+      "rms_db": -15.3
+    },
+    {
+      "sec": 20,
+      "rms_db": -15.7
+    },
+    {
+      "sec": 21,
+      "rms_db": -14.8
+    },
+    {
+      "sec": 22,
+      "rms_db": -15.6
+    },
+    {
+      "sec": 23,
+      "rms_db": -14.6
+    },
+    {
+      "sec": 24,
+      "rms_db": -16.1
+    },
+    {
+      "sec": 25,
+      "rms_db": -15.9
+    },
+    {
+      "sec": 26,
+      "rms_db": -19.6
+    },
+    {
+      "sec": 27,
+      "rms_db": -18.7
+    },
+    {
+      "sec": 28,
+      "rms_db": -18.4
+    },
+    {
+      "sec": 29,
+      "rms_db": -15.8
+    },
+    {
+      "sec": 30,
+      "rms_db": -12.5
+    },
+    {
+      "sec": 31,
+      "rms_db": -12.5
+    },
+    {
+      "sec": 32,
+      "rms_db": -12.6
+    },
+    {
+      "sec": 33,
+      "rms_db": -13.2
+    },
+    {
+      "sec": 34,
+      "rms_db": -12.6
+    },
+    {
+      "sec": 35,
+      "rms_db": -13.1
+    },
+    {
+      "sec": 36,
+      "rms_db": -12.9
+    },
+    {
+      "sec": 37,
+      "rms_db": -13.4
+    },
+    {
+      "sec": 38,
+      "rms_db": -12.8
+    },
+    {
+      "sec": 39,
+      "rms_db": -12.8
+    },
+    {
+      "sec": 40,
+      "rms_db": -12.6
+    },
+    {
+      "sec": 41,
+      "rms_db": -12.5
+    },
+    {
+      "sec": 42,
+      "rms_db": -12.4
+    },
+    {
+      "sec": 43,
+      "rms_db": -14.7
+    },
+    {
+      "sec": 44,
+      "rms_db": -13.7
+    },
+    {
+      "sec": 45,
+      "rms_db": -12.5
+    },
+    {
+      "sec": 46,
+      "rms_db": -13.1
+    },
+    {
+      "sec": 47,
+      "rms_db": -13.2
+    },
+    {
+      "sec": 48,
+      "rms_db": -13.4
+    }
+  ],
+  "sample_palettes_hex": {
+    "sec_005.png": [
+      "#414D6D",
+      "#0F0E1C",
+      "#D38C6E",
+      "#F6F7F6",
+      "#82221F"
+    ],
+    "sec_015.png": [
+      "#404667",
+      "#575D94",
+      "#141424",
+      "#F7F5F2",
+      "#BC6D64"
+    ],
+    "sec_028.png": [
+      "#425475",
+      "#222022",
+      "#BE5F2F",
+      "#E5A924",
+      "#F9F6F4"
+    ]
+  }
+}

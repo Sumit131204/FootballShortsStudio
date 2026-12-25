@@ -1,0 +1,354 @@
+{
+  "id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+  "full_name": "William Saliba",
+  "aliases": [],
+  "fictional": false,
+  "nationality": "France",
+  "clubs": [
+    "Arsenal"
+  ],
+  "role": "defender",
+  "birth_date": "",
+  "created": "2026-12-25T09:39:27+00:00",
+  "modified": "2026-12-25T10:10:08+00:00",
+  "active_master": "401f6ee9c1564631bb3232b8a0f4ff9f",
+  "history": [
+    {
+      "name": "William Saliba",
+      "id": "20e648eaa7154ee49b195c484764b760",
+      "status": "V3_APPROVED",
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "74ef7400c404481f91077662c773550e",
+      "status": "V3_APPROVED",
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "401f6ee9c1564631bb3232b8a0f4ff9f",
+      "status": "V3_APPROVED",
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "9fa2e463582745b78a6ecebf7e535ee8",
+      "status": "V3_APPROVED",
+      "sha256": "0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "ef0745e2bf3b42e7821cdd4f2a464646",
+      "status": "V3_APPROVED",
+      "sha256": "0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "af20afe026334376ab8837b5314366c3",
+      "status": "V3_APPROVED",
+      "sha256": "7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "d0c476fc8e5c4e2bbb989198bbb8dc06",
+      "status": "V3_APPROVED",
+      "sha256": "7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "1eccb416416d486fb7e03e2d392b579f",
+      "status": "V3_APPROVED",
+      "sha256": "199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "13b01742c0794c84a8767c58ac0c2b50",
+      "status": "V3_APPROVED",
+      "sha256": "199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "e1580208da624a04a7e42f14ae833c5b",
+      "status": "V3_APPROVED",
+      "sha256": "7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "b0ce2435892c47c1b71b8656cb51e13f",
+      "status": "V3_APPROVED",
+      "sha256": "7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "bbd418f8ff3345ce8f31e6245d661cf5",
+      "status": "V3_APPROVED",
+      "sha256": "3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "6813bf4d446d4f148284bf864f4ac769",
+      "status": "V3_APPROVED",
+      "sha256": "3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "0b6e9120a65e4639aca4e69b51a61bb1",
+      "status": "V3_APPROVED",
+      "sha256": "8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "87e4d92020384291aee0eaa04e87517c",
+      "status": "V3_APPROVED",
+      "sha256": "8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "a2852339a865427aa132a2b6bb039384",
+      "status": "V3_APPROVED",
+      "sha256": "77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:10+00:00"
+    },
+    {
+      "name": "William Saliba",
+      "id": "78706679b30f4bf6bd12960d81983c11",
+      "status": "V3_APPROVED",
+      "sha256": "77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:10+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "name": "William Saliba",
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3/source_references/540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082.png",
+      "version": "v3",
+      "kind": "reference",
+      "period": "2026-12",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "User attached codex-clipboard-afa855c5-8915-4dfa-beed-958350b2fb1d.png to this episode for Step 4. Original publication rights unverified.",
+      "sha256": "540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082",
+      "created": "2026-12-25T09:39:27+00:00",
+      "id": "005a36c5b275497f9ba5680345d0406a",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [
+    "both-feet-on-the-floor"
+  ],
+  "research": {
+    "identity": [
+      {
+        "finding": "William Saliba · Arsenal defender",
+        "confidence": "high",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 540ae454427a"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "appearance": [
+      {
+        "finding": "Medium brown complexion, short dense curl cap with tight faded sides, lean long jaw, narrow moustache and distinct goatee.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 540ae454427a"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": "Medium brown complexion, short dense curl cap with tight faded sides, lean long jaw, narrow moustache and distinct goatee. Broad level shoulders with a long upright torso. Right hand rises to cover mouth.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 540ae454427a"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "kit": [
+      {
+        "finding": "Red shirt with white shoulders and sleeves, dark red piping. White shorts, red socks with white band. Omit badges and advertising. Supplied top, proposed lower kit. Photo date unverified.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 540ae454427a"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "personality": [
+      {
+        "finding": "Fictional reaction only. Slight right lid squeeze as hand hides the grin.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 540ae454427a"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "face": "Medium brown complexion, short dense curl cap with tight faded sides, lean long jaw, narrow moustache and distinct goatee.",
+          "body": "Broad level shoulders with a long upright torso. Right hand rises to cover mouth.",
+          "contrast": "Saka has a lower hair silhouette, rounder face and more forward lean.",
+          "lead": "Slight right lid squeeze as hand hides the grin.",
+          "reference": "assets/characters/incoming/william_saliba_reference.png",
+          "rights": "User supplied for internal animation work. No public photo licence assumed.",
+          "view": "three-quarter right",
+          "status": "candidate brief"
+        },
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "revision": "02",
+          "direction": "Short curls and goatee, broad level shoulders, heavy lids that snap open late.",
+          "user_feedback": "Retain likeness and introduce hand-drawn asymmetry from the 14 studies.",
+          "status": "Candidate only"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "arsenal-witnesses-dec25-2026"
+  ]
+}

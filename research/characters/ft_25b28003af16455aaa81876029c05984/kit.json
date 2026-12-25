@@ -1,0 +1,27 @@
+[
+  {
+    "finding": {
+      "number": 9,
+      "shirt": "Chelsea 2026/27 Bright Blue home shirt with subtle two-tone pattern, button-down collar, and Midwest Gold retro rampant lion crest accents",
+      "shorts": "Chelsea Bright Blue shorts with Midwest Gold trim",
+      "socks": "Chelsea Bright Blue/white trim socks",
+      "accessories": "No headband, modern low-profile football boots"
+    },
+    "sources": [
+      {
+        "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+        "published": "2026-12-21",
+        "context": "Information only; cannot substitute for user-supplied animation source photos"
+      },
+      {
+        "url": "https://www.chelseafc.com",
+        "published": "2026-12-24",
+        "context": "Text facts only; USER_INPUT_REQUIRED photo source pending"
+      }
+    ],
+    "period": "2026-27",
+    "checked": "2026-12-24",
+    "confidence": "low",
+    "club": "Chelsea FC"
+  }
+]

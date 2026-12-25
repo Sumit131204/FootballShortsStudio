@@ -1,0 +1,103 @@
+{
+  "scope": "Private listening only. Mixed excerpts, no reuse or redistribution.",
+  "windows": [
+    {
+      "reference": "R01",
+      "source": "references/creative-v3/AC Milan may not beat everyone, but they sure know how to beat Inter. \ud83d\udd25\ud83d\udc79\ud83d\udd25_1080p.mp4",
+      "start": 10.82,
+      "review_time": 0.0,
+      "rms_db": -13.4
+    },
+    {
+      "reference": "R02",
+      "source": "references/creative-v3/Barca beat Manchester City despite having a host of injured players. \ud83d\udd25\ud83d\ude0e\ud83d\udd25_1080p.mp4",
+      "start": 23.82,
+      "review_time": 1.7,
+      "rms_db": -16.0
+    },
+    {
+      "reference": "R03",
+      "source": "references/creative-v3/Flick\u2019s Barca comeback in the second half ruined Real Madrid\u2019s celebrations. \u2620\ufe0f\ud83d\udd25\ud83d\udd25_1080p.mp4",
+      "start": 4.82,
+      "review_time": 3.4,
+      "rms_db": -26.2
+    },
+    {
+      "reference": "R04",
+      "source": "references/creative-v3/Gerard Maldini \u274c Gerard Lee \u2705_1080p.mp4",
+      "start": 12.82,
+      "review_time": 5.1,
+      "rms_db": -22.7
+    },
+    {
+      "reference": "R05",
+      "source": "references/creative-v3/Hey buddy! Do you remember me_ \ud83d\ude4b\ud83c\udffb_\u2642\ufe0f\ud83d\udc94_1080p.mp4",
+      "start": 20.82,
+      "review_time": 6.8,
+      "rms_db": -20.6
+    },
+    {
+      "reference": "R06",
+      "source": "references/creative-v3/Lazio 2\u20131 Inter. Gattuso wins the Italian Super Cup. \ud83c\udfc6\ud83d\udd25\ud83e\udd8f\ud83e\udd85_1080p.mp4",
+      "start": 19.82,
+      "review_time": 8.5,
+      "rms_db": -15.4
+    },
+    {
+      "reference": "R07",
+      "source": "references/creative-v3/Mourinho_ _Without a shadow of a doubt, Bellingham is the best midfielder in the world._ \ud83d\udc40_1080p.mp4",
+      "start": 11.82,
+      "review_time": 10.2,
+      "rms_db": -18.8
+    },
+    {
+      "reference": "R08",
+      "source": "references/creative-v3/Real Madrid ended 2026 without winning a single trophy! \ud83e\udee4_1080p.mp4",
+      "start": 9.82,
+      "review_time": 11.9,
+      "rms_db": -22.9
+    },
+    {
+      "reference": "R09",
+      "source": "references/creative-v3/Real Madrid were coming back to life when suddenly_1080p.mp4",
+      "start": 2.82,
+      "review_time": 13.6,
+      "rms_db": -14.7
+    },
+    {
+      "reference": "R10",
+      "source": "references/creative-v3/Screen Recording 2026-12-25 101603.mp4",
+      "start": 42.42,
+      "review_time": 15.3,
+      "rms_db": -24.0
+    },
+    {
+      "reference": "R11",
+      "source": "references/creative-v3/Screen Recording 2026-12-25 102033.mp4",
+      "start": 17.32,
+      "review_time": 17.0,
+      "rms_db": -16.0
+    },
+    {
+      "reference": "R12",
+      "source": "references/creative-v3/Screen Recording 2026-12-25 102248.mp4",
+      "start": 6.82,
+      "review_time": 18.7,
+      "rms_db": -8.9
+    },
+    {
+      "reference": "R13",
+      "source": "references/creative-v3/The King of Europe will never die. \ud83d\udc51\ud83d\ude0e\ud83d\udd25_1080p.mp4",
+      "start": 3.6199999999999997,
+      "review_time": 20.4,
+      "rms_db": -13.5
+    },
+    {
+      "reference": "R14",
+      "source": "references/creative-v3/The only thing Ronaldo and Messi agree on. \ud83e\udd1d_1080p.mp4",
+      "start": 4.82,
+      "review_time": 22.1,
+      "rms_db": -11.5
+    }
+  ]
+}

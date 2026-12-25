@@ -1,0 +1,58 @@
+{
+  "character_id": "bruno_fernandes",
+  "name": "Bruno Fernandes",
+  "role": "midfielder",
+  "aliases": [],
+  "nationality": "Portuguese",
+  "club": "Manchester United",
+  "national_team": "Portugal",
+  "career_context": "Christmas Nightmare parody",
+  "period": "2026 episode style lock",
+  "research_date": "2026-12-24",
+  "kit": {
+    "number": 8,
+    "shirt": "red",
+    "shorts": "white",
+    "socks": "black with red bands",
+    "accessories": "black boots with red details"
+  },
+  "references": [
+    {
+      "url": null,
+      "author": "User supplied, photo author unspecified",
+      "published": null,
+      "retrieved": "2026-12-24",
+      "angle": "front",
+      "inspected": true,
+      "rights": "User supplied for character design. No redistribution.",
+      "observations": "Portrait and approved illustration available in the production conversation."
+    }
+  ],
+  "features": {
+    "face_shape": "long oval",
+    "head_structure": "tapered",
+    "hairline": "short sides",
+    "hairstyle": "swept quiff",
+    "hair_colour": "dark brown",
+    "forehead": "broad",
+    "brow_shape": "arched",
+    "brow_thickness": "heavy",
+    "eye_shape": "hooded brown",
+    "eye_spacing": "medium",
+    "nose_shape": "prominent rounded tip",
+    "nose_size": "large",
+    "cheekbones": "defined",
+    "jawline": "narrowing",
+    "chin": "pointed",
+    "mouth": "full lower lip",
+    "smile": "asymmetric in illustration",
+    "teeth": "upper teeth in illustration",
+    "facial_hair": "short dark connected moustache and beard",
+    "skin_tone": "warm light tan illustration",
+    "distinctive_features": "small cheek mole on viewer right"
+  },
+  "description": "Long tapered jaw, prominent rounded nose, brown hooded eyes, arched dark brows, high cheekbones, prominent ears, asymmetric smile, short dark beard, cheek mole on viewer right.",
+  "uncertainties": [
+    "Outfit reflects the selected character artwork. Exact match-day kit and historical photo date unverified."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "character_id": "",
+  "character_name": "",
+  "aliases": [],
+  "role": "",
+  "appearance_period": "",
+  "status": "candidate",
+  "master": "assets/characters/incoming/<id>_front.png",
+  "face_characteristics": "",
+  "hairstyle": "",
+  "body_proportions": "",
+  "outfit": "",
+  "national_team": "",
+  "colour_palette": "",
+  "line_style": "",
+  "author": "",
+  "license": "",
+  "research_date": "",
+  "sources": [],
+  "reference": "",
+  "generation_prompt": "",
+  "generation_method": "",
+  "expression_library": {},
+  "pose_library": {},
+  "sequences": {},
+  "rig": {
+    "canvas": [],
+    "neck": [],
+    "feet": [],
+    "head_mode": "replace"
+  },
+  "quality": {
+    "scores": [],
+    "notes": ""
+  },
+  "animation_readiness": "",
+  "design_standard": "reference-first",
+  "recording_frames": [],
+  "facial_continuity": {
+    "stable_landmarks": [],
+    "actor_left": "",
+    "actor_right": "",
+    "ink_variation": "",
+    "evidence": []
+  }
+}

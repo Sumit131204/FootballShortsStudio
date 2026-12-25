@@ -1,0 +1,46 @@
+{
+  "episode": "ronaldo-pele-never-ending-race",
+  "selection": "User approved screenplay directly",
+  "owner": "FootballShortsStudio",
+  "next_phase": "C",
+  "scope": "Direct private preview 540 x 960 only",
+  "stop": "V2 delivered. Wait for feedback and explicit final rendering approval.",
+  "blockers": "No public release or final authorization. Standard numbered pipeline is separate.",
+  "inputs": [
+    "story.md",
+    "retention_audit.md",
+    "storyboard.md",
+    "storyboard.json",
+    "asset_plan.json",
+    "emotional_acting_plan.json",
+    "character_requirements.md",
+    "background_design.md",
+    "audio_cue_sheet.json",
+    "AUDIO_ASSET_MANIFEST.md",
+    "AUDIO_LICENSES.md",
+    "MISSING_AUDIO.md",
+    "production_plan.md"
+  ],
+  "review": [
+    "episodes/ronaldo-pele-never-ending-race/phase_b/characters.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/expressions.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/objects.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/backgrounds.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/ronaldo_race_2026.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/pele_race_1970.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/angel_race_01.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/staging.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/contacts.png",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/anchors.json",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/README.md"
+  ],
+  "source_package": "ronaldo_pele_phase_b_source_artwork.zip",
+  "art_decision": "User directs reuse of approved Phase B artwork for this preview. Registry remains candidate.",
+  "user_attachment": {
+    "filename": "ronaldo-pele-asset.zip",
+    "archive": "phase_c/user_sources.zip",
+    "sha256": "ad8fbd1bb2a12c8d7dce1a3ea8388209082c901669713e5e11b73e52df2eafbb"
+  },
+  "preview": "exports/ronaldo_pele_preview_v2.mp4",
+  "review_report": "qa_report.md"
+}

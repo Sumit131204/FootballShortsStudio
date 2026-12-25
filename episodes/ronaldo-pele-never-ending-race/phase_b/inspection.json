@@ -1,0 +1,428 @@
+[
+  {
+    "file": "Click Sound Effect.mp3",
+    "sha256": "c442185a0f0c90f3f16bb207ed987665ced109ce1d784c9e471da688143d6ad1",
+    "duration": 5.108,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 2.02775,
+    "mono16k_peak_db": -6.59,
+    "rms_db": -43.630001068115234
+  },
+  {
+    "file": "Drinking Through Straw Sound Effect.mp3",
+    "sha256": "e79030d6c919f79fe8ee186af3a0c725c2a67a1f6051f2e543ebffbdd2a77475",
+    "duration": 4.76,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 1.3386875,
+    "mono16k_peak_db": -13.86,
+    "rms_db": -37.59000015258789
+  },
+  {
+    "file": "FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP.mp3",
+    "sha256": "ac601d233a4bbd1704add7fca0504d83c7d50638bdebbe967df0326b54ebe5a9",
+    "duration": 5.596,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 2.3155,
+    "mono16k_peak_db": -7.53,
+    "rms_db": -34.630001068115234
+  },
+  {
+    "file": "Football Soccer Net Sound Effects Free Download Royalty Free.mp3",
+    "sha256": "35871fda9624fdd3330575dffa4b237e1c7dca18159a2dab7e38f7ee42d49ca0",
+    "duration": 7.454,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 0.5400625,
+    "mono16k_peak_db": -0.74,
+    "rms_db": -25.600000381469727
+  },
+  {
+    "file": "Footsteps Grass Sound Effect (HD).mp3",
+    "sha256": "06af23adad0f93f9bc9a74cccac0053cfedd471eed231d2e3bdeee500ca66f28",
+    "duration": 4.621,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 3.0441875,
+    "mono16k_peak_db": -9.0,
+    "rms_db": -37.5
+  },
+  {
+    "file": "Footsteps walking on grass sound clip.mp3",
+    "sha256": "99e8ca25625ab74ac838cef1b5189b3955ddb2ec53a9e42709cc1f7f12aa39bf",
+    "duration": 19.203,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 13.1130625,
+    "mono16k_peak_db": -27.18,
+    "rms_db": -51.95000076293945
+  },
+  {
+    "file": "Harp Glissando Sound Effects.mp3",
+    "sha256": "fb3a849994631b5e191a169513e76b706688db034cf8ce7183c87ca6e62be8c0",
+    "duration": 15.65,
+    "rate": 48000,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 10.0535,
+    "mono16k_peak_db": -2.56,
+    "rms_db": -21.229999542236328
+  },
+  {
+    "file": "Heavenly choir Sound effects.mp3",
+    "sha256": "2abc91d6e5cf44b9e780ec3fc1243d859ed75b49514793e27f911d61c4286a66",
+    "duration": 4.876,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 2.393375,
+    "mono16k_peak_db": -9.85,
+    "rms_db": -22.6299991607666
+  },
+  {
+    "file": "heavy breathing sound effect.mp3",
+    "sha256": "bebf7f67b4ce485bf87338a21c93e0e5f0be35d8888cad5bf0a5a63b18c8b3b4",
+    "duration": 5.062,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 0.0,
+    "mono16k_peak_db": -25.32,
+    "rms_db": -45.02000045776367
+  },
+  {
+    "file": "IPHONE NOTIFICATION SOUND EFFECT (PING DING).mp3",
+    "sha256": "6a8d52368a6b78af36a89d2305746692f193727a9cedbbabfce2e1139c0800e4",
+    "duration": 4.365,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 0.734,
+    "mono16k_peak_db": -6.5,
+    "rms_db": -34.15999984741211
+  },
+  {
+    "file": "leather gloves dropping.mp3",
+    "sha256": "d1d772184d0340a32e6deb07c99bf55849cb8ea680f2263e30de1fecd843838b",
+    "duration": 5.689,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 4.6430625,
+    "mono16k_peak_db": -3.73,
+    "rms_db": -36.11000061035156
+  },
+  {
+    "file": "Male Sigh Sound Effect.mp3",
+    "sha256": "c7cd4d9f6c95212e932bf5d4c9db8d0e95fff97d1494468017ae5a7a40b81abd",
+    "duration": 7.036,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 4.407,
+    "mono16k_peak_db": -9.45,
+    "rms_db": -31.040000915527344
+  },
+  {
+    "file": "Metal Rattling - Sound Effects.mp3",
+    "sha256": "239b611975886a5d86f4449f10716f5fe54cae80697a325e8e1de566bff8a3d3",
+    "duration": 10.751,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 9.8844375,
+    "mono16k_peak_db": -0.67,
+    "rms_db": -22.81999969482422
+  },
+  {
+    "file": "Mobile Phone Vibration Sound Effect Phone Ringing Vibrating Sound Effect.mp3",
+    "sha256": "adf72a8e333645a13a680ca6e3ff39dabc2b819cab7687dbfa398a4fb02bbe56",
+    "duration": 12.632,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2mp41",
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 2.525625,
+    "mono16k_peak_db": 0.0,
+    "rms_db": -9.859999656677246
+  },
+  {
+    "file": "Person Jump Landing - Vault Sound Effect.mp3",
+    "sha256": "cc1879554139fa9d5f3576505d90644f5ef0e8a10a9aa714a847e6cf6cdb214b",
+    "duration": 7.105,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 5.261625,
+    "mono16k_peak_db": -0.82,
+    "rms_db": -27.850000381469727
+  },
+  {
+    "file": "PS5 Trophy Sounds.mp3",
+    "sha256": "82b9fb686dcebcbdeb3d3dd37febffeabb265db4d58845eef7f99236eaeffeef",
+    "duration": 10.008,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 0.6025625,
+    "mono16k_peak_db": -0.96,
+    "rms_db": -21.399999618530273
+  },
+  {
+    "file": "Record Disc Scratch - Sound Effect.mp3",
+    "sha256": "f2664d7bdc416f6ec134e0f9cc00ed4349fd76246df52b5a519d7b676a63cb32",
+    "duration": 9.381,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 7.7083125,
+    "mono16k_peak_db": -2.39,
+    "rms_db": -25.1299991607666
+  },
+  {
+    "file": "SFX Body Fall In Grass C L O S E - ROYALTY FREE.mp3",
+    "sha256": "82fc0f5c5a27144480105a7885d16a1536a73344d41a9da6889cdf4deaf60008",
+    "duration": 5.782,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 1.44825,
+    "mono16k_peak_db": -2.14,
+    "rms_db": -37.459999084472656
+  },
+  {
+    "file": "SIUUU SOUND EFFECT.mp3",
+    "sha256": "b47505fad083f3e8453d3141f3346b833c530b59994cc53a3ed455b6b2c41fa4",
+    "duration": 4.551,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 2.536625,
+    "mono16k_peak_db": -15.68,
+    "rms_db": -29.90999984741211
+  },
+  {
+    "file": "Stadium Crowd Sound Effects 1 hour.mp3",
+    "sha256": "8c64b47518b5843300c6a7c2292fbfa93fc67ff7972ac53c54a2c0e50638e58a",
+    "duration": 4200.002,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 14.0949375,
+    "mono16k_peak_db": -0.78,
+    "rms_db": -21.5
+  },
+  {
+    "file": "Warner Bros Small String Pluck SFX.mp3",
+    "sha256": "8a1711046ed4501c57465f41a0c13afee7bef674b316479ac503f3c57966498e",
+    "duration": 6.989,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf60.16.100"
+    },
+    "sample_start": 0.4616875,
+    "mono16k_peak_db": -1.96,
+    "rms_db": -25.649999618530273
+  },
+  {
+    "file": "Whoosh Sounds effects No copyright.mp3",
+    "sha256": "91875288c26556c24d02b7a5a68bddbcb38119be0f6cbdba2e6609a3f0519e6b",
+    "duration": 5.968,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "dash",
+      "minor_version": "0",
+      "compatible_brands": "iso6mp41",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 3.2804375,
+    "mono16k_peak_db": -0.23,
+    "rms_db": -19.68000030517578
+  },
+  {
+    "file": "Winter Morning Ambience Sound Effect Copyright Free Nature Sounds.mp3",
+    "sha256": "082a3bb46700e4128edb1794ddd83ebef19db0442935cb4cf227ce8c35f0c616",
+    "duration": 25.101,
+    "rate": 44100,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "major_brand": "mp42",
+      "minor_version": "0",
+      "compatible_brands": "isommp42",
+      "encoder": "Lavf58.29.100"
+    },
+    "sample_start": 11.7668125,
+    "mono16k_peak_db": -25.52,
+    "rms_db": -42.97999954223633
+  },
+  {
+    "file": "ytmp3free.cc_trumpet-fanfare-free-sound-effect-youtubemp3free.org.mp3",
+    "sha256": "f57713f4cd9f357ff3bedeede586d4eaae770bd590c5575c52a9b96d0b462c30",
+    "duration": 9.913,
+    "rate": 48000,
+    "codec": "mp3",
+    "channels": 2,
+    "tags": {
+      "encoder": "Lavf56.40.101"
+    },
+    "sample_start": 8.041375,
+    "mono16k_peak_db": 0.0,
+    "rms_db": -16.299999237060547
+  },
+  {
+    "file": "music-6s-165ad2dfc433.wav",
+    "sha256": "fb5297287062b2bff42c685edc47bbd80ed6d368338719298abc9c13fdf76086",
+    "duration": 6.0,
+    "rate": 48000,
+    "codec": "pcm_s16le",
+    "channels": 2,
+    "tags": null,
+    "sample_start": 0.0,
+    "mono16k_peak_db": -12.15,
+    "rms_db": -40.189998626708984
+  },
+  {
+    "file": "music-6s-e78863d14afa.wav",
+    "sha256": "5ee33fadebdc8ed6c9f25ef00238e2b438de00ecd855776184b6541eba09aa9a",
+    "duration": 6.0,
+    "rate": 48000,
+    "codec": "pcm_s16le",
+    "channels": 2,
+    "tags": null,
+    "sample_start": 0.0,
+    "mono16k_peak_db": -5.8,
+    "rms_db": -21.510000228881836
+  }
+]

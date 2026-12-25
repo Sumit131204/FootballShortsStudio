@@ -1,0 +1,21 @@
+{
+  "stage": "final",
+  "score": 82,
+  "checks": {
+    "creative": "NEEDS_CORRECTION",
+    "assets": "PASS",
+    "technical": "PASS",
+    "facts": "PASS",
+    "identity": "PASS",
+    "rights": "NOT_VERIFIED",
+    "audio": "PASS",
+    "captions": "PASS",
+    "contacts": "PASS",
+    "parody": "PASS",
+    "disclosure": "PASS",
+    "file": "BLOCKED",
+    "coverage motion": "NOT_VERIFIED"
+  },
+  "corrections": [],
+  "status": "BLOCKED"
+}

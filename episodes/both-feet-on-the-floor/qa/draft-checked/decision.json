@@ -1,0 +1,22 @@
+{
+  "stage": "fixture",
+  "score": 88,
+  "checks": {
+    "assets": "PASS",
+    "technical": "PASS",
+    "facts": "PASS",
+    "identity": "PASS",
+    "rights": "BLOCKED",
+    "audio": "PASS",
+    "captions": "PASS",
+    "contacts": "PASS",
+    "parody": "PASS",
+    "disclosure": "NOT_VERIFIED",
+    "file": "BLOCKED",
+    "package": "NOT_VERIFIED"
+  },
+  "corrections": [],
+  "status": "BLOCKED",
+  "sha256": "f4babda53500a34c72544715b9844fac5a3e59bf4953e58ceb86737dd3d8f2a0",
+  "video": "episodes/both-feet-on-the-floor/renders/direction/draft-checked.mp4"
+}

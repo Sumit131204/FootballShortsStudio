@@ -1,0 +1,33 @@
+[
+  {
+    "sources": [
+      "R03 5.75",
+      "R11 17.5"
+    ],
+    "issue": "Perceived space versus measured silence",
+    "decision": "One has a sustained low floor. The other has decaying notes. Either may support comprehension."
+  },
+  {
+    "sources": [
+      "R10 5.87",
+      "R12 9.90"
+    ],
+    "issue": "Abrupt neck swap versus curved bend",
+    "decision": "Separate a thought snap from sustained change in viewpoint. Do not tween anatomy by default."
+  },
+  {
+    "sources": [
+      "R05 39.33",
+      "R14 23"
+    ],
+    "issue": "Quiet contact versus many accents",
+    "decision": "Prioritize tenderness or rhythmic conflict according to intent."
+  },
+  {
+    "sources": [
+      "R14 38"
+    ],
+    "issue": "Reuters caption April 9 versus April 8 match thread",
+    "decision": "Preserve both dates and prefer match day for incident."
+  }
+]

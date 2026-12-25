@@ -1,0 +1,27 @@
+{
+  "episode": "united-christmas-hotel-2026",
+  "owner": "FootballShortsStudio",
+  "selection": "Direct DOCX chosen by user, Step 1 approved",
+  "scope": "Visual review only",
+  "stop": "Awaiting approval before sound",
+  "blockers": "Cast, audio, contact and live checks pending",
+  "next_phase": "B",
+  "inputs": [
+    "story.md",
+    "retention_audit.md",
+    "storyboard.md",
+    "storyboard.json",
+    "asset_plan.json",
+    "emotional_acting_plan.json",
+    "character_requirements.md",
+    "background_design.md",
+    "audio_cue_sheet.json",
+    "AUDIO_ASSET_MANIFEST.md",
+    "AUDIO_LICENSES.md",
+    "MISSING_AUDIO.md",
+    "production_plan.md"
+  ],
+  "review": [
+    "episodes/united-christmas-hotel-2026/visuals-v1/sets.jpg"
+  ]
+}

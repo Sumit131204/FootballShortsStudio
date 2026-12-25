@@ -1,0 +1,398 @@
+[
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "e8ff0f84ead4465dbcc98e1a867fd7de",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_1.png",
+    "sha256": "f9435d9c19c8a40a66720c07c24c130b5c00479317d4dfd851d30dd2ce0d1f40",
+    "label": "Eager reach",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "afeb4b02eaa34b31aa6bba6639a065bb",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_2.png",
+    "sha256": "4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397",
+    "label": "Boot loop",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "c096744bde6346b5bcb2e518e077135c",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_3.png",
+    "sha256": "dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae",
+    "label": "The gap",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "f5735eaebfd34840a7a097cb837d66ce",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_4.png",
+    "sha256": "a8baa8ee3c5d8c1688bc6be7e4fed20f229c09f8077aa4e94a893204975c8732",
+    "label": "Point study",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "310b22c313f7470baae83ed2f21525d8",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_5.png",
+    "sha256": "734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f",
+    "label": "Side-foot tap",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "73960cfd60514722825d7271cd1898d3",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_6.png",
+    "sha256": "1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0",
+    "label": "Innocent",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "924eccd6009840a0aad4ef2523131c50",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_7.png",
+    "sha256": "54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb",
+    "label": "Blink",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "b19b998f25f4470798837e4261e60117",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_8.png",
+    "sha256": "7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3",
+    "label": "Hold it in",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "fad05bbc044f4574b7688108077c3120",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_9.png",
+    "sha256": "42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff",
+    "label": "Breaks up",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "8ff3e258541b4ad2844242953728ba68",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_actions_1.png",
+    "sha256": "7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00",
+    "label": "Reach with sock",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "95a07c7b794a47d2a652f819f6b1d6db",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_actions_2.png",
+    "sha256": "a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579",
+    "label": "Cross-body point",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "29d7a6797a0c44a6bbdd9d4a8f944623",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_actions_3.png",
+    "sha256": "a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30",
+    "label": "Eyes drop",
+    "status": "candidate"
+  },
+  {
+    "name": "Bukayo Saka",
+    "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "asset_id": "e3986b3625824172aaa19f8598e5914e",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/bukayo_saka_actions_4.png",
+    "sha256": "ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b",
+    "label": "Smirk",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "9dc65c34c007405e87709ce4b95ac2e1",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_1.png",
+    "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+    "label": "Sole stop",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "dc47c36e476a476c9b111d80ff0b7d6d",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_2.png",
+    "sha256": "4d24d7f12cdea103edadb00dc06f3dc957c3e9a7a6553f12b0891dc8dc346b6c",
+    "label": "Grip study",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "add0498db5cd4e11842960e7ee5f3b41",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_3.png",
+    "sha256": "59d9ec20435406bd32360879b4c8c6b35a36858dda36693225833229d06e2825",
+    "label": "Warning",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "6f7c93cc175040e8a8e5623712cd8064",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_4.png",
+    "sha256": "e45336bc134b98eb549d9d7d00bbbe4e91cd3777865d720f9f5989c341a0f43d",
+    "label": "Guard",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "7d2eadaec7ff439dbb785537709ee4eb",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_5.png",
+    "sha256": "29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33",
+    "label": "Suspicion",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "8a75706cfa074df5b3c7022fb6a6da91",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_6.png",
+    "sha256": "3033bc69b531a7bf9f535d9e9053385093f58204260691a6a06b28a287f7b842",
+    "label": "Turn study",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "b79c959b09e84128b3c88fcc2b1983f1",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_7.png",
+    "sha256": "b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458",
+    "label": "Caught out",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "38f12449bbfb45469eb2ec0d3f399f05",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_8.png",
+    "sha256": "8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862",
+    "label": "Side-eye",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "cc29cb8df3a34b1cbe2797bd56771d73",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_9.png",
+    "sha256": "4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408",
+    "label": "Deadpan",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "0cf602c5ed324bc691ccf162788eb8fa",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_actions_1.png",
+    "sha256": "beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c",
+    "label": "Grab loops",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "34e4071da34b4f2ba8d37e7aa90aaf95",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_actions_2.png",
+    "sha256": "d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b",
+    "label": "Cushion tap",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "595c3bd368ad41748836e76073373d95",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_actions_3.png",
+    "sha256": "e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41",
+    "label": "Pivot",
+    "status": "candidate"
+  },
+  {
+    "name": "Mikel Arteta",
+    "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "asset_id": "8b54608cb6c840e4b3f92e9e8b8f7629",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/mikel_arteta_actions_4.png",
+    "sha256": "894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11",
+    "label": "Open stance",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "53394a752ae7482c9e13577d8637402d",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_1.png",
+    "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+    "label": "Curious",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "4c72a45b4b094aab83a2702f656309b8",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_2.png",
+    "sha256": "229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009",
+    "label": "Follow boots",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "aca5e9ef159147349c5e65a1dce2afc1",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_3.png",
+    "sha256": "d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806",
+    "label": "Purse lips",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "be4786fa3fb04f0fb949b32dbcf40b87",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_4.png",
+    "sha256": "bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7",
+    "label": "Keep watching",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "1097d54d846945de81fddb8212c6e169",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_5.png",
+    "sha256": "89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c",
+    "label": "Half grin",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "740fb83f93744297860c8cb3e084b1e8",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_6.png",
+    "sha256": "dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca",
+    "label": "Feign innocence",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "ce02b8a472cd40b3885ba6efc9e6a368",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_7.png",
+    "sha256": "09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a",
+    "label": "Stance check",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "b67caa40d9004d11b23506d7e7898907",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_8.png",
+    "sha256": "bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300",
+    "label": "Bite cheek",
+    "status": "candidate"
+  },
+  {
+    "name": "Declan Rice",
+    "person_id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "asset_id": "f26f8f1d2c114fc0a547ae381fb8bbd5",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/declan_rice_9.png",
+    "sha256": "bd0538443a1843c05bfc0fb4cd519d09d69cb6a0558dcf6e1829c1f3a55a9e50",
+    "label": "Hold back",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "313b08c4b142420faf39e997b8b9ee8b",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_1.png",
+    "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+    "label": "Watching",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "5eb9c8a8d14a4132a47d57c7c6979835",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_2.png",
+    "sha256": "0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a",
+    "label": "Curious",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "00d1ea673fb34877839b8ece4a983f48",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_3.png",
+    "sha256": "7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62",
+    "label": "Bored",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "51f8ff29d567411494218947bc4dd070",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_4.png",
+    "sha256": "199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067",
+    "label": "Fooled",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "6b67a38276d34bc696230cf29cf9b127",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_5.png",
+    "sha256": "7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86",
+    "label": "Late discovery",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "50313f1a6ea544d980e8ca41ca7b27d0",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_6.png",
+    "sha256": "3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3",
+    "label": "Hand rises",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "d8818d321ce74599824d92bb53b9b25c",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_7.png",
+    "sha256": "ca18a81089c0b1ffa8200ca7f7faf9b1891b6ac60addffbcb033ce4f02aa9e69",
+    "label": "Stifled grin",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "a5e830fe37544c7ca6062c445d6c3c8a",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_8.png",
+    "sha256": "8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326",
+    "label": "One eye shut",
+    "status": "candidate"
+  },
+  {
+    "name": "William Saliba",
+    "person_id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "asset_id": "e28289b6a1544d81a1626c551f867210",
+    "path": "episodes/both-feet-on-the-floor/cast/keys/william_saliba_9.png",
+    "sha256": "77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380",
+    "label": "Shoulders lift",
+    "status": "candidate"
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "id": "ft_bcd1240ebc3d436eb390b3cec8c272cd",
+  "active_master": null,
+  "assets": [
+    {
+      "id": "christmas_reporter_0",
+      "version": "christmas_reporter",
+      "kind": "master",
+      "path": "assets/characters/christmas_reporter/master/front.png",
+      "sha256": "885398a5e004967e64852562d400d5014ab723db4d41b04212edcef52ed8f2bc",
+      "label": "front",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "christmas_reporter_1",
+      "version": "christmas_reporter",
+      "kind": "animation",
+      "path": "assets/characters/christmas_reporter/expressions.json",
+      "sha256": "b5659030a7d89f11c5727d7a353292fb02b70f4a74229a82bbae29c9a9cf2675",
+      "label": "expressions",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "christmas_reporter_2",
+      "version": "christmas_reporter",
+      "kind": "animation",
+      "path": "assets/characters/christmas_reporter/poses.json",
+      "sha256": "af18187ecd127d7a93655c08933bb97aba236de15e24dc992d9197e58fb6b6c3",
+      "label": "poses",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "christmas_reporter_3",
+      "version": "christmas_reporter",
+      "kind": "animation",
+      "path": "assets/characters/christmas_reporter/registration.json",
+      "sha256": "fb2d71b1dc88edd1ca78447d0e0ed29d571c89aa9fa2153e61f80bc86c2b3f9d",
+      "label": "registration",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "christmas_reporter_4",
+      "version": "christmas_reporter",
+      "kind": "animation",
+      "path": "assets/characters/christmas_reporter/rig/rig.json",
+      "sha256": "6dfa5af274a90fb5316af454c05f196b0d22ba85b3a8abdcc8b2d39cd94a1e52",
+      "label": "rig",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    }
+  ],
+  "sources": []
+}

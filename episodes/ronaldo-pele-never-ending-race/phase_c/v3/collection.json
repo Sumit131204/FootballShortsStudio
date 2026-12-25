@@ -1,0 +1,35 @@
+{
+  "selection": "User approved screenplay directly",
+  "scope": "private preview",
+  "resolution": [
+    540,
+    960
+  ],
+  "reviewer": "Codex single-agent visual and audio inspection",
+  "upload_name": "ronaldo-pele-asset.zip",
+  "upload_sha256": "ad8fbd1bb2a12c8d7dce1a3ea8388209082c901669713e5e11b73e52df2eafbb",
+  "reviewed": {
+    "episodes/ronaldo-pele-never-ending-race/story.md": "03c2ada1df995223d108235272b47e4b5141525ea240306bbd225cac39f84837",
+    "episodes/ronaldo-pele-never-ending-race/retention_audit.md": "518a05e883bfb9dc20fd46afd27db8a93c071475285c3de95135700bd5e127c4",
+    "episodes/ronaldo-pele-never-ending-race/storyboard.json": "e8602e54aa9b40432a4a5c041ac30c8c83da56883316fab0b6ceb3f0a9b55b17",
+    "episodes/ronaldo-pele-never-ending-race/asset_plan.json": "7d8e6c437de6c81ab6ddbf2dc298f5e0004f870100e1e5f3dac000c2f2cfd33e",
+    "episodes/ronaldo-pele-never-ending-race/emotional_acting_plan.json": "408dbcb98b03e54f78bd48080a28961ca7286931d1908161e758240f1e4386f4",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/candidates.json": "be644494e03614aa7546558cab1d605d915a0152e4444b76d9b3d5a3b24788bf",
+    "episodes/ronaldo-pele-never-ending-race/phase_b/anchors.json": "ae8d389533262c56b75570f36045e270b756e278634016e602bca9bf89c7fc1f",
+    "episodes/ronaldo-pele-never-ending-race/phase_c/picture.json": "3f7b11156cfc797a8757042a2ad37e39d9a64a0b56015f368001a7b3bf1711d2",
+    "episodes/ronaldo-pele-never-ending-race/phase_c/parts.json": "1bc73aac81bb3a9bbb41fc247aa17e57ce154b3de89888eed0c6a9e8c6005cb8",
+    "episodes/ronaldo-pele-never-ending-race/phase_c/bindings.json": "b8879152a5661c614697db7350fa6abac8824567e0f312fa9ce3650975437281",
+    "episodes/ronaldo-pele-never-ending-race/phase_c/pilot/shot.mp4": "32c6514f704f44ba1d6bb358a1d2c016537305042ea152a55286644420402c9c",
+    "episodes/ronaldo-pele-never-ending-race/phase_c/sample/test.mp4": "067272baa069cc9e6d71608110b686856d886dc0ec9e3def8b3859a60e4cede4",
+    "episodes/ronaldo-pele-never-ending-race/phase_c/mix_sources.json": "09bcefda8dce0283a0aa6b6dbefdaec612d167269651b38bcb419c05b83549c2",
+    "episodes/ronaldo-pele-never-ending-race/audio/audio_plan.json": "2440cd5dbd037e47b2c3a72d74b777e1742116fdb170ac36d1bdebdcf8ac0db9",
+    "episodes/ronaldo-pele-never-ending-race/audio/final_mix.m4a": "b027ce12434eac2662f7dd858f9c39f681ce6e797c02b666b28f7fac0043868e",
+    "episodes/ronaldo-pele-never-ending-race/phase_c/validation.json": "ccde8003456abd2635fd883ec276e8296a49187c45dade66492dc232018e70ae",
+    "episodes/ronaldo-pele-never-ending-race/audio/user_rights.json": "93a4a2878dcb3ca113f6041ab2ce7f8f6fd6df9f7d45b0318b5cc48bf7d42529",
+    "episodes/ronaldo-pele-never-ending-race/audio_cue_sheet.json": "8d94f05e6133412a6438415ec82e2b2aedc0988caced370ec2fd938096bd9455",
+    "episodes/ronaldo-pele-never-ending-race/AUDIO_LICENSES.md": "a49a3618220db04bc21dc7be86de94fc4dc60b661f510c4b4e5055fb8a041934",
+    "episodes/ronaldo-pele-never-ending-race/AUDIO_ASSET_MANIFEST.md": "28f3217aa75e7dcc2c75a30231306879cbb37f8763267455ea1ac69c320e94ab"
+  },
+  "contact_review": "Opening 0-6 pilot, isolated contact frames in phase_c/sample/times.json and corrections.jpg. Painted trophy grips, F516 drive, F562 redirect, F680 heel, F750/763 releases and F984 contact. V2 inspected in v2_test.jpg. Offset diving and kneeling keeper to clear face and ball. Full playback pending.",
+  "rights_review": "V3. User authorized supplied audio for this episode. 18 MP3s used. See AUDIO_LICENSES.md. V2 picture unchanged."
+}

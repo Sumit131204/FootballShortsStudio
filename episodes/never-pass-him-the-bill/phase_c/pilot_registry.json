@@ -1,0 +1,20 @@
+{
+  "florian_wirtz_cafe_2026": {
+    "identity": "assets/characters/florian_wirtz_cafe_2026/identity.json",
+    "master": "assets/characters/florian_wirtz_cafe_2026/master/front.png",
+    "heads": 9,
+    "seated": 6,
+    "overhead": 3,
+    "master_sha256": "b1a48af85683ac8e5d54aa9f4f3177100c9f5c9336e87da39178ad42416975a8",
+    "verified_sprite_loader": true
+  },
+  "cody_gakpo_cafe_2026": {
+    "identity": "assets/characters/cody_gakpo_cafe_2026/identity.json",
+    "master": "assets/characters/cody_gakpo_cafe_2026/master/front.png",
+    "heads": 9,
+    "seated": 6,
+    "overhead": 5,
+    "master_sha256": "0f740878b452d922ab8d11f4ae483b0bcbc9c56f9bf34a3278ccd767949a6b29",
+    "verified_sprite_loader": true
+  }
+}

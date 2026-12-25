@@ -1,0 +1,191 @@
+{
+  "id": "ft_d07ca6c00ee845f885752775114a7edc",
+  "full_name": "Kylian Mbappé",
+  "aliases": [
+    "Kylian Mbappe France 2018",
+    "Mbappé",
+    "kylian_mbappe_rf2018"
+  ],
+  "fictional": false,
+  "nationality": "",
+  "clubs": [],
+  "role": "player",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T07:48:55+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "kylian_mbappe_rf2018",
+      "status": "LEGACY",
+      "original_status": "approved",
+      "identity": "assets/characters/kylian_mbappe_rf2018/identity.json",
+      "period": "July 2018"
+    }
+  ],
+  "sources": [],
+  "episodes": [],
+  "research": {
+    "identity": [
+      {
+        "finding": "Kylian Mbappé",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg",
+            "published": "2018-07-16",
+            "context": "CC BY-SA 3.0, observation only"
+          }
+        ],
+        "period": "July 2018",
+        "checked": "2026-12-24",
+        "confidence": "medium",
+        "club": ""
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": {
+          "face_shape": "",
+          "head_structure": "",
+          "hairline": "",
+          "hairstyle": "",
+          "hair_colour": "",
+          "forehead": "",
+          "brow_shape": "",
+          "brow_thickness": "",
+          "eye_shape": "",
+          "eye_spacing": "",
+          "nose_shape": "",
+          "nose_size": "",
+          "cheekbones": "",
+          "jawline": "",
+          "chin": "",
+          "mouth": "",
+          "smile": "",
+          "teeth": "",
+          "facial_hair": "",
+          "skin_tone": "",
+          "distinctive_features": ""
+        },
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg",
+            "published": "2018-07-16",
+            "context": "CC BY-SA 3.0, observation only"
+          }
+        ],
+        "period": "July 2018",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": ""
+      },
+      {
+        "period": "2025/26",
+        "club": "Real Madrid",
+        "finding": "R10 caricature study, rounded forehead and low ear, tall narrow throat. Use a lifted cheek and relaxed hands.",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File%3AKylian_Mbappe_at_Real_Madrid%27s_game_versus_Juventus_Turin_on_22_October_2025_%283%29.jpeg",
+            "published": "2026-06-23",
+            "context": "Real Madrid vs Juventus October 22 2025. Photo metadata only, no artwork input."
+          }
+        ]
+      }
+    ],
+    "kit": [
+      {
+        "finding": {
+          "number": 10,
+          "shirt": "navy with blue sleeves",
+          "shorts": "white",
+          "socks": "red",
+          "accessories": ""
+        },
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg",
+            "published": "2018-07-16",
+            "context": "CC BY-SA 3.0, observation only"
+          }
+        ],
+        "period": "July 2018",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": ""
+      },
+      {
+        "period": "2025/26",
+        "club": "Real Madrid",
+        "finding": "Real Madrid 2025/26 number 10. White home interpretation. Trim and badge simplified.",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=hiE9hIrefNw",
+            "published": "2025-07-30",
+            "context": "Number report July 30 2025"
+          }
+        ]
+      }
+    ],
+    "appearance": [
+      {
+        "period": "2025/26",
+        "club": "Real Madrid",
+        "finding": "Short close fade. Period reference metadata only, SdHb CC BY-SA 4.0. Design informed by local R10 at 3s and 51s.",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File%3AKylian_Mbappe_at_Real_Madrid%27s_game_versus_Juventus_Turin_on_22_October_2025_%283%29.jpeg",
+            "published": "2026-06-23",
+            "context": "Real Madrid vs Juventus October 22 2025. Photo metadata only, no artwork input."
+          }
+        ]
+      }
+    ]
+  },
+  "studies": [
+    {
+      "subject": "Mbappé",
+      "frames": "R10 3,51",
+      "identity": "Close fade, low ear, projected double lip and rounded forehead",
+      "silhouette": "Tall narrow neck over narrow chest",
+      "parody": "Remote wrist stays tiny while jaw opens past the collar",
+      "evidence": "fold",
+      "reviewed": "2026-12-25",
+      "aliases": []
+    }
+  ],
+  "legacy_research": [
+    "research/characters/kylian_mbappe_rf2018/2018-07.json"
+  ],
+  "missing": [
+    "Confirm period and intended use",
+    "V3 visual approval"
+  ],
+  "design": {
+    "kylian_mbappe_rf2018": {
+      "appearance_period": "July 2018",
+      "face_characteristics": "Broad rounded forehead, high cheeks, short rounded nose, wide smile, soft chin. The wink belongs to this celebration.",
+      "rig": {
+        "canvas": [
+          1024,
+          1536
+        ],
+        "neck": [],
+        "feet": [],
+        "head_mode": "replace"
+      },
+      "reference": "User approved organic folded-arm still. Shared technique example for acting and line pressure only.",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review."
+    }
+  },
+  "meme_ids": [
+    "madrid",
+    "fold",
+    "ref-london"
+  ]
+}

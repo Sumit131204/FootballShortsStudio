@@ -1,0 +1,10 @@
+{
+  "alert": "assets/characters/danny_welbeck/aligned-sprites/alert.png",
+  "nervous": "assets/characters/danny_welbeck/aligned-sprites/nervous.png",
+  "awkward": "assets/characters/danny_welbeck/aligned-sprites/awkward.png",
+  "amused": "assets/characters/danny_welbeck/aligned-sprites/amused.png",
+  "shocked": "assets/characters/danny_welbeck/aligned-sprites/shocked.png",
+  "suspicious": "assets/characters/danny_welbeck/aligned-sprites/suspicious.png",
+  "confused": "assets/characters/danny_welbeck/aligned-sprites/confused.png",
+  "embarrassed": "assets/characters/danny_welbeck/aligned-sprites/embarrassed.png"
+}

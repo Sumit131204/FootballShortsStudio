@@ -1,0 +1,142 @@
+{
+  "source": "assets/characters/bruno_fernandes/originals/heads.png",
+  "output": "assets/characters/bruno_fernandes/aligned-sprites",
+  "canvas": [
+    320,
+    438
+  ],
+  "anchor": [
+    160,
+    212
+  ],
+  "target_span": 277,
+  "contact_sheet": "assets/characters/bruno_fernandes/previews/heads.png",
+  "cells": [
+    {
+      "id": "confident",
+      "crop": [
+        0,
+        0,
+        418,
+        418
+      ],
+      "anchor": [
+        227,
+        202
+      ],
+      "span": 277
+    },
+    {
+      "id": "half_blink",
+      "crop": [
+        418,
+        0,
+        836,
+        418
+      ],
+      "anchor": [
+        633,
+        202
+      ],
+      "span": 279
+    },
+    {
+      "id": "closed_blink",
+      "crop": [
+        836,
+        0,
+        1254,
+        418
+      ],
+      "anchor": [
+        1041,
+        202
+      ],
+      "span": 279
+    },
+    {
+      "id": "look_down_right",
+      "crop": [
+        0,
+        418,
+        418,
+        836
+      ],
+      "anchor": [
+        227,
+        619
+      ],
+      "span": 277
+    },
+    {
+      "id": "smile_fades",
+      "crop": [
+        418,
+        418,
+        836,
+        836
+      ],
+      "anchor": [
+        635,
+        618
+      ],
+      "span": 278
+    },
+    {
+      "id": "confused",
+      "crop": [
+        836,
+        418,
+        1254,
+        836
+      ],
+      "anchor": [
+        1043,
+        620
+      ],
+      "span": 279
+    },
+    {
+      "id": "startled",
+      "crop": [
+        0,
+        836,
+        418,
+        1254
+      ],
+      "anchor": [
+        228,
+        1035
+      ],
+      "span": 277
+    },
+    {
+      "id": "surprised",
+      "crop": [
+        418,
+        836,
+        836,
+        1254
+      ],
+      "anchor": [
+        634,
+        1036
+      ],
+      "span": 278
+    },
+    {
+      "id": "shock",
+      "crop": [
+        836,
+        836,
+        1254,
+        1254
+      ],
+      "anchor": [
+        1044,
+        1034
+      ],
+      "span": 283
+    }
+  ]
+}

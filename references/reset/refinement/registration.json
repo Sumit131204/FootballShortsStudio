@@ -1,0 +1,54 @@
+{
+  "character_id": "cristiano_ronaldo_rf2018",
+  "character_name": "Cristiano Ronaldo",
+  "aliases": [
+    "CR7",
+    "Cristiano Ronaldo Portugal 2018"
+  ],
+  "role": "player",
+  "appearance_period": "June 2018",
+  "status": "approved",
+  "master": "references/reset/refinement/ronaldo.png",
+  "face_characteristics": "Angular jaw and chin, single straight bridge, compact side-glancing eyes, asymmetric heavy brows and crooked smirk.",
+  "hairstyle": "Short dark curls with clipped temples",
+  "body_proportions": "Slender leaning neck, loose narrow torso, flexible arms and legs, rounded studded boots",
+  "outfit": "Portugal-inspired red 7 shirt, green collar and shorts, red socks, black and gold boots",
+  "national_team": "Portugal",
+  "colour_palette": "Warm tan, red, dark green, gold and black",
+  "line_style": "Organic black contour, fine interior marks, flat colour",
+  "author": "FootballShortsStudio with OpenAI ImageGen",
+  "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+  "research_date": "2026-12-24",
+  "sources": [
+    "research/characters/cristiano_ronaldo_rf2018/2018-06.json",
+    "references/reset/refinement/review.md",
+    "references/reset/ronaldo.png"
+  ],
+  "reference": "User approved the refined single still. Shared style example only for other players.",
+  "generation_prompt": "Edit the FIRST transparent drawing, the reference-first Cristiano Ronaldo in Portugal red with the skeptical open palm. Deliver ONE refined full-body standalone cutout of him, exactly one character, transparent vertical canvas. The remaining recording frames are for general drawing technique only; never reproduce a character, scene or symbol from those frames. Preserve the funny lanky loose-limbed silhouette, exact quizzical palm-up pose, slight weight shift, one raised eyebrow and side-eye off screen left, simple red jersey with green collar and gold 7, dark green shorts, red knee socks, tiny knee dashes. Clear open spaces beside the hands. The entire hair silhouette and every boot stud must be comfortably INSIDE frame, with generous transparent breathing room above and below (about 7 percent on each end) and both sides. Zoom out to fit.\nMost important: redraw his FACE as a distinctive instantly recognizable caricature of Portugal Cristiano Ronaldo in 2018. Get rid of the two overlapping noses in the first drawing. Draw just ONE clean narrow straight nose bridge ending in ONE modest angular tip with a tiny nostril mark, inside the cheek silhouette in a less sideways three-quarter view. NO protruding extra lobe beneath the far eye. Smaller close-set expressive almond-shaped white eyes with lively dark brown pupils looking left, strong angular near-black brows held asymmetrically, high sculpted cheek suggested by a short ink flick, clean shaven, angular wide jaw with squarish defined chin instead of long drooping chin. Characteristic pursed lips pulling up on one side into a cocky incredulous half-smirk. Tan complexion. Short dark tight curls on top, crisply squared temple hairline and high clipped fade as a single flat side patch. Keep a strong humorous drawn face, organic lively uneven black contour with finer interior ticks, no portrait rendering.\nRefine neck: shorten the exposed neck of the first drawing by about a quarter, keep it comically slender, with a slight forward curve and natural taper into collar, like the casual neck gestures in the supplied footage. Keep soft bending elbows and legs, simple flat graphic shapes.\nReplace both white slippers with unmistakable finished CARTOON FOOTBALL BOOTS: broad rounded low toe, black uppers, a bright golden yellow heel panel extending into a yellow sole strip, two short pale lace strokes each, small chunky black studs beneath. Snug ankle opening at sock. Keep them playful and slightly oversized, no logos. Flat solid colours throughout, no texture or glossy shine, gradients, realistic anatomy, muscles, superhero styling, generic avatar, heavy dimensional shading, cast shadow, background, UI, props or lettering except gold 7. Do not add any other views or characters.",
+  "generation_method": "OpenAI ImageGen, reference-first refinement",
+  "expression_library": {},
+  "pose_library": {},
+  "sequences": {},
+  "rig": {
+    "canvas": [
+      1024,
+      1536
+    ],
+    "neck": [],
+    "feet": [],
+    "head_mode": "replace"
+  },
+  "quality": {
+    "scores": [],
+    "notes": "User approved reviewed refinement. See references/reset/refinement/review.md."
+  },
+  "animation_readiness": "Still only. No rig or animation approved.",
+  "design_standard": "reference-first",
+  "recording_frames": [
+    "A17",
+    "B2",
+    "B9",
+    "B28"
+  ]
+}

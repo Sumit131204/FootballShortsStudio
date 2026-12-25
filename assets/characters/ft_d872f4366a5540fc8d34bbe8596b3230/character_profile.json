@@ -1,0 +1,421 @@
+{
+  "id": "ft_d872f4366a5540fc8d34bbe8596b3230",
+  "full_name": "Florian Wirtz",
+  "aliases": [
+    "Wirtz",
+    "florian_wirtz_cafe_2026"
+  ],
+  "fictional": false,
+  "nationality": "German",
+  "clubs": [
+    "Liverpool"
+  ],
+  "role": "provider",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T06:06:14+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "florian_wirtz_cafe_2026",
+      "status": "LEGACY",
+      "original_status": "approved",
+      "identity": "assets/characters/florian_wirtz_cafe_2026/identity.json",
+      "period": "December 2026"
+    }
+  ],
+  "sources": [
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_c/wirtz.jpg",
+      "sha256": "46e647208ffcf2e58a124badbe65d3684f3680343c67f44598dfe58c4593645f",
+      "authorization": "study",
+      "provenance": "UEFA via user-selected ChatGPT shared image. Research and likeness only.",
+      "period": "2025/26",
+      "user_supplied": false
+    }
+  ],
+  "episodes": [
+    "never-pass-him-the-bill"
+  ],
+  "research": {
+    "identity": [
+      {
+        "finding": "Florian Wirtz",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-006.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-140.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          }
+        ],
+        "period": "December 2026",
+        "checked": "2026-12-24",
+        "confidence": "medium",
+        "club": "Liverpool"
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": {
+          "face_shape": "Narrow cheek to tapered chin",
+          "head_structure": "Confirm from supplied views",
+          "hairline": "Confirm from supplied views",
+          "hairstyle": "Short forward fringe, broken central curl, close sides",
+          "hair_colour": "Brown",
+          "forehead": "Confirm from supplied views",
+          "brow_shape": "Confirm from supplied views",
+          "brow_thickness": "Confirm from supplied views",
+          "eye_shape": "Deep set under low brows",
+          "eye_spacing": "Confirm from supplied views",
+          "nose_shape": "Straight narrow bridge",
+          "nose_size": "Confirm from supplied views",
+          "cheekbones": "Confirm from supplied views",
+          "jawline": "Confirm from supplied views",
+          "chin": "Confirm from supplied views",
+          "mouth": "Confirm from supplied views",
+          "smile": "Confirm from supplied views",
+          "teeth": "Confirm from supplied views",
+          "facial_hair": "Light shadow only",
+          "skin_tone": "Confirm from supplied views",
+          "distinctive_features": "High fringe break, fine lips and small pointed chin"
+        },
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-006.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-140.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          }
+        ],
+        "period": "December 2026",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": "Liverpool"
+      }
+    ],
+    "kit": [
+      {
+        "finding": {
+          "number": null,
+          "shirt": "Claret zip jacket, cream piping",
+          "shorts": "",
+          "socks": "",
+          "accessories": ""
+        },
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-006.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-140.jpg",
+            "published": "2026-07-07",
+            "context": "CC BY-SA 4.0. Research only. No user-supplied identity material."
+          }
+        ],
+        "period": "December 2026",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": "Liverpool"
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [
+    "research/characters/florian_wirtz/2026-12.json"
+  ],
+  "missing": [
+    "Confirm period and intended use",
+    "V3 visual approval"
+  ],
+  "design": {
+    "florian_wirtz_cafe_2026": {
+      "appearance_period": "December 2026",
+      "face_characteristics": "Uneven brown fringe, high ear silhouette, tapered jaw, thin moustache, broken chin tufts, long angular nose.",
+      "rig": {
+        "stage": [
+          600,
+          760
+        ],
+        "head_canvas": [
+          344,
+          366
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "head_origin": [
+          122,
+          90
+        ],
+        "overrides": {},
+        "origin": "Native pixels from upper left, active arm shoulder elbow wrist, whole drawings for grip changes.",
+        "body": {
+          "tilt": {
+            "atlas": "poses",
+            "rect": [
+              0,
+              110,
+              510,
+              380
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                169,
+                453
+              ],
+              [
+                116,
+                626
+              ],
+              [
+                204,
+                635
+              ]
+            ],
+            "contact": [
+              267,
+              570
+            ]
+          },
+          "guard": {
+            "atlas": "poses",
+            "rect": [
+              0,
+              538,
+              515,
+              408
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                380,
+                406
+              ],
+              [
+                476,
+                534
+              ],
+              [
+                472,
+                575
+              ]
+            ],
+            "contact": [
+              457,
+              594
+            ]
+          },
+          "lift": {
+            "atlas": "poses",
+            "rect": [
+              0,
+              950,
+              520,
+              460
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                183,
+                433
+              ],
+              [
+                73,
+                571
+              ],
+              [
+                81,
+                430
+              ]
+            ],
+            "contact": [
+              106,
+              361
+            ]
+          },
+          "steady": {
+            "atlas": "bridges",
+            "rect": [
+              0,
+              105,
+              507,
+              390
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                163,
+                430
+              ],
+              [
+                99,
+                630
+              ],
+              [
+                183,
+                642
+              ]
+            ],
+            "contact": [
+              231,
+              655
+            ]
+          },
+          "reach": {
+            "atlas": "bridges",
+            "rect": [
+              0,
+              532,
+              532,
+              385
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                162,
+                421
+              ],
+              [
+                187,
+                605
+              ],
+              [
+                273,
+                626
+              ]
+            ],
+            "contact": [
+              375,
+              638
+            ]
+          },
+          "grip": {
+            "atlas": "bridges",
+            "rect": [
+              0,
+              1000,
+              530,
+              415
+            ],
+            "neck": [
+              300,
+              365
+            ],
+            "shoulder_elbow_wrist": [
+              [
+                167,
+                432
+              ],
+              [
+                81,
+                612
+              ],
+              [
+                102,
+                638
+              ]
+            ],
+            "contact": [
+              170,
+              627
+            ]
+          }
+        },
+        "overhead": {
+          "serve": {
+            "thumb": [
+              165,
+              307
+            ],
+            "plate": [
+              300,
+              320
+            ]
+          },
+          "return": {
+            "thumb": [
+              155,
+              275
+            ],
+            "plate": [
+              295,
+              273
+            ]
+          },
+          "pass": {
+            "thumb": [
+              123,
+              262
+            ],
+            "folder": [
+              285,
+              280
+            ]
+          }
+        },
+        "depth": [
+          "room and chairs",
+          "seated body",
+          "table foreground",
+          "drawn arm and held prop contact",
+          "whole head",
+          "bite tip if eating",
+          "near salt"
+        ]
+      },
+      "reference": {
+        "link": "https://chatgpt.com/s/i_6b2d317d1fc48191a6a1bfe5f2f02252",
+        "file": "episodes/never-pass-him-the-bill/phase_c/wirtz.jpg",
+        "sha256": "46e647208ffcf2e58a124badbe65d3684f3680343c67f44598dfe58c4593645f",
+        "season": "2025/26",
+        "origin": "UEFA via user-selected ChatGPT shared image. Research and likeness only."
+      },
+      "review_scope": "Internal still-art review for the selected cafe pilot. No motion or release approval.",
+      "license": "Original generated artwork under applicable account terms. Portrait reference excluded from reuse. No release clearance."
+    }
+  },
+  "meme_ids": []
+}

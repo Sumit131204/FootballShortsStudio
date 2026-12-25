@@ -1,0 +1,157 @@
+{
+  "sources": [
+    {
+      "scope": "verified match report (Chelsea 0-2 Aston Villa, 21 Dec 2026; Welbeck 48' offside)",
+      "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+      "published": "2026-12-21"
+    },
+    {
+      "scope": "verified VAR decisions (MW16)",
+      "url": "https://www.premierleague.com/en/news/4797670",
+      "published": "2026-12-21"
+    },
+    {
+      "scope": "fictional parody screenplay and staging",
+      "path": "episodes/after-you-001/story.md"
+    },
+    {
+      "scope": "independent fact check",
+      "path": "episodes/after-you-001/fact_check.md"
+    }
+  ],
+  "cast": {
+    "Danny Welbeck": {
+      "research": [],
+      "matches": [
+        "danny_welbeck"
+      ],
+      "missing": {
+        "assets/characters/incoming/danny_welbeck_step_back_a.png": {
+          "next": "generate",
+          "prompt": "Use approved artwork C of Danny Welbeck (#18 Chelsea 2026/27 Bright Blue & gold kit, low-fade buzz cut, neat short beard/mustache, deep warm brown skin tone). Match Bruno style master B line weight, warm two-tone shading, oversized head (~36% height), compact body, thin limbs. Pose: panicked backward shuffle stride A, left foot trailing behind heel, right knee slightly raised, both palms raised forward in surrender. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_step_back_b.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of Danny Welbeck (#18). Alternate backward shuffle stride B (opposite boot stepping back onto heel, hands raised slightly higher, head tilting back nervously). Transparent PNG, matching scale and baseline."
+        },
+        "assets/characters/incoming/danny_welbeck_expr_alert.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of Danny Welbeck (master C). Wide alert eyes glancing down at rolling ball, raised straight dark brows, tense slightly parted mouth. No generic overlays. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_expr_nervous.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of Danny Welbeck (master C). Nervous sideways eye flick toward chalk line/boots, tight grimace, furrowed lifted inner brows. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_gesture_after_you.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of Danny Welbeck (#18). Subtle polite butler bow leaning slightly forward while heels stay planted, right arm extended gracefully toward open right side inviting teammate to run first. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_expr_awkward.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of Danny Welbeck (master C). Awkward stiff polite smile, slightly tight raised brow. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_expr_amused.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of Danny Welbeck (master C). Confident deadpan smirk, half-lidded dry humor eyes. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_hesitate_freeze.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of Danny Welbeck (#18). Sudden upright brake freeze, knees locked slightly bent, elbows pulled up defensively, leaning back from invisible line. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_expr_shocked.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of Danny Welbeck (master C). Wide shocked saucer eyes, sky-high brows, jaw dropped open. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_expr_suspicious.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of Danny Welbeck (master C). Sidelong suspicious glare keeping teammate in peripheral vision. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_turn_to_goal.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of Danny Welbeck (#18). Body turned three-quarter toward background goal, shoulders slumped, arms slack at sides in total disbelief. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_expr_confused.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of Danny Welbeck (master C). One eyebrow cocked high, one furrowed, blinking disbelief mouth. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_point_goal.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of Danny Welbeck (#18). Relaxed proud stance pointing one index finger decisively toward the goal behind/right while keeping other hand casually on hip. Transparent PNG."
+        },
+        "assets/characters/incoming/danny_welbeck_expr_embarrassed.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of Danny Welbeck (master C). Sheepish half-smile trying to play it cool, slight side glance. Transparent PNG."
+        }
+      }
+    },
+    "Joao Pedro": {
+      "research": [],
+      "matches": [
+        "joao_pedro"
+      ],
+      "missing": {
+        "assets/characters/incoming/joao_pedro_step_back_a.png": {
+          "next": "generate",
+          "prompt": "Use approved artwork C of João Pedro (#9 Chelsea 2026/27 Bright Blue & gold kit, short-medium dark hair faded sides, light jawline chin-strap stubble, medium warm tan/brown skin tone). Match Bruno style master B line weight, warm two-tone shading, oversized head (~36% height), compact body, thin limbs. Pose: panicked backward shuffle stride A facing slightly left, palms raised. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_step_back_b.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of João Pedro (#9). Opposite backward shuffle stride B, matching scale and ground baseline. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_expr_alert.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of João Pedro (master C). Wide alert dark eyes tracking ball, arched lifted brows, parted mouth. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_expr_nervous.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of João Pedro (master C). Nervous darting eyes toward chalk line, tight worried grin. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_hesitate_freeze.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of João Pedro (#9). Rigid brake freeze leaning slightly forward then jolting upright, elbows tucked defensively, hands open. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_gesture_after_you.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of João Pedro (#9). Exaggerated polite bow gesturing Danny Welbeck forward with both open palms while heels stay safely behind line. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_expr_suspicious.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of João Pedro (master C). Narrowed suspicious squint, asymmetric raised brow, flat skeptical mouth. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_expr_awkward.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of João Pedro (master C). Awkward nervous grin showing slight teeth, wide uneasy eyes. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_expr_shocked.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of João Pedro (master C). Huge shocked eyes, raised brows, slack jaw. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_turn_to_goal.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of João Pedro (#9). Body turned three-quarter toward background goal, slumped shoulders, open disbelief posture. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_expr_confused.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of João Pedro (master C). Puzzled double-take face, asymmetric brows, slack mouth. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_applaud_open.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of João Pedro (#9). Chest-high clapping pose A with palms separated ~12 cm in front of jersey #9, solemn respectful posture. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_applaud_clap.png": {
+          "next": "generate",
+          "prompt": "Same identity master C of João Pedro (#9). Chest-high clapping pose B with palms meeting cleanly at center line. Transparent PNG."
+        },
+        "assets/characters/incoming/joao_pedro_expr_amused.png": {
+          "next": "generate",
+          "prompt": "Discrete aligned whole head of João Pedro (master C). Respectful deadpan admiring grin with warm eyes. Transparent PNG."
+        }
+      }
+    }
+  },
+  "cache": [
+    "assets/characters/asset_manifest.json",
+    "episodes/after-you-001/asset_manifest.json",
+    "episodes/bruno-christmas-nightmare-001/asset_manifest.json"
+  ]
+}

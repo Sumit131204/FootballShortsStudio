@@ -1,0 +1,14 @@
+{
+  "floor": "<div style=\"width:422px;height:45px;left:-211.0px;top:-22.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf180": "<div style=\"width:247px;height:33px;left:-123.5px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf240": "<div style=\"width:244px;height:33px;left:-122.0px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf480": "<div style=\"width:230px;height:33px;left:-115.0px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf540": "<div style=\"width:216px;height:33px;left:-108.0px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf600": "<div style=\"width:229px;height:33px;left:-114.5px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf636": "<div style=\"width:294px;height:33px;left:-147.0px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf660": "<div style=\"width:194px;height:33px;left:-97.0px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf720": "<div style=\"width:158px;height:33px;left:-79.0px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf1020": "<div style=\"width:213px;height:33px;left:-106.5px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf1047": "<div style=\"width:522px;height:33px;left:-261.0px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>",
+  "turf1164": "<div style=\"width:448px;height:33px;left:-224.0px;top:-16.5px;background:radial-gradient(ellipse,#18221778,transparent 70%)\"></div>"
+}

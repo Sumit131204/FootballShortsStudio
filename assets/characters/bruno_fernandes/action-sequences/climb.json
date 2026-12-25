@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "mode": "replace",
+  "frames": [
+    {
+      "frame": 0,
+      "id": "brace",
+      "path": "assets/characters/bruno_fernandes/poses/brace.png"
+    },
+    {
+      "frame": 11,
+      "id": "reach",
+      "path": "assets/characters/bruno_fernandes/poses/reach.png"
+    },
+    {
+      "frame": 22,
+      "id": "brace",
+      "path": "assets/characters/bruno_fernandes/poses/brace.png"
+    },
+    {
+      "frame": 33,
+      "id": "reach",
+      "path": "assets/characters/bruno_fernandes/poses/reach.png"
+    },
+    {
+      "frame": 46,
+      "id": "slip",
+      "path": "assets/characters/bruno_fernandes/poses/slip.png"
+    }
+  ]
+}

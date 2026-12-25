@@ -1,0 +1,22 @@
+# Football culture desk Â· 25 December 2026
+
+Use [football-meme-intelligence](../.agents/skills/football-meme-intelligence/SKILL.md) before any pitch, screenplay, casting change or historical restaging. Query arbitrary roles and names. No roster whitelist.
+
+## Intake
+For a batch, scripts/story_batch.py memes ID discovers participants in incident and story records and prints missing research queries. Run .venv/Scripts/python.exe scripts/football_memes.py "Full Name" "Club" with all meaningful roles. Read the matched records in [incident evidence](../research/football-memes/evidence.json) and [gesture evidence](../research/football-memes/gestures.json). Match the exact identity and period. Resolve ambiguous names before use. Accent and case normalization cannot resolve namesakes.
+
+Exit 2 returns a research queue. The agent immediately searches public sources, including local-language interviews, match reports, supporter accounts and independent coverage. Recheck current claims even on a hit. Separate the first documented example from a claimed origin. Do not infer motive from fan edits. Never convert a commentator's claim into a quote. Never repeat abuse as personality. A factual incident may inspire parody while the act remains invented.
+
+Each file is a JSON array. To append, prepare one object outside the cache and use scripts/football_memes.py add FILE. Use a fresh dated id for revisions. Required fields are id, subjects (canonical names and unambiguous aliases), tags, event, verified (ISO date), classification, origin, context, application, relevance, confidence and sources (HTTPS url and published date or explicit uncertainty). Tags are open, including manager, club, supporter, rivalry, player, interview, viral, celebration, facial-reaction, recurring, recent and historical. Mark recent explicitly for seven-day expiry. Other records prompt review after 180 days. Reconcile contradictions manually. Leave dated uncertainty visible.
+
+Use fact for checked events, meme for documented public associations, parody for invention and uncertain for disputed readings. Only fact, meme and documented no-match satisfy lookup. A no-match cites the sources checked and explains why no association is usable. Never use it for network failure. Re-run after research. Automation handles discovery of gaps and validation. Web investigation belongs to the executing agent. No unattended scraper.
+
+## Editorial handoff
+List leads, relevant support and institutions in meme_subjects. Put supporting IDs in meme_ids. Explain use or rejection in meme_decision. Record visible_cause, hold_reason and silent_payoff. Review and selection recheck evidence. Refresh the selected concept before writing. A valid ID does not prove the observation fits the period. For wholly fictional roles research the relevant real football context, never fabricate a biography.
+
+## Findings from the recordings
+- A exploits recurrent ClÃ¡sico hurt. Barcelona records Raphinha doubles in the 2025 and 2026 Super Cup finals. The crying household, bedroom companion, covered receiver and indestructible broadcast are parody. The named Madrid attackers expect to control what happens. The defender's conspicuous beard and seated bulk make his helplessness legible. The independent gesture records document folded arms, the RÃ¼diger run, dancing and open arms. None establishes a specific imitation here.
+- B uses a familiar table convention and a supporter promise. Frank Ilett's October 2024 pledge ties a haircut to **five consecutive wins**. The mass of hair is elapsed time. The fan gets a ticket to the division below instead of relief. Amorim's 2024 relegation remarks give context. No real relegation or date-specific standings inferred. Fernandes' familiar hand-to-ear celebration has a family origin. A head tilt or raised hand alone cannot confirm that callback.
+- C matches a specific final. On 23 December 2026 Toney equalized, Ronaldo put Al Nassr ahead from the spot and ManÃ© sealed it. The league reports 992 and Gulf News counts 38 trophies. Preserve the reporting convention and date. The final tally, exaggerated scale and prolonged call play to milestone culture. The palm-tree metaphor is interpretation. Do not claim a documented fan meme for it.
+
+Full source URLs, dates, confidence, uncertain supporting cast and applications live in the linked arrays. Verification is as of the recorded date only.

@@ -1,0 +1,21 @@
+{
+  "handoff": {
+    "episode": "united-christmas-hotel-2026",
+    "stage": "A",
+    "shots": 8,
+    "frames": 1140,
+    "assets": 179,
+    "cues": 58,
+    "result": "inputs verified",
+    "render_authorized": false
+  },
+  "samples": 1824000,
+  "master_sha256": "88bc8d5b57cb7cf98d96d797c868f11434be703de82a7a1c10426e3c30afbb33",
+  "mp3_sha256": "cb76512384c6b4d0cd1ea601dd651528e9fdf2b2440909345382a2244651cec3",
+  "lufs": -15.38,
+  "true_peak": -1.63,
+  "mp3_lufs": -15.64,
+  "mp3_peak": -1.82,
+  "max_clip_onset_samples": 73,
+  "coverage": "All 28 planned events accounted for. Frame starts checked against the board only."
+}

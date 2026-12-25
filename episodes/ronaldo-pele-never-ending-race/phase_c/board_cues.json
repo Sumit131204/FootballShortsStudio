@@ -1,0 +1,533 @@
+{
+  "fps": 30,
+  "cues": [
+    {
+      "scene_id": "S01",
+      "id": "cup",
+      "start_frame": 16,
+      "end_frame_exclusive": 36,
+      "start_sec": 0.5333,
+      "end_sec": 1.2,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/cup.wav"
+    },
+    {
+      "scene_id": "S02",
+      "id": "brass",
+      "start_frame": 36,
+      "end_frame_exclusive": 90,
+      "start_sec": 1.2,
+      "end_sec": 3.0,
+      "bus": "music",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/brass.wav"
+    },
+    {
+      "scene_id": "S02",
+      "id": "crowd",
+      "start_frame": 36,
+      "end_frame_exclusive": 90,
+      "start_sec": 1.2,
+      "end_sec": 3.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/crowd.wav"
+    },
+    {
+      "scene_id": "S02",
+      "id": "air",
+      "start_frame": 43,
+      "end_frame_exclusive": 61,
+      "start_sec": 1.4333,
+      "end_sec": 2.0333,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/air.wav"
+    },
+    {
+      "scene_id": "S02",
+      "id": "siuuu",
+      "start_frame": 44,
+      "end_frame_exclusive": 90,
+      "start_sec": 1.4667,
+      "end_sec": 3.0,
+      "bus": "voice",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/siuuu.wav"
+    },
+    {
+      "scene_id": "S02",
+      "id": "plant",
+      "start_frame": 61,
+      "end_frame_exclusive": 80,
+      "start_sec": 2.0333,
+      "end_sec": 2.6667,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/plant.wav"
+    },
+    {
+      "scene_id": "S02",
+      "id": "cup",
+      "start_frame": 66,
+      "end_frame_exclusive": 90,
+      "start_sec": 2.2,
+      "end_sec": 3.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/cup.wav"
+    },
+    {
+      "scene_id": "S03",
+      "id": "buzz",
+      "start_frame": 90,
+      "end_frame_exclusive": 101,
+      "start_sec": 3.0,
+      "end_sec": 3.3667,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/buzz.wav"
+    },
+    {
+      "scene_id": "S03",
+      "id": "cup",
+      "start_frame": 112,
+      "end_frame_exclusive": 142,
+      "start_sec": 3.7333,
+      "end_sec": 4.7333,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/cup.wav"
+    },
+    {
+      "scene_id": "S04",
+      "id": "wind",
+      "start_frame": 180,
+      "end_frame_exclusive": 240,
+      "start_sec": 6.0,
+      "end_sec": 8.0,
+      "bus": "ambience",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/wind.wav"
+    },
+    {
+      "scene_id": "S04",
+      "id": "kick",
+      "start_frame": 189,
+      "end_frame_exclusive": 216,
+      "start_sec": 6.3,
+      "end_sec": 7.2,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav"
+    },
+    {
+      "scene_id": "S04",
+      "id": "dive",
+      "start_frame": 204,
+      "end_frame_exclusive": 231,
+      "start_sec": 6.8,
+      "end_sec": 7.7,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/dive.wav"
+    },
+    {
+      "scene_id": "S04",
+      "id": "net",
+      "start_frame": 210,
+      "end_frame_exclusive": 226,
+      "start_sec": 7.0,
+      "end_sec": 7.5333,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/net.wav"
+    },
+    {
+      "scene_id": "S04",
+      "id": "click",
+      "start_frame": 225,
+      "end_frame_exclusive": 240,
+      "start_sec": 7.5,
+      "end_sec": 8.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/click.wav"
+    },
+    {
+      "scene_id": "S05",
+      "id": "counts",
+      "start_frame": 240,
+      "end_frame_exclusive": 299,
+      "start_sec": 8.0,
+      "end_sec": 9.9667,
+      "bus": "voice",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/counts.wav"
+    },
+    {
+      "scene_id": "S05",
+      "id": "cloud",
+      "start_frame": 295,
+      "end_frame_exclusive": 330,
+      "start_sec": 9.8333,
+      "end_sec": 11.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/cloud.wav"
+    },
+    {
+      "scene_id": "S05",
+      "id": "kick",
+      "start_frame": 317,
+      "end_frame_exclusive": 330,
+      "start_sec": 10.5667,
+      "end_sec": 11.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav"
+    },
+    {
+      "scene_id": "S06",
+      "id": "buzz",
+      "start_frame": 330,
+      "end_frame_exclusive": 341,
+      "start_sec": 11.0,
+      "end_sec": 11.3667,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/buzz.wav"
+    },
+    {
+      "scene_id": "S07",
+      "id": "steps",
+      "start_frame": 453,
+      "end_frame_exclusive": 480,
+      "start_sec": 15.1,
+      "end_sec": 16.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/steps.wav"
+    },
+    {
+      "scene_id": "S08",
+      "id": "day",
+      "start_frame": 480,
+      "end_frame_exclusive": 540,
+      "start_sec": 16.0,
+      "end_sec": 18.0,
+      "bus": "ambience",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/day.wav"
+    },
+    {
+      "scene_id": "S08",
+      "id": "steps",
+      "start_frame": 480,
+      "end_frame_exclusive": 540,
+      "start_sec": 16.0,
+      "end_sec": 18.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/steps.wav"
+    },
+    {
+      "scene_id": "S08",
+      "id": "kick",
+      "start_frame": 516,
+      "end_frame_exclusive": 540,
+      "start_sec": 17.2,
+      "end_sec": 18.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav"
+    },
+    {
+      "scene_id": "S08",
+      "id": "net",
+      "start_frame": 525,
+      "end_frame_exclusive": 540,
+      "start_sec": 17.5,
+      "end_sec": 18.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/net.wav"
+    },
+    {
+      "scene_id": "S09",
+      "id": "sip",
+      "start_frame": 540,
+      "end_frame_exclusive": 570,
+      "start_sec": 18.0,
+      "end_sec": 19.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/sip.wav"
+    },
+    {
+      "scene_id": "S09",
+      "id": "kick",
+      "start_frame": 562,
+      "end_frame_exclusive": 589,
+      "start_sec": 18.7333,
+      "end_sec": 19.6333,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav"
+    },
+    {
+      "scene_id": "S09",
+      "id": "dive",
+      "start_frame": 571,
+      "end_frame_exclusive": 598,
+      "start_sec": 19.0333,
+      "end_sec": 19.9333,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/dive.wav"
+    },
+    {
+      "scene_id": "S09",
+      "id": "ding",
+      "start_frame": 586,
+      "end_frame_exclusive": 600,
+      "start_sec": 19.5333,
+      "end_sec": 20.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/ding.wav"
+    },
+    {
+      "scene_id": "S10",
+      "id": "kick",
+      "start_frame": 618,
+      "end_frame_exclusive": 645,
+      "start_sec": 20.6,
+      "end_sec": 21.5,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav"
+    },
+    {
+      "scene_id": "S10",
+      "id": "net",
+      "start_frame": 627,
+      "end_frame_exclusive": 643,
+      "start_sec": 20.9,
+      "end_sec": 21.4333,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/net.wav"
+    },
+    {
+      "scene_id": "S10",
+      "id": "pant",
+      "start_frame": 633,
+      "end_frame_exclusive": 660,
+      "start_sec": 21.1,
+      "end_sec": 22.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/pant.wav"
+    },
+    {
+      "scene_id": "S11",
+      "id": "sip",
+      "start_frame": 660,
+      "end_frame_exclusive": 690,
+      "start_sec": 22.0,
+      "end_sec": 23.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/sip.wav"
+    },
+    {
+      "scene_id": "S11",
+      "id": "kick",
+      "start_frame": 680,
+      "end_frame_exclusive": 707,
+      "start_sec": 22.6667,
+      "end_sec": 23.5667,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav"
+    },
+    {
+      "scene_id": "S11",
+      "id": "ding",
+      "start_frame": 705,
+      "end_frame_exclusive": 720,
+      "start_sec": 23.5,
+      "end_sec": 24.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/ding.wav"
+    },
+    {
+      "scene_id": "S12",
+      "id": "drop",
+      "start_frame": 750,
+      "end_frame_exclusive": 769,
+      "start_sec": 25.0,
+      "end_sec": 25.6333,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/drop.wav"
+    },
+    {
+      "scene_id": "S12",
+      "id": "drop",
+      "start_frame": 763,
+      "end_frame_exclusive": 782,
+      "start_sec": 25.4333,
+      "end_sec": 26.0667,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/drop.wav"
+    },
+    {
+      "scene_id": "S12",
+      "id": "cloud",
+      "start_frame": 776,
+      "end_frame_exclusive": 810,
+      "start_sec": 25.8667,
+      "end_sec": 27.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/cloud.wav"
+    },
+    {
+      "scene_id": "S13",
+      "id": "retired",
+      "start_frame": 810,
+      "end_frame_exclusive": 883,
+      "start_sec": 27.0,
+      "end_sec": 29.4333,
+      "bus": "voice",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/retired.wav"
+    },
+    {
+      "scene_id": "S14",
+      "id": "earth",
+      "start_frame": 900,
+      "end_frame_exclusive": 973,
+      "start_sec": 30.0,
+      "end_sec": 32.4333,
+      "bus": "voice",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/earth.wav"
+    },
+    {
+      "scene_id": "S15",
+      "id": "kick",
+      "start_frame": 984,
+      "end_frame_exclusive": 1011,
+      "start_sec": 32.8,
+      "end_sec": 33.7,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav"
+    },
+    {
+      "scene_id": "S15",
+      "id": "net",
+      "start_frame": 1001,
+      "end_frame_exclusive": 1017,
+      "start_sec": 33.3667,
+      "end_sec": 33.9,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/net.wav"
+    },
+    {
+      "scene_id": "S15",
+      "id": "click",
+      "start_frame": 1009,
+      "end_frame_exclusive": 1020,
+      "start_sec": 33.6333,
+      "end_sec": 34.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/click.wav"
+    },
+    {
+      "scene_id": "S16",
+      "id": "kick",
+      "start_frame": 1025,
+      "end_frame_exclusive": 1052,
+      "start_sec": 34.1667,
+      "end_sec": 35.0667,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/kick.wav"
+    },
+    {
+      "scene_id": "S16",
+      "id": "net",
+      "start_frame": 1033,
+      "end_frame_exclusive": 1049,
+      "start_sec": 34.4333,
+      "end_sec": 34.9667,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/net.wav"
+    },
+    {
+      "scene_id": "S16",
+      "id": "plant",
+      "start_frame": 1047,
+      "end_frame_exclusive": 1065,
+      "start_sec": 34.9,
+      "end_sec": 35.5,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/plant.wav"
+    },
+    {
+      "scene_id": "S17",
+      "id": "buzz",
+      "start_frame": 1065,
+      "end_frame_exclusive": 1076,
+      "start_sec": 35.5,
+      "end_sec": 35.8667,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/buzz.wav"
+    },
+    {
+      "scene_id": "S19",
+      "id": "pant",
+      "start_frame": 1164,
+      "end_frame_exclusive": 1200,
+      "start_sec": 38.8,
+      "end_sec": 40.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/pant.wav"
+    },
+    {
+      "scene_id": "S19",
+      "id": "steps",
+      "start_frame": 1186,
+      "end_frame_exclusive": 1200,
+      "start_sec": 39.5333,
+      "end_sec": 40.0,
+      "bus": "sfx",
+      "offset": 0,
+      "path": "episodes/ronaldo-pele-never-ending-race/audio/steps.wav"
+    }
+  ],
+  "silence": [
+    [
+      885,
+      900
+    ],
+    [
+      1095,
+      1164
+    ]
+  ],
+  "status": "editorial windows only"
+}

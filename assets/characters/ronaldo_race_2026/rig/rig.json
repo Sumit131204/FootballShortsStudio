@@ -1,0 +1,1417 @@
+{
+  "canvas": [
+    418,
+    416
+  ],
+  "head_mode": "replace",
+  "neck": [],
+  "feet": [],
+  "character_id": "ronaldo_race_2026",
+  "status": "candidate",
+  "units": "source PNG pixels, top left. Whole pose unless a mask is listed. Anchors only where measured.",
+  "poses": {
+    "lift": {
+      "path": "assets/characters/ronaldo_race_2026/poses/lift.png",
+      "canvas": [
+        512,
+        479
+      ],
+      "anchors": {
+        "grips": [
+          [
+            207,
+            202
+          ],
+          [
+            318,
+            202
+          ]
+        ],
+        "base": [
+          266,
+          303
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_lift0",
+          "pivot": [
+            263.0,
+            467
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              279
+            ],
+            [
+              225,
+              279
+            ],
+            [
+              226,
+              295
+            ],
+            [
+              302,
+              295
+            ],
+            [
+              305,
+              279
+            ],
+            [
+              512,
+              279
+            ],
+            [
+              512,
+              479
+            ],
+            [
+              0,
+              479
+            ]
+          ]
+        },
+        {
+          "track": "cast_lift0joint",
+          "pivot": [
+            265,
+            290
+          ],
+          "parent": "cast_lift0",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              512,
+              0
+            ],
+            [
+              512,
+              282
+            ],
+            [
+              305,
+              282
+            ],
+            [
+              300,
+              309
+            ],
+            [
+              217,
+              309
+            ],
+            [
+              215,
+              282
+            ],
+            [
+              0,
+              282
+            ]
+          ]
+        }
+      ]
+    },
+    "dip": {
+      "path": "assets/characters/ronaldo_race_2026/poses/dip.png",
+      "canvas": [
+        512,
+        479
+      ],
+      "anchors": {
+        "grips": [
+          [
+            145,
+            305
+          ],
+          [
+            322,
+            304
+          ]
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_dip36",
+          "pivot": [
+            240.5,
+            452
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              512,
+              0
+            ],
+            [
+              512,
+              315
+            ],
+            [
+              293,
+              315
+            ],
+            [
+              288,
+              479
+            ],
+            [
+              171,
+              479
+            ],
+            [
+              166,
+              315
+            ],
+            [
+              0,
+              319
+            ]
+          ]
+        },
+        {
+          "track": "cast_dip36left",
+          "pivot": [
+            143,
+            310
+          ],
+          "parent": "cast_dip36",
+          "mask": [
+            [
+              0,
+              293
+            ],
+            [
+              168,
+              304
+            ],
+            [
+              171,
+              479
+            ],
+            [
+              0,
+              479
+            ]
+          ]
+        },
+        {
+          "track": "cast_dip36right",
+          "pivot": [
+            327,
+            312
+          ],
+          "parent": "cast_dip36",
+          "mask": [
+            [
+              290,
+              303
+            ],
+            [
+              512,
+              296
+            ],
+            [
+              512,
+              479
+            ],
+            [
+              290,
+              479
+            ]
+          ]
+        }
+      ]
+    },
+    "jump": {
+      "path": "assets/characters/ronaldo_race_2026/poses/jump.png",
+      "canvas": [
+        512,
+        546
+      ],
+      "anchors": {
+        "grips": [
+          [
+            208,
+            60
+          ],
+          [
+            321,
+            62
+          ]
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_jump46",
+          "pivot": [
+            244.0,
+            524
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "siuuu": {
+      "path": "assets/characters/ronaldo_race_2026/poses/siuuu.png",
+      "canvas": [
+        512,
+        546
+      ],
+      "anchors": {
+        "grips": [
+          [
+            180,
+            58
+          ],
+          [
+            304,
+            56
+          ]
+        ],
+        "soles": [
+          [
+            93,
+            536
+          ],
+          [
+            370,
+            536
+          ]
+        ],
+        "shoulders": [
+          [
+            199,
+            230
+          ],
+          [
+            281,
+            226
+          ]
+        ],
+        "hips": [
+          245,
+          359
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_siuuu61",
+          "pivot": [
+            232.5,
+            543
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              348
+            ],
+            [
+              512,
+              348
+            ],
+            [
+              512,
+              546
+            ],
+            [
+              0,
+              546
+            ]
+          ]
+        },
+        {
+          "track": "cast_siuuu61bend",
+          "pivot": [
+            239,
+            355
+          ],
+          "parent": "cast_siuuu61",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              512,
+              0
+            ],
+            [
+              512,
+              358
+            ],
+            [
+              0,
+              358
+            ]
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "path": "assets/characters/ronaldo_race_2026/poses/lower.png",
+      "canvas": [
+        512,
+        511
+      ],
+      "anchors": {
+        "grips": [
+          [
+            225,
+            314
+          ],
+          [
+            358,
+            314
+          ]
+        ],
+        "base": [
+          312,
+          436
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_lower111",
+          "pivot": [
+            251.0,
+            498
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "phone": {
+      "path": "assets/characters/ronaldo_race_2026/poses/phone.png",
+      "canvas": [
+        512,
+        511
+      ],
+      "anchors": {
+        "thumb": [
+          275,
+          155
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_phone353",
+          "pivot": [
+            205.5,
+            498
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "up": {
+      "path": "assets/characters/ronaldo_race_2026/poses/up.png",
+      "canvas": [
+        418,
+        416
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_up151",
+          "pivot": [
+            221.5,
+            408
+          ],
+          "parent": null,
+          "mask": null
+        },
+        {
+          "track": "cast_up378",
+          "pivot": [
+            221.5,
+            408
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              206
+            ],
+            [
+              418,
+              206
+            ],
+            [
+              418,
+              416
+            ],
+            [
+              0,
+              416
+            ]
+          ]
+        },
+        {
+          "track": "cast_up378bend",
+          "pivot": [
+            220,
+            216
+          ],
+          "parent": "cast_up378",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              214
+            ],
+            [
+              0,
+              214
+            ]
+          ]
+        }
+      ]
+    },
+    "run": {
+      "path": "assets/characters/ronaldo_race_2026/poses/run.png",
+      "canvas": [
+        418,
+        416
+      ],
+      "anchors": {
+        "hip": [
+          200,
+          220
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_run480",
+          "pivot": [
+            191.0,
+            392
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              267
+            ],
+            [
+              221,
+              230
+            ],
+            [
+              175,
+              253
+            ],
+            [
+              166,
+              300
+            ],
+            [
+              166,
+              416
+            ],
+            [
+              0,
+              416
+            ]
+          ]
+        },
+        {
+          "track": "cast_run480joint",
+          "pivot": [
+            183,
+            238
+          ],
+          "parent": "cast_run480",
+          "mask": [
+            [
+              150,
+              230
+            ],
+            [
+              226,
+              236
+            ],
+            [
+              418,
+              277
+            ],
+            [
+              418,
+              416
+            ],
+            [
+              166,
+              416
+            ],
+            [
+              165,
+              284
+            ]
+          ]
+        }
+      ]
+    },
+    "shoot": {
+      "path": "assets/characters/ronaldo_race_2026/poses/shoot.png",
+      "canvas": [
+        418,
+        405
+      ],
+      "anchors": {
+        "hip": [
+          196,
+          223
+        ],
+        "knee": [
+          267,
+          205
+        ],
+        "ankle": [
+          339,
+          192
+        ],
+        "plant": [
+          112,
+          387
+        ],
+        "ball": [
+          408,
+          159,
+          39
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_shoot511",
+          "pivot": [
+            112,
+            387
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              110
+            ],
+            [
+              325,
+              167
+            ],
+            [
+              270,
+              186
+            ],
+            [
+              210,
+              196
+            ],
+            [
+              224,
+              250
+            ],
+            [
+              217,
+              273
+            ],
+            [
+              218,
+              405
+            ],
+            [
+              0,
+              405
+            ]
+          ]
+        },
+        {
+          "track": "cast_shoot511joint",
+          "pivot": [
+            196,
+            223
+          ],
+          "parent": "cast_shoot511",
+          "mask": [
+            [
+              158,
+              230
+            ],
+            [
+              207,
+              197
+            ],
+            [
+              270,
+              186
+            ],
+            [
+              325,
+              167
+            ],
+            [
+              418,
+              110
+            ],
+            [
+              418,
+              405
+            ],
+            [
+              218,
+              405
+            ],
+            [
+              213,
+              259
+            ],
+            [
+              162,
+              251
+            ]
+          ]
+        },
+        {
+          "track": "cast_shoot613",
+          "pivot": [
+            112,
+            387
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              110
+            ],
+            [
+              325,
+              167
+            ],
+            [
+              270,
+              186
+            ],
+            [
+              210,
+              196
+            ],
+            [
+              224,
+              250
+            ],
+            [
+              217,
+              273
+            ],
+            [
+              218,
+              405
+            ],
+            [
+              0,
+              405
+            ]
+          ]
+        },
+        {
+          "track": "cast_shoot613joint",
+          "pivot": [
+            196,
+            223
+          ],
+          "parent": "cast_shoot613",
+          "mask": [
+            [
+              158,
+              230
+            ],
+            [
+              207,
+              197
+            ],
+            [
+              270,
+              186
+            ],
+            [
+              325,
+              167
+            ],
+            [
+              418,
+              110
+            ],
+            [
+              418,
+              405
+            ],
+            [
+              218,
+              405
+            ],
+            [
+              213,
+              259
+            ],
+            [
+              162,
+              251
+            ]
+          ]
+        },
+        {
+          "track": "cast_shoot1020",
+          "pivot": [
+            112,
+            387
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              110
+            ],
+            [
+              325,
+              167
+            ],
+            [
+              270,
+              186
+            ],
+            [
+              210,
+              196
+            ],
+            [
+              224,
+              250
+            ],
+            [
+              217,
+              273
+            ],
+            [
+              218,
+              405
+            ],
+            [
+              0,
+              405
+            ]
+          ]
+        },
+        {
+          "track": "cast_shoot1020joint",
+          "pivot": [
+            196,
+            223
+          ],
+          "parent": "cast_shoot1020",
+          "mask": [
+            [
+              158,
+              230
+            ],
+            [
+              207,
+              197
+            ],
+            [
+              270,
+              186
+            ],
+            [
+              325,
+              167
+            ],
+            [
+              418,
+              110
+            ],
+            [
+              418,
+              405
+            ],
+            [
+              218,
+              405
+            ],
+            [
+              213,
+              259
+            ],
+            [
+              162,
+              251
+            ]
+          ]
+        }
+      ]
+    },
+    "spent": {
+      "path": "assets/characters/ronaldo_race_2026/poses/spent.png",
+      "canvas": [
+        418,
+        405
+      ],
+      "anchors": {
+        "knees": [
+          [
+            130,
+            270
+          ],
+          [
+            234,
+            270
+          ]
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_spent600",
+          "pivot": [
+            197.0,
+            389
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              217
+            ],
+            [
+              418,
+              217
+            ],
+            [
+              418,
+              405
+            ],
+            [
+              0,
+              405
+            ]
+          ]
+        },
+        {
+          "track": "cast_spent636",
+          "pivot": [
+            197.0,
+            389
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              217
+            ],
+            [
+              418,
+              217
+            ],
+            [
+              418,
+              405
+            ],
+            [
+              0,
+              405
+            ]
+          ]
+        },
+        {
+          "track": "cast_spent810",
+          "pivot": [
+            197.0,
+            389
+          ],
+          "parent": null,
+          "mask": null
+        },
+        {
+          "track": "cast_spent636bend",
+          "pivot": [
+            179,
+            213
+          ],
+          "parent": "cast_spent636",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              227
+            ],
+            [
+              0,
+              227
+            ]
+          ]
+        },
+        {
+          "track": "cast_spent600bend",
+          "pivot": [
+            179,
+            213
+          ],
+          "parent": "cast_spent600",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              227
+            ],
+            [
+              0,
+              227
+            ]
+          ]
+        }
+      ]
+    },
+    "call": {
+      "path": "assets/characters/ronaldo_race_2026/poses/call.png",
+      "canvas": [
+        418,
+        405
+      ],
+      "anchors": {
+        "neck": [
+          202,
+          110
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_call817",
+          "pivot": [
+            161.5,
+            389
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              93
+            ],
+            [
+              184,
+              109
+            ],
+            [
+              192,
+              129
+            ],
+            [
+              213,
+              116
+            ],
+            [
+              222,
+              124
+            ],
+            [
+              418,
+              138
+            ],
+            [
+              418,
+              405
+            ],
+            [
+              0,
+              405
+            ]
+          ]
+        },
+        {
+          "track": "cast_call817joint",
+          "pivot": [
+            193,
+            123
+          ],
+          "parent": "cast_call817",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              138
+            ],
+            [
+              224,
+              131
+            ],
+            [
+              214,
+              124
+            ],
+            [
+              189,
+              139
+            ],
+            [
+              182,
+              113
+            ],
+            [
+              0,
+              93
+            ]
+          ]
+        }
+      ]
+    },
+    "inhale": {
+      "path": "assets/characters/ronaldo_race_2026/poses/inhale.png",
+      "canvas": [
+        418,
+        433
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_inhale1047",
+          "pivot": [
+            220.0,
+            417
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              243
+            ],
+            [
+              418,
+              243
+            ],
+            [
+              418,
+              433
+            ],
+            [
+              0,
+              433
+            ]
+          ]
+        },
+        {
+          "track": "cast_inhale1095",
+          "pivot": [
+            220.0,
+            417
+          ],
+          "parent": null,
+          "mask": null
+        },
+        {
+          "track": "cast_inhale1047bend",
+          "pivot": [
+            221,
+            250
+          ],
+          "parent": "cast_inhale1047",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              418,
+              0
+            ],
+            [
+              418,
+              252
+            ],
+            [
+              0,
+              252
+            ]
+          ]
+        }
+      ]
+    },
+    "deadpan": {
+      "path": "assets/characters/ronaldo_race_2026/poses/deadpan.png",
+      "canvas": [
+        418,
+        433
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_deadpan1103",
+          "pivot": [
+            190.5,
+            418
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "carry": {
+      "path": "assets/characters/ronaldo_race_2026/poses/carry.png",
+      "canvas": [
+        418,
+        433
+      ],
+      "anchors": {
+        "embedded_ball": [
+          138,
+          215,
+          36
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_carry1186",
+          "pivot": [
+            182.0,
+            419
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "hero": {
+      "path": "assets/characters/ronaldo_race_2026/poses/hero.png",
+      "canvas": [
+        512,
+        424
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_hero80",
+          "pivot": [
+            271.0,
+            413
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "confusion": {
+      "path": "assets/characters/ronaldo_race_2026/poses/confusion.png",
+      "canvas": [
+        512,
+        424
+      ],
+      "anchors": {},
+      "layers": [
+        {
+          "track": "cast_confusion123",
+          "pivot": [
+            220.5,
+            415
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "pocket": {
+      "path": "assets/characters/ronaldo_race_2026/poses/pocket.png",
+      "canvas": [
+        512,
+        583
+      ],
+      "anchors": {
+        "phone": [
+          246,
+          320
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_pocket426",
+          "pivot": [
+            265.5,
+            576
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "boots": {
+      "path": "assets/characters/ronaldo_race_2026/poses/boots.png",
+      "canvas": [
+        627,
+        615
+      ],
+      "anchors": {
+        "grip": [
+          197,
+          367
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_boots449",
+          "pivot": [
+            305.0,
+            605
+          ],
+          "parent": null,
+          "mask": null
+        }
+      ]
+    },
+    "pickup": {
+      "path": "assets/characters/ronaldo_race_2026/poses/pickup.png",
+      "canvas": [
+        627,
+        615
+      ],
+      "anchors": {
+        "grips": [
+          [
+            235,
+            532
+          ],
+          [
+            336,
+            526
+          ]
+        ],
+        "embedded_ball": [
+          277,
+          524,
+          65
+        ]
+      },
+      "layers": [
+        {
+          "track": "cast_pickup1164",
+          "pivot": [
+            278.0,
+            590
+          ],
+          "parent": null,
+          "mask": [
+            [
+              0,
+              275
+            ],
+            [
+              627,
+              275
+            ],
+            [
+              627,
+              615
+            ],
+            [
+              0,
+              615
+            ]
+          ]
+        },
+        {
+          "track": "cast_pickup1164bend",
+          "pivot": [
+            277,
+            282
+          ],
+          "parent": "cast_pickup1164",
+          "mask": [
+            [
+              0,
+              0
+            ],
+            [
+              627,
+              0
+            ],
+            [
+              627,
+              284
+            ],
+            [
+              0,
+              284
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "scale": {
+    "examples": [
+      "R01",
+      "R08",
+      "R12",
+      "R13"
+    ],
+    "status": "recurring"
+  },
+  "reversal": {
+    "examples": [
+      "R02",
+      "R09"
+    ],
+    "status": "recurring"
+  },
+  "interruption": {
+    "examples": [
+      "R03",
+      "R06",
+      "R14"
+    ],
+    "status": "recurring"
+  },
+  "impact": {
+    "examples": [
+      "R04"
+    ],
+    "status": "single"
+  },
+  "memory": {
+    "examples": [
+      "R05"
+    ],
+    "status": "single"
+  },
+  "echo": {
+    "examples": [
+      "R07",
+      "R10"
+    ],
+    "status": "recurring"
+  },
+  "delay": {
+    "examples": [
+      "R11"
+    ],
+    "status": "single"
+  }
+}

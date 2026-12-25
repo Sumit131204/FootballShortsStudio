@@ -1,0 +1,4 @@
+interface:
+  display_name: "FootyToons Analytics Tracker"
+  short_description: "Check YouTube snapshots, collection health and trends"
+  default_prompt: "Use $youtube-analytics-tracker to check FootyToons tracking, summarize the latest changes and tell me when collection is next due."

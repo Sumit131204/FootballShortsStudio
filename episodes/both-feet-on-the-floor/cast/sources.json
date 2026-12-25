@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Bukayo Saka",
+    "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3/source_references/5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c.png",
+    "version": "v3",
+    "kind": "reference",
+    "period": "2026-12",
+    "user_supplied": true,
+    "authorization": "animation",
+    "provenance": "User attached codex-clipboard-dc857e2f-9dbc-46c6-95ab-795b25c9655d.png to this episode for Step 4. Original publication rights unverified.",
+    "sha256": "5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c",
+    "created": "2026-12-25T09:39:27+00:00",
+    "id": "5d213ffbdea3494087384a27230405aa",
+    "status": "V3_CANDIDATE"
+  },
+  {
+    "name": "Mikel Arteta",
+    "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3/source_references/75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4.png",
+    "version": "v3",
+    "kind": "reference",
+    "period": "2026-12",
+    "user_supplied": true,
+    "authorization": "animation",
+    "provenance": "User attached codex-clipboard-71e64490-76af-4ed4-9ba4-92f832d8e30e.png to this episode for Step 4. Original publication rights unverified.",
+    "sha256": "75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4",
+    "created": "2026-12-25T09:39:27+00:00",
+    "id": "e182e985665b43ba8907fa613469566b",
+    "status": "V3_CANDIDATE"
+  },
+  {
+    "name": "Declan Rice",
+    "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3/source_references/1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131.png",
+    "version": "v3",
+    "kind": "reference",
+    "period": "2026-12",
+    "user_supplied": true,
+    "authorization": "animation",
+    "provenance": "User attached codex-clipboard-6b6ebcf0-2eba-4b04-8801-270c253b762a.png to this episode for Step 4. Original publication rights unverified.",
+    "sha256": "1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131",
+    "created": "2026-12-25T09:39:27+00:00",
+    "id": "b42fe32b5ff74d23846edcb3bad1a3d3",
+    "status": "V3_CANDIDATE"
+  },
+  {
+    "name": "William Saliba",
+    "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3/source_references/540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082.png",
+    "version": "v3",
+    "kind": "reference",
+    "period": "2026-12",
+    "user_supplied": true,
+    "authorization": "animation",
+    "provenance": "User attached codex-clipboard-afa855c5-8915-4dfa-beed-958350b2fb1d.png to this episode for Step 4. Original publication rights unverified.",
+    "sha256": "540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082",
+    "created": "2026-12-25T09:39:27+00:00",
+    "id": "005a36c5b275497f9ba5680345d0406a",
+    "status": "V3_CANDIDATE"
+  }
+]

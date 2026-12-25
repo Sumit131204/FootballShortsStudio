@@ -1,0 +1,68 @@
+{
+  "character_id": "danny_welbeck",
+  "name": "Danny Welbeck",
+  "role": "Striker",
+  "aliases": ["Welbeck", "Danny", "Welbz"],
+  "nationality": "England",
+  "club": "Chelsea FC",
+  "national_team": "England",
+  "career_context": "Veteran center-forward playing for Chelsea FC in the 2026/27 Premier League season.",
+  "period": "2026-27",
+  "research_date": "2026-12-24",
+  "kit": {
+    "number": 18,
+    "shirt": "Chelsea 2026/27 Bright Blue home shirt with subtle two-tone pattern, button-down collar, and Midwest Gold retro rampant lion crest accents",
+    "shorts": "Chelsea Bright Blue shorts with Midwest Gold trim",
+    "socks": "Chelsea Bright Blue/white trim socks",
+    "accessories": "No headband, modern low-profile football boots"
+  },
+  "references": [
+    {
+      "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+      "author": "Premier League",
+      "published": "2026-12-21",
+      "retrieved": "2026-12-24",
+      "angle": "match report (text only)",
+      "inspected": false,
+      "rights": "Information only; cannot substitute for user-supplied animation source photos",
+      "observations": "Confirmed Chelsea striker involved in 48' VAR offside disallowed goal."
+    },
+    {
+      "url": "https://www.chelseafc.com",
+      "author": "Chelsea FC",
+      "published": "2026-12-24",
+      "retrieved": "2026-12-24",
+      "angle": "official roster profile (text summary)",
+      "inspected": false,
+      "rights": "Text facts only; USER_INPUT_REQUIRED photo source pending",
+      "observations": "Confirmed #18 shirt for 2026/27 season; veteran forward appearance ~6'1\"."
+    }
+  ],
+  "features": {
+    "face_shape": "Oval-to-elongated athletic face with prominent cheekbones and broad smile creases",
+    "head_structure": "Tall clean oval head scaled to ~36% of caricature standing height",
+    "hairline": "Neat mature square-curved hairline with tight short curly texture and clean side fade",
+    "hairstyle": "Very short tight curly crop with low side fade",
+    "hair_colour": "Black",
+    "forehead": "Smooth tall forehead, expressive for raised-brow panic and deadpan reactions",
+    "brow_shape": "Gentle straight dark brows",
+    "brow_thickness": "Medium",
+    "eye_shape": "Warm dark brown alert oval eyes with expressive smile creases beneath",
+    "eye_spacing": "Balanced, medium spacing",
+    "nose_shape": "Straight broad-tipped rounded nose",
+    "nose_size": "Medium-broad",
+    "cheekbones": "Strong rounded athletic cheekbones with deep dimples when smiling",
+    "jawline": "Clean tapered athletic jawline",
+    "chin": "Firm rounded chin",
+    "mouth": "Wide expressive toothy smile capable of strong deadpan contrast",
+    "smile": "Bright broad toothy grin with neat dimples",
+    "teeth": "Bright even straight white teeth",
+    "facial_hair": "Clean-shaven cheeks and upper lip with only a very light sparse chin tuft",
+    "skin_tone": "Deep warm brown complexion",
+    "distinctive_features": "Very short tight curly crop, deep dimple smile lines, broad toothy grin, very light chin tuft, Chelsea #18"
+  },
+  "description": "Veteran Chelsea striker (#18, 2026/27). Oversized caricature head (~36% height) matching Bruno master line weight and cel shading, retaining Welbeck's own distinct facial structure, cropped buzz fade, neat beard/mustache, and deep warm brown skin tone.",
+  "uncertainties": [
+    "No user-supplied reference photograph inspected yet — exact face likeness calibration awaits USER_INPUT_REQUIRED photos before animation generation."
+  ]
+}

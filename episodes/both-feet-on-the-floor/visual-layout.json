@@ -1,0 +1,242 @@
+{
+  "assets": {
+    "stadium": {
+      "id": "stadium",
+      "category": "background",
+      "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "method": "local",
+      "w": 1296,
+      "h": 2304
+    },
+    "match_grass": {
+      "id": "match_grass",
+      "category": "background",
+      "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "method": "local",
+      "w": 1296,
+      "h": 2304
+    },
+    "dugout_shell": {
+      "id": "dugout_shell",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/dugout_shell.png",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "method": "local",
+      "w": 1296,
+      "h": 2304
+    },
+    "bucket_pair": {
+      "id": "bucket_pair",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/bucket_pair.png",
+      "anchors": {
+        "seat": [
+          423,
+          439
+        ],
+        "neighbor": [
+          135,
+          439
+        ],
+        "base": [
+          401,
+          661
+        ]
+      },
+      "method": "local",
+      "w": 590,
+      "h": 674
+    },
+    "cushion_edge": {
+      "id": "cushion_edge",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/cushion_edge.png",
+      "anchors": {
+        "tap": [
+          239,
+          463
+        ]
+      },
+      "method": "local",
+      "w": 590,
+      "h": 674
+    },
+    "winter_matchball": {
+      "id": "winter_matchball",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/winter_matchball.png",
+      "anchors": {
+        "pivot": [
+          200,
+          200
+        ],
+        "crown": [
+          200,
+          4
+        ],
+        "ground": [
+          200,
+          396
+        ]
+      },
+      "method": "local",
+      "w": 400,
+      "h": 400
+    },
+    "match_boots": {
+      "id": "match_boots",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/match_boots.png",
+      "anchors": {
+        "loop": [
+          60,
+          108
+        ],
+        "far_loop": [
+          161,
+          63
+        ],
+        "studs": [
+          202,
+          286
+        ]
+      },
+      "method": "local",
+      "w": 436,
+      "h": 296
+    },
+    "pitch_contact": {
+      "id": "pitch_contact",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/pitch_contact.png",
+      "anchors": {
+        "center": [
+          310,
+          60
+        ]
+      },
+      "method": "local",
+      "w": 620,
+      "h": 120
+    },
+    "stud_contact": {
+      "id": "stud_contact",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/stud_contact.png",
+      "anchors": {
+        "base": [
+          177,
+          278
+        ]
+      },
+      "method": "local",
+      "w": 436,
+      "h": 296
+    },
+    "rear_row": {
+      "id": "rear_row",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/rear_row.png",
+      "anchors": {
+        "left": [
+          138,
+          438
+        ],
+        "right": [
+          423,
+          438
+        ]
+      },
+      "method": "local",
+      "w": 590,
+      "h": 674
+    }
+  },
+  "layout": {
+    "stadium": [
+      -108,
+      -192,
+      1296,
+      2304
+    ],
+    "match_grass": [
+      -108,
+      -192,
+      1296,
+      2304
+    ],
+    "pitch_contact": [
+      -91,
+      1349,
+      627,
+      110
+    ],
+    "dugout_shell": [
+      -108,
+      -192,
+      1296,
+      2304
+    ],
+    "rear_row": [
+      -2,
+      434,
+      466,
+      532
+    ],
+    "bucket_pair": [
+      -65,
+      755,
+      590,
+      674
+    ],
+    "cushion_edge": [
+      -65,
+      755,
+      590,
+      674
+    ],
+    "stud_contact": [
+      53,
+      1099,
+      157,
+      107
+    ],
+    "match_boots": [
+      53,
+      1099,
+      157,
+      107
+    ],
+    "winter_matchball": [
+      450,
+      1430,
+      136,
+      136
+    ]
+  },
+  "units": "x y width height in 1080 x 1920. Outer layers include 108 horizontal and 192 vertical handles on each edge.",
+  "boot_end_x": -4,
+  "ball_shadow": [
+    440,
+    1549,
+    156,
+    27
+  ]
+}

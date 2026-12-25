@@ -1,0 +1,11 @@
+{
+  "grip": "assets/characters/florian_wirtz_cafe_2026/poses/grip.png",
+  "guard": "assets/characters/florian_wirtz_cafe_2026/poses/guard.png",
+  "lift": "assets/characters/florian_wirtz_cafe_2026/poses/lift.png",
+  "pass": "assets/characters/florian_wirtz_cafe_2026/poses/pass.png",
+  "reach": "assets/characters/florian_wirtz_cafe_2026/poses/reach.png",
+  "return": "assets/characters/florian_wirtz_cafe_2026/poses/return.png",
+  "serve": "assets/characters/florian_wirtz_cafe_2026/poses/serve.png",
+  "steady": "assets/characters/florian_wirtz_cafe_2026/poses/steady.png",
+  "tilt": "assets/characters/florian_wirtz_cafe_2026/poses/tilt.png"
+}

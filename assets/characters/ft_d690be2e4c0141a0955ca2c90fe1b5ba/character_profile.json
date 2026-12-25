@@ -1,0 +1,50 @@
+{
+  "id": "ft_d690be2e4c0141a0955ca2c90fe1b5ba",
+  "full_name": "Fictional caller",
+  "aliases": [
+    "christmas_caller"
+  ],
+  "fictional": true,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T06:06:14+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "christmas_caller",
+      "status": "LEGACY",
+      "original_status": "legacy",
+      "identity": "assets/characters/christmas_caller/identity.json",
+      "period": "Christmas 2026 fiction"
+    }
+  ],
+  "sources": [],
+  "episodes": [],
+  "research": {},
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "christmas_caller": {
+      "appearance_period": "Christmas 2026 fiction",
+      "face_characteristics": "Copper curls, freckled face, broad grin, green eyes and square jaw",
+      "rig": {
+        "canvas": [
+          464,
+          989
+        ],
+        "source_crop": [
+          1072,
+          0,
+          1536,
+          989
+        ],
+        "head_mode": "intact"
+      },
+      "license": "Original episode artwork for internal use"
+    }
+  }
+}

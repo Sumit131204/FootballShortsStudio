@@ -1,0 +1,114 @@
+{
+  "episode": null,
+  "rows": [
+    {
+      "request": {
+        "name": "Mbappe",
+        "period": "2025/26",
+        "club": "Real Madrid",
+        "kind": "master",
+        "animation": false,
+        "fields": [
+          "identity",
+          "appearance",
+          "anatomy",
+          "kit"
+        ]
+      },
+      "person_id": "ft_d07ca6c00ee845f885752775114a7edc",
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "appearance",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Kylian Mbappé Real Madrid 2025/26 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Kylian+Mbapp%C3%A9+Real+Madrid+2025%2F26+dated+portrait+front+profile+haircut+beard"
+        },
+        {
+          "field": "anatomy",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Kylian Mbappé Real Madrid 2025/26 match photos face smile full body walking three quarter",
+          "url": "https://www.google.com/search?q=Kylian+Mbapp%C3%A9+Real+Madrid+2025%2F26+match+photos+face+smile+full+body+walking+three+quarter"
+        },
+        {
+          "field": "kit",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Kylian Mbappé Real Madrid 2025/26 official squad shirt number kit",
+          "url": "https://www.google.com/search?q=Kylian+Mbapp%C3%A9+Real+Madrid+2025%2F26+official+squad+shirt+number+kit"
+        }
+      ],
+      "studies": [
+        {
+          "subject": "Mbappé",
+          "frames": "R10 3,51",
+          "identity": "Close fade, low ear, projected double lip and rounded forehead",
+          "silhouette": "Tall narrow neck over narrow chest",
+          "parody": "Remote wrist stays tiny while jaw opens past the collar",
+          "evidence": "fold",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "cached": [
+        "research/characters/kylian_mbappe_rf2018/2018-07.json"
+      ],
+      "meme_ids": [
+        "madrid",
+        "fold",
+        "ref-london"
+      ],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "refresh appearance, anatomy, kit",
+      "path": null,
+      "asset_id": null
+    }
+  ],
+  "counts": {
+    "RESEARCH_REQUIRED": 1
+  },
+  "generation_requests": [],
+  "research_requests": [
+    {
+      "field": "appearance",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Kylian Mbappé Real Madrid 2025/26 dated portrait front profile haircut beard",
+      "url": "https://www.google.com/search?q=Kylian+Mbapp%C3%A9+Real+Madrid+2025%2F26+dated+portrait+front+profile+haircut+beard"
+    },
+    {
+      "field": "anatomy",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Kylian Mbappé Real Madrid 2025/26 match photos face smile full body walking three quarter",
+      "url": "https://www.google.com/search?q=Kylian+Mbapp%C3%A9+Real+Madrid+2025%2F26+match+photos+face+smile+full+body+walking+three+quarter"
+    },
+    {
+      "field": "kit",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Kylian Mbappé Real Madrid 2025/26 official squad shirt number kit",
+      "url": "https://www.google.com/search?q=Kylian+Mbapp%C3%A9+Real+Madrid+2025%2F26+official+squad+shirt+number+kit"
+    }
+  ],
+  "metrics": {
+    "total": 1,
+    "reusable": 0,
+    "reused": 0,
+    "adapted": 0,
+    "generated": 0,
+    "missing": 1,
+    "cache_hits": 0,
+    "new_research_requests": 3,
+    "duplicate_generation_prevented": 0,
+    "failed_attempts": 0,
+    "reuse_percent": 0.0,
+    "planning_seconds": 0.0,
+    "stage_seconds": null,
+    "generation_calls": null,
+    "credits": null
+  }
+}

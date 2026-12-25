@@ -1,0 +1,157 @@
+{
+  "note": "Original pixel coordinates from top left. Hand estimates for landmarks. Bounds exclusive right and bottom. Samples are outermost ink spans including limbs. Descriptive only.",
+  "images": {
+    "A": {
+      "canvas": [
+        1024,
+        1536
+      ],
+      "bounds_alpha128": [
+        151,
+        10,
+        833,
+        1527
+      ],
+      "opacity": [
+        0,
+        254
+      ],
+      "landmarks": {
+        "near pupil": [
+          467,
+          128
+        ],
+        "far eye center": [
+          524,
+          126
+        ],
+        "nose tip": [
+          539,
+          152
+        ],
+        "left mouth corner": [
+          452,
+          185
+        ],
+        "right mouth corner": [
+          548,
+          186
+        ],
+        "chin front": [
+          559,
+          261
+        ],
+        "collar V": [
+          511,
+          434
+        ]
+      },
+      "samples": {
+        "305": [
+          370,
+          509
+        ],
+        "365": [
+          344,
+          505
+        ],
+        "450": [
+          215,
+          607
+        ],
+        "625": [
+          185,
+          646
+        ],
+        "735": [
+          151,
+          694
+        ],
+        "940": [
+          167,
+          763
+        ],
+        "1210": [
+          249,
+          624
+        ]
+      }
+    },
+    "B": {
+      "canvas": [
+        1024,
+        1536
+      ],
+      "bounds_alpha128": [
+        65,
+        11,
+        896,
+        1524
+      ],
+      "opacity": [
+        0,
+        254
+      ],
+      "landmarks": {
+        "near pupil": [
+          665,
+          138
+        ],
+        "far eye center": [
+          710,
+          130
+        ],
+        "nose tip": [
+          810,
+          164
+        ],
+        "left mouth corner": [
+          664,
+          208
+        ],
+        "right mouth corner": [
+          780,
+          202
+        ],
+        "chin front": [
+          846,
+          313
+        ],
+        "collar V": [
+          518,
+          559
+        ]
+      },
+      "samples": {
+        "305": [
+          497,
+          850
+        ],
+        "365": [
+          433,
+          601
+        ],
+        "450": [
+          381,
+          502
+        ],
+        "625": [
+          147,
+          686
+        ],
+        "735": [
+          91,
+          739
+        ],
+        "940": [
+          126,
+          853
+        ],
+        "1210": [
+          237,
+          614
+        ]
+      }
+    }
+  }
+}

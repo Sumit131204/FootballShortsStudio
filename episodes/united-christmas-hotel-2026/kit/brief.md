@@ -1,0 +1,1 @@
+Same private December hotel parody. Preserve the supplied Ronaldo photo, 7deadpan complete figure, angular face and yellow kit. Three-quarter facing screen right. Laugh then celebrate with planted cleats. Inspect phone hand, full feet and shirt badge. No new identity or public clearance.

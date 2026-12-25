@@ -1,0 +1,60 @@
+{
+  "renderer": "Local Pillow and FFmpeg private draft",
+  "frames": 780,
+  "streams": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "30/1",
+        "start_time": "0.000000",
+        "duration": "26.000000",
+        "nb_frames": "780"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "26.000000",
+        "nb_frames": "1220"
+      }
+    ]
+  },
+  "sha256": "50dcbc4b6583fce7feba02f6ba831d1be5a5b4c3f0138826d05e31a0b935a240",
+  "mix": "c3072c96b1b47fa9a5dd2f4f6ec9c9450cbc1ce119b796d9fda0dd37ccab559d",
+  "correlation_by_cue_window": {
+    "fx_stand": 0.9999914700741883,
+    "fx_roll": 0.9999048865781203,
+    "fx_stop": 0.9999953111264281,
+    "comic_brake": 0.9999844295374285,
+    "comic_look": 0.9999988017925036,
+    "fx_stand2": 0.9999950566605693,
+    "comic_pluck": 0.9999988942149912,
+    "fx_stud": 0.9999923018606452,
+    "comic_zip": 0.9999922917168147,
+    "fx_tap1": 0.9999986008162817,
+    "fx_tap2": 0.9999963060785354,
+    "comic_idea": 0.9999951018398048,
+    "fx_stand3": 0.999954324198029,
+    "comic_point": 0.9999468584602986,
+    "fx_pivot": 0.9999903407574838,
+    "comic_turn": 0.99999047220514,
+    "fx_stand4": 0.9997302982154548,
+    "comic_pulse": 0.9999993485586971,
+    "fx_1922": 0.9982594474229867,
+    "fx_2108": 0.9999956685093454,
+    "comic_slip": 0.9999984574768301,
+    "fx_away": 0.9999984780775324,
+    "fx_stand5": 0.9999686957707005,
+    "fx_sleeve": 0.999965122550648,
+    "comic_gulp": 0.9999996719096605,
+    "comic_blink": 0.9999995661793831,
+    "fx_close": 0.9999948639773956,
+    "comic_squeak": 0.9995463998106562,
+    "comic_wobble": 0.9999996503556187
+  },
+  "phase_b": "Verified inventory and studio handoff. No native HyperFrames receipt.",
+  "live_context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+}

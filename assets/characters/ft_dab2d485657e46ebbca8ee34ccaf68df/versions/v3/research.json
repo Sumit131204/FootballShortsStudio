@@ -1,0 +1,61 @@
+{
+  "name": "Bruno Fernandes",
+  "research": {
+    "identity": {
+      "finding": "Bruno Fernandes, Manchester United captain.",
+      "club": "Manchester United",
+      "period": "2025/26",
+      "confidence": "medium",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.manutd.com/en/news/bruno-wins-man-utd-players-player-of-the-year-2025-26",
+          "context": "2025/26 club or kit reference",
+          "published": "Exact publication date unverified"
+        }
+      ]
+    },
+    "appearance": {
+      "finding": "Cached studio photo study 2026-12-24. Short sides and swept dark quiff, strong arched brows and tapering beard. Period photo metadata for context only.",
+      "club": "Manchester United",
+      "period": "2025/26",
+      "confidence": "medium",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File%3APortugal_national_football_team_0866_%28Bruno_Fernandes%29.jpg",
+          "context": "YantsImages / Aram Nersesyan, crop MajorPrince CC BY-SA 4.0, 2025-09-06",
+          "published": "2025-10-28"
+        }
+      ]
+    },
+    "anatomy": {
+      "finding": "Long oval narrowing to pointed chin, pronounced rounded nose. R11 7s and 10s suggest flared ears and two exposed incisors as cartoon exaggerations, tentative attribution. User specifically requested teeth.",
+      "club": "Manchester United",
+      "period": "2025/26",
+      "confidence": "medium",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File%3APortugal_national_football_team_0866_%28Bruno_Fernandes%29.jpg",
+          "context": "YantsImages / Aram Nersesyan, crop MajorPrince CC BY-SA 4.0, 2025-09-06",
+          "published": "2025-10-28"
+        }
+      ]
+    },
+    "kit": {
+      "finding": "Manchester United red home 25/26. Stylize sleeve graphics. Number 8 from studio identity record.",
+      "club": "Manchester United",
+      "period": "2025/26",
+      "confidence": "medium",
+      "checked": "2026-12-25",
+      "sources": [
+        {
+          "url": "https://www.adidas.com/qa/en/manchester-united-25-26-home-jersey/JI7428.html",
+          "context": "2025/26 club or kit reference",
+          "published": "Exact publication date unverified"
+        }
+      ]
+    }
+  }
+}

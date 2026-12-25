@@ -1,0 +1,2043 @@
+{
+  "receipt": {
+    "ready": true,
+    "scope": "Direct DOCX private Step 5 only",
+    "final_authorized": false,
+    "selection": "8905d8b251f4158a79c7dcfbac74c7634decdbc16a347c28f3864c946918dc4b",
+    "shots": 8,
+    "frames": 1140,
+    "poses": 33,
+    "visuals": 72,
+    "cues": 58,
+    "resolution": [
+      720,
+      1280
+    ],
+    "renderer": "Local raster compositor",
+    "hyperframes_receipt": false
+  },
+  "bindings": {
+    "0alarm": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/6b198834b86cef35c6dfddf55c9fdcb133c696efad5811974d6f48acacfa5b21.png",
+    "0defiance": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/d13fa60fe0e48a0b881ef23f3dbf7d63dab1136cccd964c98018e8b797ab197a.png",
+    "0deflation": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/02af689b73158b905878ddb839868f1f2581a91ffc53c08119c0848a1f53c1bb.png",
+    "0desperation": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/c4455d54e0bef5771ceb3140fa41ceee20addcb3c7bc29a96f93deb1dddd98aa.png",
+    "0disbelief": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/f7d8423ddaa70b015a9c7ceb8fe0c3fa2403e991c8d543c124026ec544732f8e.png",
+    "0dread": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/d0498ab278f0820053c3302e0d9b387b9a58f51095533e8cd7a860eb0dda3d02.png",
+    "0hope": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/c50712a9cd553524227cc80fa70f09ace343111af83ac8be6c423eb5d14a0e03.png",
+    "0hug": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/bc53cd16309c426f20894be95da4d59b23bfd8f43dc24c7b665b34b57f1c6366.png",
+    "0look-down": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/58345983adb048c5cdda512337affbf85eaa03a92cfb760fd66a5578d5f49ef2.png",
+    "0look-up": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/74f2feb8acff611c10767cf8a634187407fb29e89754def61b6bd5c70394bc7e.png",
+    "0relief": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/fc7a7e56cb59b2d44e060aa2ca7590a2b4160750e59a8b48d1baf7acfd8ff622.png",
+    "0resolve": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/bc4034c0c00a82246e192576fd322b2322e97f1e9571f185f94ec21b67d42a23.png",
+    "1delight": "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/poses/ada179eba14ec731bd226a0e12dc74aba1bba8b359fe6af7a68aeb84571086a1.png",
+    "1effort": "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/poses/c4af9b9806b1ac78da089f0d2800128c3d696743c82dc65b5661ae2611c05d63.png",
+    "1unease": "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/poses/bd6bcf9c911461ce6dbf1444067a1e659bd7e1adbab6fa291e89ca0ae93ab7bc.png",
+    "1worry": "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/poses/2e5d2478684ca6c42f6508c18f763dd810f27151c75d6dd4b008a2b9896a24ff.png",
+    "2curiosity": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_01/poses/7b3d3805eff8c20abdbf04f48f9a2ab761b0d2c56ea4e4495812155c3ebe416d.png",
+    "2laughter": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_01/poses/1cee8c14e612edee47b50679c4479ddb6d342b659c409c6d47c480295353b130.png",
+    "2sly-focus": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_01/poses/a4d46ad8a1cb1ce4ed0669051153e17dd8d86c11cfbbc1c2bbceec475d31fd3d.png",
+    "3laughter": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/hotel_01/poses/9480264f318c4ff1db3911268de9e9c582f15190c9a8d4a4021e7c3d782c6fa1.png",
+    "3mischief": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/hotel_01/poses/27c9ad91df59439f021b3840bfdb9280285107e9826465df939eba55ac815b5e.png",
+    "3snicker": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/hotel_01/poses/7bb0a323fd6ed1ea620403fd9e09a4ec2221d907178f7b38735e46cbee8229bf.png",
+    "4amusement": "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_01/poses/6df781d2d322a0372d4f74ee49e56591e95ea1d1ea28a9b33f6bd0201367ccae.png",
+    "5anticipation": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/poses/d0a7c34763335ce6896d5dd076364842c580102b5d4a7a9c8947438ea825e31f.png",
+    "5laughter": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/poses/41f2a3d4497045d61c4aad813b6861fcfbde553e7d66cede82c09adaa07bfde6.png",
+    "6alarm": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/b4028ea6c8defd934cdd3e8e28ef50ef7ae03c3173279c78444902b6fe2deffd.png",
+    "6resolve": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/dc0c098b5ad3540d0027c5ece1716ec213f008550e4f0479808abf03cec9a33d.png",
+    "6shock": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/3127112860300263ca171e0de8e5df4cb54e2b9f53f65bc1c228cf24d30dc189.png",
+    "6urgency": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/d8370b6ca5351f8b93ccc193f3a8207de8f45f6f35278be708f43a3e74b51d62.png",
+    "7deadpan": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/poses/f9662cf978c8537267a4e08bd81c484b06824db3b7a5970f63f73a5596d241cd.png",
+    "7pleasure": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/poses/d452913fa1cb89832a13ddb773987d3ef4af6e5c379eed4307be3ba4c7f4fdfd.png",
+    "7realization": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/poses/f2d127e3d40338bd070e3b91792e16876c3f411359a46864a6ab0874c69b561e.png",
+    "8focus": "assets/characters/ft_e7b71ecea22c49718ffaf3ba59cb508b/versions/hotel_01/poses/b1cbf638b06f969efab8abbb07ce24f67077b20438047e401e157bb7d4d44f05.png"
+  },
+  "visuals": {
+    "lift": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/lift.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "5e766c483411c77b437313b32a5cd81f350dbc1fec77ec3b9d002bb27efd8498"
+    },
+    "jambs": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/jambs.png",
+      "type": "prop",
+      "w": 1336,
+      "h": 2324,
+      "origin": [
+        86,
+        206
+      ],
+      "sha256": "d2418967b67499a4fa0c8e9c2bd69e9a4435c69347f21b93c73fa4b4cb68f898"
+    },
+    "fairy_lights": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/fairy_lights.png",
+      "type": "prop",
+      "w": 1330,
+      "h": 171,
+      "origin": [
+        125,
+        -35
+      ],
+      "sha256": "aba7f0bc4b16be9afa98e386881855635dbd0c1f6433956c2dc854d6babc82bc"
+    },
+    "doors": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/doors.png",
+      "type": "prop",
+      "w": 750,
+      "h": 1298,
+      "origin": [
+        -205,
+        -215
+      ],
+      "sha256": "7a71c168586e3985b427c355f332a73327e514ed7aef171b3842f39dabec47c0"
+    },
+    "counter_15": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_15.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "cf1348c969b2c0f245072cb30a267bf739f535efd7f0c7ce38232848ca0feb92"
+    },
+    "counter_16": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_16.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "95379423081786ffc1c74cc43e060c922d36017162090e7ee73cda6ff5a928b2"
+    },
+    "counter_17": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_17.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "229d4edf741f02722bcf412658ae5833fbf33ecbeb13ee7e91576d8c0b7db000"
+    },
+    "counter_18": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_18.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "8787df6696775498b7f1c8c1248443112fada60068fabd7ce916c8b6497f2648"
+    },
+    "counter_19": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_19.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "20148e6ba98b13a23a49d0e52087ac1398ca190207e8d7626eab65741f2d2a4e"
+    },
+    "counter_20": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_20.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "e22f21aa5ca4dd602ac5c153af17b6b98e5995ce045b8b586ae64c34fbd93e50"
+    },
+    "score_0": {
+      "anchors": {
+        "press": [
+          0,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/score_0.png",
+      "type": "prop",
+      "w": 332,
+      "h": 272,
+      "origin": [
+        166,
+        136
+      ],
+      "sha256": "2694f0c6d680e83e814ef5f310ce620f6f6196550697b29cd27bb97df8a5e630"
+    },
+    "score_1": {
+      "anchors": {
+        "press": [
+          0,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/score_1.png",
+      "type": "prop",
+      "w": 332,
+      "h": 272,
+      "origin": [
+        166,
+        136
+      ],
+      "sha256": "51957299c69125ca65054d5db8e49334a07f77de356542402d5120743cfa9643"
+    },
+    "cable": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/cable.png",
+      "type": "prop",
+      "w": 34,
+      "h": 711,
+      "origin": [
+        17,
+        355
+      ],
+      "sha256": "40bda35757a8a276976cdf49137fea807c41ba484aca499d0c3ba061d6eea1f0"
+    },
+    "fray": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/fray.png",
+      "type": "prop",
+      "w": 72,
+      "h": 288,
+      "origin": [
+        33,
+        247
+      ],
+      "sha256": "6f8290664da9053a18b85ab86303578f635f16853540f24ec16e57a07b0c3405"
+    },
+    "cake": {
+      "anchors": {
+        "palms": [
+          [
+            -63,
+            51
+          ],
+          [
+            63,
+            51
+          ]
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/cake.png",
+      "type": "prop",
+      "w": 402,
+      "h": 259,
+      "origin": [
+        201,
+        120
+      ],
+      "sha256": "977ab1ae4d4015885f585477756d8dfe89799dc665b5d70a08ba509ed1330911"
+    },
+    "icing": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/icing.png",
+      "type": "prop",
+      "w": 310,
+      "h": 164,
+      "origin": [
+        153,
+        131
+      ],
+      "sha256": "0f851a14370d1130951a0d7f09ac81ca4b36919f5c3309f09a3da4ceace6ada2"
+    },
+    "cellar": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/cellar.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "3d25c917a6315f7380bfc85cb7ba92a27a1826d9afa94d319316f030569ed119"
+    },
+    "frost_pipe": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/frost_pipe.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 221,
+      "origin": [
+        126,
+        -131
+      ],
+      "sha256": "d77c0e279b29bc93926f8529293e33d644c59d4afa353b93e2f3a361a921aa2f"
+    },
+    "cracks": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/cracks.png",
+      "type": "prop",
+      "w": 738,
+      "h": 126,
+      "origin": [
+        -182,
+        -1554
+      ],
+      "sha256": "b2b3fefeeaee564ed1f6e5e0235ebe3e6cbab6e966f94b3399ccc9a7846d85fc"
+    },
+    "calendar": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/calendar.png",
+      "type": "prop",
+      "w": 406,
+      "h": 398,
+      "origin": [
+        206,
+        228
+      ],
+      "sha256": "72b9db76987f3247275cff5d1b5018099a79ea35fe27b69c7a0e6c0fe44aa130"
+    },
+    "candle": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/candle.png",
+      "type": "prop",
+      "w": 742,
+      "h": 742,
+      "origin": [
+        371,
+        545
+      ],
+      "sha256": "49392e7cfdae96d33f706f551f07420c5d40a0c1b918ce8019ed268fd63f2368"
+    },
+    "blanket": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/blanket.png",
+      "type": "prop",
+      "w": 462,
+      "h": 363,
+      "origin": [
+        238,
+        174
+      ],
+      "sha256": "b139b32221f0818b2308c7eb074685f145c148075e5f054a8537bf1932e7c984"
+    },
+    "rat": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/rat.png",
+      "type": "prop",
+      "w": 289,
+      "h": 85,
+      "origin": [
+        195,
+        72
+      ],
+      "sha256": "120bf336d598984fa9242a4604cf3428c0ae9b2bd6ba36bbeb0985526eeb92ad"
+    },
+    "last_guest": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/last_guest.png",
+      "type": "prop",
+      "w": 473,
+      "h": 1003,
+      "origin": [
+        239,
+        644
+      ],
+      "sha256": "3e629c04eb4754caa842e2cb38b4349ca841726e4438c3d87dc236610d1e6736"
+    },
+    "football_tree": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/football_tree.png",
+      "type": "prop",
+      "w": 442,
+      "h": 691,
+      "origin": [
+        227,
+        668
+      ],
+      "sha256": "9b675c165d3268cdfe00c753811191eadb4fa1b42466375ade53d82e0e3cfaa5"
+    },
+    "suite": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/suite.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "552dafe1994abb8c973a892ea2035f1aa81ee5eb3e2b26ac94f17def02104976"
+    },
+    "velvet": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/velvet.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 472,
+      "origin": [
+        126,
+        206
+      ],
+      "sha256": "7f522f91c71ec6aebd7b5c533006f3df0395b55711dca2085f993ad2a6f1be78"
+    },
+    "balcony": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/balcony.png",
+      "type": "prop",
+      "w": 1232,
+      "h": 292,
+      "origin": [
+        55,
+        -1281
+      ],
+      "sha256": "af11bd570132519fa6424038dee968cf4b41cc34a0790ff97a4c69678aedbe27"
+    },
+    "spyglass": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/spyglass.png",
+      "type": "prop",
+      "w": 294,
+      "h": 114,
+      "origin": [
+        117,
+        57
+      ],
+      "sha256": "d52c5a482f19c27f075c82ba68ba02730529a8ae924f73eeec5c0ae972d8f9cd"
+    },
+    "box": {
+      "anchors": {
+        "base": [
+          0,
+          65
+        ],
+        "bow": [
+          0,
+          -72
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/box.png",
+      "type": "prop",
+      "w": 352,
+      "h": 364,
+      "origin": [
+        176,
+        228
+      ],
+      "sha256": "4d05ec26d4e29934b3bb4d9ac9a7d600cafdd117c4bcdd0c9d0ae1a1ffba7c26"
+    },
+    "torn_box": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/torn_box.png",
+      "type": "prop",
+      "w": 490,
+      "h": 256,
+      "origin": [
+        246,
+        130
+      ],
+      "sha256": "d92aa1b9547b84f28a779acf9a1fc5835b70eee2bd9df6dd982a087c01ced3dc"
+    },
+    "suite_sign": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/suite_sign.png",
+      "type": "prop",
+      "w": 514,
+      "h": 114,
+      "origin": [
+        257,
+        57
+      ],
+      "sha256": "ed52aeb48c694905beffa580c9df061a638065526578ea7752408d8f47a465cd"
+    },
+    "ladder": {
+      "anchors": {
+        "hinge": [
+          0,
+          -140
+        ],
+        "base": [
+          0,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/ladder.png",
+      "type": "prop",
+      "w": 272,
+      "h": 304,
+      "origin": [
+        127,
+        299
+      ],
+      "sha256": "8ce57968abaa47f1db151eececc17fbd62549d0a56c3b12a87fbb2d89dbedeee"
+    },
+    "ladder_folded": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/ladder_folded.png",
+      "type": "prop",
+      "w": 88,
+      "h": 294,
+      "origin": [
+        47,
+        289
+      ],
+      "sha256": "664a1a73233894725583c79ab7ed2619f4deb85cb39104276ca0cdc51966fe35"
+    },
+    "fantasy": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/fantasy.png",
+      "type": "prop",
+      "w": 1682,
+      "h": 1759,
+      "origin": [
+        360,
+        -88
+      ],
+      "sha256": "1dc60f441413b1068aa1228e2786a9e307a330f1c240dc86b7067cfba79553ab"
+    },
+    "dining": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/dining.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "52710ade6f8e97fdb58dbbab2f1b9cbaa2adfe8eb6e95b82b2d563107b7a692b"
+    },
+    "team_photo": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/team_photo.png",
+      "type": "prop",
+      "w": 428,
+      "h": 264,
+      "origin": [
+        214,
+        132
+      ],
+      "sha256": "5b28ef563503b976ef7e68060e1c802c0a9b73d46b02a86db41aad190b04d203"
+    },
+    "hairdryer": {
+      "anchors": {
+        "grip": [
+          4,
+          44
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/hairdryer.png",
+      "type": "prop",
+      "w": 287,
+      "h": 232,
+      "origin": [
+        155,
+        83
+      ],
+      "sha256": "60cc797d885ffc47f2ae16336f5f09f1f222ceec3b4b0bc130a375c85c796fb6"
+    },
+    "table": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/table.png",
+      "type": "prop",
+      "w": 1338,
+      "h": 947,
+      "origin": [
+        126,
+        -1238
+      ],
+      "sha256": "2c27316fe26c1ff0636a087b1c065941d7dedf0a9ea97a0031193d504bc14e90"
+    },
+    "cup": {
+      "anchors": {
+        "handle": [
+          52,
+          -29
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/cup.png",
+      "type": "prop",
+      "w": 254,
+      "h": 241,
+      "origin": [
+        127,
+        205
+      ],
+      "sha256": "5db3fd1569a223ceb19f6d1a6e307a7e91a4312b9216f43195ed7604697a4ab7"
+    },
+    "shards": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/shards.png",
+      "type": "prop",
+      "w": 341,
+      "h": 118,
+      "origin": [
+        178,
+        40
+      ],
+      "sha256": "12efa621a93e3cd93d38071c77d13741525aa46f8b77c04a8254214f824f6667"
+    },
+    "napkin": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/napkin.png",
+      "type": "prop",
+      "w": 272,
+      "h": 134,
+      "origin": [
+        119,
+        71
+      ],
+      "sha256": "71ee3024c76baa68b1d0b7e8d859292efd6449307940ca5e22f8f3fd43348e60"
+    },
+    "roof": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/roof.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "fd9937dff649e79a50ec02fbb7ed756d7e1a9016406051827f9c0f9878f07bb4"
+    },
+    "sleigh": {
+      "anchors": {
+        "anchor": [
+          111,
+          13
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/sleigh.png",
+      "type": "prop",
+      "w": 661,
+      "h": 335,
+      "origin": [
+        340,
+        174
+      ],
+      "sha256": "7433d54218b4d468576933334ee2e0ddf72e84afd9e6c250db28881c9506d6a5"
+    },
+    "shaft": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/shaft.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "31a038cad0ad530355802d77a6e6c4f4d81d3e475e81be8d128db87c62b5dd20"
+    },
+    "floor_17": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_17.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 168,
+      "origin": [
+        126,
+        84
+      ],
+      "sha256": "d1b9f6a91ecc5c1fb77e1a5168b1a6970b7105e03149b75797a53682a427e2f2"
+    },
+    "floor_18": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_18.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 168,
+      "origin": [
+        126,
+        84
+      ],
+      "sha256": "4b523dc1b4c4b161aa6ec46059d7a6f9e15a4c618c496a6146fc9dee1b88602f"
+    },
+    "floor_19": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_19.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 168,
+      "origin": [
+        126,
+        84
+      ],
+      "sha256": "716b669d7e03cd8fd8bf5212244e073e6e54ed639bc13e30ffee851e8a1e4030"
+    },
+    "floor_20": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_20.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 168,
+      "origin": [
+        126,
+        84
+      ],
+      "sha256": "57960c014421cca16a423692ec6db6bfded41202f09f809e24672670ae8610be"
+    },
+    "rope": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/rope.png",
+      "type": "prop",
+      "w": 40,
+      "h": 2552,
+      "origin": [
+        20,
+        1252
+      ],
+      "sha256": "62802d46501a0a553952c537167d346e48b91f1c3ecfcbd56cd46bd70c7130b8"
+    },
+    "rescue_line": {
+      "anchors": {
+        "cleat": [
+          0,
+          0
+        ],
+        "knot": [
+          0,
+          485
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/rescue_line.png",
+      "type": "prop",
+      "w": 38,
+      "h": 980,
+      "origin": [
+        19,
+        5
+      ],
+      "sha256": "008bd3bcca16a6da447ec9d48bfc6f5a6075288a908f223605db2b2b454eec08"
+    },
+    "loop": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/loop.png",
+      "type": "prop",
+      "w": 350,
+      "h": 208,
+      "origin": [
+        175,
+        111
+      ],
+      "sha256": "81fa87c5804a867e89233f2d66afd07a234dac099e7dd685589bfcfe62822c81"
+    },
+    "snap": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/snap.png",
+      "type": "prop",
+      "w": 258,
+      "h": 240,
+      "origin": [
+        122,
+        118
+      ],
+      "sha256": "aa776d30639de7acefbfb0c642a1b4e70fce929d6b8df899c88ceb0b36b18137"
+    },
+    "shaft_mask": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/shaft_mask.png",
+      "type": "prop",
+      "w": 1330,
+      "h": 1133,
+      "origin": [
+        125,
+        -1083
+      ],
+      "sha256": "e33b72d1e871d16307d68e9824c40e1fc8b778b4799b44406d9dc108331f930b"
+    },
+    "cabinet": {
+      "anchors": {
+        "handle": [
+          0,
+          -225
+        ],
+        "hug": [
+          -168,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/cabinet.png",
+      "type": "prop",
+      "w": 876,
+      "h": 866,
+      "origin": [
+        438,
+        464
+      ],
+      "sha256": "892dbe58cb45f56a256291b8685bef0b114477157e4729cb04a735fc08f0296a"
+    },
+    "lounge": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/lounge.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "6491c34c7bf0d96d1c564dc9a9f4f5f77f2de715eeb7c164d362e21329b78c84"
+    },
+    "sofa": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/sofa.png",
+      "type": "prop",
+      "w": 986,
+      "h": 652,
+      "origin": [
+        -42,
+        -996
+      ],
+      "sha256": "bb59d4ed04b7473f7b5bce328cf6a70f75a79684217d17a26e8763c122534d06"
+    },
+    "table_screen": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/table_screen.png",
+      "type": "prop",
+      "w": 488,
+      "h": 312,
+      "origin": [
+        244,
+        156
+      ],
+      "sha256": "87859152ce2e74f777954d7d82dfbbf2289024919580f03b21a8c155a0527fbd"
+    },
+    "phone_sos": {
+      "anchors": {
+        "hand": [
+          -99,
+          87
+        ],
+        "tap": [
+          52,
+          129
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/phone_sos.png",
+      "type": "prop",
+      "w": 472,
+      "h": 848,
+      "origin": [
+        236,
+        424
+      ],
+      "sha256": "8bc893e53093c51fc72e71f750560c28450cd57b9fadc57cb1bff06c992a1ce8"
+    },
+    "phone_calling": {
+      "anchors": {
+        "hand": [
+          -99,
+          87
+        ],
+        "tap": [
+          52,
+          129
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/phone_calling.png",
+      "type": "prop",
+      "w": 472,
+      "h": 848,
+      "origin": [
+        236,
+        424
+      ],
+      "sha256": "139b086bf6b2c5f504b4bc53c2e48d28e10122f8a36cf323de98ce28b5af1d7f"
+    },
+    "phone_plane": {
+      "anchors": {
+        "hand": [
+          -99,
+          87
+        ],
+        "tap": [
+          0,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/phone_plane.png",
+      "type": "prop",
+      "w": 472,
+      "h": 848,
+      "origin": [
+        236,
+        424
+      ],
+      "sha256": "88b17748bda95a22ccfe79a9a142543b6c7a33429e871abb0036a16f9cf63cd0"
+    },
+    "phone_table": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/phone_table.png",
+      "type": "prop",
+      "w": 472,
+      "h": 836,
+      "origin": [
+        236,
+        418
+      ],
+      "sha256": "52764f14fd9cec01f92fbf6ea3162b0fafccefaa218e314d28e4073d5ee18aea"
+    },
+    "call_tile": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/call_tile.png",
+      "type": "prop",
+      "w": 436,
+      "h": 168,
+      "origin": [
+        218,
+        84
+      ],
+      "sha256": "7f92c7a1f15624dcc834eb17df4d91e294ddbb07afbf2b8e2f04ef001ae6eca2"
+    },
+    "point": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/point.png",
+      "type": "prop",
+      "w": 166,
+      "h": 166,
+      "origin": [
+        83,
+        83
+      ],
+      "sha256": "2c629f9c87a87eb533fcbd77388c2e0f3a1165437745b0dec8e2f3e362cc3009"
+    },
+    "floor_shadow": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_shadow.png",
+      "type": "prop",
+      "w": 436,
+      "h": 66,
+      "origin": [
+        218,
+        33
+      ],
+      "sha256": "741c1557972a5b25ffccd6d13be1f597ac0c7df3de25be0dc688157ff296648f"
+    },
+    "sleigh_lip": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/sleigh_lip.png",
+      "type": "prop",
+      "w": 559,
+      "h": 158,
+      "origin": [
+        275,
+        59
+      ],
+      "sha256": "5c6a46e6919119c32b38064ede4f94766f1bbf545ca16d9355bf6af3363b1ab6"
+    },
+    "snow": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/snow.png",
+      "type": "prop",
+      "w": 1292,
+      "h": 2208,
+      "origin": [
+        104,
+        164
+      ],
+      "sha256": "f77a9484ff00b6ec0f99bdaaaf331f1829bfef9bfb07607bb66b96ffcdea90e3"
+    },
+    "beams": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/beams.png",
+      "type": "prop",
+      "w": 1330,
+      "h": 2310,
+      "origin": [
+        125,
+        193
+      ],
+      "sha256": "cc2b66bb57af2f0f846891d6d1c85d30ef71502479f64d6a39404588180dcde8"
+    },
+    "upper_cable": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/upper_cable.png",
+      "type": "prop",
+      "w": 72,
+      "h": 829,
+      "origin": [
+        30,
+        785
+      ],
+      "sha256": "750863ab2c6bf7020c116da76acb532f05705c7171e83ef44a91a3c8ff2fae24"
+    },
+    "canopy": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/canopy.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 576,
+      "origin": [
+        126,
+        202
+      ],
+      "sha256": "9e8dad6f2e8664f5d05c84e5d6f1fc32c88e4090408f4c16c1d729edd8e712b2"
+    },
+    "party_lights": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/party_lights.png",
+      "type": "prop",
+      "w": 1330,
+      "h": 171,
+      "origin": [
+        125,
+        -19
+      ],
+      "sha256": "aba7f0bc4b16be9afa98e386881855635dbd0c1f6433956c2dc854d6babc82bc"
+    },
+    "letter_strip": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/letter_strip.png",
+      "type": "prop",
+      "w": 574,
+      "h": 110,
+      "origin": [
+        287,
+        55
+      ],
+      "sha256": "d73a8e6da9b0afa889685ccb04e727cfe9c0655dd41ce98f3e975d69ee38e4ba"
+    }
+  },
+  "sources": [
+    {
+      "name": "Bruno Fernandes",
+      "person_id": "ft_dab2d485657e46ebbca8ee34ccaf68df",
+      "path": "assets/characters/incoming/bruno_fernandes_front_08.png",
+      "sha256": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea",
+      "author": "Creator supplied, original photographer or artist unverified",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Creator confirmed reuse of saved reference. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode."
+    },
+    {
+      "name": "Mauricio Pochettino",
+      "person_id": "ft_40c33f8a41ca47d39869f47890033e7b",
+      "path": "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/source_references/63d6583e12c3722a8a2ff96ac7420a07b4b61e0b12e7f61cabe56aa6e22ece09.png",
+      "sha256": "63d6583e12c3722a8a2ff96ac7420a07b4b61e0b12e7f61cabe56aa6e22ece09",
+      "author": "Creator supplied, original photographer or artist unverified",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Creator attached codex-clipboard-4a924258-d87f-40a6-8a40-266457d99924.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode."
+    },
+    {
+      "name": "Mikel Arteta",
+      "person_id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3/source_references/75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4.png",
+      "sha256": "75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4",
+      "author": "Creator supplied, original photographer or artist unverified",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Creator confirmed reuse of saved reference. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode."
+    },
+    {
+      "name": "Bukayo Saka",
+      "person_id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3/source_references/5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c.png",
+      "sha256": "5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c",
+      "author": "Creator supplied, original photographer or artist unverified",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Creator confirmed reuse of saved reference. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode."
+    },
+    {
+      "name": "Pep Guardiola",
+      "person_id": "ft_d7201dd581b04288b3c33a71635ec1b4",
+      "path": "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_01/source_references/6b3927e2b34b2d14464193ecdaa191dc5e32f10149fdccfd2afda7f28c014306.png",
+      "sha256": "6b3927e2b34b2d14464193ecdaa191dc5e32f10149fdccfd2afda7f28c014306",
+      "author": "Creator supplied, original photographer or artist unverified",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Creator attached codex-clipboard-0292b069-42bb-45f2-9c92-7ba94f13aed6.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode."
+    },
+    {
+      "name": "Erling Haaland",
+      "person_id": "ft_9a7a8009285548dd9c212b293675f8a5",
+      "path": "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/source_references/f4303ca34d632fcd18ba7db2eb3187112d9051b21e06dc3a16f647e6b193d04f.png",
+      "sha256": "f4303ca34d632fcd18ba7db2eb3187112d9051b21e06dc3a16f647e6b193d04f",
+      "author": "Creator supplied, original photographer or artist unverified",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Creator attached codex-clipboard-ba764a7f-7955-442a-a911-bf67c00a9fd6.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode."
+    },
+    {
+      "name": "Sir Alex Ferguson",
+      "person_id": "ft_99c8cb5e42264753927778821b65c73f",
+      "path": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/source_references/f3220d5b80883b7b5cc6e5a71fad0fc951c8d36e567303ae2ffd743097a44a59.png",
+      "sha256": "f3220d5b80883b7b5cc6e5a71fad0fc951c8d36e567303ae2ffd743097a44a59",
+      "author": "Creator supplied, original photographer or artist unverified",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Creator attached codex-clipboard-2379ce64-79d9-4f7b-923e-01f5f8350e25.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode."
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "person_id": "ft_81c6561679094e6e97ae609acca3e29f",
+      "path": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/source_references/07d77ac919211b94f6f124a9da400ad624e337a84e9b911c79c45b55ae6cd41f.png",
+      "sha256": "07d77ac919211b94f6f124a9da400ad624e337a84e9b911c79c45b55ae6cd41f",
+      "author": "Creator supplied, original photographer or artist unverified",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Creator attached codex-clipboard-69fe1af1-c3ab-4581-8cca-7c65fa10544f.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode."
+    }
+  ],
+  "rights": "Original episode illustrations, studio internal review. No reference media imported. Font Arial rendered through Windows, no font redistributed. Sharp Apache 2.0, SVG build-hotel.cjs by FootballShortsStudio. DOCX premise supplied by creator.",
+  "audio": [
+    {
+      "id": "hotel_lobby_pluck",
+      "sha256": "f344bb064e00fb8a3642ca0bbbe849ddba1c1a45c0d891ab4de871161b55b30e",
+      "source": "assets/sound-effects/cartoon-reactions/suspicion/curious-pizzicato.wav",
+      "origin": "FootballShortsStudio via OpenAI Sound / Generated audio, recheck terms for intended use",
+      "source_hash": "73fbe1b20b5a90ce2577b4881437f8d9cf54995431a0cfa203884d39496d5012",
+      "source_start": 0.2523125,
+      "source_limit": null,
+      "speed": 1.1,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_button",
+      "sha256": "8fdbc3d1a954e742cef3667a7edc644849f2eebc083f1ccccbe1491c77a711e0",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_lift_alarm",
+      "sha256": "f66ebdd4a031551447d9f130304bc055d5d4eb380b02a91ae6f1f390151cf7b6",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_cable",
+      "sha256": "29531d936975c4d8aa66fd15df26c8c6b6d4e98b332713aa162d791ab985836e",
+      "source": "assets/sound-effects/cartoon-reactions/physical-comedy/slap.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "6b6fa376816fb92eb72272b2a6fba129a422514e6654faa56984502a2751956c",
+      "source_start": 0.000625,
+      "source_limit": null,
+      "speed": 1.15,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_fall_whistle",
+      "sha256": "5421020292e7851e6387812d4528f129e5edd4492da40ef97cf9def285f8da31",
+      "source": "assets/sound-effects/cartoon-reactions/falling/descending-whistle.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "d37e8d17c66476a0b323a81886b7c1939ae7ad0930fb6dcbcf313411b0646768",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.78,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_bruno_gasp",
+      "sha256": "40dd156deff086c4a577a9ed0769dc32947c4def635b5adcbc24cedc03c4b2d5",
+      "source": "episodes/both-feet-on-the-floor/audio/laughter/music-10s-33f2636428da.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "53ffde9e60a7613e555430df20915e0a21c1d691d4fcdafe782d199865964889",
+      "source_start": 0.17891666666666667,
+      "source_limit": 0.53,
+      "speed": 1.2,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_lift_thud",
+      "sha256": "99292fa83d2884758397e8fba648ebdf13aaad129c56dfe1d5e9edf65aabd80f",
+      "source": "assets/sound-effects/cartoon-reactions/physical-comedy/cartoon-thud.wav",
+      "origin": "FootballShortsStudio via OpenAI Sound / Generated audio, recheck terms for intended use",
+      "source_hash": "a444689423191d68509291039814c607c0de20d5fdbb9aaa0a1f3ca73cdee5a2",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.85,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_cake_splat",
+      "sha256": "d459bf6fd4b238facd3a52dc50c02449d85f320dbfd0fcbe36c461ac33331732",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-18s-d28f8249d7a2.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "5b36dbc85b98bea83f500b90a1b2f3f56b9aa37fc8cf31c0da75c25b23f0649c",
+      "source_start": 0.11220833333333333,
+      "source_limit": 1.78,
+      "speed": 1.61,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_cream_hit",
+      "sha256": "ff680e8a34a493ed00535a3f417623bd4125fa6b20587027f6a1cf7caf69ad1b",
+      "source": "assets/sound-effects/cartoon-reactions/physical-comedy/slap.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "6b6fa376816fb92eb72272b2a6fba129a422514e6654faa56984502a2751956c",
+      "source_start": 0.000625,
+      "source_limit": null,
+      "speed": 0.7,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_cream_bounce",
+      "sha256": "bb4da83589bd7ba83f474517b3f901ae372263b709e5f2baeb890566e172d959",
+      "source": "assets/sound-effects/cartoon-reactions/physical-comedy/rubber-impact.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "d8fef3232cbb925565f3800cab41b83b8efca838d249daa5fa1e2d050876c2d5",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.91,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_cold_draft",
+      "sha256": "6351cf2e2074e3c32e83b41e6165ba8d5d75259129eaa0aef0fff82e7d5d3c05",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_rat",
+      "sha256": "cfd0fa5d6f5836b76d819e88aedd7687c2982f273376fde47526c3ce9b0f5e31",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-18s-d28f8249d7a2.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "5b36dbc85b98bea83f500b90a1b2f3f56b9aa37fc8cf31c0da75c25b23f0649c",
+      "source_start": 2.689625,
+      "source_limit": 3.3,
+      "speed": 1.47,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_skeleton",
+      "sha256": "759e81224506f3e74c104b0ae96da8f9e1fe81738d696456d52a26fd8492837e",
+      "source": "assets/sound-effects/cartoon-reactions/facial-reactions/gulp.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "049be18ec2745562ed15a9d8222d9f4e103a310d18fffb95963c38e6eae45c83",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.81,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_history_boom",
+      "sha256": "b0201abfec3ca99a14023d06ef5ec69b3cd31b07f10800a8f4d6e17794fdd58f",
+      "source": "assets/sound-effects/cartoon-reactions/meme-reactions/vine-boom-original-bass-drop.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "e71d1002020ccd2c6d971528a69b47c0df9147ba9f35422544e280ce3bbda687",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.86,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_horror_sting",
+      "sha256": "4ae7cc23f705eb987fee2ede5130d1493e5bfc0361548d63dea441317c21e7c0",
+      "source": "assets/sound-effects/cartoon-reactions/shock/dramatic-sting.wav",
+      "origin": "FootballShortsStudio via OpenAI Sound / Generated audio, recheck terms for intended use",
+      "source_hash": "73d7910464eabb23ca06b6ada5fd934fe27d4fdfd9e114b95d729d52199046ea",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.77,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_shaft_rise",
+      "sha256": "fc64b18e96b17c6fc1455608729e8cc41d0d12cdcdd274e2df35d881494c6ccf",
+      "source": "assets/sound-effects/cartoon-reactions/transitions/swoosh.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "4d74884df43725ae4607f6082f9c3def8a634c4b74243c515cfd2dea05d1a3da",
+      "source_start": 0.02020833333333333,
+      "source_limit": null,
+      "speed": 0.62,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_party",
+      "sha256": "5a49b1a18f99d45b7b58561d8b26bfc612a795e9850b344759207cd86165952b",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-20s-3efada0cdd3c.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "d7d6c14944c6e52392d210365cefd46ef5a64ec8c02310c47944b6ddb35302fd",
+      "source_start": 0.024729166666666667,
+      "source_limit": 4.85,
+      "speed": 1.15,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_party_chatter",
+      "sha256": "ef1c23b1a8f2c62391b2355fd19903eef5677e83d6a869d6a273f474b1c198a5",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-9s-b64bf8203d8f.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "3e4c41277db901581eaec594106d174f24076e43e73b1b30f63a27b477ff2836",
+      "source_start": 0.46,
+      "source_limit": 2.68,
+      "speed": 1.08,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_bow_pop",
+      "sha256": "9a8621bfab602642cf247ab6049440ab48adf65a8417814afa13bf1ac1316f24",
+      "source": "assets/sound-effects/cartoon-reactions/transitions/pop.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "1a5b351c87b863814668dc573ad911d91adca601d22c727569e8daf67369a1be",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 1,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_parcel_flyby",
+      "sha256": "00f22f7a43bfadd69d4524dcd151de8112004ca1e4951916f7f9f546e4e978f4",
+      "source": "assets/sound-effects/cartoon-reactions/transitions/whip-whoosh.wav",
+      "origin": "FootballShortsStudio via OpenAI Sound / Generated audio, recheck terms for intended use",
+      "source_hash": "26cfdb2b003b24794c3446ef328bb981a66b3b4ceb3b7c93a1de37e2a6a7df0e",
+      "source_start": 0.08327083333333334,
+      "source_limit": null,
+      "speed": 1.09,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_pep_laugh",
+      "sha256": "7d4cc39e815e38745f159908ba88d0364835a490ca61a8adb6efbe20b5714fb3",
+      "source": "episodes/both-feet-on-the-floor/audio/laughter/music-10s-33f2636428da.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "53ffde9e60a7613e555430df20915e0a21c1d691d4fcdafe782d199865964889",
+      "source_start": 3.698583333333333,
+      "source_limit": 4.77,
+      "speed": 1.13,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_haaland_laugh",
+      "sha256": "2ea75f74a99f89bfeb0c51d59a6e3dc22d0af9067096abe67468ad9416dad978",
+      "source": "episodes/both-feet-on-the-floor/audio/laughter/music-5s-be617a8fb3b2.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "e961c938821a9359422cb42ebb6cd2e19752b2c223a7d219cb8f6d26c02a5a06",
+      "source_start": 1.0081666666666667,
+      "source_limit": 1.95,
+      "speed": 0.91,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_parcel_down",
+      "sha256": "aa681c0bca7200b262977101a3bcee6497b33e5357d13cda32e219f121d51c62",
+      "source": "assets/sound-effects/cartoon-reactions/disappointment/descending-slide-whistle.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "904871ba196c32eac1711ba8877f84f62aa0803a71c01e031fe6a22e69665423",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 2.6,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_parcel_thump",
+      "sha256": "7f7cb9df90cfd2bf5697fd3f1ee930047819dc429ae9462da98a12d7b360beb2",
+      "source": "assets/sound-effects/cartoon-reactions/physical-comedy/cartoon-thud.wav",
+      "origin": "FootballShortsStudio via OpenAI Sound / Generated audio, recheck terms for intended use",
+      "source_hash": "a444689423191d68509291039814c607c0de20d5fdbb9aaa0a1f3ca73cdee5a2",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 1.26,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_heavenly_swell",
+      "sha256": "abb95f6bf2b6d346adc1ec9e3bf42de999693daae7555edde774e8af964827e6",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-20s-3efada0cdd3c.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "d7d6c14944c6e52392d210365cefd46ef5a64ec8c02310c47944b6ddb35302fd",
+      "source_start": 5.128104166666667,
+      "source_limit": 8.96,
+      "speed": 1.22,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_point_1",
+      "sha256": "bbedf776b13d0c8f3da93a3d08238e71dbfd42df3fdb08fc0194eb928840c3ec",
+      "source": "assets/sound-effects/cartoon-reactions/transitions/pop.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "1a5b351c87b863814668dc573ad911d91adca601d22c727569e8daf67369a1be",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 1.12,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_point_2",
+      "sha256": "48fb3d429fae2e0f298cf4bfc0eac6bf6b5d09b329a93c6ea79bf431df602c98",
+      "source": "assets/sound-effects/cartoon-reactions/transitions/pop.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "1a5b351c87b863814668dc573ad911d91adca601d22c727569e8daf67369a1be",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 1.35,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_point_3",
+      "sha256": "0dc335a9a89c678aed5307178b2f20c6738a9223163ba2abeb45c0f8c36bae81",
+      "source": "assets/sound-effects/cartoon-reactions/transitions/pop.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "1a5b351c87b863814668dc573ad911d91adca601d22c727569e8daf67369a1be",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 1.58,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_paper_rip",
+      "sha256": "72e117ecba811a62ec7101d0b49af472faa9f0fcf682793738e509774c925b3e",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-9s-b64bf8203d8f.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "3e4c41277db901581eaec594106d174f24076e43e73b1b30f63a27b477ff2836",
+      "source_start": 3.037333333333333,
+      "source_limit": 4.04,
+      "speed": 1.15,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_hinge",
+      "sha256": "683650f9bb8e870a88a965a0a4b81921aad77354b36d4f0aa43fa590def805e9",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_ladder_lock",
+      "sha256": "4dfbb2038f083dce21566e48bc2ac88359577f060c2e684475e279ee1774b66e",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_arteta_laugh",
+      "sha256": "89466d24ce5b58bea41d8ee60730e9aea8ca141307142c3c31d7cb1b48d99947",
+      "source": "episodes/both-feet-on-the-floor/audio/laughter/music-10s-33f2636428da.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "53ffde9e60a7613e555430df20915e0a21c1d691d4fcdafe782d199865964889",
+      "source_start": 7.7510625,
+      "source_limit": 9.7,
+      "speed": 1.32,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_saka_laugh",
+      "sha256": "97c5f6375ba965050dfb5d5fd48718dea7bea7f72537460b33e0f161efe0ecd8",
+      "source": "episodes/both-feet-on-the-floor/audio/laughter/music-5s-be617a8fb3b2.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "e961c938821a9359422cb42ebb6cd2e19752b2c223a7d219cb8f6d26c02a5a06",
+      "source_start": 2.092625,
+      "source_limit": 3.34,
+      "speed": 1.27,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_phone_buzz",
+      "sha256": "921b0e3c09d5cc4ba99f8e982754bb11808b0eaf165f7b6069a0288855f5074d",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_bad_news",
+      "sha256": "7f2010994f2727cfb37a560e36a1de3aaaf082cb0b1baff23ae91e7872fc7a37",
+      "source": "assets/sound-effects/cartoon-reactions/realization/surprise-sting.wav",
+      "origin": "FootballShortsStudio via OpenAI Sound / Generated audio, recheck terms for intended use",
+      "source_hash": "392a6c1d216d59ba6b6ae6d3b96e6cc671c5bd9b32586ecf23d7593a2e4ff3fe",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.78,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_ferguson_gasp",
+      "sha256": "8fa84b833811e7271d06fc346151eac0e6bf28b98278359bff160d4da513cd98",
+      "source": "episodes/both-feet-on-the-floor/audio/laughter/music-10s-33f2636428da.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "53ffde9e60a7613e555430df20915e0a21c1d691d4fcdafe782d199865964889",
+      "source_start": 0.17891666666666667,
+      "source_limit": 0.52,
+      "speed": 0.86,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_ceramic_attack",
+      "sha256": "66ccff2616cbdf10dbd80eee0afac92212f20aef69e1fe9294ebf5bbec9ab94a",
+      "source": "assets/sound-effects/cartoon-reactions/physical-comedy/slap.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "6b6fa376816fb92eb72272b2a6fba129a422514e6654faa56984502a2751956c",
+      "source_start": 0.000625,
+      "source_limit": null,
+      "speed": 1.4,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_china_break",
+      "sha256": "9018cfd2e09facc674897a00ca7ce30842572eaa4c799ebfae05d42112709cf8",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-18s-d28f8249d7a2.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "5b36dbc85b98bea83f500b90a1b2f3f56b9aa37fc8cf31c0da75c25b23f0649c",
+      "source_start": 6.001666666666667,
+      "source_limit": 7.93,
+      "speed": 1.29,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_rescue_dash",
+      "sha256": "b24b21623f38b5301f3d32d222e0d9b4f7c94e9d709c663cb42c7707a747e7a6",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-20s-3efada0cdd3c.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "d7d6c14944c6e52392d210365cefd46ef5a64ec8c02310c47944b6ddb35302fd",
+      "source_start": 10.009458333333333,
+      "source_limit": 14.87,
+      "speed": 1,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_dryer_blast",
+      "sha256": "8c0709cce5d2d64d82ae010868055f349e71a46e705d2e08d2f2556c93a8e289",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_sleigh_bells",
+      "sha256": "fcbe15593670deb4e14f7febfde6821487f53913d10d631ecbeb4c2b93f5baa5",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-18s-d28f8249d7a2.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "5b36dbc85b98bea83f500b90a1b2f3f56b9aa37fc8cf31c0da75c25b23f0649c",
+      "source_start": 10.037062500000001,
+      "source_limit": 12.36,
+      "speed": 1.13,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_sleigh_ride",
+      "sha256": "f40a456510f4dc4dd5f7d1fe471e7ec4f7917b8327081e464c9b83cf5b88c30b",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-20s-3efada0cdd3c.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "d7d6c14944c6e52392d210365cefd46ef5a64ec8c02310c47944b6ddb35302fd",
+      "source_start": 15.026791666666666,
+      "source_limit": 20,
+      "speed": 0.895,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_rope_drop",
+      "sha256": "c0b12819460463908cce1b34c084ccd1a3502c633c9fc7b12dbffc9b26747667",
+      "source": "assets/sound-effects/cartoon-reactions/head-movement/short-cartoon-swish.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "80666c128569606e426578cbde8285cc77fd12e3d9b5482288aa360a6cce88ad",
+      "source_start": 0.006208333333333333,
+      "source_limit": null,
+      "speed": 0.37,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_catch",
+      "sha256": "ed78ee44d2cbf5d1e3372c58505faaba6768382a384f360dbcdc9b4c8be78f8b",
+      "source": "assets/sound-effects/cartoon-reactions/physical-comedy/rubber-impact.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "d8fef3232cbb925565f3800cab41b83b8efca838d249daa5fa1e2d050876c2d5",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.78,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_floor_20",
+      "sha256": "cdcb79abcbb50fa36f0754fe050f085297b1d5654315af67419ab9e26919a8a2",
+      "source": "assets/sound-effects/cartoon-reactions/realization/cartoon-realization-ding.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "0047471085d0c512a5f75a29f70ded06ecd99cd082b3bcee1c96ee4f14a76e5a",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.58,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_floor_19",
+      "sha256": "9adfd10dafb172379cb48b83a3ef2cf2a8559c88159c465f4104933dab3f8beb",
+      "source": "assets/sound-effects/cartoon-reactions/realization/cartoon-realization-ding.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "0047471085d0c512a5f75a29f70ded06ecd99cd082b3bcee1c96ee4f14a76e5a",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.6799999999999999,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_floor_18",
+      "sha256": "6ccafd183508d02c9a3251e6b0c1d852161d67a4249c694fe468900c407b2f30",
+      "source": "assets/sound-effects/cartoon-reactions/realization/cartoon-realization-ding.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "0047471085d0c512a5f75a29f70ded06ecd99cd082b3bcee1c96ee4f14a76e5a",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.78,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_floor_17",
+      "sha256": "08254c3c1f1d45cfbe1f451f3f99726180db66c4b6e3a4acb27aea64e9bd02fd",
+      "source": "assets/sound-effects/cartoon-reactions/realization/cartoon-realization-ding.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "0047471085d0c512a5f75a29f70ded06ecd99cd082b3bcee1c96ee4f14a76e5a",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.88,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_cheer",
+      "sha256": "37eb3f88cebeed988a8c91dc2d40d8512ad587f4481504ffb7abc8e8aea08c5b",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_strain",
+      "sha256": "22fe2ac7d41b654f32742843c2e2ed6074c7548d4c60861fe7457ac899861d20",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_weight",
+      "sha256": "42e681a6e44fe8ee8015e8c97ec9332b970c9e0d8034f85adf9a4916e13be9aa",
+      "source": "assets/sound-effects/cartoon-reactions/meme-reactions/dramatic-boom.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "9991ab24bc545cf858e13f89925b27b5eb6ee48a56c1b13157bd0cb8b8e94619",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 0.96,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_tighten",
+      "sha256": "b0cd2fe2ad47c03a17c4844ab2d4676019a7fddb0a826d4577c2e1af35941ab9",
+      "source": "assets/sound-effects/cartoon-reactions/neck-movement/rubber-stretch.wav",
+      "origin": "FootballShortsStudio via OpenAI Sound / Generated audio, recheck terms for intended use",
+      "source_hash": "b69d5e30ba33e67ea042cb5a43bfe1fae40ee1c31577d34238e621cee6d89d2d",
+      "source_start": 0.04435416666666667,
+      "source_limit": null,
+      "speed": 1.94,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_rope_snap",
+      "sha256": "145b284866ffd08baaefbc1b85bc585473dbbe951c72a686ee0fd40b87b4cd7d",
+      "source": "assets/sound-effects/cartoon-reactions/physical-comedy/slap.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "6b6fa376816fb92eb72272b2a6fba129a422514e6654faa56984502a2751956c",
+      "source_start": 0.000625,
+      "source_limit": null,
+      "speed": 1.2,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_plunge",
+      "sha256": "028ef03b11500b854d22bfca2cdc323fc413b6bb5baaecb217c63c66092d2e8a",
+      "source": "assets/sound-effects/cartoon-reactions/disappointment/descending-slide-whistle.wav",
+      "origin": "FootballShortsStudio / Original studio synthesis",
+      "source_hash": "904871ba196c32eac1711ba8877f84f62aa0803a71c01e031fe6a22e69665423",
+      "source_start": 0.0,
+      "source_limit": null,
+      "speed": 1.27,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_metal_crash",
+      "sha256": "339531813f38998298cce52a6521a40dc9f3c0a7abec3e02e3f6789ffa86dc77",
+      "source": "episodes/united-christmas-hotel-2026/audio/originals/music-18s-d28f8249d7a2.wav",
+      "origin": "Original OpenAI Sound generation for studio use",
+      "source_hash": "5b36dbc85b98bea83f500b90a1b2f3f56b9aa37fc8cf31c0da75c25b23f0649c",
+      "source_start": 14.642604166666667,
+      "source_limit": 15.79,
+      "speed": 1.13,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_falling_cups",
+      "sha256": "56c4efbc33fe5e5242e91cd518597ffbed2191ef50b63f1ece55d06f6c595cd4",
+      "source": "assets/sound-effects/cartoon-reactions/falling/cartoon-crash.wav",
+      "origin": "FootballShortsStudio via OpenAI Sound / Generated audio, recheck terms for intended use",
+      "source_hash": "d2ec995060f5389bf52d6119d0df034bd456a4c4e011dcd41eb3731be3446986",
+      "source_start": 0.56,
+      "source_limit": 1.6,
+      "speed": 2.15,
+      "scope": "Private episode review",
+      "author": "FootballShortsStudio"
+    },
+    {
+      "id": "hotel_one_ring",
+      "sha256": "4511e6d86a5d9b751d274a198c0585f4d95b6f1bfd4c78ca0ee7fd49ca21bf18",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    },
+    {
+      "id": "hotel_plane_tap",
+      "sha256": "b4f3389f298d73e8c7561fccfe6fd973a841e29962c87b3e5b87864731344384",
+      "source": "episodes/united-christmas-hotel-2026/audio/mix.py",
+      "source_hash": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+      "origin": "Studio procedural Foley",
+      "author": "FootballShortsStudio",
+      "scope": "Private episode review"
+    }
+  ],
+  "verified": {
+    "episodes/united-christmas-hotel-2026/step1-v1/creative_review.json": "c2417a20264a2b1e17f48be38c9bbb257aa9caade7bb59691b29861be49fb593",
+    "episodes/united-christmas-hotel-2026/submitted.docx": "8905d8b251f4158a79c7dcfbac74c7634decdbc16a347c28f3864c946918dc4b",
+    "episodes/united-christmas-hotel-2026/step1-v1/animation_plan.json": "9ec031a3bbb1022539cd83ba39a48bb4f4bdbc3ffdaa3c194e551ecd3a6ed9df",
+    "episodes/united-christmas-hotel-2026/step1-v1/asset_plan.json": "61039e0ea825e1a321fbd4034366c1219d34b6c3ff59385f3a2d919891e587e5",
+    "episodes/united-christmas-hotel-2026/step1-v1/creative.json": "b78e9e48e7c6c2eff506320dcfdafc8b745d8b7c4ffae14ce28e665076ca7ce3",
+    "episodes/united-christmas-hotel-2026/step1-v1/emotional_acting_plan.json": "61039e0ea825e1a321fbd4034366c1219d34b6c3ff59385f3a2d919891e587e5",
+    "episodes/united-christmas-hotel-2026/step1-v1/performance.json": "8f5d239297fcb2153f181b7c905f8c935068b25e94b6d0ac1deeeeb297a7d2e0",
+    "episodes/united-christmas-hotel-2026/step1-v1/reference-notes.json": "ac2119641c9d1dac8af2f3aeddccabf68c8d79446f6fe007332b98a22d8b8d98",
+    "episodes/united-christmas-hotel-2026/step1-v1/retention_audit.md": "21f5aa9bfb711f2d80c38281b9f7635989268bca71ec9081b6cc8e77a6584865",
+    "episodes/united-christmas-hotel-2026/step1-v1/review.html": "bbb3470cad5d4a2d0ba2c380cf38247356f18ac24c0bf9646160eb05d98d36a4",
+    "episodes/united-christmas-hotel-2026/step1-v1/role-evidence.json": "38c8bd8ae6f21e5f8dfe40dcd00c8938bebf8c9f4a9eb63b9e40af8457d10c17",
+    "episodes/united-christmas-hotel-2026/step1-v1/selection.json": "16f3c0141fabb9e5427514940befe7fb7e0eecfb01047c530c3d228877f98d6b",
+    "episodes/united-christmas-hotel-2026/step1-v1/source.txt": "efb1fd97f0aa2bbdf08e9e7759000ddda0db7fe2ce9b2f7fabbec8e10b57820d",
+    "episodes/united-christmas-hotel-2026/step1-v1/sources.json": "7ed030eef04880c8918d22bf7609a763f19bc788142b3de4ae59b883d3b20e14",
+    "episodes/united-christmas-hotel-2026/step1-v1/story.md": "dc43ca0bfecccdc420a46e2e3713fb1b3f2b273114335ce4ed643557c44fc7b3",
+    "episodes/united-christmas-hotel-2026/step1-v1/storyboard.json": "61039e0ea825e1a321fbd4034366c1219d34b6c3ff59385f3a2d919891e587e5",
+    "episodes/united-christmas-hotel-2026/step1-v1/storyboard.md": "73986c1e267e6241ffec5741d9ac533da4226c407008d53d8cdedd9ee1fd8076",
+    "episodes/united-christmas-hotel-2026/visuals-v1/inventory.json": "6a0423466ade68e380c408168d88f245e3e0e9fe04c698f5d6a6307dddb94f07",
+    "episodes/united-christmas-hotel-2026/visuals-v1/index.html": "6410ec18506524bf246aed570b4c136dff08f3fa5f64d31ad2c33164abc5a050",
+    "episodes/united-christmas-hotel-2026/visuals-v1/sets.jpg": "16a2881547d20a71a991e39d82a1b4951d0da723077c67d1324db3fa0dc49dc1",
+    "episodes/united-christmas-hotel-2026/visuals-v1/review.md": "376f0c3604d6d31b58fca837edef07938d97fad867b5dab997854c1d24894ea2",
+    "episodes/united-christmas-hotel-2026/build-hotel.cjs": "e5fd16b5d73961f55565a2578cdb1e6f220dfedcea6769e1f1066955d90a7d6e",
+    "episodes/united-christmas-hotel-2026/visuals-v1/input-check.json": "ad7c3705f0595b826d6fcffadd5febbc2eaaa0ba2ae6b42b4c42fc83912e23ec",
+    "episodes/united-christmas-hotel-2026/visuals-v1/layout.json": "24cce277acab6d4dd6fa875d160627b51bcaafe69407249c2898074ab0b8be73",
+    "episodes/united-christmas-hotel-2026/visuals-v1/S01.jpg": "4f513a0c678850a84ff8d6e377f97c8baf349752bdfd508412f5a04d8e207d1e",
+    "episodes/united-christmas-hotel-2026/visuals-v1/S02.jpg": "c629d6208d7ee56115fd684bc694587151bc0cddeaac81f3d18fbea370c2d4f4",
+    "episodes/united-christmas-hotel-2026/visuals-v1/S03.jpg": "7df839b787bba803643cce3ada5acc02ed78db18582871e3657c589bdf287048",
+    "episodes/united-christmas-hotel-2026/visuals-v1/S04.jpg": "3c57dc8ea42c8b0f61dafcaa9fed8bd6d94b96cfac7be098a91dc60fc59ad134",
+    "episodes/united-christmas-hotel-2026/visuals-v1/S05.jpg": "7162fef08dfb1b76f33ea924efd20b7964d3676c08574d08d62307e3358a456c",
+    "episodes/united-christmas-hotel-2026/visuals-v1/S06.jpg": "8e3167398364b63c192792a7441703795c60798e69c3799327d943485db42f2e",
+    "episodes/united-christmas-hotel-2026/visuals-v1/S07.jpg": "3efa991e64c8500648b2f2373a2268e4c22d646e3cfb921746ab27566b2c4deb",
+    "episodes/united-christmas-hotel-2026/visuals-v1/S08.jpg": "a59617ebfdbabc51212dd44e351ef18000b5414d1a5506d67a5dd2c9bf971340",
+    "assets/backgrounds/league_hotel_v1/lift.png": "5e766c483411c77b437313b32a5cd81f350dbc1fec77ec3b9d002bb27efd8498",
+    "assets/props/league_hotel_v1/jambs.png": "d2418967b67499a4fa0c8e9c2bd69e9a4435c69347f21b93c73fa4b4cb68f898",
+    "assets/props/league_hotel_v1/fairy_lights.png": "aba7f0bc4b16be9afa98e386881855635dbd0c1f6433956c2dc854d6babc82bc",
+    "assets/props/league_hotel_v1/doors.png": "7a71c168586e3985b427c355f332a73327e514ed7aef171b3842f39dabec47c0",
+    "assets/props/league_hotel_v1/counter_15.png": "cf1348c969b2c0f245072cb30a267bf739f535efd7f0c7ce38232848ca0feb92",
+    "assets/props/league_hotel_v1/counter_16.png": "95379423081786ffc1c74cc43e060c922d36017162090e7ee73cda6ff5a928b2",
+    "assets/props/league_hotel_v1/counter_17.png": "229d4edf741f02722bcf412658ae5833fbf33ecbeb13ee7e91576d8c0b7db000",
+    "assets/props/league_hotel_v1/counter_18.png": "8787df6696775498b7f1c8c1248443112fada60068fabd7ce916c8b6497f2648",
+    "assets/props/league_hotel_v1/counter_19.png": "20148e6ba98b13a23a49d0e52087ac1398ca190207e8d7626eab65741f2d2a4e",
+    "assets/props/league_hotel_v1/counter_20.png": "e22f21aa5ca4dd602ac5c153af17b6b98e5995ce045b8b586ae64c34fbd93e50",
+    "assets/props/league_hotel_v1/score_0.png": "2694f0c6d680e83e814ef5f310ce620f6f6196550697b29cd27bb97df8a5e630",
+    "assets/props/league_hotel_v1/score_1.png": "51957299c69125ca65054d5db8e49334a07f77de356542402d5120743cfa9643",
+    "assets/props/league_hotel_v1/cable.png": "40bda35757a8a276976cdf49137fea807c41ba484aca499d0c3ba061d6eea1f0",
+    "assets/props/league_hotel_v1/fray.png": "6f8290664da9053a18b85ab86303578f635f16853540f24ec16e57a07b0c3405",
+    "assets/props/league_hotel_v1/cake.png": "977ab1ae4d4015885f585477756d8dfe89799dc665b5d70a08ba509ed1330911",
+    "assets/props/league_hotel_v1/icing.png": "0f851a14370d1130951a0d7f09ac81ca4b36919f5c3309f09a3da4ceace6ada2",
+    "assets/backgrounds/league_hotel_v1/cellar.png": "3d25c917a6315f7380bfc85cb7ba92a27a1826d9afa94d319316f030569ed119",
+    "assets/props/league_hotel_v1/frost_pipe.png": "d77c0e279b29bc93926f8529293e33d644c59d4afa353b93e2f3a361a921aa2f",
+    "assets/props/league_hotel_v1/cracks.png": "b2b3fefeeaee564ed1f6e5e0235ebe3e6cbab6e966f94b3399ccc9a7846d85fc",
+    "assets/props/league_hotel_v1/calendar.png": "72b9db76987f3247275cff5d1b5018099a79ea35fe27b69c7a0e6c0fe44aa130",
+    "assets/props/league_hotel_v1/candle.png": "49392e7cfdae96d33f706f551f07420c5d40a0c1b918ce8019ed268fd63f2368",
+    "assets/props/league_hotel_v1/blanket.png": "b139b32221f0818b2308c7eb074685f145c148075e5f054a8537bf1932e7c984",
+    "assets/props/league_hotel_v1/rat.png": "120bf336d598984fa9242a4604cf3428c0ae9b2bd6ba36bbeb0985526eeb92ad",
+    "assets/props/league_hotel_v1/last_guest.png": "3e629c04eb4754caa842e2cb38b4349ca841726e4438c3d87dc236610d1e6736",
+    "assets/props/league_hotel_v1/football_tree.png": "9b675c165d3268cdfe00c753811191eadb4fa1b42466375ade53d82e0e3cfaa5",
+    "assets/backgrounds/league_hotel_v1/suite.png": "552dafe1994abb8c973a892ea2035f1aa81ee5eb3e2b26ac94f17def02104976",
+    "assets/props/league_hotel_v1/velvet.png": "7f522f91c71ec6aebd7b5c533006f3df0395b55711dca2085f993ad2a6f1be78",
+    "assets/props/league_hotel_v1/balcony.png": "af11bd570132519fa6424038dee968cf4b41cc34a0790ff97a4c69678aedbe27",
+    "assets/props/league_hotel_v1/spyglass.png": "d52c5a482f19c27f075c82ba68ba02730529a8ae924f73eeec5c0ae972d8f9cd",
+    "assets/props/league_hotel_v1/box.png": "4d05ec26d4e29934b3bb4d9ac9a7d600cafdd117c4bcdd0c9d0ae1a1ffba7c26",
+    "assets/props/league_hotel_v1/torn_box.png": "d92aa1b9547b84f28a779acf9a1fc5835b70eee2bd9df6dd982a087c01ced3dc",
+    "assets/props/league_hotel_v1/suite_sign.png": "ed52aeb48c694905beffa580c9df061a638065526578ea7752408d8f47a465cd",
+    "assets/props/league_hotel_v1/ladder.png": "8ce57968abaa47f1db151eececc17fbd62549d0a56c3b12a87fbb2d89dbedeee",
+    "assets/props/league_hotel_v1/ladder_folded.png": "664a1a73233894725583c79ab7ed2619f4deb85cb39104276ca0cdc51966fe35",
+    "assets/props/league_hotel_v1/fantasy.png": "1dc60f441413b1068aa1228e2786a9e307a330f1c240dc86b7067cfba79553ab",
+    "assets/backgrounds/league_hotel_v1/dining.png": "52710ade6f8e97fdb58dbbab2f1b9cbaa2adfe8eb6e95b82b2d563107b7a692b",
+    "assets/props/league_hotel_v1/team_photo.png": "5b28ef563503b976ef7e68060e1c802c0a9b73d46b02a86db41aad190b04d203",
+    "assets/props/league_hotel_v1/hairdryer.png": "60cc797d885ffc47f2ae16336f5f09f1f222ceec3b4b0bc130a375c85c796fb6",
+    "assets/props/league_hotel_v1/table.png": "2c27316fe26c1ff0636a087b1c065941d7dedf0a9ea97a0031193d504bc14e90",
+    "assets/props/league_hotel_v1/cup.png": "5db3fd1569a223ceb19f6d1a6e307a7e91a4312b9216f43195ed7604697a4ab7",
+    "assets/props/league_hotel_v1/shards.png": "12efa621a93e3cd93d38071c77d13741525aa46f8b77c04a8254214f824f6667",
+    "assets/props/league_hotel_v1/napkin.png": "71ee3024c76baa68b1d0b7e8d859292efd6449307940ca5e22f8f3fd43348e60",
+    "assets/backgrounds/league_hotel_v1/roof.png": "fd9937dff649e79a50ec02fbb7ed756d7e1a9016406051827f9c0f9878f07bb4",
+    "assets/props/league_hotel_v1/sleigh.png": "7433d54218b4d468576933334ee2e0ddf72e84afd9e6c250db28881c9506d6a5",
+    "assets/backgrounds/league_hotel_v1/shaft.png": "31a038cad0ad530355802d77a6e6c4f4d81d3e475e81be8d128db87c62b5dd20",
+    "assets/props/league_hotel_v1/floor_17.png": "d1b9f6a91ecc5c1fb77e1a5168b1a6970b7105e03149b75797a53682a427e2f2",
+    "assets/props/league_hotel_v1/floor_18.png": "4b523dc1b4c4b161aa6ec46059d7a6f9e15a4c618c496a6146fc9dee1b88602f",
+    "assets/props/league_hotel_v1/floor_19.png": "716b669d7e03cd8fd8bf5212244e073e6e54ed639bc13e30ffee851e8a1e4030",
+    "assets/props/league_hotel_v1/floor_20.png": "57960c014421cca16a423692ec6db6bfded41202f09f809e24672670ae8610be",
+    "assets/props/league_hotel_v1/rope.png": "62802d46501a0a553952c537167d346e48b91f1c3ecfcbd56cd46bd70c7130b8",
+    "assets/props/league_hotel_v1/rescue_line.png": "008bd3bcca16a6da447ec9d48bfc6f5a6075288a908f223605db2b2b454eec08",
+    "assets/props/league_hotel_v1/loop.png": "81fa87c5804a867e89233f2d66afd07a234dac099e7dd685589bfcfe62822c81",
+    "assets/props/league_hotel_v1/snap.png": "aa776d30639de7acefbfb0c642a1b4e70fce929d6b8df899c88ceb0b36b18137",
+    "assets/props/league_hotel_v1/shaft_mask.png": "e33b72d1e871d16307d68e9824c40e1fc8b778b4799b44406d9dc108331f930b",
+    "assets/props/league_hotel_v1/cabinet.png": "892dbe58cb45f56a256291b8685bef0b114477157e4729cb04a735fc08f0296a",
+    "assets/backgrounds/league_hotel_v1/lounge.png": "6491c34c7bf0d96d1c564dc9a9f4f5f77f2de715eeb7c164d362e21329b78c84",
+    "assets/props/league_hotel_v1/sofa.png": "bb59d4ed04b7473f7b5bce328cf6a70f75a79684217d17a26e8763c122534d06",
+    "assets/props/league_hotel_v1/table_screen.png": "87859152ce2e74f777954d7d82dfbbf2289024919580f03b21a8c155a0527fbd",
+    "assets/props/league_hotel_v1/phone_sos.png": "8bc893e53093c51fc72e71f750560c28450cd57b9fadc57cb1bff06c992a1ce8",
+    "assets/props/league_hotel_v1/phone_calling.png": "139b086bf6b2c5f504b4bc53c2e48d28e10122f8a36cf323de98ce28b5af1d7f",
+    "assets/props/league_hotel_v1/phone_plane.png": "88b17748bda95a22ccfe79a9a142543b6c7a33429e871abb0036a16f9cf63cd0",
+    "assets/props/league_hotel_v1/phone_table.png": "52764f14fd9cec01f92fbf6ea3162b0fafccefaa218e314d28e4073d5ee18aea",
+    "assets/props/league_hotel_v1/call_tile.png": "7f92c7a1f15624dcc834eb17df4d91e294ddbb07afbf2b8e2f04ef001ae6eca2",
+    "assets/props/league_hotel_v1/point.png": "2c629f9c87a87eb533fcbd77388c2e0f3a1165437745b0dec8e2f3e362cc3009",
+    "assets/props/league_hotel_v1/floor_shadow.png": "741c1557972a5b25ffccd6d13be1f597ac0c7df3de25be0dc688157ff296648f",
+    "assets/props/league_hotel_v1/sleigh_lip.png": "5c6a46e6919119c32b38064ede4f94766f1bbf545ca16d9355bf6af3363b1ab6",
+    "assets/props/league_hotel_v1/snow.png": "f77a9484ff00b6ec0f99bdaaaf331f1829bfef9bfb07607bb66b96ffcdea90e3",
+    "assets/props/league_hotel_v1/beams.png": "cc2b66bb57af2f0f846891d6d1c85d30ef71502479f64d6a39404588180dcde8",
+    "assets/props/league_hotel_v1/upper_cable.png": "750863ab2c6bf7020c116da76acb532f05705c7171e83ef44a91a3c8ff2fae24",
+    "assets/props/league_hotel_v1/canopy.png": "9e8dad6f2e8664f5d05c84e5d6f1fc32c88e4090408f4c16c1d729edd8e712b2",
+    "assets/props/league_hotel_v1/party_lights.png": "aba7f0bc4b16be9afa98e386881855635dbd0c1f6433956c2dc854d6babc82bc",
+    "assets/props/league_hotel_v1/letter_strip.png": "d73a8e6da9b0afa889685ccb04e727cfe9c0655dd41ce98f3e975d69ee38e4ba",
+    "episodes/united-christmas-hotel-2026/audio/verification.json": "dd096dc651804aba8fc5a30db366e2e2317706279e6434818a3bbbd2f7cc2909",
+    "episodes/united-christmas-hotel-2026/audio/master_mix.wav": "88bc8d5b57cb7cf98d96d797c868f11434be703de82a7a1c10426e3c30afbb33",
+    "episodes/united-christmas-hotel-2026/audio/hotel-preview.mp3": "cb76512384c6b4d0cd1ea601dd651528e9fdf2b2440909345382a2244651cec3",
+    "episodes/united-christmas-hotel-2026/audio_cue_sheet.json": "2404c3e7101bacf05fa6a4cdc5ea660df19cdb5381341f7b1a4c3eabc6fa9d9a",
+    "episodes/united-christmas-hotel-2026/AUDIO_ASSET_MANIFEST.md": "00a962c6ea6bef69b7cb091fedef52e8937f4f27481b71f9bb5df6447fcbaa31",
+    "episodes/united-christmas-hotel-2026/AUDIO_LICENSES.md": "7833ab0072014fa7fe393748268ea7c9ca033607c71afb1823ffcca99c706bb2",
+    "episodes/united-christmas-hotel-2026/audio/review.md": "2652c0eca05b1ceefa2688f0d551eaaa6274d27dbe48515f5093e8325ee3abf8",
+    "episodes/united-christmas-hotel-2026/audio/sources.json": "6fe167a5c5cd74bafb83919f27749312f0d5e372db2769b77376d45b936dcca5",
+    "episodes/united-christmas-hotel-2026/audio/mix.py": "cd000bfc0bf0d3ae41c08e640d3dd07170ed5aecf7f26a1656761ff5b19ac647",
+    "episodes/united-christmas-hotel-2026/audio/stem-gains.json": "d2823b796aaf829de4e3504b10464be9018295fd2e7ae3c1076c2959cb9dbb65",
+    "episodes/united-christmas-hotel-2026/audio/audio_plan.json": "2404c3e7101bacf05fa6a4cdc5ea660df19cdb5381341f7b1a4c3eabc6fa9d9a",
+    "episodes/united-christmas-hotel-2026/audio/scouting.json": "6cd1a8bebc1f6509f078df544a10dc81a77e13201b98560db331dfee703c0a95",
+    "episodes/united-christmas-hotel-2026/audio/stems/ambience.wav": "1694185bd6be8e0629ff47127a678796dfffa3f74d6f14f845bafded162abc18",
+    "episodes/united-christmas-hotel-2026/audio/stems/effects.wav": "6eeb0a3952057022674363acc8279bdb5f2ede90894bccd1034d28132a6d6d27",
+    "episodes/united-christmas-hotel-2026/audio/stems/music.wav": "17c70154a605b0d84bac03d1a28a971390242a15d3c14d098658e38f2021dbb5",
+    "episodes/united-christmas-hotel-2026/audio/stems/reactions.wav": "a90f8bec0e456c2eab7efc2571513308d3d31954c0a67d2a9314fec1f8b68298",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_arteta_laugh.wav": "89466d24ce5b58bea41d8ee60730e9aea8ca141307142c3c31d7cb1b48d99947",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_bad_news.wav": "7f2010994f2727cfb37a560e36a1de3aaaf082cb0b1baff23ae91e7872fc7a37",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_bow_pop.wav": "9a8621bfab602642cf247ab6049440ab48adf65a8417814afa13bf1ac1316f24",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_bruno_gasp.wav": "40dd156deff086c4a577a9ed0769dc32947c4def635b5adcbc24cedc03c4b2d5",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_button.wav": "8fdbc3d1a954e742cef3667a7edc644849f2eebc083f1ccccbe1491c77a711e0",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_cable.wav": "29531d936975c4d8aa66fd15df26c8c6b6d4e98b332713aa162d791ab985836e",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_cake_splat.wav": "d459bf6fd4b238facd3a52dc50c02449d85f320dbfd0fcbe36c461ac33331732",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_catch.wav": "ed78ee44d2cbf5d1e3372c58505faaba6768382a384f360dbcdc9b4c8be78f8b",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_ceramic_attack.wav": "66ccff2616cbdf10dbd80eee0afac92212f20aef69e1fe9294ebf5bbec9ab94a",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_cheer.wav": "37eb3f88cebeed988a8c91dc2d40d8512ad587f4481504ffb7abc8e8aea08c5b",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_china_break.wav": "9018cfd2e09facc674897a00ca7ce30842572eaa4c799ebfae05d42112709cf8",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_cold_draft.wav": "6351cf2e2074e3c32e83b41e6165ba8d5d75259129eaa0aef0fff82e7d5d3c05",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_cream_bounce.wav": "bb4da83589bd7ba83f474517b3f901ae372263b709e5f2baeb890566e172d959",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_cream_hit.wav": "ff680e8a34a493ed00535a3f417623bd4125fa6b20587027f6a1cf7caf69ad1b",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_dryer_blast.wav": "8c0709cce5d2d64d82ae010868055f349e71a46e705d2e08d2f2556c93a8e289",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_fall_whistle.wav": "5421020292e7851e6387812d4528f129e5edd4492da40ef97cf9def285f8da31",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_falling_cups.wav": "56c4efbc33fe5e5242e91cd518597ffbed2191ef50b63f1ece55d06f6c595cd4",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_ferguson_gasp.wav": "8fa84b833811e7271d06fc346151eac0e6bf28b98278359bff160d4da513cd98",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_floor_17.wav": "08254c3c1f1d45cfbe1f451f3f99726180db66c4b6e3a4acb27aea64e9bd02fd",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_floor_18.wav": "6ccafd183508d02c9a3251e6b0c1d852161d67a4249c694fe468900c407b2f30",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_floor_19.wav": "9adfd10dafb172379cb48b83a3ef2cf2a8559c88159c465f4104933dab3f8beb",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_floor_20.wav": "cdcb79abcbb50fa36f0754fe050f085297b1d5654315af67419ab9e26919a8a2",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_haaland_laugh.wav": "2ea75f74a99f89bfeb0c51d59a6e3dc22d0af9067096abe67468ad9416dad978",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_heavenly_swell.wav": "abb95f6bf2b6d346adc1ec9e3bf42de999693daae7555edde774e8af964827e6",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_hinge.wav": "683650f9bb8e870a88a965a0a4b81921aad77354b36d4f0aa43fa590def805e9",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_history_boom.wav": "b0201abfec3ca99a14023d06ef5ec69b3cd31b07f10800a8f4d6e17794fdd58f",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_horror_sting.wav": "4ae7cc23f705eb987fee2ede5130d1493e5bfc0361548d63dea441317c21e7c0",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_ladder_lock.wav": "4dfbb2038f083dce21566e48bc2ac88359577f060c2e684475e279ee1774b66e",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_lift_alarm.wav": "f66ebdd4a031551447d9f130304bc055d5d4eb380b02a91ae6f1f390151cf7b6",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_lift_thud.wav": "99292fa83d2884758397e8fba648ebdf13aaad129c56dfe1d5e9edf65aabd80f",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_lobby_pluck.wav": "f344bb064e00fb8a3642ca0bbbe849ddba1c1a45c0d891ab4de871161b55b30e",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_metal_crash.wav": "339531813f38998298cce52a6521a40dc9f3c0a7abec3e02e3f6789ffa86dc77",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_one_ring.wav": "4511e6d86a5d9b751d274a198c0585f4d95b6f1bfd4c78ca0ee7fd49ca21bf18",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_paper_rip.wav": "72e117ecba811a62ec7101d0b49af472faa9f0fcf682793738e509774c925b3e",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_parcel_down.wav": "aa681c0bca7200b262977101a3bcee6497b33e5357d13cda32e219f121d51c62",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_parcel_flyby.wav": "00f22f7a43bfadd69d4524dcd151de8112004ca1e4951916f7f9f546e4e978f4",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_parcel_thump.wav": "7f7cb9df90cfd2bf5697fd3f1ee930047819dc429ae9462da98a12d7b360beb2",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_party.wav": "5a49b1a18f99d45b7b58561d8b26bfc612a795e9850b344759207cd86165952b",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_party_chatter.wav": "ef1c23b1a8f2c62391b2355fd19903eef5677e83d6a869d6a273f474b1c198a5",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_pep_laugh.wav": "7d4cc39e815e38745f159908ba88d0364835a490ca61a8adb6efbe20b5714fb3",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_phone_buzz.wav": "921b0e3c09d5cc4ba99f8e982754bb11808b0eaf165f7b6069a0288855f5074d",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_plane_tap.wav": "b4f3389f298d73e8c7561fccfe6fd973a841e29962c87b3e5b87864731344384",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_plunge.wav": "028ef03b11500b854d22bfca2cdc323fc413b6bb5baaecb217c63c66092d2e8a",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_point_1.wav": "bbedf776b13d0c8f3da93a3d08238e71dbfd42df3fdb08fc0194eb928840c3ec",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_point_2.wav": "48fb3d429fae2e0f298cf4bfc0eac6bf6b5d09b329a93c6ea79bf431df602c98",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_point_3.wav": "0dc335a9a89c678aed5307178b2f20c6738a9223163ba2abeb45c0f8c36bae81",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_rat.wav": "cfd0fa5d6f5836b76d819e88aedd7687c2982f273376fde47526c3ce9b0f5e31",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_rescue_dash.wav": "b24b21623f38b5301f3d32d222e0d9b4f7c94e9d709c663cb42c7707a747e7a6",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_rope_drop.wav": "c0b12819460463908cce1b34c084ccd1a3502c633c9fc7b12dbffc9b26747667",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_rope_snap.wav": "145b284866ffd08baaefbc1b85bc585473dbbe951c72a686ee0fd40b87b4cd7d",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_saka_laugh.wav": "97c5f6375ba965050dfb5d5fd48718dea7bea7f72537460b33e0f161efe0ecd8",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_shaft_rise.wav": "fc64b18e96b17c6fc1455608729e8cc41d0d12cdcdd274e2df35d881494c6ccf",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_skeleton.wav": "759e81224506f3e74c104b0ae96da8f9e1fe81738d696456d52a26fd8492837e",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_sleigh_bells.wav": "fcbe15593670deb4e14f7febfde6821487f53913d10d631ecbeb4c2b93f5baa5",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_sleigh_ride.wav": "f40a456510f4dc4dd5f7d1fe471e7ec4f7917b8327081e464c9b83cf5b88c30b",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_strain.wav": "22fe2ac7d41b654f32742843c2e2ed6074c7548d4c60861fe7457ac899861d20",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_tighten.wav": "b0cd2fe2ad47c03a17c4844ab2d4676019a7fddb0a826d4577c2e1af35941ab9",
+    "episodes/united-christmas-hotel-2026/audio/clips/hotel_weight.wav": "42e681a6e44fe8ee8015e8c97ec9332b970c9e0d8034f85adf9a4916e13be9aa",
+    "episodes/united-christmas-hotel-2026/cast/poses.json": "db2ee704003fba4f2451bdbf5ad1ef65a56b05855302e91486fd19f529ff00d7",
+    "episodes/united-christmas-hotel-2026/cast/index.html": "537a2d88206eaac96cb6478cbf9982669c40fe090ce9a2a4e01c5a0f7dd75559",
+    "episodes/united-christmas-hotel-2026/cast/sources.json": "afb562944b0fc358731fa8855e354062ecd18ea677c5e369f63aba718ab65972",
+    "episodes/united-christmas-hotel-2026/cast/emotion-chart.json": "907b59dee63d5d395271f3be602aecfe70b28dea90d69ddd02b1ef22f02b7cce",
+    "episodes/united-christmas-hotel-2026/cast/review.md": "b8bf7ca5e0265a92ef5f1e8bf206f88e1c7cf043bccf8de780cb78fc0d1fae6a",
+    "episodes/united-christmas-hotel-2026/cast/check.png": "156ce7feced1e0d4dc1d769fe6605ab12cf8ac1c390717fdcc20161b01fde747",
+    "episodes/united-christmas-hotel-2026/cast/poses/0alarm.png": "6b198834b86cef35c6dfddf55c9fdcb133c696efad5811974d6f48acacfa5b21",
+    "episodes/united-christmas-hotel-2026/cast/poses/0defiance.png": "d13fa60fe0e48a0b881ef23f3dbf7d63dab1136cccd964c98018e8b797ab197a",
+    "episodes/united-christmas-hotel-2026/cast/poses/0deflation.png": "02af689b73158b905878ddb839868f1f2581a91ffc53c08119c0848a1f53c1bb",
+    "episodes/united-christmas-hotel-2026/cast/poses/0desperation.png": "c4455d54e0bef5771ceb3140fa41ceee20addcb3c7bc29a96f93deb1dddd98aa",
+    "episodes/united-christmas-hotel-2026/cast/poses/0disbelief.png": "f7d8423ddaa70b015a9c7ceb8fe0c3fa2403e991c8d543c124026ec544732f8e",
+    "episodes/united-christmas-hotel-2026/cast/poses/0dread.png": "d0498ab278f0820053c3302e0d9b387b9a58f51095533e8cd7a860eb0dda3d02",
+    "episodes/united-christmas-hotel-2026/cast/poses/0hope.png": "c50712a9cd553524227cc80fa70f09ace343111af83ac8be6c423eb5d14a0e03",
+    "episodes/united-christmas-hotel-2026/cast/poses/0hug.png": "bc53cd16309c426f20894be95da4d59b23bfd8f43dc24c7b665b34b57f1c6366",
+    "episodes/united-christmas-hotel-2026/cast/poses/0look-down.png": "58345983adb048c5cdda512337affbf85eaa03a92cfb760fd66a5578d5f49ef2",
+    "episodes/united-christmas-hotel-2026/cast/poses/0look-up.png": "74f2feb8acff611c10767cf8a634187407fb29e89754def61b6bd5c70394bc7e",
+    "episodes/united-christmas-hotel-2026/cast/poses/0relief.png": "fc7a7e56cb59b2d44e060aa2ca7590a2b4160750e59a8b48d1baf7acfd8ff622",
+    "episodes/united-christmas-hotel-2026/cast/poses/0resolve.png": "bc4034c0c00a82246e192576fd322b2322e97f1e9571f185f94ec21b67d42a23",
+    "episodes/united-christmas-hotel-2026/cast/poses/1delight.png": "ada179eba14ec731bd226a0e12dc74aba1bba8b359fe6af7a68aeb84571086a1",
+    "episodes/united-christmas-hotel-2026/cast/poses/1effort.png": "c4af9b9806b1ac78da089f0d2800128c3d696743c82dc65b5661ae2611c05d63",
+    "episodes/united-christmas-hotel-2026/cast/poses/1unease.png": "bd6bcf9c911461ce6dbf1444067a1e659bd7e1adbab6fa291e89ca0ae93ab7bc",
+    "episodes/united-christmas-hotel-2026/cast/poses/1worry.png": "2e5d2478684ca6c42f6508c18f763dd810f27151c75d6dd4b008a2b9896a24ff",
+    "episodes/united-christmas-hotel-2026/cast/poses/2curiosity.png": "7b3d3805eff8c20abdbf04f48f9a2ab761b0d2c56ea4e4495812155c3ebe416d",
+    "episodes/united-christmas-hotel-2026/cast/poses/2laughter.png": "1cee8c14e612edee47b50679c4479ddb6d342b659c409c6d47c480295353b130",
+    "episodes/united-christmas-hotel-2026/cast/poses/2sly-focus.png": "a4d46ad8a1cb1ce4ed0669051153e17dd8d86c11cfbbc1c2bbceec475d31fd3d",
+    "episodes/united-christmas-hotel-2026/cast/poses/3laughter.png": "9480264f318c4ff1db3911268de9e9c582f15190c9a8d4a4021e7c3d782c6fa1",
+    "episodes/united-christmas-hotel-2026/cast/poses/3mischief.png": "27c9ad91df59439f021b3840bfdb9280285107e9826465df939eba55ac815b5e",
+    "episodes/united-christmas-hotel-2026/cast/poses/3snicker.png": "7bb0a323fd6ed1ea620403fd9e09a4ec2221d907178f7b38735e46cbee8229bf",
+    "episodes/united-christmas-hotel-2026/cast/poses/4amusement.png": "6df781d2d322a0372d4f74ee49e56591e95ea1d1ea28a9b33f6bd0201367ccae",
+    "episodes/united-christmas-hotel-2026/cast/poses/5anticipation.png": "d0a7c34763335ce6896d5dd076364842c580102b5d4a7a9c8947438ea825e31f",
+    "episodes/united-christmas-hotel-2026/cast/poses/5laughter.png": "41f2a3d4497045d61c4aad813b6861fcfbde553e7d66cede82c09adaa07bfde6",
+    "episodes/united-christmas-hotel-2026/cast/poses/6alarm.png": "b4028ea6c8defd934cdd3e8e28ef50ef7ae03c3173279c78444902b6fe2deffd",
+    "episodes/united-christmas-hotel-2026/cast/poses/6resolve.png": "dc0c098b5ad3540d0027c5ece1716ec213f008550e4f0479808abf03cec9a33d",
+    "episodes/united-christmas-hotel-2026/cast/poses/6shock.png": "3127112860300263ca171e0de8e5df4cb54e2b9f53f65bc1c228cf24d30dc189",
+    "episodes/united-christmas-hotel-2026/cast/poses/6urgency.png": "d8370b6ca5351f8b93ccc193f3a8207de8f45f6f35278be708f43a3e74b51d62",
+    "episodes/united-christmas-hotel-2026/cast/poses/7deadpan.png": "f9662cf978c8537267a4e08bd81c484b06824db3b7a5970f63f73a5596d241cd",
+    "episodes/united-christmas-hotel-2026/cast/poses/7pleasure.png": "d452913fa1cb89832a13ddb773987d3ef4af6e5c379eed4307be3ba4c7f4fdfd",
+    "episodes/united-christmas-hotel-2026/cast/poses/7realization.png": "f2d127e3d40338bd070e3b91792e16876c3f411359a46864a6ab0874c69b561e",
+    "episodes/united-christmas-hotel-2026/cast/poses/8focus.png": "b1cbf638b06f969efab8abbb07ce24f67077b20438047e401e157bb7d4d44f05",
+    "assets/characters/incoming/bruno_fernandes_front_08.png": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea",
+    "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/source_references/63d6583e12c3722a8a2ff96ac7420a07b4b61e0b12e7f61cabe56aa6e22ece09.png": "63d6583e12c3722a8a2ff96ac7420a07b4b61e0b12e7f61cabe56aa6e22ece09",
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3/source_references/75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4.png": "75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4",
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3/source_references/5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c.png": "5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c",
+    "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_01/source_references/6b3927e2b34b2d14464193ecdaa191dc5e32f10149fdccfd2afda7f28c014306.png": "6b3927e2b34b2d14464193ecdaa191dc5e32f10149fdccfd2afda7f28c014306",
+    "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/source_references/f4303ca34d632fcd18ba7db2eb3187112d9051b21e06dc3a16f647e6b193d04f.png": "f4303ca34d632fcd18ba7db2eb3187112d9051b21e06dc3a16f647e6b193d04f",
+    "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/source_references/f3220d5b80883b7b5cc6e5a71fad0fc951c8d36e567303ae2ffd743097a44a59.png": "f3220d5b80883b7b5cc6e5a71fad0fc951c8d36e567303ae2ffd743097a44a59",
+    "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/source_references/07d77ac919211b94f6f124a9da400ad624e337a84e9b911c79c45b55ae6cd41f.png": "07d77ac919211b94f6f124a9da400ad624e337a84e9b911c79c45b55ae6cd41f",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/6b198834b86cef35c6dfddf55c9fdcb133c696efad5811974d6f48acacfa5b21.png": "6b198834b86cef35c6dfddf55c9fdcb133c696efad5811974d6f48acacfa5b21",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/d13fa60fe0e48a0b881ef23f3dbf7d63dab1136cccd964c98018e8b797ab197a.png": "d13fa60fe0e48a0b881ef23f3dbf7d63dab1136cccd964c98018e8b797ab197a",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/02af689b73158b905878ddb839868f1f2581a91ffc53c08119c0848a1f53c1bb.png": "02af689b73158b905878ddb839868f1f2581a91ffc53c08119c0848a1f53c1bb",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/c4455d54e0bef5771ceb3140fa41ceee20addcb3c7bc29a96f93deb1dddd98aa.png": "c4455d54e0bef5771ceb3140fa41ceee20addcb3c7bc29a96f93deb1dddd98aa",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/f7d8423ddaa70b015a9c7ceb8fe0c3fa2403e991c8d543c124026ec544732f8e.png": "f7d8423ddaa70b015a9c7ceb8fe0c3fa2403e991c8d543c124026ec544732f8e",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/d0498ab278f0820053c3302e0d9b387b9a58f51095533e8cd7a860eb0dda3d02.png": "d0498ab278f0820053c3302e0d9b387b9a58f51095533e8cd7a860eb0dda3d02",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/c50712a9cd553524227cc80fa70f09ace343111af83ac8be6c423eb5d14a0e03.png": "c50712a9cd553524227cc80fa70f09ace343111af83ac8be6c423eb5d14a0e03",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/bc53cd16309c426f20894be95da4d59b23bfd8f43dc24c7b665b34b57f1c6366.png": "bc53cd16309c426f20894be95da4d59b23bfd8f43dc24c7b665b34b57f1c6366",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/58345983adb048c5cdda512337affbf85eaa03a92cfb760fd66a5578d5f49ef2.png": "58345983adb048c5cdda512337affbf85eaa03a92cfb760fd66a5578d5f49ef2",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/74f2feb8acff611c10767cf8a634187407fb29e89754def61b6bd5c70394bc7e.png": "74f2feb8acff611c10767cf8a634187407fb29e89754def61b6bd5c70394bc7e",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/fc7a7e56cb59b2d44e060aa2ca7590a2b4160750e59a8b48d1baf7acfd8ff622.png": "fc7a7e56cb59b2d44e060aa2ca7590a2b4160750e59a8b48d1baf7acfd8ff622",
+    "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/hotel_01/poses/bc4034c0c00a82246e192576fd322b2322e97f1e9571f185f94ec21b67d42a23.png": "bc4034c0c00a82246e192576fd322b2322e97f1e9571f185f94ec21b67d42a23",
+    "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/poses/ada179eba14ec731bd226a0e12dc74aba1bba8b359fe6af7a68aeb84571086a1.png": "ada179eba14ec731bd226a0e12dc74aba1bba8b359fe6af7a68aeb84571086a1",
+    "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/poses/c4af9b9806b1ac78da089f0d2800128c3d696743c82dc65b5661ae2611c05d63.png": "c4af9b9806b1ac78da089f0d2800128c3d696743c82dc65b5661ae2611c05d63",
+    "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/poses/bd6bcf9c911461ce6dbf1444067a1e659bd7e1adbab6fa291e89ca0ae93ab7bc.png": "bd6bcf9c911461ce6dbf1444067a1e659bd7e1adbab6fa291e89ca0ae93ab7bc",
+    "assets/characters/ft_40c33f8a41ca47d39869f47890033e7b/versions/hotel_01/poses/2e5d2478684ca6c42f6508c18f763dd810f27151c75d6dd4b008a2b9896a24ff.png": "2e5d2478684ca6c42f6508c18f763dd810f27151c75d6dd4b008a2b9896a24ff",
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_01/poses/7b3d3805eff8c20abdbf04f48f9a2ab761b0d2c56ea4e4495812155c3ebe416d.png": "7b3d3805eff8c20abdbf04f48f9a2ab761b0d2c56ea4e4495812155c3ebe416d",
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_01/poses/1cee8c14e612edee47b50679c4479ddb6d342b659c409c6d47c480295353b130.png": "1cee8c14e612edee47b50679c4479ddb6d342b659c409c6d47c480295353b130",
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/hotel_01/poses/a4d46ad8a1cb1ce4ed0669051153e17dd8d86c11cfbbc1c2bbceec475d31fd3d.png": "a4d46ad8a1cb1ce4ed0669051153e17dd8d86c11cfbbc1c2bbceec475d31fd3d",
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/hotel_01/poses/9480264f318c4ff1db3911268de9e9c582f15190c9a8d4a4021e7c3d782c6fa1.png": "9480264f318c4ff1db3911268de9e9c582f15190c9a8d4a4021e7c3d782c6fa1",
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/hotel_01/poses/27c9ad91df59439f021b3840bfdb9280285107e9826465df939eba55ac815b5e.png": "27c9ad91df59439f021b3840bfdb9280285107e9826465df939eba55ac815b5e",
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/hotel_01/poses/7bb0a323fd6ed1ea620403fd9e09a4ec2221d907178f7b38735e46cbee8229bf.png": "7bb0a323fd6ed1ea620403fd9e09a4ec2221d907178f7b38735e46cbee8229bf",
+    "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_01/poses/6df781d2d322a0372d4f74ee49e56591e95ea1d1ea28a9b33f6bd0201367ccae.png": "6df781d2d322a0372d4f74ee49e56591e95ea1d1ea28a9b33f6bd0201367ccae",
+    "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/poses/d0a7c34763335ce6896d5dd076364842c580102b5d4a7a9c8947438ea825e31f.png": "d0a7c34763335ce6896d5dd076364842c580102b5d4a7a9c8947438ea825e31f",
+    "assets/characters/ft_9a7a8009285548dd9c212b293675f8a5/versions/hotel_01/poses/41f2a3d4497045d61c4aad813b6861fcfbde553e7d66cede82c09adaa07bfde6.png": "41f2a3d4497045d61c4aad813b6861fcfbde553e7d66cede82c09adaa07bfde6",
+    "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/b4028ea6c8defd934cdd3e8e28ef50ef7ae03c3173279c78444902b6fe2deffd.png": "b4028ea6c8defd934cdd3e8e28ef50ef7ae03c3173279c78444902b6fe2deffd",
+    "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/dc0c098b5ad3540d0027c5ece1716ec213f008550e4f0479808abf03cec9a33d.png": "dc0c098b5ad3540d0027c5ece1716ec213f008550e4f0479808abf03cec9a33d",
+    "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/3127112860300263ca171e0de8e5df4cb54e2b9f53f65bc1c228cf24d30dc189.png": "3127112860300263ca171e0de8e5df4cb54e2b9f53f65bc1c228cf24d30dc189",
+    "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/d8370b6ca5351f8b93ccc193f3a8207de8f45f6f35278be708f43a3e74b51d62.png": "d8370b6ca5351f8b93ccc193f3a8207de8f45f6f35278be708f43a3e74b51d62",
+    "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/poses/f9662cf978c8537267a4e08bd81c484b06824db3b7a5970f63f73a5596d241cd.png": "f9662cf978c8537267a4e08bd81c484b06824db3b7a5970f63f73a5596d241cd",
+    "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/poses/d452913fa1cb89832a13ddb773987d3ef4af6e5c379eed4307be3ba4c7f4fdfd.png": "d452913fa1cb89832a13ddb773987d3ef4af6e5c379eed4307be3ba4c7f4fdfd",
+    "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/poses/f2d127e3d40338bd070e3b91792e16876c3f411359a46864a6ab0874c69b561e.png": "f2d127e3d40338bd070e3b91792e16876c3f411359a46864a6ab0874c69b561e",
+    "assets/characters/ft_e7b71ecea22c49718ffaf3ba59cb508b/versions/hotel_01/poses/b1cbf638b06f969efab8abbb07ce24f67077b20438047e401e157bb7d4d44f05.png": "b1cbf638b06f969efab8abbb07ce24f67077b20438047e401e157bb7d4d44f05",
+    "assets/sound-effects/cartoon-reactions/suspicion/curious-pizzicato.wav": "73fbe1b20b5a90ce2577b4881437f8d9cf54995431a0cfa203884d39496d5012",
+    "assets/sound-effects/cartoon-reactions/physical-comedy/slap.wav": "6b6fa376816fb92eb72272b2a6fba129a422514e6654faa56984502a2751956c",
+    "assets/sound-effects/cartoon-reactions/falling/descending-whistle.wav": "d37e8d17c66476a0b323a81886b7c1939ae7ad0930fb6dcbcf313411b0646768",
+    "episodes/both-feet-on-the-floor/audio/laughter/music-10s-33f2636428da.wav": "53ffde9e60a7613e555430df20915e0a21c1d691d4fcdafe782d199865964889",
+    "assets/sound-effects/cartoon-reactions/physical-comedy/cartoon-thud.wav": "a444689423191d68509291039814c607c0de20d5fdbb9aaa0a1f3ca73cdee5a2",
+    "episodes/united-christmas-hotel-2026/audio/originals/music-18s-d28f8249d7a2.wav": "5b36dbc85b98bea83f500b90a1b2f3f56b9aa37fc8cf31c0da75c25b23f0649c",
+    "assets/sound-effects/cartoon-reactions/physical-comedy/rubber-impact.wav": "d8fef3232cbb925565f3800cab41b83b8efca838d249daa5fa1e2d050876c2d5",
+    "assets/sound-effects/cartoon-reactions/facial-reactions/gulp.wav": "049be18ec2745562ed15a9d8222d9f4e103a310d18fffb95963c38e6eae45c83",
+    "assets/sound-effects/cartoon-reactions/meme-reactions/vine-boom-original-bass-drop.wav": "e71d1002020ccd2c6d971528a69b47c0df9147ba9f35422544e280ce3bbda687",
+    "assets/sound-effects/cartoon-reactions/shock/dramatic-sting.wav": "73d7910464eabb23ca06b6ada5fd934fe27d4fdfd9e114b95d729d52199046ea",
+    "assets/sound-effects/cartoon-reactions/transitions/swoosh.wav": "4d74884df43725ae4607f6082f9c3def8a634c4b74243c515cfd2dea05d1a3da",
+    "episodes/united-christmas-hotel-2026/audio/originals/music-20s-3efada0cdd3c.wav": "d7d6c14944c6e52392d210365cefd46ef5a64ec8c02310c47944b6ddb35302fd",
+    "episodes/united-christmas-hotel-2026/audio/originals/music-9s-b64bf8203d8f.wav": "3e4c41277db901581eaec594106d174f24076e43e73b1b30f63a27b477ff2836",
+    "assets/sound-effects/cartoon-reactions/transitions/pop.wav": "1a5b351c87b863814668dc573ad911d91adca601d22c727569e8daf67369a1be",
+    "assets/sound-effects/cartoon-reactions/transitions/whip-whoosh.wav": "26cfdb2b003b24794c3446ef328bb981a66b3b4ceb3b7c93a1de37e2a6a7df0e",
+    "episodes/both-feet-on-the-floor/audio/laughter/music-5s-be617a8fb3b2.wav": "e961c938821a9359422cb42ebb6cd2e19752b2c223a7d219cb8f6d26c02a5a06",
+    "assets/sound-effects/cartoon-reactions/disappointment/descending-slide-whistle.wav": "904871ba196c32eac1711ba8877f84f62aa0803a71c01e031fe6a22e69665423",
+    "assets/sound-effects/cartoon-reactions/realization/surprise-sting.wav": "392a6c1d216d59ba6b6ae6d3b96e6cc671c5bd9b32586ecf23d7593a2e4ff3fe",
+    "assets/sound-effects/cartoon-reactions/head-movement/short-cartoon-swish.wav": "80666c128569606e426578cbde8285cc77fd12e3d9b5482288aa360a6cce88ad",
+    "assets/sound-effects/cartoon-reactions/realization/cartoon-realization-ding.wav": "0047471085d0c512a5f75a29f70ded06ecd99cd082b3bcee1c96ee4f14a76e5a",
+    "assets/sound-effects/cartoon-reactions/meme-reactions/dramatic-boom.wav": "9991ab24bc545cf858e13f89925b27b5eb6ee48a56c1b13157bd0cb8b8e94619",
+    "assets/sound-effects/cartoon-reactions/neck-movement/rubber-stretch.wav": "b69d5e30ba33e67ea042cb5a43bfe1fae40ee1c31577d34238e621cee6d89d2d",
+    "assets/sound-effects/cartoon-reactions/falling/cartoon-crash.wav": "d2ec995060f5389bf52d6119d0df034bd456a4c4e011dcd41eb3731be3446986",
+    "episodes\\united-christmas-hotel-2026\\audio\\master_mix.wav": "88bc8d5b57cb7cf98d96d797c868f11434be703de82a7a1c10426e3c30afbb33"
+  }
+}

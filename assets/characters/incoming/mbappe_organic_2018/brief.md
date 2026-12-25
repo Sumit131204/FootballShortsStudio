@@ -1,0 +1,4 @@
+# Kylian Mbappé | standalone acting test
+One transparent full-length France 2018 still. Folding his arms after scoring, Mbappé catches a teammate looking right of camera. His own right cheek pushes the lid up and pulls the grin sideways as his left brow lifts. Eye-level three-quarter pose with a spring in one knee. No prop, scene, sound or animation.
+
+Identity from research/characters/kylian_mbappe_rf2018/2018-07.json, observation only. A17 f518 brow tension, B7 f218 tooth spacing, acting-study close-ups and approved Ronaldo master for ink economy and boots. Recording frames for internal guidance only, rights unverified. OpenAI ImageGen under applicable terms. User approved this still. Registered as [the active July 2018 master](../../kylian_mbappe_rf2018/master/front.png). The actor-right wink is temporary. No animation or release approval.

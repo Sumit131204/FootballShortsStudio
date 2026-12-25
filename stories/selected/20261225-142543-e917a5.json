@@ -1,0 +1,101 @@
+{
+  "batch": "20261225-142543-e917a5",
+  "choice": 1,
+  "when": "2026-12-25T14:32:51.219699+05:30",
+  "concept": {
+    "title": "Both Feet on the Floor",
+    "category": "Comedy",
+    "incident": "E2",
+    "relevance": "Arteta stressed caution as Saka approached a return after injury. No comeback date assumed.",
+    "cast": "Bukayo Saka, Mikel Arteta",
+    "hook": "Arteta pins a rolling ball under his shoe inches from a seated Saka.",
+    "storyline": "Arteta pins a rolling ball under his shoe inches from a seated Saka. Saka reaches for his boots. Arteta slides them away and taps the bench twice. Stay seated. Saka points behind him. Arteta turns, lifting his foot just enough for Saka to roll the ball through his legs in socks. Arteta swivels back. Saka is sitting perfectly still, hands folded. Arteta quietly slides his feet together. Saka cracks.",
+    "scenes": [
+      [
+        3,
+        "Arteta pins a rolling ball under his shoe inches from a seated Saka."
+      ],
+      [
+        8,
+        "Saka reaches for his boots. Arteta slides them away and taps the bench twice. Stay seated."
+      ],
+      [
+        14,
+        "Saka points behind him. Arteta turns, lifting his foot just enough for Saka to roll the ball through his legs in socks."
+      ],
+      [
+        21,
+        "Arteta swivels back. Saka is sitting perfectly still, hands folded."
+      ],
+      [
+        26,
+        "Arteta quietly slides his feet together. Saka cracks."
+      ]
+    ],
+    "fiction": "All staged actions and exchanges are invented.",
+    "exaggeration": "innocent posture defeats reprimand",
+    "payoff": "Arteta quietly slides his feet together. Saka cracks.",
+    "realism": "3/5 fictional sketch",
+    "seconds": 26,
+    "requirements": "bench, boots, sole release and sock contact. One set, fresh acting poses, wordless with original contact sounds.",
+    "difficulty": "Medium",
+    "images": "7–11",
+    "reuse": "Check permanent library first. No V3 approval assumed.",
+    "score": [
+      19,
+      15,
+      14
+    ],
+    "reasons": [
+      "seated sock nutmeg during distraction",
+      "Arteta pins a rolling ball under his shoe inches from a seated Saka.",
+      "The tiny defensive adjustment admits the nutmeg without a word."
+    ],
+    "youtube": "Both Feet on the Floor",
+    "appeal": "The tiny defensive adjustment admits the nutmeg without a word.",
+    "mechanism": "seated sock nutmeg during distraction",
+    "meme_subjects": [
+      "Bukayo Saka",
+      "Mikel Arteta",
+      "Arsenal"
+    ],
+    "meme_ids": [
+      "dec25-e2-2026"
+    ],
+    "meme_decision": "Use reported context only. Balance impatience and protection.",
+    "visible_cause": "Arteta pins a rolling ball under his shoe inches from a seated Saka.",
+    "hold_reason": "Keep the gap visible until the coach spots it.",
+    "silent_payoff": "coach closes stance",
+    "premise": "benched winger wants a touch",
+    "motivation": "Saka reaches for his boots. Arteta slides them away and taps the bench twice. Stay seated.",
+    "interaction": "Saka points behind him. Arteta turns, lifting his foot just enough for Saka to roll the ball through his legs in socks.",
+    "escalation": "Saka points behind him. Arteta turns, lifting his foot just enough for Saka to roll the ball through his legs in socks.",
+    "turn": "Arteta swivels back. Saka is sitting perfectly still, hands folded.",
+    "mute": "benched winger wants a touch → seated sock nutmeg during distraction → innocent posture defeats reprimand → coach closes stance",
+    "feasibility": 4,
+    "leads": [
+      "Bukayo Saka",
+      "Mikel Arteta"
+    ],
+    "fan_led": false,
+    "punchline": "Arteta quietly slides his feet together. Saka cracks.",
+    "blockers": "Need user-supplied source for animation of each public figure and period design clearance. Check bench, boots, sole release and sock contact.",
+    "duration_reason": "One opening image, two attempts and a held reaction.",
+    "originality": {
+      "signature": [
+        "benched winger wants a touch",
+        "seated sock nutmeg during distraction",
+        "innocent posture defeats reprimand",
+        "coach closes stance"
+      ],
+      "closest_reference": "R04",
+      "technique": "Keep the gap visible until the coach spots it.",
+      "different_cause": "benched winger wants a touch drives seated sock nutmeg during distraction",
+      "different_ending": "coach closes stance",
+      "prior_comparison": "Unlike How Hard Did You Hit It?, the coach becomes the defender and gives away his embarrassment.",
+      "interest_url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "interest_evidence": "2026-12-24 independent coverage. Guardian considers the impact of the absence on Arsenal’s attack.",
+      "expires": "2026-12-26T14:00:00+05:30"
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "id": "ft_81c6561679094e6e97ae609acca3e29f",
+  "full_name": "Cristiano Ronaldo",
+  "aliases": [
+    "CR7",
+    "Cristiano Ronaldo Portugal 2018",
+    "Ronaldo",
+    "cristiano_ronaldo_organic_2018",
+    "cristiano_ronaldo_rf2018",
+    "ronaldo_race_2026"
+  ],
+  "fictional": false,
+  "nationality": "",
+  "clubs": [],
+  "role": "player",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T12:46:50+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "cristiano_ronaldo_rf2018",
+      "status": "LEGACY",
+      "original_status": "superseded",
+      "identity": "assets/characters/cristiano_ronaldo_rf2018/identity.json",
+      "period": "June 2018"
+    },
+    {
+      "version": "cristiano_ronaldo_organic_2018",
+      "status": "LEGACY",
+      "original_status": "approved",
+      "identity": "assets/characters/cristiano_ronaldo_organic_2018/identity.json",
+      "period": "June 2018"
+    },
+    {
+      "version": "ronaldo_race_2026",
+      "status": "LEGACY",
+      "original_status": "candidate",
+      "identity": "assets/characters/ronaldo_race_2026/identity.json",
+      "period": "2026"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cristiano Ronaldo",
+      "kind": "reference",
+      "path": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/hotel_01/source_references/07d77ac919211b94f6f124a9da400ad624e337a84e9b911c79c45b55ae6cd41f.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator attached codex-clipboard-69fe1af1-c3ab-4581-8cca-7c65fa10544f.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "07d77ac919211b94f6f124a9da400ad624e337a84e9b911c79c45b55ae6cd41f",
+      "created": "2026-12-25T12:00:21+00:00",
+      "id": "d076548a691b4855ab398cc02bf6f939",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [
+    "ronaldo-pele-never-ending-race"
+  ],
+  "research": {
+    "identity": [
+      {
+        "finding": "Cristiano Ronaldo",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Portugal.jpg",
+            "published": "2018-06-30 capture, publication unverified",
+            "context": "CC BY-SA 3.0"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Iran_vs_Portugal.jpg",
+            "published": "2018-06-26 Commons, capture 2018-06-25",
+            "context": "CC BY 4.0"
+          }
+        ],
+        "period": "June 2018",
+        "checked": "2026-12-24",
+        "confidence": "medium",
+        "club": ""
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": {
+          "face_shape": "",
+          "head_structure": "",
+          "hairline": "",
+          "hairstyle": "",
+          "hair_colour": "",
+          "forehead": "",
+          "brow_shape": "",
+          "brow_thickness": "",
+          "eye_shape": "",
+          "eye_spacing": "",
+          "nose_shape": "",
+          "nose_size": "",
+          "cheekbones": "",
+          "jawline": "",
+          "chin": "",
+          "mouth": "",
+          "smile": "",
+          "teeth": "",
+          "facial_hair": "",
+          "skin_tone": "",
+          "distinctive_features": ""
+        },
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Portugal.jpg",
+            "published": "2018-06-30 capture, publication unverified",
+            "context": "CC BY-SA 3.0"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Iran_vs_Portugal.jpg",
+            "published": "2018-06-26 Commons, capture 2018-06-25",
+            "context": "CC BY 4.0"
+          }
+        ],
+        "period": "June 2018",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": ""
+      },
+      {
+        "period": "2026",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_benched.jpg",
+            "published": "Publication unverified. Photographed 2026-09-27",
+            "context": "Hair, serious gaze / references/ronaldo/expressions/2026-1.jpg"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075.jpg",
+            "published": "Publication unverified. Photographed 2026-07-02",
+            "context": "Standing front / references/ronaldo/identity/2026-4.jpg"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-087.jpg",
+            "published": "Publication unverified. Photographed 2026-07-02",
+            "context": "Side stride / references/ronaldo/identity/2026-6.jpg"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-154_(cropped_3).jpg",
+            "published": "Publication unverified. Photographed 2026-07-02",
+            "context": "Three-quarter / references/ronaldo/identity/2026-7.jpg"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:2025_Cristiano_Ronaldo_(cropped).jpg",
+            "published": "Publication unverified. Photographed 2025-11-18",
+            "context": "Smile / references/ronaldo/identity/2025-0.jpg"
+          }
+        ],
+        "finding": "Long straight bridge with blunt tip, raised cheek planes, wide mandible ending in squared chin. Full lower lip, outer smile rises into cheek. Strong neck and high chest over narrow waist. Smile checked against November 2025.",
+        "checked": "2026-12-25",
+        "confidence": "high"
+      }
+    ],
+    "kit": [
+      {
+        "finding": {
+          "number": 7,
+          "shirt": "Red, green collar, gold number",
+          "shorts": "",
+          "socks": "",
+          "accessories": ""
+        },
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Portugal.jpg",
+            "published": "2018-06-30 capture, publication unverified",
+            "context": "CC BY-SA 3.0"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Iran_vs_Portugal.jpg",
+            "published": "2018-06-26 Commons, capture 2018-06-25",
+            "context": "CC BY 4.0"
+          }
+        ],
+        "period": "June 2018",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": ""
+      }
+    ],
+    "appearance": [
+      {
+        "period": "2026",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_benched.jpg",
+            "published": "Publication unverified. Photographed 2026-09-27",
+            "context": "Hair, serious gaze / references/ronaldo/expressions/2026-1.jpg"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075.jpg",
+            "published": "Publication unverified. Photographed 2026-07-02",
+            "context": "Standing front / references/ronaldo/identity/2026-4.jpg"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-087.jpg",
+            "published": "Publication unverified. Photographed 2026-07-02",
+            "context": "Side stride / references/ronaldo/identity/2026-6.jpg"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-154_(cropped_3).jpg",
+            "published": "Publication unverified. Photographed 2026-07-02",
+            "context": "Three-quarter / references/ronaldo/identity/2026-7.jpg"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:2025_Cristiano_Ronaldo_(cropped).jpg",
+            "published": "Publication unverified. Photographed 2025-11-18",
+            "context": "Smile / references/ronaldo/identity/2025-0.jpg"
+          }
+        ],
+        "finding": "July and September 2026. Close sides, sharp temple, short dark textured crown with warm tips in September, clean jaw, dark tapered brows and a narrow intent gaze. December styling unconfirmed.",
+        "checked": "2026-12-25",
+        "confidence": "high"
+      }
+    ]
+  },
+  "studies": [
+    {
+      "subject": "Cristiano Ronaldo",
+      "frames": "R12 9,18 R14 16",
+      "identity": "Hard hair step, square high jaw, taut narrowed lid, puckered muzzle",
+      "silhouette": "Long neck, shelf chest, high knees",
+      "parody": "Point under a carried weight. Keep the free wrist loose",
+      "evidence": "siu",
+      "reviewed": "2026-12-25",
+      "aliases": [
+        "CR7"
+      ]
+    }
+  ],
+  "legacy_research": [
+    "research/characters/cristiano_ronaldo_rf2018/2018-06.json"
+  ],
+  "missing": [
+    "Confirm period and intended use",
+    "V3 visual approval"
+  ],
+  "design": {
+    "cristiano_ronaldo_rf2018": {
+      "appearance_period": "June 2018",
+      "face_characteristics": "Angular jaw and chin, single straight bridge, compact side-glancing eyes, asymmetric heavy brows and crooked smirk.",
+      "rig": {
+        "canvas": [
+          1024,
+          1536
+        ],
+        "neck": [],
+        "feet": [],
+        "head_mode": "replace"
+      },
+      "reference": "User approved the refined single still. Shared style example only for other players.",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review."
+    },
+    "cristiano_ronaldo_organic_2018": {
+      "appearance_period": "June 2018",
+      "face_characteristics": "Short curls, strong brows, single angular bridge and square chin. Disbelieving half laugh for this beat only.",
+      "rig": {
+        "canvas": [
+          1024,
+          1536
+        ],
+        "neck": [],
+        "feet": [],
+        "head_mode": "replace"
+      },
+      "reference": "Final user approval alongside Mbappé and both supplied recordings. Style only across subjects.",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review."
+    },
+    "ronaldo_race_2026": {
+      "appearance_period": "2026",
+      "reference": "episodes/ronaldo-pele-never-ending-race/references/index.json"
+    },
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "united-christmas-hotel-2026",
+          "choice": "Stepped hairline, angular jaw and long neck. Hold the chin still as the lids fall.",
+          "status": "candidate",
+          "evidence": "cast/brief.md and supplied reference"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "cup",
+    "siu",
+    "ref-provocation"
+  ]
+}

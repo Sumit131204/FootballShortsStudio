@@ -1,0 +1,30 @@
+{
+  "source": "assets/characters/<id>/originals/sheet.png",
+  "output": "assets/characters/<id>/aligned-sprites",
+  "canvas": [
+    320,
+    438
+  ],
+  "anchor": [
+    160,
+    212
+  ],
+  "target_span": 277,
+  "contact_sheet": "assets/characters/<id>/previews/sheet.png",
+  "cells": [
+    {
+      "id": "confident",
+      "crop": [
+        0,
+        0,
+        418,
+        418
+      ],
+      "anchor": [
+        227,
+        202
+      ],
+      "span": 277
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "room": "assets/backgrounds/race_room.png",
+  "heaven": "assets/backgrounds/race_heaven.png",
+  "training": "assets/backgrounds/race_training.png",
+  "seat": "assets/backgrounds/race_seat.png",
+  "board": "assets/props/race_board.png",
+  "bench": "assets/props/race_bench.png",
+  "counter": "assets/props/race_counter.png",
+  "two": "assets/props/race_two.png",
+  "four": "assets/props/race_four.png",
+  "five": "assets/props/race_five.png",
+  "last": "assets/props/race_last.png",
+  "cones": "assets/props/race_cones.png",
+  "practice_goal": "assets/props/practice_goal.png",
+  "football": "assets/props/football.png",
+  "gloves": "assets/props/race_gloves.png"
+}

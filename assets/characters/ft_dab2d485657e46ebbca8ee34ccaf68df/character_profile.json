@@ -1,0 +1,211 @@
+{
+  "id": "ft_dab2d485657e46ebbca8ee34ccaf68df",
+  "full_name": "Bruno Fernandes",
+  "aliases": [
+    "Bruno Fernandes",
+    "Bruno Fernandes 8",
+    "bruno_fernandes"
+  ],
+  "fictional": false,
+  "nationality": "Portuguese",
+  "clubs": [
+    "Manchester United"
+  ],
+  "role": "midfielder",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T12:33:03+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "bruno_fernandes",
+      "status": "LEGACY",
+      "original_status": "legacy",
+      "identity": "assets/characters/bruno_fernandes/identity.json",
+      "period": "Christmas 2026 fictional episode, user-selected illustration"
+    }
+  ],
+  "sources": [
+    {
+      "path": "assets/characters/incoming/bruno_fernandes_front_08.png",
+      "sha256": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea",
+      "authorization": "study",
+      "user_supplied": true,
+      "period": "2026",
+      "provenance": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+      "evidence": "assets/characters/bruno_fernandes/identity.json"
+    },
+    {
+      "name": "Bruno Fernandes",
+      "kind": "reference",
+      "path": "assets/characters/incoming/bruno_fernandes_front_08.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator confirmed reuse of saved reference. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "7397d93f0d7c74832472ed1fdf8cc6b1047770f08c5ee8739c840025a60172ea",
+      "created": "2026-12-25T12:00:12+00:00",
+      "id": "edcb5b2493af46839d87e761558822c2",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [
+    "bruno-christmas-nightmare-001"
+  ],
+  "research": {
+    "identity": [
+      {
+        "finding": "Bruno Fernandes, Manchester United captain.",
+        "club": "Manchester United",
+        "period": "2025/26",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://www.manutd.com/en/news/bruno-wins-man-utd-players-player-of-the-year-2025-26",
+            "context": "2025/26 club or kit reference",
+            "published": "Exact publication date unverified"
+          }
+        ]
+      }
+    ],
+    "appearance": [
+      {
+        "finding": "Cached studio photo study 2026-12-24. Short sides and swept dark quiff, strong arched brows and tapering beard. Period photo metadata for context only.",
+        "club": "Manchester United",
+        "period": "2025/26",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File%3APortugal_national_football_team_0866_%28Bruno_Fernandes%29.jpg",
+            "context": "YantsImages / Aram Nersesyan, crop MajorPrince CC BY-SA 4.0, 2025-09-06",
+            "published": "2025-10-28"
+          }
+        ]
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": "Long oval narrowing to pointed chin, pronounced rounded nose. R11 7s and 10s suggest flared ears and two exposed incisors as cartoon exaggerations, tentative attribution. User specifically requested teeth.",
+        "club": "Manchester United",
+        "period": "2025/26",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File%3APortugal_national_football_team_0866_%28Bruno_Fernandes%29.jpg",
+            "context": "YantsImages / Aram Nersesyan, crop MajorPrince CC BY-SA 4.0, 2025-09-06",
+            "published": "2025-10-28"
+          }
+        ]
+      }
+    ],
+    "kit": [
+      {
+        "finding": "Manchester United red home 25/26. Stylize sleeve graphics. Number 8 from studio identity record.",
+        "club": "Manchester United",
+        "period": "2025/26",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://www.adidas.com/qa/en/manchester-united-25-26-home-jersey/JI7428.html",
+            "context": "2025/26 club or kit reference",
+            "published": "Exact publication date unverified"
+          }
+        ]
+      }
+    ]
+  },
+  "studies": [
+    {
+      "subject": "Bruno Fernandes",
+      "frames": "R11 7,10",
+      "identity": "Probable taper beard, unequal circles, incisors and flared ears",
+      "silhouette": "Tiny trunk, huge soles",
+      "parody": "One raised hand against a rigid tree",
+      "evidence": "ears",
+      "reviewed": "2026-12-25",
+      "aliases": []
+    }
+  ],
+  "legacy_research": [
+    "research/characters/bruno_fernandes/2026.json"
+  ],
+  "missing": [
+    "Confirm period and intended use",
+    "V3 visual approval"
+  ],
+  "design": {
+    "bruno_fernandes": {
+      "appearance_period": "Christmas 2026 fictional episode, user-selected illustration",
+      "face_characteristics": "Long tapered jaw, prominent rounded nose, brown hooded eyes, arched dark brows, high cheekbones, prominent ears, asymmetric smile, short dark beard, cheek mole on viewer right.",
+      "rig": {
+        "canvas": [
+          1024,
+          1536
+        ],
+        "head_anchor": [
+          505,
+          304
+        ],
+        "sprite_anchor": [
+          160,
+          212
+        ],
+        "sprite_scale": 1.55,
+        "neck": [
+          505,
+          553
+        ],
+        "feet": [
+          [
+            363,
+            1514
+          ],
+          [
+            649,
+            1514
+          ]
+        ],
+        "head_mode": "replace",
+        "alignment": [
+          "assets/characters/bruno_fernandes/rig/heads.json",
+          "assets/characters/bruno_fernandes/rig/climb.json"
+        ]
+      },
+      "reference": "User-supplied portrait and selected illustration. No web photo imported.",
+      "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution."
+    },
+    "individuality": {
+      "2025/26": [
+        {
+          "version": "v3_a",
+          "date": "2026-12-25",
+          "evidence": "assets/characters/ft_dab2d485657e46ebbca8ee34ccaf68df/versions/v3/study.jpg",
+          "confidence": "Tentative R11 identity, explicit user direction on teeth",
+          "contour": "Flared ears, uneven upper incisors under moustache above tapered beard.",
+          "body": "Compact shirt, neck slanted forward and staggered knees. Keep palm separate from chest.",
+          "temporary": "Appeal, one open eye and questioning palm.",
+          "review": "At 360px the teeth, raised brow and forward lean still read. Head larger and beard busier than R11. Sponsor crowded at right edge. Retain only as candidate."
+        }
+      ],
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "united-christmas-hotel-2026",
+          "choice": "Flared ears, pointed beard and twin incisors. The eyes decide before the arms do.",
+          "status": "candidate",
+          "evidence": "cast/brief.md and supplied reference"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "united",
+    "ears"
+  ]
+}

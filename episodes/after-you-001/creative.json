@@ -1,0 +1,287 @@
+{
+  "batch": "20261224-170125-459f64",
+  "choice": 5,
+  "title": "After You",
+  "premise": "After VAR disallows goals by Chelsea forwards Danny Welbeck (48') and João Pedro (74') for offside in a 0-2 loss to Aston Villa, both players become absurdly polite in training, stepping backwards away from every through ball until the unattended ball rolls straight into the empty practice goal.",
+  "verified_sources": "Premier League match report https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa (2026-12-21); MW16 VAR decisions https://www.premierleague.com/en/news/4797670 (2026-12-21); independently checked 2026-12-24 via live search (chelseafc.com 2026/27 squad numbers Welbeck #18, João Pedro #9; theguardian.com, as.com, goal.com kit check). Note: João Pedro strike is 74' on PL/Guardian (73' in some outlets).",
+  "fiction": "Fictional parody. Only Chelsea 0-2 Aston Villa (21 Dec 2026), Welbeck 48' offside, João Pedro 74' offside, and club/kit numbers are factual. The training-ground drill, mannequins, synchronized retreat, polite gestures, lines ('After you.', 'No, no — you!', 'At least he's onside.'), empty-net trickle, cheeky ONSIDE check stamp, and applause are 100% invented comedy. No real quotes or cloned voices.",
+  "mode": "comedy",
+  "passes": 1,
+  "blockers": [],
+  "hooks": [
+    {
+      "frame": "Daylight training pitch: a crisp black-and-white football rolls straight down the middle behind yellow mannequins while Danny Welbeck (#18) and João Pedro (#9) both throw their hands up and panic-shuffle backwards in unison.",
+      "first_second": "Both dart wide-eyed glances down at their boots and the chalk line, creeping even further back away from an open through ball.",
+      "question": "Why are two professional strikers running away from a free through ball?",
+      "tradeoff": "Requires synchronized backward-step poses for both leads, but sells the entire joke instantly on mute.",
+      "ratings": {
+        "football": 2,
+        "emotion": 2,
+        "curiosity": 2,
+        "readability": 2,
+        "feasibility": 2
+      }
+    },
+    {
+      "frame": "Close-up of a referee VAR screen flashing OFFSIDE in giant red letters over a match silhouette.",
+      "first_second": "A second red OFFSIDE card slams onto the screen beside the first.",
+      "question": "Which match had two disallowed goals?",
+      "tradeoff": "Fast context, but feels like news recap rather than instant visual comedy and lacks both recognizable caricature faces in frame 1.",
+      "ratings": {
+        "football": 2,
+        "emotion": 1,
+        "curiosity": 1,
+        "readability": 2,
+        "feasibility": 2
+      }
+    },
+    {
+      "frame": "Danny Welbeck bowing dramatically like a butler beside a row of yellow training mannequins while João Pedro stares suspiciously.",
+      "first_second": "Welbeck sweeps one arm toward the empty pitch as if opening a restaurant door.",
+      "question": "Why is a striker bowing to his teammate during training?",
+      "tradeoff": "Funny character acting, but delays the football cue until the ball arrives later.",
+      "ratings": {
+        "football": 1,
+        "emotion": 2,
+        "curiosity": 2,
+        "readability": 1,
+        "feasibility": 2
+      }
+    }
+  ],
+  "chosen": 1,
+  "rationale": "Hook 1 scores 10/10 by placing both Chelsea strikers, the yellow mannequin line, and a rolling football inside a bright vertical frame from frame 1. Retreating from an open pass breaks football instinct immediately with zero dialogue needed.",
+  "ending": "After the unattended ball calmly rolls into the empty practice goal (cheeky ONSIDE ✓ parody stamp), Welbeck points proudly at the motionless ball ('At least he's onside.') and João Pedro gives it solemn slow applause.",
+  "originality_comparison": "Compared against cached history.json, prior batch 20261224-152042-33ceec (fan high-five, four leads one chair, captaincy, photo save, sticker collector), archived Bruno Christmas gift sketch, and CREATIVE_PATTERNS.md. Nearest pattern: 'Visual irony' + 'Repeated joke with escalation' (avoiding ball instead of chasing it). Completely distinct cast, location (daylight training pitch), physical mechanism (etiquette chicken game), and punchline.",
+  "duration_reason": "29.0 seconds fits squarely inside the 25-40s target window with zero padding.",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0,
+      "end_sec": 3,
+      "question": "Why are two Chelsea strikers running away from an open through ball?",
+      "change": "Ball enters between mannequins while both forwards throw hands up and creep further backwards checking their boots.",
+      "action": "Synchronized panic backward shuffle behind yellow mannequins as football rolls past center.",
+      "face": "Welbeck alert->nervous; João Pedro alert->nervous.",
+      "gaze": "Ball -> own boots/chalk line -> ball.",
+      "body": "Weight rocking backwards onto heels, palms raised defensively.",
+      "dialogue": "None.",
+      "pause": "No dead pause; constant backward creep establishes panic immediately.",
+      "emotion": "Comedic dread / hyper-caution.",
+      "camera": "Medium-wide 9:16 two-shot centered on mannequins and rolling ball, slight steady settle.",
+      "sound": "Light daylight birds ambience, crisp turf back-step scuffs, tiny brake squeak.",
+      "prop": "Football, yellow training mannequins, white chalk line.",
+      "transition": "Whip-flash cut to Stamford Bridge-tinted flashback cards.",
+      "retention": "Opens directly on moving football problem in frame 1; zero logos or title cards."
+    },
+    {
+      "scene_id": "S02",
+      "start_sec": 3,
+      "end_sec": 7,
+      "question": "What scared them offside?",
+      "change": "Card 1 stamps WELBECK 48' OFFSIDE!, card 2 flips and stamps JOÃO PEDRO 74' OFFSIDE! over 21 Dec 2026 badge.",
+      "action": "Rapid 2-beat tilted memory card slams with horizontal red VAR scanlines.",
+      "face": "Silhouette celebratory freeze frames under giant red OFFSIDE stamps.",
+      "gaze": "Forward match-celebration gaze frozen by red scanline.",
+      "body": "Tilted graphic card slap + tiny camera micro-shake on stamp.",
+      "dialogue": "Graphic stamps only: WELBECK 48', JOÃO PEDRO 74', OFFSIDE!, 21 DEC 2026 CHELSEA 0-2 VILLA.",
+      "pause": "0.15s visual read after each stamp before flipping.",
+      "emotion": "Traumatic flashback comedy.",
+      "camera": "Graphic insert filling center safe zone over blue stadium wash.",
+      "sound": "Whoosh in, VAR double-beep + stamp thud at 4.0s, flip, pitched VAR beep + heavier thud at 6.0s.",
+      "prop": "Two offside flashback cards, red scanline bars.",
+      "transition": "Snap-cut back to sunlit training pitch.",
+      "retention": "Compresses full factual match context into 4 punchy visual seconds."
+    },
+    {
+      "scene_id": "S03",
+      "start_sec": 7,
+      "end_sec": 13,
+      "question": "Who is finally going to make the run?",
+      "change": "Panic turns into absurd politeness as Danny waves João forward and João bows it right back.",
+      "action": "Danny sweeps arm in butler gesture (7.3-9.8s); João blinks, waves off, bows and points Danny forward (10.1-12.8s).",
+      "face": "Danny awkward->stiff polite grin; João suspicious->awkward nervous smile.",
+      "gaze": "Mutual eye contact with quick paranoid side-glances at the chalk line.",
+      "body": "Slight bow torso lean, heels strictly behind line, open palms.",
+      "dialogue": "Short caption lines: 'After you.' (7.5-9.6s), 'No, no — you!' (10.3-12.6s).",
+      "pause": "0.3s beat of silence (7.0-7.3s) before polite switch.",
+      "emotion": "Excessive mutual politeness masking paranoia.",
+      "camera": "Medium 9:16 two-shot keeping both faces large and both boots grounded on the line.",
+      "sound": "Cheeky plucked bassline enters softly after 0.3s silence; light fabric swooshes.",
+      "prop": "Mannequin line, chalk line.",
+      "transition": "Match cut as a second football enters bottom foreground.",
+      "retention": "Shifts rhythm from panic to deadpan etiquette; establishes both personalities."
+    },
+    {
+      "scene_id": "S04",
+      "start_sec": 13,
+      "end_sec": 20,
+      "question": "Will one of them crack and chase the ball?",
+      "change": "Both lunge slightly toward the rolling pass, catch each other moving, slam nose-to-nose brakes, then tiptoe backwards while the ball escapes.",
+      "action": "Forward lean anticipation -> hard brake freeze (14.8-15.6s) -> rigid synchronized backward tiptoe (16.0-20.0s).",
+      "face": "Alert -> shocked/nervous freeze (sweat drop pops 15.2s) -> suspicious/awkward glare sideways.",
+      "gaze": "Ball -> locked on teammate nose-to-nose -> sidelong glares -> departing ball.",
+      "body": "Sharp forward tilt into sudden upright freeze, knees slightly bent shuffling back.",
+      "dialogue": "None (pure silent physical comedy).",
+      "pause": "0.7s music-drop freeze nose-to-nose at 14.9-15.6s.",
+      "emotion": "Mutual distrust escalating to absurd paralysis.",
+      "camera": "Tighter two-shot zooming slightly on brake freeze, then slight pull/pan revealing ball escaping past mannequins (18.0-20.0s).",
+      "sound": "Soft turf ball roll, double brake skid, music hard-cuts on freeze, sneaky pizzicato tip-toe footsteps.",
+      "prop": "Rolling football, mannequin line, sweat drop accent.",
+      "transition": "Action cut following the ball into open goal area.",
+      "retention": "Classic rule-of-three escalation; visual silence beat heightens anticipation for the payoff."
+    },
+    {
+      "scene_id": "S05",
+      "start_sec": 20,
+      "end_sec": 25,
+      "question": "Wait — where did the unattended ball go?",
+      "change": "Ball calmly trickles into the empty practice net; whip-cut shows both strikers jaw-dropped as a cheeky ONSIDE ✓ parody stamp flashes.",
+      "action": "Ball rolls smoothly across empty box into net mesh ripple (20.0-22.4s); players freeze turning heads goal->each other (22.5-25.0s).",
+      "face": "Surprised -> shocked -> confused double-take.",
+      "gaze": "Locked on empty net -> whip-turn to teammate -> back to net.",
+      "body": "Turned toward goal, shoulders slumped, mouth open.",
+      "dialogue": "Comic stamp only: ONSIDE ✓ (clearly playful parody graphic).",
+      "pause": "0.45s dead silence after net swish (22.5-22.95s).",
+      "emotion": "Total disbelief.",
+      "camera": "Low tracking shot into empty practice goal (20.0-22.5s), then whip-cut to close reaction two-shot (22.5-25.0s).",
+      "sound": "Ball roll fades into soft net swish/plop (21.6s), 0.45s dead silence, tiny polite ding on ONSIDE ✓ (23.6s).",
+      "prop": "Practice goal with rippling white mesh, football, green ONSIDE ✓ stamp.",
+      "transition": "Clean cut to closer punchline framing.",
+      "retention": "Delivers the visual irony payoff cleanly without sound."
+    },
+    {
+      "scene_id": "S06",
+      "start_sec": 25,
+      "end_sec": 29,
+      "question": "How do they top that stunned silence?",
+      "change": "Danny proudly credits the ball and João solemnly applauds it.",
+      "action": "Danny lifts one finger pointing toward net (25.0-27.1s); João begins slow genuine applause (27.2-29.0s).",
+      "face": "Danny embarrassed->amused smirk; João shocked->amused respectful nod.",
+      "gaze": "Goal/ball -> brief approving nod to teammate -> goal.",
+      "body": "Danny relaxed point; João steady three-clap rhythm.",
+      "dialogue": "Short caption line: 'At least he's onside.' (25.2-27.1s).",
+      "pause": "0.2s beat before Danny delivers line, letting disbelief breathe.",
+      "emotion": "Deadpan resignation turned proud comedic admiration.",
+      "camera": "Close-medium two-shot framing both upper bodies and faces inside mobile safe zone.",
+      "sound": "Dry light tag sting, three isolated crisp hand claps (27.3s, 27.8s, 28.3s), warm short chord fade.",
+      "prop": "Football resting in net background bokeh.",
+      "transition": "Hold on admiring nod; crisp loopable exit back to S01 ball movement.",
+      "retention": "Rewards replay — viewer immediately notices how early the ball rolled past them in S01/S04."
+    }
+  ],
+  "jokes": [
+    {
+      "scene_id": "S06",
+      "setup": "S01-S04: Both strikers obsessively refuse to cross the mannequin line to avoid offside.",
+      "expectation": "Football fans expect a striker to sprint onto an open through ball.",
+      "anticipation": "S04 nose-to-nose freeze (14.8-15.6s) while the slow ball slips right between them.",
+      "reaction": "S05 0.45s dead silence stare as the ball gently nests in the empty net.",
+      "pause": "0.45s silent beat (22.5-22.95s) plus 0.2s beat before Danny speaks.",
+      "reveal": "Only the unattended football crosses into the goal — cheeky ONSIDE ✓ graphic.",
+      "punchline": "Danny points at the ball: 'At least he's onside.'",
+      "final_reaction": "João Pedro breaks into solemn, respectful slow applause (27.2-29.0s)."
+    }
+  ],
+  "weaknesses": [
+    {
+      "at": 4.0,
+      "problem": "Flashback cards risk looking like generic text graphics if silhouettes are too small on mobile.",
+      "fix": "Make WELBECK 48' and JOÃO PEDRO 74' large bold titles with full-height silhouette punch and thick red OFFSIDE! rubber-stamp tilt."
+    },
+    {
+      "at": 15.0,
+      "problem": "If the second through ball rolls off-frame before S05, viewers lose track of its path toward the goal.",
+      "fix": "Keep the bright white football visible in the lower center corridor as both players shuffle back, then cut cleanly on its forward vector."
+    },
+    {
+      "at": 23.6,
+      "problem": "The parody ONSIDE ✓ stamp must not confuse viewers into thinking a training drill has real VAR rulings.",
+      "fix": "Keep it playful, cartoonishly small over the goal corner, and paired with the tiny 'Fictional parody' badge and deadpan reaction."
+    }
+  ],
+  "scores": {
+    "hook": {
+      "points": 14,
+      "evidence": "0-3s opens immediately on two strikers retreating from an open through ball; readable in <0.5s without audio. -1 until likeness art is verified."
+    },
+    "clarity": {
+      "points": 10,
+      "evidence": "S01 panic -> S02 two dated OFFSIDE! cards -> S03 politeness -> S04 escape -> S05 net ripple -> S06 applause is crystal clear."
+    },
+    "relevance": {
+      "points": 9,
+      "evidence": "Directly tied to Chelsea 0-2 Aston Villa (21 Dec 2026) with Welbeck 48' and João Pedro 74' VAR offsides. -1 because 3 days old by 24 Dec."
+    },
+    "impact": {
+      "points": 13,
+      "evidence": "Mutual hyper-politeness replaces expected VAR rage; nose-to-nose freeze and slow applause sell dry British football humor."
+    },
+    "retention": {
+      "points": 13,
+      "evidence": "No dead air >0.7s, rhythmic beats changing every 2-4s, 29s runtime inside ideal 25-38s window."
+    },
+    "visual": {
+      "points": 9,
+      "evidence": "Chalk line, yellow mannequins, ball trajectory, sweat drop, and empty net play cleanly on mute. -1 pending animated foot-contact check."
+    },
+    "payoff": {
+      "points": 9,
+      "evidence": "Ball scoring unattended closes the etiquette setup cleanly with 'At least he's onside.' + slow applause callback."
+    },
+    "originality": {
+      "points": 9,
+      "evidence": "Distinct from prior batch and studio history; reframes VAR frustration as overly polite training etiquette."
+    },
+    "feasibility": {
+      "points": 4,
+      "evidence": "Single sunlit location, locked two-shot geometry, 2 leads, ~10-13 unique art assets per player if batched cleanly. -1 for pending user-supplied photos."
+    }
+  },
+  "mute": {
+    "who": "Two Chelsea forwards (#18 Danny Welbeck and #9 João Pedro) in blue/gold home kits.",
+    "situation": "Daylight training pitch with yellow mannequins and open practice goal.",
+    "conflict": "Both are terrified of crossing the offside line after seeing two giant red OFFSIDE! stamps on their names.",
+    "feeling": "Panic shifts to exaggerated polite nervousness, then shock, then deadpan pride.",
+    "change": "Their synchronized retreating lets an unattended football calmly roll into the empty goal.",
+    "ending": "Danny points proudly at the ball in the net while João Pedro gives it slow respectful applause."
+  },
+  "inventory": {
+    "registry": "Checked CHARACTER_REGISTRY.md and character_library.py lookup: zero approved entries for Danny Welbeck or João Pedro. Bruno Fernandes master (assets/characters/bruno_fernandes/master/front.png) serves strictly as style reference B.",
+    "expressions": "Needed (aligned whole heads or pose-locked full drawings): Welbeck (alert, nervous, awkward, amused, shocked, confused, embarrassed) and João Pedro (alert, nervous, suspicious, awkward, shocked, confused, amused).",
+    "poses": "Needed per player: stand_neutral, step_back (2-frame stride pair), gesture_after_you, hesitate_freeze, turn_to_goal, point (Welbeck), applaud (João Pedro, 2-frame clap pair).",
+    "backgrounds": "assets/backgrounds/ is currently empty. Need 1 overscanned vertical 9:16 daylight training pitch (grass, chalk line, distant trees/fence, subtle sky) + 1 blue stadium tint plate for S02 flashback cards.",
+    "props": "assets/props/ is currently empty. Need crisp football (rolling angles), yellow training mannequin row, practice goal + net (with ripple state), 2 OFFSIDE! flashback cards, sweat drop accent, ONSIDE check badge.",
+    "interactions": "Contact checks required for: boots planted/stepping on turf chalk line, ball-to-grass roll line, ball-to-net impact ripple, João Pedro hands meeting on clap frames. No tricky two-person handoff required.",
+    "hyperframes": "Local HyperFrames 0.10.67 + Chrome + FFmpeg 9.1 verified working (21/21 offline tests green).",
+    "missing_art": "USER_INPUT_REQUIRED: Relevant user-supplied reference photographs for Danny Welbeck and João Pedro (public-figure animation gate) before generating likeness masters/variants.",
+    "time": "Estimated 1-2 focused sessions after user supplies both reference photo sets and provider generation clears."
+  },
+  "share": {
+    "reaction": "Dry chuckle + instant recognition of VAR offside trauma.",
+    "surprise": "Instead of yelling at the referee, both strikers become painfully polite gentlemen.",
+    "relatable": "Every Sunday-league or Premier League fan has yelled at teammates hesitating on the offside line.",
+    "detail": "The tiny sweat drop + synchronized backward tiptoe + '48′' and '74′' real match minutes.",
+    "callback": "The slow respectful applause at the end echoes back to the opening retreat.",
+    "reward": "Rewatching shows how calmly the ball escapes while they stare nose-to-nose.",
+    "replay": "Short 29s runtime with crisp visual loop between empty goal and opening ball roll.",
+    "fan_share": "Send to the striker mate who refuses to make the first run."
+  },
+  "checks": {
+    "facts": true,
+    "opening": true,
+    "progression": true,
+    "payoff": true,
+    "original": true,
+    "honest": true,
+    "animatable": true,
+    "assets": true,
+    "concept": true,
+    "mute": true
+  },
+  "learning": {
+    "updated": "2026-12-24T10:43:55+00:00",
+    "experiments": [],
+    "evidence": []
+  }
+}

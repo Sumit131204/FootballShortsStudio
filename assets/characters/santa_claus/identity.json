@@ -1,0 +1,45 @@
+{
+  "character_id": "santa_claus",
+  "character_name": "Santa Claus",
+  "master": "assets/characters/santa_claus/master/front.png",
+  "role": "Santa Claus",
+  "status": "legacy",
+  "face_characteristics": "White curled beard and moustache, pink round nose, wire spectacles and smiling blue eyes",
+  "appearance_period": "Christmas 2026 fiction",
+  "hairstyle": "White curled beard and moustache, pink round nose, wire spectacles and smiling blue eyes",
+  "outfit": "Red fur-trimmed coat and cap",
+  "colour_palette": "Sample isolated master. Keep original warm ink and shading.",
+  "body_proportions": "Upper torso only. Full height and boots unavailable.",
+  "author": "FootballShortsStudio with ImageGen",
+  "license": "Original episode artwork for internal use",
+  "generation_prompt": "Single original hand-inked football cartoon bust. White curled beard and moustache, pink round nose, wire spectacles and smiling blue eyes. Red fur-trimmed coat and cap. Transparent background.",
+  "generation_method": "Crop from existing episode cast atlas",
+  "sources": [
+    "episodes/bruno-christmas-nightmare-001/art/cast.png"
+  ],
+  "research_date": null,
+  "expression_library": {
+    "jolly": "assets/characters/santa_claus/master/front.png"
+  },
+  "pose_library": {
+    "bust": "assets/characters/santa_claus/master/front.png"
+  },
+  "sequences": {},
+  "rig": {
+    "canvas": [
+      613,
+      989
+    ],
+    "source_crop": [
+      453,
+      0,
+      1066,
+      989
+    ],
+    "head_mode": "intact"
+  },
+  "quality": "Partial bust. No new expression accepted.",
+  "animation_readiness": "Position and rotation only",
+  "design_standard": "legacy",
+  "style_reference": false
+}

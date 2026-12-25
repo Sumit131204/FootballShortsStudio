@@ -1,0 +1,354 @@
+{
+  "id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+  "full_name": "Declan Rice",
+  "aliases": [],
+  "fictional": false,
+  "nationality": "England",
+  "clubs": [
+    "Arsenal"
+  ],
+  "role": "midfielder",
+  "birth_date": "",
+  "created": "2026-12-25T09:39:27+00:00",
+  "modified": "2026-12-25T10:10:08+00:00",
+  "active_master": "cc5bc892c6754f3cbf4c7c76df3cd8f9",
+  "history": [
+    {
+      "name": "Declan Rice",
+      "id": "9d8b02472b0c48c1b758194c56b67806",
+      "status": "V3_APPROVED",
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "4d917be2771947baae8357827ed3c61e",
+      "status": "V3_APPROVED",
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "cc5bc892c6754f3cbf4c7c76df3cd8f9",
+      "status": "V3_APPROVED",
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "616fb621ea4b4626aee9ad01c8195fa4",
+      "status": "V3_APPROVED",
+      "sha256": "229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "5e8b3872026647469457c3a885111043",
+      "status": "V3_APPROVED",
+      "sha256": "229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "22cae3a606db4ab4b7df023e9ddfdff9",
+      "status": "V3_APPROVED",
+      "sha256": "d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "6cea8086019e48fea4f08766bd29415c",
+      "status": "V3_APPROVED",
+      "sha256": "d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "c1992b105ea846b7be996be9ba7c3d71",
+      "status": "V3_APPROVED",
+      "sha256": "bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "7c406b9eb1e14038851d6fb175497a9d",
+      "status": "V3_APPROVED",
+      "sha256": "bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "5d6ef9eaa414475da06ae861e541b7b8",
+      "status": "V3_APPROVED",
+      "sha256": "89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:08+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "454dcd9ba80c4f70a8b92ac311dd949d",
+      "status": "V3_APPROVED",
+      "sha256": "89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "6f000048d30f4ae4a9c6342673fa05e1",
+      "status": "V3_APPROVED",
+      "sha256": "dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "07c49a6a55b34af6b9f008cc8ad41803",
+      "status": "V3_APPROVED",
+      "sha256": "dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "a6ac5ef083784eb48b589804245eb3a5",
+      "status": "V3_APPROVED",
+      "sha256": "09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "cb60ef9b06dd4f7a9b1f0a3b621bb02f",
+      "status": "V3_APPROVED",
+      "sha256": "09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "71a32cef241c4956bbde55e49a0db222",
+      "status": "V3_APPROVED",
+      "sha256": "bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    },
+    {
+      "name": "Declan Rice",
+      "id": "9fda74319ffe40a492a5d61145bcdd5b",
+      "status": "V3_APPROVED",
+      "sha256": "bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "reviewer": "User approval for private draft, Codex file inspection",
+      "visual_review": true,
+      "rights_checked": true,
+      "previous": "V3_CANDIDATE",
+      "at": "2026-12-25T10:03:09+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Declan Rice",
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3/source_references/1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131.png",
+      "version": "v3",
+      "kind": "reference",
+      "period": "2026-12",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "User attached codex-clipboard-6b6ebcf0-2eba-4b04-8801-270c253b762a.png to this episode for Step 4. Original publication rights unverified.",
+      "sha256": "1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131",
+      "created": "2026-12-25T09:39:27+00:00",
+      "id": "b42fe32b5ff74d23846edcb3bad1a3d3",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [
+    "both-feet-on-the-floor"
+  ],
+  "research": {
+    "identity": [
+      {
+        "finding": "Declan Rice · Arsenal midfielder",
+        "confidence": "high",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 1a34c478b27e"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "appearance": [
+      {
+        "finding": "Fair complexion, swept dark brown waves with lifted front, long chin, short brown beard and narrow eyes.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 1a34c478b27e"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": "Fair complexion, swept dark brown waves with lifted front, long chin, short brown beard and narrow eyes. Long neck, sloping shoulder line, tilted head and elbows close.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 1a34c478b27e"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "kit": [
+      {
+        "finding": "Red shirt with white shoulders and sleeves, dark red piping. White shorts, red socks with white band. Omit badges and advertising. Supplied top, proposed lower kit. Photo date unverified.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 1a34c478b27e"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ],
+    "personality": [
+      {
+        "finding": "Fictional reaction only. Left cheek pinches in as he bites it.",
+        "confidence": "medium",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+            "published": "2026-12-24",
+            "context": "Arsenal role and period context only. Individual visual observations from user portrait 1a34c478b27e"
+          }
+        ],
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "club": "Arsenal"
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "face": "Fair complexion, swept dark brown waves with lifted front, long chin, short brown beard and narrow eyes.",
+          "body": "Long neck, sloping shoulder line, tilted head and elbows close.",
+          "contrast": "Arteta has a flatter hairline and blockier stance.",
+          "lead": "Left cheek pinches in as he bites it.",
+          "reference": "assets/characters/incoming/declan_rice_reference.png",
+          "rights": "User supplied for internal animation work. No public photo licence assumed.",
+          "view": "three-quarter right",
+          "status": "candidate brief"
+        },
+        {
+          "date": "2026-12-25",
+          "episode": "both-feet-on-the-floor",
+          "revision": "02",
+          "direction": "One unruly lock, crooked head tilt and narrow shoulders. The cheek catches his smile.",
+          "user_feedback": "Retain likeness and introduce hand-drawn asymmetry from the 14 studies.",
+          "status": "Candidate only"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "arsenal-witnesses-dec25-2026"
+  ]
+}

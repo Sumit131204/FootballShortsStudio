@@ -1,0 +1,198 @@
+{
+  "loom": {
+    "study": "R01",
+    "inspect_seconds": [
+      3,
+      11
+    ],
+    "when": "A harmless space turns threatening",
+    "effects": "Begin with location detail. Let a low swell announce scale before contact. Use a dry single hit, then leave room for the response.",
+    "music": "Low pulsing strings only once the change in power is clear.",
+    "suggestions": [
+      "rumble",
+      "impact"
+    ]
+  },
+  "underdog": {
+    "study": "R02",
+    "inspect_seconds": [
+      18,
+      27
+    ],
+    "when": "A supposed weakness becomes an advantage",
+    "effects": "Keep the approach tense. Separate the strike from the later landing so distance becomes audible.",
+    "music": "Restrained low brass for doubt, then an original broad lift after the reversal. Clear the landing first.",
+    "suggestions": [
+      "impact",
+      "splash"
+    ]
+  },
+  "interruption": {
+    "study": "R03",
+    "inspect_seconds": [
+      5,
+      8
+    ],
+    "when": "Good news suddenly turns bad",
+    "effects": "A close click can end a busy room. Let the audience register the missing pulse before a new signal appears.",
+    "music": "Light agile plucks before the change. Cut them at the interruption. Wait for the face before choosing any return.",
+    "suggestions": [
+      "click",
+      "buzz"
+    ]
+  },
+  "contact": {
+    "study": "R04",
+    "inspect_seconds": [
+      11,
+      13
+    ],
+    "when": "A physical mistake has a consequence",
+    "effects": "Distinguish anticipation, contact and the later ruling. Only the actual contact gets the main transient.",
+    "music": "Playful light pulse between attempts. Duck it through contact. Resume only when a new action starts.",
+    "suggestions": [
+      "whoosh",
+      "impact"
+    ]
+  },
+  "memory": {
+    "study": "R05",
+    "inspect_seconds": [
+      21,
+      39
+    ],
+    "when": "Recognition gives way to a reunion",
+    "effects": "Lower the crowd when the visitor arrives. Carry one soft setting sound across the cut. Let the last gesture breathe.",
+    "music": "Warm restrained sustained tones for recognition. Widen gently during recollection and pare back for the return.",
+    "suggestions": [
+      "cloth",
+      "crowd"
+    ]
+  },
+  "contest": {
+    "study": "R06",
+    "inspect_seconds": [
+      8,
+      22
+    ],
+    "when": "Two opponents miss an outsider",
+    "effects": "Tie small knocks to the contested object. Give the unexpected arrival a different texture and direction.",
+    "music": "Widely spaced low notes with a light upper answer. Stop competing when the object changes hands.",
+    "suggestions": [
+      "knock",
+      "whoosh"
+    ]
+  },
+  "breakthrough": {
+    "study": "R07",
+    "inspect_seconds": [
+      12,
+      30
+    ],
+    "when": "A decisive play spreads through the crowd",
+    "effects": "Lead with boot contact and let the distant audience answer. Isolate one witness before the final swell.",
+    "music": "Move from light picking to a short original percussion lift after contact. Strip to a pulse for the witness.",
+    "suggestions": [
+      "kick",
+      "crowd"
+    ]
+  },
+  "chase": {
+    "study": "R08",
+    "inspect_seconds": [
+      7,
+      14
+    ],
+    "when": "A discovery triggers pursuit",
+    "effects": "Make the discovery legible with a break. Restart with the first planted step. Reduce detail when the runners become distant.",
+    "music": "Trade a light texture for brisk short strings as the run starts. Drop them if the action turns tender.",
+    "suggestions": [
+      "footstep",
+      "breath"
+    ]
+  },
+  "misfire": {
+    "study": "R09",
+    "inspect_seconds": [
+      3,
+      29
+    ],
+    "when": "A repeated fix creates a new failure",
+    "effects": "Introduce one exact object sound and reuse it. Replace it with an unmistakably different state when the fix fails.",
+    "music": "Start dry. Add a small rising texture only when the cost grows. Remove it for the changed signal.",
+    "suggestions": [
+      "click",
+      "buzz"
+    ]
+  },
+  "recurrence": {
+    "study": "R10",
+    "inspect_seconds": [
+      40,
+      45
+    ],
+    "when": "A nuisance returns despite escalating effort",
+    "effects": "Keep the signal consistent and change the room around it. Let the final attempt decay before the signal returns.",
+    "music": "Prefer scene ambience to a continuous bed. A brief bright original contrast can mark false safety.",
+    "suggestions": [
+      "footstep",
+      "crash"
+    ]
+  },
+  "reveal": {
+    "study": "R11",
+    "inspect_seconds": [
+      17.5,
+      20.75
+    ],
+    "when": "A message takes time to sink in",
+    "effects": "Reduce density while the viewer reads. Keep a small handling cue. Breath or reaction follows understanding.",
+    "music": "Buoyant light pulse before discovery. Thin it under the read, then give the response a clear lane.",
+    "suggestions": [
+      "paper",
+      "sob"
+    ]
+  },
+  "milestone": {
+    "study": "R12",
+    "inspect_seconds": [
+      7,
+      16
+    ],
+    "when": "A big achievement needs a sense of scale",
+    "effects": "Use one low approach sound. Change scale on the reveal. Keep subsequent accents tied to visible choices.",
+    "music": "An original spacious orchestral colour can enter after the reveal. Leave gaps for pointed gestures.",
+    "suggestions": [
+      "rumble",
+      "whoosh"
+    ]
+  },
+  "comeback": {
+    "study": "R13",
+    "inspect_seconds": [
+      3.8,
+      22
+    ],
+    "when": "An apparent defeat becomes a comeback",
+    "effects": "One weighty warning before the owner appears. Use a distinct travel cue across the acceleration. Let the loser own the ending.",
+    "music": "Sparse tension at first, then a broad low lift. End early enough to hear the losing reaction.",
+    "suggestions": [
+      "impact",
+      "engine"
+    ]
+  },
+  "alliance": {
+    "study": "R14",
+    "inspect_seconds": [
+      18.1,
+      36
+    ],
+    "when": "Two opponents realize they agree",
+    "effects": "Alternate the two answers. Make space at the shared glance. Let a single landing confirm the change.",
+    "music": "A spare pulse for rivalry. Withdraw at the glance. Short original brass lift only after agreement.",
+    "suggestions": [
+      "whoosh",
+      "landing"
+    ]
+  }
+}

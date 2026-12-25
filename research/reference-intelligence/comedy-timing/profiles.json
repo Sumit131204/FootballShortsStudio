@@ -1,0 +1,900 @@
+{
+  "R01": {
+    "mechanism": "scale",
+    "evidence": [
+      "ref-derby"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 3,
+        "intent": "Two backs share a shoulder line. #20 leans on #14"
+      },
+      {
+        "start": 3,
+        "end": 6.7,
+        "intent": "Pull back into orange negative space. A red silhouette develops behind them"
+      },
+      {
+        "start": 6.7,
+        "end": 11.63,
+        "intent": "The curled captive snake echoes the giant fist. Small heads turn toward a much bigger threat"
+      },
+      {
+        "start": 11.63,
+        "end": 15.9,
+        "intent": "A boot displaces #20 while #14 barely changes footing"
+      },
+      {
+        "start": 15.9,
+        "end": 21.9,
+        "intent": "A second red shirt joins the first. The giant grin stays fixed while the reduced figures claim the space"
+      },
+      {
+        "start": 21.9,
+        "end": 22.8,
+        "intent": "Fade"
+      }
+    ],
+    "principle": "Keep the shadow owner off the initial axis. Hold one elbow on the other shoulder until the power shift. Flames inflate the motion count."
+  },
+  "R02": {
+    "mechanism": "reversal",
+    "evidence": [
+      "ref-depleted"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 5.1,
+        "intent": "A flag assigns sides to a ship and port"
+      },
+      {
+        "start": 5.1,
+        "end": 12.13,
+        "intent": "Crutches and casts lower the defenders. A horned upside-down grin invades from high left"
+      },
+      {
+        "start": 12.13,
+        "end": 14.63,
+        "intent": "Quick returns through wounded groups test whether anyone can stand"
+      },
+      {
+        "start": 14.63,
+        "end": 17.07,
+        "intent": "Pull out to isolate a seated opponent at the gate"
+      },
+      {
+        "start": 17.07,
+        "end": 19.5,
+        "intent": "Tighten on a covered lap against blurred architecture"
+      },
+      {
+        "start": 19.5,
+        "end": 24.4,
+        "intent": "Cover drops, boots emerge and the captain towers above his chair. The intruder is caught bent over"
+      },
+      {
+        "start": 24.4,
+        "end": 26.9,
+        "intent": "A strike sends him clear of the scene"
+      },
+      {
+        "start": 26.9,
+        "end": 30.3,
+        "intent": "Splash resolves the opening geography"
+      },
+      {
+        "start": 30.3,
+        "end": 36.6,
+        "intent": "Widen to a second audience around the cup. Their laughter makes the defeat public"
+      },
+      {
+        "start": 36.6,
+        "end": 37.1,
+        "intent": "Black"
+      }
+    ],
+    "principle": "Split the blanket into front and rear shapes. Change torso length by replacing the seated drawing. The bent captive needs a new spine and hand occlusion."
+  },
+  "R03": {
+    "mechanism": "interruption",
+    "evidence": [
+      "ref-turnaround"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 5.17,
+        "intent": "Dance over piles of money beneath 0–2. A suited figure peeks over the mound"
+      },
+      {
+        "start": 5.17,
+        "end": 7.9,
+        "intent": "Blackout freezes the crowd as silhouettes"
+      },
+      {
+        "start": 7.9,
+        "end": 9.1,
+        "intent": "Only the screen can contradict them"
+      },
+      {
+        "start": 9.1,
+        "end": 11.07,
+        "intent": "3–2 relights a room full of stopped arms"
+      },
+      {
+        "start": 11.07,
+        "end": 11.37,
+        "intent": "First broad pose change. Knees separate and arms drop before the new screen image"
+      },
+      {
+        "start": 11.37,
+        "end": 13.23,
+        "intent": "Broadcast switches from numbers to a face. One neck telescopes as a hand goes slack"
+      },
+      {
+        "start": 13.23,
+        "end": 17.3,
+        "intent": "Thrown-back jaws, a kneeling body and a collapsed body have different thresholds"
+      },
+      {
+        "start": 17.3,
+        "end": 17.733,
+        "intent": "Fade"
+      }
+    ],
+    "principle": "Retain the same crowded frame. Test the scene with silhouettes only. Let one face react later than the group."
+  },
+  "R04": {
+    "mechanism": "impact",
+    "evidence": [
+      "ref-highboot"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 2.73,
+        "intent": "Suspended ball gives a common eye target"
+      },
+      {
+        "start": 2.73,
+        "end": 5.13,
+        "intent": "A second figure lifts clear of the collar"
+      },
+      {
+        "start": 5.13,
+        "end": 7.97,
+        "intent": "Arms extend while the opponent stays waiting"
+      },
+      {
+        "start": 7.97,
+        "end": 11.2,
+        "intent": "Reassembly promises normal play"
+      },
+      {
+        "start": 11.2,
+        "end": 13.37,
+        "intent": "Sole eclipses the face while the ball escapes. Teeth separate and the pupil pulls away"
+      },
+      {
+        "start": 13.37,
+        "end": 14.8,
+        "intent": "Card enters the edge while the kicking leg is still displayed"
+      },
+      {
+        "start": 14.8,
+        "end": 19.9,
+        "intent": "A lateral procession of handoffs turns the substitution into a relay"
+      },
+      {
+        "start": 19.9,
+        "end": 20.167,
+        "intent": "Cut"
+      }
+    ],
+    "principle": "Do not treat the removable identity as everyday rigging. Use a perspective sole and redraw the receiving cheek. Hold the sanction beside the pose."
+  },
+  "R05": {
+    "mechanism": "memory",
+    "evidence": [
+      "ref-farewell"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 4.5,
+        "intent": "Red mascot watches the far goal across a diagonal barrier"
+      },
+      {
+        "start": 4.5,
+        "end": 9,
+        "intent": "Repeated diving failures draw laughter"
+      },
+      {
+        "start": 9,
+        "end": 17.3,
+        "intent": "The increasingly helpless keeper stays small against the net"
+      },
+      {
+        "start": 17.3,
+        "end": 19.63,
+        "intent": "Foreground turns away from the net"
+      },
+      {
+        "start": 19.63,
+        "end": 24,
+        "intent": "Yellow sleeve arrives. Mascot tears, drooping horns and downturned lip counter the keeper’s patient half-smile"
+      },
+      {
+        "start": 24,
+        "end": 26.03,
+        "intent": "White wash to a save"
+      },
+      {
+        "start": 26.03,
+        "end": 27.63,
+        "intent": "Second angle changes kit and direction"
+      },
+      {
+        "start": 27.63,
+        "end": 29.67,
+        "intent": "Spread stance blocks a close effort"
+      },
+      {
+        "start": 29.67,
+        "end": 31.9,
+        "intent": "Long recovery across blue space"
+      },
+      {
+        "start": 31.9,
+        "end": 34.27,
+        "intent": "Many arms compress a career into one image"
+      },
+      {
+        "start": 34.27,
+        "end": 37.57,
+        "intent": "Cup lift supplies an emotional summit"
+      },
+      {
+        "start": 37.57,
+        "end": 39.33,
+        "intent": "Wash back to the identical barrier"
+      },
+      {
+        "start": 39.33,
+        "end": 42.7,
+        "intent": "Trident drops and a two-arm hug replaces watching"
+      },
+      {
+        "start": 42.7,
+        "end": 44.85,
+        "intent": "Colour drains while contact lasts"
+      },
+      {
+        "start": 44.85,
+        "end": 45.567,
+        "intent": "Black"
+      }
+    ],
+    "principle": "Keep the near face still enough to recognize. A hand across the shoulder and a discarded prop are more persuasive than another tear. Montage intervals are approximate."
+  },
+  "R06": {
+    "mechanism": "interruption",
+    "evidence": [
+      "ref-eagle"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 3.7,
+        "intent": "Broad bent coach approaches a seated pipe player"
+      },
+      {
+        "start": 3.7,
+        "end": 6.4,
+        "intent": "Fist and teeth compress over a basket"
+      },
+      {
+        "start": 6.4,
+        "end": 7.73,
+        "intent": "Pipe takes over the sound field"
+      },
+      {
+        "start": 7.73,
+        "end": 13,
+        "intent": "Snake interrupts the gap between faces"
+      },
+      {
+        "start": 13,
+        "end": 18.73,
+        "intent": "Side-to-side attraction delays the strike"
+      },
+      {
+        "start": 18.73,
+        "end": 20.73,
+        "intent": "Coach closes both hands high around the rising neck"
+      },
+      {
+        "start": 20.73,
+        "end": 22.4,
+        "intent": "Stretched capture appears to settle the duel"
+      },
+      {
+        "start": 22.4,
+        "end": 26.27,
+        "intent": "Eagle descends from the unused sky and changes ownership. Smaller player tips back"
+      },
+      {
+        "start": 26.27,
+        "end": 27.267,
+        "intent": "Fade"
+      }
+    ],
+    "principle": "Pin feet and basket. Keep the pipe aligned to the lip. Replace fingers across the snake at contact. Do not stretch the human elbows with the animal."
+  },
+  "R07": {
+    "mechanism": "echo",
+    "evidence": [
+      "ref-praise"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 4.6,
+        "intent": "Vegas sign frames two drooping players under a compact coach"
+      },
+      {
+        "start": 4.6,
+        "end": 5.03,
+        "intent": "Voice cues a missing third party"
+      },
+      {
+        "start": 5.03,
+        "end": 7.43,
+        "intent": "Cupped palm, compressed brow and open jaw arrive together"
+      },
+      {
+        "start": 7.43,
+        "end": 9.53,
+        "intent": "Wide arms enter above the bowed pair"
+      },
+      {
+        "start": 9.53,
+        "end": 12.33,
+        "intent": "Track a run against stripes"
+      },
+      {
+        "start": 12.33,
+        "end": 13.37,
+        "intent": "Straighten leg into a volley with a bright boot accent"
+      },
+      {
+        "start": 13.37,
+        "end": 19.5,
+        "intent": "Cut behind defenders as the shot travels"
+      },
+      {
+        "start": 19.5,
+        "end": 20.5,
+        "intent": "Goalkeeper reaches beyond the near post"
+      },
+      {
+        "start": 20.5,
+        "end": 22.67,
+        "intent": "White V fills the vertical frame"
+      },
+      {
+        "start": 22.67,
+        "end": 25.93,
+        "intent": "Suit and tiny spectator echo the pose"
+      },
+      {
+        "start": 25.93,
+        "end": 29.6,
+        "intent": "Coach turns toward the bench"
+      },
+      {
+        "start": 29.6,
+        "end": 33.4,
+        "intent": "Crest and monitor turn support into a vital sign"
+      },
+      {
+        "start": 33.4,
+        "end": 35.43,
+        "intent": "Coach carries an angular support"
+      },
+      {
+        "start": 35.43,
+        "end": 44.6,
+        "intent": "Widen until player, team and support fit together. The held V becomes structural"
+      },
+      {
+        "start": 44.6,
+        "end": 45.133,
+        "intent": "Black"
+      }
+    ],
+    "principle": "Retain the fingertip span as shot sizes change. Check plant, passing knee and toe clearance on the run. Witnesses repeat the pose at another scale."
+  },
+  "R08": {
+    "mechanism": "scale",
+    "evidence": [
+      "ref-cabinet"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 5.83,
+        "intent": "A packed celebration hides a quiet witness at the window"
+      },
+      {
+        "start": 5.83,
+        "end": 7.2,
+        "intent": "Tall cabinet interrupts from the right"
+      },
+      {
+        "start": 7.2,
+        "end": 10.47,
+        "intent": "Cobwebs occupy the prize space beside a stern official"
+      },
+      {
+        "start": 10.47,
+        "end": 12.4,
+        "intent": "Return to an accusing arm"
+      },
+      {
+        "start": 12.4,
+        "end": 14.23,
+        "intent": "White shirts launch together"
+      },
+      {
+        "start": 14.23,
+        "end": 17.67,
+        "intent": "A line of pumping legs breaks the indoor stillness"
+      },
+      {
+        "start": 17.67,
+        "end": 20,
+        "intent": "Enormous barren space reduces the pursuit to specks"
+      },
+      {
+        "start": 20,
+        "end": 22.87,
+        "intent": "An embrace below changes the apparent destination"
+      },
+      {
+        "start": 22.87,
+        "end": 26.6,
+        "intent": "A second group occupies the reverse side. Read as rival commentary, identities uncertain"
+      },
+      {
+        "start": 26.6,
+        "end": 27.067,
+        "intent": "Fade"
+      }
+    ],
+    "principle": "Make the empty shelf brighter than the small witnesses. Preserve the direction of travel across the cut. Do not assign an exact location from colour alone."
+  },
+  "R09": {
+    "mechanism": "reversal",
+    "evidence": [
+      "ref-bench"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 3.03,
+        "intent": "Crest patient and monitor define the task"
+      },
+      {
+        "start": 3.03,
+        "end": 6.7,
+        "intent": "Paddles hit and recoil"
+      },
+      {
+        "start": 6.7,
+        "end": 10.7,
+        "intent": "Rhythm appears restored"
+      },
+      {
+        "start": 10.7,
+        "end": 12.4,
+        "intent": "Attention turns beyond frame"
+      },
+      {
+        "start": 12.4,
+        "end": 17.03,
+        "intent": "Slide to a laughing player and worried official in the next bed"
+      },
+      {
+        "start": 17.03,
+        "end": 18.8,
+        "intent": "Return proves the beds share space"
+      },
+      {
+        "start": 18.8,
+        "end": 23.53,
+        "intent": "Coach redirects the remedy"
+      },
+      {
+        "start": 23.53,
+        "end": 26.67,
+        "intent": "Both arms extend into the new contact"
+      },
+      {
+        "start": 26.67,
+        "end": 29.03,
+        "intent": "The grin persists"
+      },
+      {
+        "start": 29.03,
+        "end": 33.87,
+        "intent": "Reverse to the first patient’s flat trace"
+      },
+      {
+        "start": 33.87,
+        "end": 40.15,
+        "intent": "A Chelsea-clad TV viewer smiles with closed eyes. An outside observer owns the ending"
+      },
+      {
+        "start": 40.15,
+        "end": 40.7,
+        "intent": "Black"
+      }
+    ],
+    "principle": "Make one cable continuous across the pan. Reuse the same gesture in a changed context. The last observer is plausibly Alonso. The cartoon supplies no causal sporting evidence."
+  },
+  "R10": {
+    "mechanism": "echo",
+    "evidence": [
+      "clasico",
+      "madrid"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 2.07,
+        "intent": "Remote and clock establish control"
+      },
+      {
+        "start": 2.07,
+        "end": 4.17,
+        "intent": "First screen switch"
+      },
+      {
+        "start": 4.17,
+        "end": 5.87,
+        "intent": "Some companions open into distress. Mbappé still faces the picture"
+      },
+      {
+        "start": 5.87,
+        "end": 7.87,
+        "intent": "Mbappé finally pivots back into the howl while the remote wrist stays extended"
+      },
+      {
+        "start": 7.87,
+        "end": 12.47,
+        "intent": "Night caps, floor sleeper and blanket reset attention"
+      },
+      {
+        "start": 12.47,
+        "end": 14.83,
+        "intent": "Cold screen wakes the group"
+      },
+      {
+        "start": 14.83,
+        "end": 19.27,
+        "intent": "Different heads lift at different rates"
+      },
+      {
+        "start": 19.27,
+        "end": 24.07,
+        "intent": "Toast and slippers make ordinary breakfast feel safe"
+      },
+      {
+        "start": 24.07,
+        "end": 30.83,
+        "intent": "Recurring screen interrupts the table"
+      },
+      {
+        "start": 30.83,
+        "end": 35.3,
+        "intent": "Sweaters and covered screen imply protection after a larger time skip"
+      },
+      {
+        "start": 35.3,
+        "end": 37,
+        "intent": "A pull exposes the same information"
+      },
+      {
+        "start": 37,
+        "end": 39.73,
+        "intent": "Necks tip back around the pointing arm"
+      },
+      {
+        "start": 39.73,
+        "end": 42.7,
+        "intent": "A single carrier tries a physical remedy"
+      },
+      {
+        "start": 42.7,
+        "end": 45.67,
+        "intent": "Empty hands project through release"
+      },
+      {
+        "start": 45.67,
+        "end": 47.8,
+        "intent": "High reverse through sill suspends the answer"
+      },
+      {
+        "start": 47.8,
+        "end": 49.37,
+        "intent": "Picture and call survive"
+      },
+      {
+        "start": 49.37,
+        "end": 53.3,
+        "intent": "Four radiating profiles turn the failure into a shared reaction"
+      },
+      {
+        "start": 53.3,
+        "end": 55.1,
+        "intent": "Dim capture tail"
+      }
+    ],
+    "principle": "Keep the irritant invariant. Each reset spends more effort on prevention and shortens the audience’s uncertainty. Delay the consequence after the most costly remedy. Vary witness tolerance. Do not reuse television, household route or throw."
+  },
+  "R11": {
+    "mechanism": "delay",
+    "evidence": [
+      "strand",
+      "drop",
+      "united",
+      "ensemble",
+      "portraits"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 5.37,
+        "intent": "Downward badge scan with cup at top"
+      },
+      {
+        "start": 5.37,
+        "end": 8.63,
+        "intent": "Profiles funnel the eye toward rank 20"
+      },
+      {
+        "start": 8.63,
+        "end": 14.1,
+        "intent": "Widen into giant soles and conflicting smiles"
+      },
+      {
+        "start": 14.1,
+        "end": 17.5,
+        "intent": "Soft background isolates a curly obstruction reaching into red bag"
+      },
+      {
+        "start": 17.5,
+        "end": 19.27,
+        "intent": "Paper covers giver"
+      },
+      {
+        "start": 19.27,
+        "end": 20.73,
+        "intent": "Turn the rectangle toward us"
+      },
+      {
+        "start": 20.73,
+        "end": 24.77,
+        "intent": "Mouth and cry supply delayed understanding"
+      },
+      {
+        "start": 24.77,
+        "end": 29.4,
+        "intent": "Wide group laughs at the private defeat"
+      },
+      {
+        "start": 29.4,
+        "end": 31.933,
+        "intent": "Replay at 29.83"
+      }
+    ],
+    "principle": "Hair hides the face until the joke needs it. Let thumb overlap pale paper. An effect tail can create anticipation without digital silence. The ranking is fictional."
+  },
+  "R12": {
+    "mechanism": "scale",
+    "evidence": [
+      "cup",
+      "greens",
+      "siu"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 3.77,
+        "intent": "Inverted pair decorate a palm"
+      },
+      {
+        "start": 3.77,
+        "end": 7.7,
+        "intent": "Light falls and a mass approaches"
+      },
+      {
+        "start": 7.7,
+        "end": 9.9,
+        "intent": "Giant shoulders exceed trunk width"
+      },
+      {
+        "start": 9.9,
+        "end": 12.13,
+        "intent": "Two pursed profiles bend and clear foreground"
+      },
+      {
+        "start": 12.13,
+        "end": 13.97,
+        "intent": "Cut to a purple trophy hall"
+      },
+      {
+        "start": 13.97,
+        "end": 16.4,
+        "intent": "Bent knee passes a planted foot beneath a level cup"
+      },
+      {
+        "start": 16.4,
+        "end": 20.9,
+        "intent": "Stop and point at numbers"
+      },
+      {
+        "start": 20.9,
+        "end": 22.25,
+        "intent": "Resume gait"
+      },
+      {
+        "start": 22.25,
+        "end": 25.267,
+        "intent": "Opening returns at 22.37"
+      }
+    ],
+    "principle": "Draw the bend as a new view. Leading chin, pursed lip and supporting neck must change together. Check the short companion’s lower eye line. Numbers are graphic claims requiring their own sources."
+  },
+  "R13": {
+    "mechanism": "scale",
+    "evidence": [
+      "ref-london"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 3.8,
+        "intent": "Mourners surround a crest-marked box"
+      },
+      {
+        "start": 3.8,
+        "end": 9.37,
+        "intent": "Lid moves before the spectators separate"
+      },
+      {
+        "start": 9.37,
+        "end": 12,
+        "intent": "Huge hand intrudes"
+      },
+      {
+        "start": 12,
+        "end": 15.33,
+        "intent": "Small manager recoils as another figure lifts"
+      },
+      {
+        "start": 15.33,
+        "end": 21.43,
+        "intent": "Pull back to crest-headed giant holding the miniature"
+      },
+      {
+        "start": 21.43,
+        "end": 27.4,
+        "intent": "Moving chase competes with scooter speed"
+      },
+      {
+        "start": 27.4,
+        "end": 31.77,
+        "intent": "Crutch, bandage and curls supply quick secondary silhouettes"
+      },
+      {
+        "start": 31.77,
+        "end": 37,
+        "intent": "Throne beside a cup reduces challenger to floor level"
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "intent": "Distress outlasts action"
+      },
+      {
+        "start": 40,
+        "end": 40.167,
+        "intent": "Cut"
+      }
+    ],
+    "principle": "Offer a near-plane intrusion before disclosing its owner. Lock thumb overlap despite the camera pullback. The cup is a status symbol, not the match prize."
+  },
+  "R14": {
+    "mechanism": "interruption",
+    "evidence": [
+      "ref-provocation"
+    ],
+    "beats": [
+      {
+        "start": 0,
+        "end": 4,
+        "intent": "Two benches and unequal legs establish opposition"
+      },
+      {
+        "start": 4,
+        "end": 6.7,
+        "intent": "Trophy appears above one claim"
+      },
+      {
+        "start": 6.7,
+        "end": 9.37,
+        "intent": "A competing award answers"
+      },
+      {
+        "start": 9.37,
+        "end": 12,
+        "intent": "Badges and pointing fingers trade turns"
+      },
+      {
+        "start": 12,
+        "end": 15.8,
+        "intent": "Labels keep the dispute going"
+      },
+      {
+        "start": 15.8,
+        "end": 19,
+        "intent": "Green #5 enters above the gap"
+      },
+      {
+        "start": 19,
+        "end": 21.37,
+        "intent": "Two opposed noses meet before attention shifts"
+      },
+      {
+        "start": 21.37,
+        "end": 22.77,
+        "intent": "The rivals break the face-off and look up together"
+      },
+      {
+        "start": 22.77,
+        "end": 27.23,
+        "intent": "An abrupt alliance begins a slapstick sequence"
+      },
+      {
+        "start": 27.23,
+        "end": 31.9,
+        "intent": "New low poses reverse relative height"
+      },
+      {
+        "start": 31.9,
+        "end": 33.2,
+        "intent": "The pair pauses above a prone figure"
+      },
+      {
+        "start": 33.2,
+        "end": 36.2,
+        "intent": "Simultaneous lifted legs suspend both silhouettes"
+      },
+      {
+        "start": 36.2,
+        "end": 41.7,
+        "intent": "Landing recreates the seated opening with one shared support"
+      },
+      {
+        "start": 41.7,
+        "end": 42.1,
+        "intent": "Cut"
+      }
+    ],
+    "principle": "Measure each eye target against the other nose before redirecting both. Use separate seated, airborne and weight-bearing shapes. Shared orientation explains the alliance even without labels."
+  }
+}

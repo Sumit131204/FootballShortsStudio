@@ -1,0 +1,5996 @@
+{
+  "assets": [
+    {
+      "id": "bucket_pair",
+      "name": "bucket pair",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/bucket_pair.png",
+      "expected_path": "assets/props/dugout_team_v3/bucket_pair.png",
+      "sha256": "e4dc5bcea48b8ddfa19ef1d8fa6197cca52178855ea6cde3a67d72d07bc871a5",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/bucket_pair.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          590,
+          674
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "seat": [
+          423,
+          439
+        ],
+        "neighbor": [
+          135,
+          439
+        ],
+        "base": [
+          401,
+          661
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka",
+      "name": "bukayo saka",
+      "category": "master",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "sha256": "1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka_source"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          218,
+          404
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_10",
+      "name": "bukayo saka look 10",
+      "category": "expression",
+      "scenes": [
+        "S01",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png",
+      "sha256": "7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          506,
+          587
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_11",
+      "name": "bukayo saka look 11",
+      "category": "expression",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png",
+      "sha256": "a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          345,
+          605
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_12",
+      "name": "bukayo saka look 12",
+      "category": "expression",
+      "scenes": [
+        "S04",
+        "S05"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png",
+      "sha256": "a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          324,
+          608
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_13",
+      "name": "bukayo saka look 13",
+      "category": "expression",
+      "scenes": [
+        "S03",
+        "S04"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png",
+      "sha256": "ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          297,
+          613
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_2",
+      "name": "bukayo saka look 2",
+      "category": "expression",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png",
+      "sha256": "4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          284,
+          393
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_3",
+      "name": "bukayo saka look 3",
+      "category": "expression",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png",
+      "sha256": "dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          225,
+          394
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_5",
+      "name": "bukayo saka look 5",
+      "category": "expression",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png",
+      "sha256": "734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          381,
+          386
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_6",
+      "name": "bukayo saka look 6",
+      "category": "expression",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "sha256": "1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          218,
+          404
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_7",
+      "name": "bukayo saka look 7",
+      "category": "expression",
+      "scenes": [
+        "S02",
+        "S06"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png",
+      "sha256": "54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          215,
+          405
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_8",
+      "name": "bukayo saka look 8",
+      "category": "expression",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png",
+      "sha256": "7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          222,
+          406
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_look_9",
+      "name": "bukayo saka look 9",
+      "category": "expression",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png",
+      "sha256": "42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          216,
+          382
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_10",
+      "name": "bukayo saka pose 10",
+      "category": "pose",
+      "scenes": [
+        "S01",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png",
+      "sha256": "7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          506,
+          587
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_11",
+      "name": "bukayo saka pose 11",
+      "category": "pose",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png",
+      "sha256": "a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          345,
+          605
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_12",
+      "name": "bukayo saka pose 12",
+      "category": "pose",
+      "scenes": [
+        "S04",
+        "S05"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png",
+      "sha256": "a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          324,
+          608
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_13",
+      "name": "bukayo saka pose 13",
+      "category": "pose",
+      "scenes": [
+        "S03",
+        "S04"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png",
+      "sha256": "ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          297,
+          613
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_2",
+      "name": "bukayo saka pose 2",
+      "category": "pose",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png",
+      "sha256": "4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          284,
+          393
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_3",
+      "name": "bukayo saka pose 3",
+      "category": "pose",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png",
+      "sha256": "dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          225,
+          394
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_5",
+      "name": "bukayo saka pose 5",
+      "category": "pose",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png",
+      "sha256": "734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          381,
+          386
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_6",
+      "name": "bukayo saka pose 6",
+      "category": "pose",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "sha256": "1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          218,
+          404
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_7",
+      "name": "bukayo saka pose 7",
+      "category": "pose",
+      "scenes": [
+        "S02",
+        "S06"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png",
+      "sha256": "54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          215,
+          405
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_8",
+      "name": "bukayo saka pose 8",
+      "category": "pose",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png",
+      "sha256": "7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          222,
+          406
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_pose_9",
+      "name": "bukayo saka pose 9",
+      "category": "pose",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png",
+      "sha256": "42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          216,
+          382
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Bukayo Saka",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "bukayo_saka_source",
+      "name": "bukayo saka source",
+      "category": "reference",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3/source_references/5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c.png",
+      "expected_path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3/source_references/5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c.png",
+      "sha256": "5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c",
+      "author": "User supplied, photographer unverified",
+      "source": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3/source_references/5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c.png",
+      "license": "Internal animation reference supplied by user. Original photo excluded from export.",
+      "attribution": "Review before public use",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          225,
+          225
+        ],
+        "alpha": [
+          255,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_blink",
+      "name": "comic blink",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_blink.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_blink.wav",
+      "sha256": "9aa53ecb36a6c9639ab87842294a7c5c3c703348463b4c8465cbdf5308e454d4",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.2
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_brake",
+      "name": "comic brake",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_brake.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_brake.wav",
+      "sha256": "48c4edd3c3e78c8aa0e66130defc7b347edabb2b68b3de138350f4a59fe9d5d0",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.233333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_gulp",
+      "name": "comic gulp",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_gulp.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_gulp.wav",
+      "sha256": "432741261cdaba4f5a5886b5cb0f3fc70d7a4ea5d1787123fa8e9283c93414b2",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.433333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_idea",
+      "name": "comic idea",
+      "category": "audio",
+      "scenes": [
+        "S03"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_idea.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_idea.wav",
+      "sha256": "74fb8e3b7372344becc4629385d2cca8ea96be39754d29716dcfadea583ca633",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.866667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_look",
+      "name": "comic look",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_look.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_look.wav",
+      "sha256": "8b9c496e49789489fe45b0f4b4206ca467d65f7a598068a7d41afffc6e5c4290",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.3
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_pluck",
+      "name": "comic pluck",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_pluck.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_pluck.wav",
+      "sha256": "24dc1f2b9d8f13cfae316141a326b4aa93a1e06291dc89a7f1b5d994d35b1533",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.366667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_point",
+      "name": "comic point",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_point.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_point.wav",
+      "sha256": "02dc5f5f150d97b0e743e1bce4cb7ea1447ed559c34bd6ba97064e851af858e4",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.333333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_pulse",
+      "name": "comic pulse",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_pulse.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_pulse.wav",
+      "sha256": "06ced474443cbf5832234bde8f0cdc7cb88427843741ba936e3cceb596d30893",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.4
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_slip",
+      "name": "comic slip",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_slip.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_slip.wav",
+      "sha256": "f08778f3cfe0f84f83eb2eb9d9c2b5988903518685e50f4f28df70e72c377a52",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.666667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_squeak",
+      "name": "comic squeak",
+      "category": "audio",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/sound-effects/bill_pilot/1013.wav",
+      "expected_path": "assets/sound-effects/bill_pilot/1013.wav",
+      "sha256": "508e9476fedec4d8f11126aa92929cafb19e53f00ee6faabc84484db13ea0e46",
+      "author": "Mixkit, individual unlisted",
+      "source": "https://mixkit.co/free-sound-effects/squeak/",
+      "license": "Mixkit Sound Effects Free License",
+      "attribution": "Mixkit - Rubber fast squeak",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 1.651066
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_turn",
+      "name": "comic turn",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_turn.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_turn.wav",
+      "sha256": "36f2cfcd9f12f8c3e68529bdae62174c00e248054e00ce60ff15dc0269231b9f",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.5
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_wobble",
+      "name": "comic wobble",
+      "category": "audio",
+      "scenes": [
+        "S07"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_wobble.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_wobble.wav",
+      "sha256": "94eea1e49eba96019d412b4bf0240e7678949a49cf946c0db3eb97b49188e4f2",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.933333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "comic_zip",
+      "name": "comic zip",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_zip.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/comic_zip.wav",
+      "sha256": "28b8c5befcfd9bbb7e7fc14e4208d2aedc399f7cb4106e93b95c01dcd89deeb1",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.666667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "contact_s01",
+      "name": "contact s01",
+      "category": "interaction",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S01.mp4",
+      "expected_path": "episodes/both-feet-on-the-floor/renders/contact_S01.mp4",
+      "sha256": "f0a9d78288077c6c217c7562d84b7c28f99f2873f6a87f7265b3a2c708e05b0e",
+      "author": "FootballShortsStudio",
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ],
+      "technical": true,
+      "metadata": {
+        "seconds": 1.066667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "contact_s02",
+      "name": "contact s02",
+      "category": "interaction",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S02.mp4",
+      "expected_path": "episodes/both-feet-on-the-floor/renders/contact_S02.mp4",
+      "sha256": "b63383bce46c4456182d8dbb53bcf86dae6761a5d387d7983ca49be462b5ab74",
+      "author": "FootballShortsStudio",
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ],
+      "technical": true,
+      "metadata": {
+        "seconds": 2.933333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "contact_s03",
+      "name": "contact s03",
+      "category": "interaction",
+      "scenes": [
+        "S03"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S03.mp4",
+      "expected_path": "episodes/both-feet-on-the-floor/renders/contact_S03.mp4",
+      "sha256": "f0077f0be00b5054b04a7999de046bfb6fd51625046492b03008921cc8101c7a",
+      "author": "FootballShortsStudio",
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ],
+      "technical": true,
+      "metadata": {
+        "seconds": 2.1
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "contact_s04",
+      "name": "contact s04",
+      "category": "interaction",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S04.mp4",
+      "expected_path": "episodes/both-feet-on-the-floor/renders/contact_S04.mp4",
+      "sha256": "d646e008a89c95add868ec387fee31d61c52950bc23fd2974498b8025f20dad1",
+      "author": "FootballShortsStudio",
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ],
+      "technical": true,
+      "metadata": {
+        "seconds": 2.866667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "contact_s05",
+      "name": "contact s05",
+      "category": "interaction",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S05.mp4",
+      "expected_path": "episodes/both-feet-on-the-floor/renders/contact_S05.mp4",
+      "sha256": "26a1cf65b049c42a52308a1cc7c319c95320f913cbe2bd005abbd55362855911",
+      "author": "FootballShortsStudio",
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ],
+      "technical": true,
+      "metadata": {
+        "seconds": 2.833333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "contact_s06",
+      "name": "contact s06",
+      "category": "interaction",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S06.mp4",
+      "expected_path": "episodes/both-feet-on-the-floor/renders/contact_S06.mp4",
+      "sha256": "027694fb7955377f728c569508ad9d34805fec4cfe54394e513a4e863e8d0aa2",
+      "author": "FootballShortsStudio",
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ],
+      "technical": true,
+      "metadata": {
+        "seconds": 2.233333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "contact_s07",
+      "name": "contact s07",
+      "category": "interaction",
+      "scenes": [
+        "S07"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S07.mp4",
+      "expected_path": "episodes/both-feet-on-the-floor/renders/contact_S07.mp4",
+      "sha256": "f8f40fbe87aa3d3ff47f65760df6c259ccc1342a193420202fc07a66152282d3",
+      "author": "FootballShortsStudio",
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ],
+      "technical": true,
+      "metadata": {
+        "seconds": 3.1
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "cushion_edge",
+      "name": "cushion edge",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/cushion_edge.png",
+      "expected_path": "assets/props/dugout_team_v3/cushion_edge.png",
+      "sha256": "ed99faa58afd447a58f8c3afa8a97530cd1485d101daf37761c66ae9b8c5c971",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/cushion_edge.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          590,
+          674
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "tap": [
+          239,
+          463
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice",
+      "name": "declan rice",
+      "category": "master",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice_source"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          248,
+          399
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_look_1",
+      "name": "declan rice look 1",
+      "category": "expression",
+      "scenes": [
+        "S01",
+        "S02"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          248,
+          399
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_look_2",
+      "name": "declan rice look 2",
+      "category": "expression",
+      "scenes": [
+        "S02",
+        "S03"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png",
+      "sha256": "229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          266,
+          382
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_look_3",
+      "name": "declan rice look 3",
+      "category": "expression",
+      "scenes": [
+        "S03",
+        "S04"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png",
+      "sha256": "d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          286,
+          368
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_look_4",
+      "name": "declan rice look 4",
+      "category": "expression",
+      "scenes": [
+        "S04",
+        "S06"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png",
+      "sha256": "bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          265,
+          386
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_look_5",
+      "name": "declan rice look 5",
+      "category": "expression",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png",
+      "sha256": "89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          252,
+          388
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_look_6",
+      "name": "declan rice look 6",
+      "category": "expression",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png",
+      "sha256": "dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          250,
+          405
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_look_7",
+      "name": "declan rice look 7",
+      "category": "expression",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png",
+      "sha256": "09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          242,
+          419
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_look_8",
+      "name": "declan rice look 8",
+      "category": "expression",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png",
+      "sha256": "bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          252,
+          402
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_pose_1",
+      "name": "declan rice pose 1",
+      "category": "pose",
+      "scenes": [
+        "S01",
+        "S02"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          248,
+          399
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_pose_2",
+      "name": "declan rice pose 2",
+      "category": "pose",
+      "scenes": [
+        "S02",
+        "S03"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png",
+      "sha256": "229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          266,
+          382
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_pose_3",
+      "name": "declan rice pose 3",
+      "category": "pose",
+      "scenes": [
+        "S03",
+        "S04"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png",
+      "sha256": "d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          286,
+          368
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_pose_4",
+      "name": "declan rice pose 4",
+      "category": "pose",
+      "scenes": [
+        "S04",
+        "S06"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png",
+      "sha256": "bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          265,
+          386
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_pose_5",
+      "name": "declan rice pose 5",
+      "category": "pose",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png",
+      "sha256": "89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          252,
+          388
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_pose_6",
+      "name": "declan rice pose 6",
+      "category": "pose",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png",
+      "sha256": "dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          250,
+          405
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_pose_7",
+      "name": "declan rice pose 7",
+      "category": "pose",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png",
+      "sha256": "09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          242,
+          419
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_pose_8",
+      "name": "declan rice pose 8",
+      "category": "pose",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png",
+      "sha256": "bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "declan_rice"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          252,
+          402
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Declan Rice",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "declan_rice_source",
+      "name": "declan rice source",
+      "category": "reference",
+      "scenes": [
+        "S01",
+        "S02",
+        "S04",
+        "S06",
+        "S07",
+        "S03"
+      ],
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3/source_references/1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131.png",
+      "expected_path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3/source_references/1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131.png",
+      "sha256": "1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131",
+      "author": "User supplied, photographer unverified",
+      "source": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3/source_references/1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131.png",
+      "license": "Internal animation reference supplied by user. Original photo excluded from export.",
+      "attribution": "Review before public use",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          447,
+          447
+        ],
+        "alpha": [
+          255,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "dugout_shell",
+      "name": "dugout shell",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/dugout_shell.png",
+      "expected_path": "assets/props/dugout_team_v3/dugout_shell.png",
+      "sha256": "16af95b5b25ed52fdd24c8d963378b8c7c4b8613f60be42063ab0c3f8406d393",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/dugout_shell.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1296,
+          2304
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_1922",
+      "name": "fx 1922",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/sound-effects/ronaldo_pele/1922.wav",
+      "expected_path": "assets/sound-effects/ronaldo_pele/1922.wav",
+      "sha256": "2050df8162220a7441a65ba80a2722255278eddca24ae3c4ca84a290c880df0e",
+      "author": "Mixkit, individual unlisted",
+      "source": "https://mixkit.co/free-sound-effects/footsteps/",
+      "license": "Mixkit Sound Effects Free License",
+      "attribution": "Mixkit - Heavy grass step",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.656984
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_2108",
+      "name": "fx 2108",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/sound-effects/ronaldo_pele/2108.wav",
+      "expected_path": "assets/sound-effects/ronaldo_pele/2108.wav",
+      "sha256": "ab761dc7126ca1f0425dbd1b0cea3ccbab71ff156602d0a6953a140b8c55f659",
+      "author": "Mixkit, individual unlisted",
+      "source": "https://mixkit.co/free-sound-effects/soccer/",
+      "license": "Mixkit Sound Effects Free License",
+      "attribution": "Mixkit - Soccer ball quick kick",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.929977
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_away",
+      "name": "fx away",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_away.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_away.wav",
+      "sha256": "a4172114fb30d904845b252fe2c04500e6783314cfa3b88c88cc7e3d10b11696",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.866667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_close",
+      "name": "fx close",
+      "category": "audio",
+      "scenes": [
+        "S07"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_close.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_close.wav",
+      "sha256": "a7ce5ed0652cdea0371ec3a5559175f84d9be078f38fa079ab365461e6756b5d",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.933333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_pivot",
+      "name": "fx pivot",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_pivot.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_pivot.wav",
+      "sha256": "48a8af4cce4e83708fb8077cc24b14f35d82f1eb77f4bb4a92dfda932054a11a",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.566667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_roll",
+      "name": "fx roll",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_roll.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_roll.wav",
+      "sha256": "af21948f7a79d438a4d329deb076cce6ed38b86d5e4e4fbcc3502328f39ff626",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.4
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_sleeve",
+      "name": "fx sleeve",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_sleeve.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_sleeve.wav",
+      "sha256": "115ae10ec45619dace2495d870267a42b6c54b9e200f4e447c0c315fb2475bb2",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.4
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_stand",
+      "name": "fx stand",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_stand.wav",
+      "sha256": "f7c815c08ceef500b6070857775a36b2641236178a8013e1c234f096d570fd16",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 3.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_stand2",
+      "name": "fx stand2",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand2.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_stand2.wav",
+      "sha256": "0653a50312ecbc6c6f4167f3f538ad992709e1c855c0bfa3ded5bc0e6984934c",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 4.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_stand3",
+      "name": "fx stand3",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand3.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_stand3.wav",
+      "sha256": "f5785d797c9d7739905bce7ea09dd2870dbd9d1c31bdd346bc55491f792a5aa2",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 2.533333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_stand4",
+      "name": "fx stand4",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand4.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_stand4.wav",
+      "sha256": "3b0fd09b532e752fed4523a589fa07b17ecd03054bd9e9140f53e8c9119434bc",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 1.9
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_stand5",
+      "name": "fx stand5",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand5.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_stand5.wav",
+      "sha256": "93c7206102784e3ef19e619bfbed4b92d130f26a31ba39c41f3aa6c8b0e80ec6",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 1.166667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_stop",
+      "name": "fx stop",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stop.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_stop.wav",
+      "sha256": "4c5c1e7998c0256b8423cffa42505109db82e1ca0a3d9d4390f94b318e146278",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.4
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_stud",
+      "name": "fx stud",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stud.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_stud.wav",
+      "sha256": "d8460091abf0fc0d142f5acd423ff15d2077b1e735eb622dd9fc1b3214c198fe",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.933333
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_tap1",
+      "name": "fx tap1",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_tap1.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_tap1.wav",
+      "sha256": "bf8a657999eb359e46d5fac5d025bbef6cb21d618f5583f3cdf45b0259e72712",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.266667
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "fx_tap2",
+      "name": "fx tap2",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_tap2.wav",
+      "expected_path": "episodes/both-feet-on-the-floor/audio/fx_tap2.wav",
+      "sha256": "9c3b6759706d92af90ed3c3b650617574da25667c9ca66c84231dd7f8843c285",
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 0.3
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "match_boots",
+      "name": "match boots",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/match_boots.png",
+      "expected_path": "assets/props/dugout_team_v3/match_boots.png",
+      "sha256": "9dda77f2c03c2658da12b93336640336c5f1d87a5d3f989142d5a24af974ea4b",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/match_boots.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          436,
+          296
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "loop": [
+          60,
+          108
+        ],
+        "far_loop": [
+          161,
+          63
+        ],
+        "studs": [
+          202,
+          286
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "match_grass",
+      "name": "match grass",
+      "category": "background",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+      "expected_path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+      "sha256": "dd21814955430559f18dd75ce28bda194fb346146d4cc1aedd7fe1f54a004da9",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/backgrounds/dugout_team_v3/match_grass.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1296,
+          2304
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta",
+      "name": "mikel arteta",
+      "category": "master",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta_source"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          194,
+          401
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_1",
+      "name": "mikel arteta look 1",
+      "category": "expression",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          194,
+          401
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_10",
+      "name": "mikel arteta look 10",
+      "category": "expression",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png",
+      "sha256": "beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          476,
+          505
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_11",
+      "name": "mikel arteta look 11",
+      "category": "expression",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png",
+      "sha256": "d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          458,
+          504
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_12",
+      "name": "mikel arteta look 12",
+      "category": "expression",
+      "scenes": [
+        "S04",
+        "S05"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png",
+      "sha256": "e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          266,
+          569
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_13",
+      "name": "mikel arteta look 13",
+      "category": "expression",
+      "scenes": [
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png",
+      "sha256": "894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          390,
+          561
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_5",
+      "name": "mikel arteta look 5",
+      "category": "expression",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png",
+      "sha256": "29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          218,
+          390
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_7",
+      "name": "mikel arteta look 7",
+      "category": "expression",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png",
+      "sha256": "b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          266,
+          384
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_8",
+      "name": "mikel arteta look 8",
+      "category": "expression",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png",
+      "sha256": "8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          292,
+          396
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_look_9",
+      "name": "mikel arteta look 9",
+      "category": "expression",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png",
+      "sha256": "4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          150,
+          402
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_1",
+      "name": "mikel arteta pose 1",
+      "category": "pose",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          194,
+          401
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_10",
+      "name": "mikel arteta pose 10",
+      "category": "pose",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png",
+      "sha256": "beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          476,
+          505
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_11",
+      "name": "mikel arteta pose 11",
+      "category": "pose",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png",
+      "sha256": "d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          458,
+          504
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_12",
+      "name": "mikel arteta pose 12",
+      "category": "pose",
+      "scenes": [
+        "S04",
+        "S05"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png",
+      "sha256": "e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          266,
+          569
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_13",
+      "name": "mikel arteta pose 13",
+      "category": "pose",
+      "scenes": [
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png",
+      "sha256": "894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          390,
+          561
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_5",
+      "name": "mikel arteta pose 5",
+      "category": "pose",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png",
+      "sha256": "29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          218,
+          390
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_7",
+      "name": "mikel arteta pose 7",
+      "category": "pose",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png",
+      "sha256": "b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          266,
+          384
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_8",
+      "name": "mikel arteta pose 8",
+      "category": "pose",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png",
+      "sha256": "8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          292,
+          396
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_pose_9",
+      "name": "mikel arteta pose 9",
+      "category": "pose",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png",
+      "sha256": "4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "mikel_arteta"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          150,
+          402
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Mikel Arteta",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "mikel_arteta_source",
+      "name": "mikel arteta source",
+      "category": "reference",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3/source_references/75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4.png",
+      "expected_path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3/source_references/75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4.png",
+      "sha256": "75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4",
+      "author": "User supplied, photographer unverified",
+      "source": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3/source_references/75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4.png",
+      "license": "Internal animation reference supplied by user. Original photo excluded from export.",
+      "attribution": "Review before public use",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          447,
+          447
+        ],
+        "alpha": [
+          255,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "pitch_contact",
+      "name": "pitch contact",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/pitch_contact.png",
+      "expected_path": "assets/props/dugout_team_v3/pitch_contact.png",
+      "sha256": "008213917b26355e63807b4627d573c63842588ce90fff51f0d365e26f653c6b",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/pitch_contact.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          620,
+          120
+        ],
+        "alpha": [
+          0,
+          117
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "center": [
+          310,
+          60
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "rear_row",
+      "name": "rear row",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/rear_row.png",
+      "expected_path": "assets/props/dugout_team_v3/rear_row.png",
+      "sha256": "248e78a52cec3942c93dce9e77a6efcbf17ffa2f831ba82a909cf0b05d70ef93",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/rear_row.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          590,
+          674
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "left": [
+          138,
+          438
+        ],
+        "right": [
+          423,
+          438
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "stadium",
+      "name": "stadium",
+      "category": "background",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+      "expected_path": "assets/backgrounds/dugout_team_v3/stadium.png",
+      "sha256": "b01e1380d453d669e7c2cc24869c69e8b026ffd44cd3b84fd409d5392050366a",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/backgrounds/dugout_team_v3/stadium.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1296,
+          2304
+        ],
+        "alpha": [
+          255,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "stud_contact",
+      "name": "stud contact",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/stud_contact.png",
+      "expected_path": "assets/props/dugout_team_v3/stud_contact.png",
+      "sha256": "1c2fb8ee57d9d72db5b77c15ad03fb218314e98bc4c4d29ab5ee7cd1b58edca7",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/stud_contact.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          436,
+          296
+        ],
+        "alpha": [
+          0,
+          166
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "base": [
+          177,
+          278
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba",
+      "name": "william saliba",
+      "category": "master",
+      "scenes": [
+        "S01",
+        "S02",
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba_source"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          254,
+          411
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_look_1",
+      "name": "william saliba look 1",
+      "category": "expression",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          254,
+          411
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_look_2",
+      "name": "william saliba look 2",
+      "category": "expression",
+      "scenes": [
+        "S01",
+        "S02"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png",
+      "sha256": "0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          259,
+          412
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_look_3",
+      "name": "william saliba look 3",
+      "category": "expression",
+      "scenes": [
+        "S02",
+        "S04"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png",
+      "sha256": "7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          264,
+          411
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_look_4",
+      "name": "william saliba look 4",
+      "category": "expression",
+      "scenes": [
+        "S04",
+        "S06"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png",
+      "sha256": "199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          254,
+          410
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_look_5",
+      "name": "william saliba look 5",
+      "category": "expression",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png",
+      "sha256": "7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          264,
+          402
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_look_6",
+      "name": "william saliba look 6",
+      "category": "expression",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png",
+      "sha256": "3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          258,
+          411
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_look_8",
+      "name": "william saliba look 8",
+      "category": "expression",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png",
+      "sha256": "8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          251,
+          402
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_look_9",
+      "name": "william saliba look 9",
+      "category": "expression",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png",
+      "sha256": "77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          254,
+          398
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_pose_1",
+      "name": "william saliba pose 1",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          254,
+          411
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_pose_2",
+      "name": "william saliba pose 2",
+      "category": "pose",
+      "scenes": [
+        "S01",
+        "S02"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png",
+      "sha256": "0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          259,
+          412
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_pose_3",
+      "name": "william saliba pose 3",
+      "category": "pose",
+      "scenes": [
+        "S02",
+        "S04"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png",
+      "sha256": "7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          264,
+          411
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_pose_4",
+      "name": "william saliba pose 4",
+      "category": "pose",
+      "scenes": [
+        "S04",
+        "S06"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png",
+      "sha256": "199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          254,
+          410
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_pose_5",
+      "name": "william saliba pose 5",
+      "category": "pose",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png",
+      "sha256": "7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          264,
+          402
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_pose_6",
+      "name": "william saliba pose 6",
+      "category": "pose",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png",
+      "sha256": "3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          258,
+          411
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_pose_8",
+      "name": "william saliba pose 8",
+      "category": "pose",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png",
+      "sha256": "8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          251,
+          402
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_pose_9",
+      "name": "william saliba pose 9",
+      "category": "pose",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png",
+      "sha256": "77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380",
+      "author": "FootballShortsStudio via ImageGen",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "william_saliba"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          254,
+          398
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "William Saliba",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "william_saliba_source",
+      "name": "william saliba source",
+      "category": "reference",
+      "scenes": [
+        "S01",
+        "S02",
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3/source_references/540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082.png",
+      "expected_path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3/source_references/540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082.png",
+      "sha256": "540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082",
+      "author": "User supplied, photographer unverified",
+      "source": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3/source_references/540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082.png",
+      "license": "Internal animation reference supplied by user. Original photo excluded from export.",
+      "attribution": "Review before public use",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          447,
+          447
+        ],
+        "alpha": [
+          255,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "winter_matchball",
+      "name": "winter matchball",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "path": "assets/props/dugout_team_v3/winter_matchball.png",
+      "expected_path": "assets/props/dugout_team_v3/winter_matchball.png",
+      "sha256": "4eb999283ac4b8b90bb0cf95f61f8453788c582526ca4f9581072c31afd4fb66",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/winter_matchball.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          400,
+          400
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "pivot": [
+          200,
+          200
+        ],
+        "crown": [
+          200,
+          4
+        ],
+        "ground": [
+          200,
+          396
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    }
+  ],
+  "scenes": {
+    "S01": [
+      "bucket_pair",
+      "bukayo_saka",
+      "bukayo_saka_look_10",
+      "bukayo_saka_look_3",
+      "bukayo_saka_look_6",
+      "bukayo_saka_pose_10",
+      "bukayo_saka_pose_3",
+      "bukayo_saka_pose_6",
+      "bukayo_saka_source",
+      "comic_brake",
+      "comic_look",
+      "contact_s01",
+      "cushion_edge",
+      "declan_rice",
+      "declan_rice_look_1",
+      "declan_rice_pose_1",
+      "declan_rice_source",
+      "dugout_shell",
+      "fx_roll",
+      "fx_stand",
+      "fx_stop",
+      "match_boots",
+      "match_grass",
+      "mikel_arteta",
+      "mikel_arteta_look_1",
+      "mikel_arteta_pose_1",
+      "mikel_arteta_source",
+      "pitch_contact",
+      "rear_row",
+      "stadium",
+      "stud_contact",
+      "william_saliba",
+      "william_saliba_look_1",
+      "william_saliba_look_2",
+      "william_saliba_pose_1",
+      "william_saliba_pose_2",
+      "william_saliba_source",
+      "winter_matchball"
+    ],
+    "S02": [
+      "bucket_pair",
+      "bukayo_saka",
+      "bukayo_saka_look_2",
+      "bukayo_saka_look_3",
+      "bukayo_saka_look_6",
+      "bukayo_saka_look_7",
+      "bukayo_saka_pose_2",
+      "bukayo_saka_pose_3",
+      "bukayo_saka_pose_6",
+      "bukayo_saka_pose_7",
+      "bukayo_saka_source",
+      "comic_pluck",
+      "comic_zip",
+      "contact_s02",
+      "cushion_edge",
+      "declan_rice",
+      "declan_rice_look_1",
+      "declan_rice_look_2",
+      "declan_rice_pose_1",
+      "declan_rice_pose_2",
+      "declan_rice_source",
+      "dugout_shell",
+      "fx_stand2",
+      "fx_stud",
+      "fx_tap1",
+      "fx_tap2",
+      "match_boots",
+      "match_grass",
+      "mikel_arteta",
+      "mikel_arteta_look_1",
+      "mikel_arteta_look_10",
+      "mikel_arteta_look_11",
+      "mikel_arteta_pose_1",
+      "mikel_arteta_pose_10",
+      "mikel_arteta_pose_11",
+      "mikel_arteta_source",
+      "pitch_contact",
+      "rear_row",
+      "stadium",
+      "stud_contact",
+      "william_saliba",
+      "william_saliba_look_2",
+      "william_saliba_look_3",
+      "william_saliba_pose_2",
+      "william_saliba_pose_3",
+      "william_saliba_source",
+      "winter_matchball"
+    ],
+    "S03": [
+      "bucket_pair",
+      "bukayo_saka",
+      "bukayo_saka_look_13",
+      "bukayo_saka_look_3",
+      "bukayo_saka_look_6",
+      "bukayo_saka_pose_13",
+      "bukayo_saka_pose_3",
+      "bukayo_saka_pose_6",
+      "bukayo_saka_source",
+      "comic_idea",
+      "contact_s03",
+      "cushion_edge",
+      "declan_rice",
+      "declan_rice_look_2",
+      "declan_rice_look_3",
+      "declan_rice_pose_2",
+      "declan_rice_pose_3",
+      "declan_rice_source",
+      "dugout_shell",
+      "match_boots",
+      "match_grass",
+      "mikel_arteta",
+      "mikel_arteta_look_1",
+      "mikel_arteta_pose_1",
+      "mikel_arteta_source",
+      "pitch_contact",
+      "rear_row",
+      "stadium",
+      "stud_contact",
+      "winter_matchball"
+    ],
+    "S04": [
+      "bucket_pair",
+      "bukayo_saka",
+      "bukayo_saka_look_11",
+      "bukayo_saka_look_12",
+      "bukayo_saka_look_13",
+      "bukayo_saka_look_6",
+      "bukayo_saka_pose_11",
+      "bukayo_saka_pose_12",
+      "bukayo_saka_pose_13",
+      "bukayo_saka_pose_6",
+      "bukayo_saka_source",
+      "comic_point",
+      "comic_turn",
+      "contact_s04",
+      "cushion_edge",
+      "declan_rice",
+      "declan_rice_look_3",
+      "declan_rice_look_4",
+      "declan_rice_pose_3",
+      "declan_rice_pose_4",
+      "declan_rice_source",
+      "dugout_shell",
+      "fx_pivot",
+      "fx_stand3",
+      "match_boots",
+      "match_grass",
+      "mikel_arteta",
+      "mikel_arteta_look_1",
+      "mikel_arteta_look_12",
+      "mikel_arteta_look_5",
+      "mikel_arteta_pose_1",
+      "mikel_arteta_pose_12",
+      "mikel_arteta_pose_5",
+      "mikel_arteta_source",
+      "pitch_contact",
+      "rear_row",
+      "stadium",
+      "stud_contact",
+      "william_saliba",
+      "william_saliba_look_3",
+      "william_saliba_look_4",
+      "william_saliba_pose_3",
+      "william_saliba_pose_4",
+      "william_saliba_source",
+      "winter_matchball"
+    ],
+    "S05": [
+      "bucket_pair",
+      "bukayo_saka",
+      "bukayo_saka_look_10",
+      "bukayo_saka_look_12",
+      "bukayo_saka_look_3",
+      "bukayo_saka_look_5",
+      "bukayo_saka_pose_10",
+      "bukayo_saka_pose_12",
+      "bukayo_saka_pose_3",
+      "bukayo_saka_pose_5",
+      "bukayo_saka_source",
+      "comic_pulse",
+      "comic_slip",
+      "contact_s05",
+      "cushion_edge",
+      "dugout_shell",
+      "fx_1922",
+      "fx_2108",
+      "fx_away",
+      "fx_stand4",
+      "match_boots",
+      "match_grass",
+      "mikel_arteta",
+      "mikel_arteta_look_12",
+      "mikel_arteta_look_13",
+      "mikel_arteta_pose_12",
+      "mikel_arteta_pose_13",
+      "mikel_arteta_source",
+      "pitch_contact",
+      "rear_row",
+      "stadium",
+      "stud_contact",
+      "winter_matchball"
+    ],
+    "S06": [
+      "bucket_pair",
+      "bukayo_saka",
+      "bukayo_saka_look_10",
+      "bukayo_saka_look_6",
+      "bukayo_saka_look_7",
+      "bukayo_saka_pose_10",
+      "bukayo_saka_pose_6",
+      "bukayo_saka_pose_7",
+      "bukayo_saka_source",
+      "comic_blink",
+      "comic_gulp",
+      "contact_s06",
+      "cushion_edge",
+      "declan_rice",
+      "declan_rice_look_4",
+      "declan_rice_look_5",
+      "declan_rice_look_6",
+      "declan_rice_pose_4",
+      "declan_rice_pose_5",
+      "declan_rice_pose_6",
+      "declan_rice_source",
+      "dugout_shell",
+      "fx_sleeve",
+      "fx_stand5",
+      "match_boots",
+      "match_grass",
+      "mikel_arteta",
+      "mikel_arteta_look_13",
+      "mikel_arteta_look_7",
+      "mikel_arteta_look_8",
+      "mikel_arteta_pose_13",
+      "mikel_arteta_pose_7",
+      "mikel_arteta_pose_8",
+      "mikel_arteta_source",
+      "pitch_contact",
+      "rear_row",
+      "stadium",
+      "stud_contact",
+      "william_saliba",
+      "william_saliba_look_4",
+      "william_saliba_look_5",
+      "william_saliba_look_6",
+      "william_saliba_look_8",
+      "william_saliba_pose_4",
+      "william_saliba_pose_5",
+      "william_saliba_pose_6",
+      "william_saliba_pose_8",
+      "william_saliba_source"
+    ],
+    "S07": [
+      "bucket_pair",
+      "bukayo_saka",
+      "bukayo_saka_look_6",
+      "bukayo_saka_look_8",
+      "bukayo_saka_look_9",
+      "bukayo_saka_pose_6",
+      "bukayo_saka_pose_8",
+      "bukayo_saka_pose_9",
+      "bukayo_saka_source",
+      "comic_squeak",
+      "comic_wobble",
+      "contact_s07",
+      "cushion_edge",
+      "declan_rice",
+      "declan_rice_look_6",
+      "declan_rice_look_7",
+      "declan_rice_look_8",
+      "declan_rice_pose_6",
+      "declan_rice_pose_7",
+      "declan_rice_pose_8",
+      "declan_rice_source",
+      "dugout_shell",
+      "fx_close",
+      "match_boots",
+      "match_grass",
+      "mikel_arteta",
+      "mikel_arteta_look_7",
+      "mikel_arteta_look_8",
+      "mikel_arteta_look_9",
+      "mikel_arteta_pose_7",
+      "mikel_arteta_pose_8",
+      "mikel_arteta_pose_9",
+      "mikel_arteta_source",
+      "pitch_contact",
+      "rear_row",
+      "stadium",
+      "stud_contact",
+      "william_saliba",
+      "william_saliba_look_8",
+      "william_saliba_look_9",
+      "william_saliba_pose_8",
+      "william_saliba_pose_9",
+      "william_saliba_source"
+    ]
+  },
+  "duplicates": []
+}

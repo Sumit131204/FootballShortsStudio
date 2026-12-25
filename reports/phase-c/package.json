@@ -1,0 +1,379 @@
+{
+  "stage": "fixture",
+  "score": 54,
+  "checks": {
+    "creative": "NEEDS_CORRECTION",
+    "assets": "NOT_VERIFIED",
+    "technical": "PASS",
+    "facts": "NOT_VERIFIED",
+    "identity": "NOT_VERIFIED",
+    "rights": "BLOCKED",
+    "audio": "NOT_VERIFIED",
+    "captions": "NOT_VERIFIED",
+    "contacts": "NOT_VERIFIED",
+    "parody": "PASS",
+    "disclosure": "NOT_VERIFIED",
+    "file": "BLOCKED",
+    "coverage motion": "NOT_VERIFIED",
+    "coverage listening": "NOT_VERIFIED",
+    "coverage muted": "NOT_VERIFIED",
+    "coverage retention_plan": "NOT_VERIFIED",
+    "coverage mobile": "NOT_VERIFIED",
+    "issues": "NEEDS_CORRECTION"
+  },
+  "corrections": [
+    {
+      "kind": "hook",
+      "second": 0,
+      "shot": 1,
+      "fix": "For a future analogous shot, show the mystery object in the opening pose.",
+      "owner": "audience-retention-analyst"
+    },
+    {
+      "kind": "edit",
+      "second": 6.33,
+      "shot": 2,
+      "fix": "In a future edit compare a cut on the cue decay with the held reaction.",
+      "owner": "short-form-video-editor"
+    }
+  ],
+  "status": "BLOCKED",
+  "video": "exports/bruno_direction_v3/bruno_direction_v3.mp4",
+  "sha256": "af26dc5cd6b9764c3123d8fb4b10f7c4867fe34f86c76a00949be0744539b216",
+  "review": {
+    "sha256": "af26dc5cd6b9764c3123d8fb4b10f7c4867fe34f86c76a00949be0744539b216",
+    "threshold": 85,
+    "target": -12.0,
+    "tolerance": 4,
+    "peak_limit": -1.0,
+    "scores": {
+      "hook": [
+        6,
+        0,
+        "The red 8 reads against blue snow, but no gift or problem is visible for the first second."
+      ],
+      "story_payoff": [
+        7,
+        3.5,
+        "CHAMPIONSHIP sets up alarm without explaining the stakes. This insert supplies no full resolution."
+      ],
+      "retention": [
+        7,
+        6.33,
+        "The final open mouth persists through 7.97s after the last sound fades. No visible loop cue."
+      ],
+      "animation": [
+        10,
+        2.1,
+        "The box settles by the boot across frames 60-64. The hand connection at release is unclear."
+      ],
+      "identity": [
+        8,
+        4.9,
+        "Brows, beard and red kit carry across the cut. The pose changes sharply."
+      ],
+      "impact": [
+        6,
+        5.4,
+        "The jump to wide eyes sells surprise. The English label carries much of the joke."
+      ],
+      "sound": [
+        3,
+        2.036,
+        "Object transient aligns closely with frame 61. Balance on speakers remains unknown."
+      ],
+      "camera": [
+        4,
+        4.867,
+        "Cut isolates the face effectively but loses the printed cue entirely."
+      ],
+      "originality": [
+        3,
+        3.6,
+        "A league label as a gift is specific. Surprise-box staging is familiar."
+      ],
+      "publishing": [
+        0,
+        7.967,
+        "An eight-second internal test cannot serve as a cleared complete episode."
+      ]
+    },
+    "perspectives": {
+      "casual": "0.00s red kit signals football but leaves the conflict unclear.",
+      "expert": "3.50s the league name suggests a relegation joke without a specific match.",
+      "international": "3.50s English-only text limits the joke across languages.",
+      "newcomer": "4.80s a newcomer sees concern without knowing why this gift matters.",
+      "animation": "2.00-2.13s check whether the fingers visibly release the box.",
+      "comedy": "5.4-7.97s same shocked pose risks holding past the laugh.",
+      "editor": "4.83-4.87s cut lands between the downturned gaze and raised brows.",
+      "mobile": "3.5s small label competes with right-side controls. Test on a phone."
+    },
+    "coverage": {
+      "motion": "NOT_VERIFIED real-time. OpenCV consecutive frame differences over 240 frames peak at frame 146. Inspected frames 0,60-64,144-147,180,239 and 16 samples.",
+      "listening": "NOT_VERIFIED listening. Waveform and decoded levels only.",
+      "retention_plan": "NOT_VERIFIED archived insert has no complete episode comparison.",
+      "mobile": "NOT_VERIFIED hardware playback. Small contact sheet only.",
+      "muted": "NOT_VERIFIED continuous mute playback. Sampled frames show surprise without full context."
+    },
+    "gates": {
+      "assets": [
+        "NOT_VERIFIED",
+        "Legacy isolated test has no live selected package."
+      ],
+      "technical": [
+        "PASS",
+        "Decoded 240 frames 540x960 30 fps AVC AAC. Preview only."
+      ],
+      "facts": [
+        "NOT_VERIFIED",
+        "No real relegation claim verified."
+      ],
+      "identity": [
+        "NOT_VERIFIED",
+        "Sampled identity stable. Full transition review outstanding."
+      ],
+      "rights": [
+        "BLOCKED",
+        "exports/bruno_direction_v3/LICENSES.md restricts this test to internal use."
+      ],
+      "audio": [
+        "NOT_VERIFIED",
+        "No measured overrun. Speaker review and intent of quiet tail unknown."
+      ],
+      "captions": [
+        "NOT_VERIFIED",
+        "Label present. No supplied caption transcript."
+      ],
+      "contacts": [
+        "NOT_VERIFIED",
+        "Release and planted foot need motion review."
+      ],
+      "parody": [
+        "PASS",
+        "Proposed description explicitly marks a fictional gift."
+      ],
+      "disclosure": [
+        "NOT_VERIFIED",
+        "Non-realistic animated imagery. Final audio and disclosure decision pending."
+      ],
+      "file": [
+        "BLOCKED",
+        "Fixture only. 540x960 and 8 seconds."
+      ]
+    },
+    "policy_date": "2026-12-24",
+    "checked_urls": [
+      "https://support.google.com/youtube/answer/1311392?hl=en",
+      "https://support.google.com/youtube/answer/14328491?hl=en",
+      "https://support.google.com/youtube/answer/2801973?hl=en",
+      "https://support.google.com/youtube/answer/2802268?hl=en",
+      "https://support.google.com/youtube/answer/2797466?hl=en",
+      "https://support.google.com/youtube/answer/6162278?hl=en"
+    ],
+    "issues": [
+      {
+        "kind": "hook",
+        "second": 0,
+        "shot": 1,
+        "fix": "For a future analogous shot, show the mystery object in the opening pose."
+      },
+      {
+        "kind": "edit",
+        "second": 6.33,
+        "shot": 2,
+        "fix": "In a future edit compare a cut on the cue decay with the held reaction."
+      }
+    ],
+    "metadata": {
+      "titles": [
+        "Bruno Opens the Wrong Christmas Gift",
+        "A Championship Surprise for Bruno",
+        "What Did Bruno Get for Christmas?",
+        "Bruno vs. the Mystery Box",
+        "The Gift That Wiped Away Bruno's Smile"
+      ],
+      "recommended": "Bruno Opens the Wrong Christmas Gift",
+      "description": "Fictional football parody. Bruno opens a gift with a league label. No real event or quotation is depicted.",
+      "hashtags": [
+        "#FootballParody",
+        "#FootballAnimation"
+      ],
+      "tags": [
+        "Bruno Fernandes"
+      ],
+      "cover_second": 5.4,
+      "pinned": "What should have been in the box?",
+      "topic": "Fictional football holiday comedy",
+      "audience": "Fans familiar with English league football",
+      "timing": null,
+      "sources": [
+        "Fiction only. Internal source exports/bruno_direction_v3/LICENSES.md"
+      ],
+      "attribution": "Internal test only. Portrait and effects clearance unresolved.",
+      "disclosure": "Clearly stylized parody. Recheck realistic alterations and AI audio before any real upload.",
+      "published": null
+    },
+    "creative": {
+      "footballers": null,
+      "clubs": null,
+      "category": null,
+      "incident": null,
+      "hook": null,
+      "comedy": null,
+      "emotion": null,
+      "scenes": null,
+      "dialogue": null,
+      "animation": null,
+      "camera": null,
+      "punchline": null,
+      "loop": null,
+      "sound": null,
+      "complexity": null,
+      "freshness": null,
+      "editing": null,
+      "rivalry": null
+    },
+    "events": []
+  },
+  "technical": {
+    "sha256": "af26dc5cd6b9764c3123d8fb4b10f7c4867fe34f86c76a00949be0744539b216",
+    "duration": 8.0,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "level": 31,
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 540,
+        "height": 960,
+        "coded_width": 540,
+        "coded_height": 960,
+        "has_b_frames": 0,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "9:16",
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "chroma_location": "center",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 122880,
+        "duration": "8.000000",
+        "bit_rate": "2400715",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "240",
+        "extradata_size": 50,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "seek_preroll": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 384000,
+        "duration": "8.000000",
+        "bit_rate": "88354",
+        "nb_frames": "376",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "decoded": true,
+    "preview_spec": true,
+    "final_spec": false,
+    "lufs": "-15.26",
+    "peak": "-3.17",
+    "silence": [
+      "silence_start: 0",
+      "silence_end: 2.035771",
+      "silence_start: 2.762667",
+      "silence_end: 3.0455",
+      "silence_start: 4.295146",
+      "silence_end: 4.899979",
+      "silence_start: 6.316042",
+      "silence_end: 8"
+    ]
+  },
+  "cover": "cover.png",
+  "cover_sha256": "f5b124c135726f28fd3767a706a9bf5c6bfbcb8f78893cee7930e9af29dbc113"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ft_99c8cb5e42264753927778821b65c73f",
+  "full_name": "Sir Alex Ferguson",
+  "aliases": [],
+  "fictional": false,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T12:00:21+00:00",
+  "modified": "2026-12-25T12:00:22+00:00",
+  "active_master": null,
+  "history": [],
+  "sources": [
+    {
+      "name": "Sir Alex Ferguson",
+      "kind": "reference",
+      "path": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/source_references/f3220d5b80883b7b5cc6e5a71fad0fc951c8d36e567303ae2ffd743097a44a59.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator attached codex-clipboard-2379ce64-79d9-4f7b-923e-01f5f8350e25.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "f3220d5b80883b7b5cc6e5a71fad0fc951c8d36e567303ae2ffd743097a44a59",
+      "created": "2026-12-25T12:00:21+00:00",
+      "id": "3e82e7d303b04feaae133aa05ff9b2ef",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [],
+  "research": {
+    "identity": [
+      {
+        "finding": "Sir Alex Ferguson as identified in creator materials. Ferguson hairdryer joke",
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "confidence": "high",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/football/2013/mar/08/the-fiver-sir-alex-ferguson",
+            "published": "2013-03-08",
+            "context": "Ferguson hairdryer joke"
+          }
+        ]
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "united-christmas-hotel-2026",
+          "choice": "White fringe, round lenses and purple tie. Glasses slip on the stop signal.",
+          "status": "candidate",
+          "evidence": "cast/brief.md and supplied reference"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "hotel-20261225-dryer"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "character_id": "cody_gakpo",
+  "name": "Cody Gakpo",
+  "role": "finisher",
+  "aliases": [
+    "Gakpo"
+  ],
+  "nationality": "Dutch",
+  "club": "Liverpool",
+  "national_team": "Netherlands",
+  "career_context": "Fictional breakfast following 19 December 2026, see episode story.md",
+  "period": "December 2026",
+  "research_date": "2026-12-24",
+  "kit": {
+    "number": null,
+    "shirt": "Petrol overshirt, ochre pocket welt",
+    "shorts": "",
+    "socks": "",
+    "accessories": ""
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Netherlands_v_Tunisia_2026_World_Cup_-_55373562032_(Cody_Gakpo).jpg",
+      "author": "elisfkc3, crop by Wagentje",
+      "published": "2026-08-11",
+      "taken": "2026-06-25",
+      "retrieved": "2026-12-24",
+      "angle": "Profile facing left",
+      "inspected": true,
+      "rights": "CC BY-SA 4.0. Research only. No user-supplied identity material.",
+      "observations": "Profile facing left. Strong high fade, tightly curled crown with squared temple, distinct beard concentrated under chin."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_04012026_(1).jpg",
+      "author": "Timmy96",
+      "published": "2026-01-07",
+      "taken": "2026-01-04",
+      "retrieved": "2026-12-24",
+      "angle": "Distant training shot with cropped crown",
+      "inspected": true,
+      "rights": "CC BY-SA 4.0. Research only. No user-supplied identity material.",
+      "observations": "Distant training shot with cropped crown. Useful for shoulder slope and long limbs only."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_06042025_(2)_(cropped).jpg",
+      "author": "Timmy96, crop by Wagentje",
+      "published": "2025-04-12",
+      "taken": "2025-04-06",
+      "retrieved": "2026-12-24",
+      "angle": "Head down, turned right",
+      "inspected": true,
+      "rights": "CC BY-SA 4.0. Research only. No user-supplied identity material.",
+      "observations": "Head down, turned right. Brow casts a strong shadow and chin rolls toward neck. Earlier season only."
+    }
+  ],
+  "features": {
+    "face_shape": "Long cheek plane and defined lower jaw",
+    "head_structure": "Confirm from supplied views",
+    "hairline": "Confirm from supplied views",
+    "hairstyle": "Dense short tight curls, sharp temple fade",
+    "hair_colour": "Very dark brown",
+    "forehead": "Confirm from supplied views",
+    "brow_shape": "Confirm from supplied views",
+    "brow_thickness": "Confirm from supplied views",
+    "eye_shape": "Narrowed in profile, front view required",
+    "eye_spacing": "Confirm from supplied views",
+    "nose_shape": "Strong projecting round tip",
+    "nose_size": "Confirm from supplied views",
+    "cheekbones": "Confirm from supplied views",
+    "jawline": "Confirm from supplied views",
+    "chin": "Confirm from supplied views",
+    "mouth": "Confirm from supplied views",
+    "smile": "Confirm from supplied views",
+    "teeth": "Confirm from supplied views",
+    "facial_hair": "Short dark beard weighted to chin",
+    "skin_tone": "Confirm from supplied views",
+    "distinctive_features": "Squarish hairline, long neck, chin beard"
+  },
+  "description": "Long cheek plane and defined lower jaw. Dense short tight curls, sharp temple fade. Squarish hairline, long neck, chin beard",
+  "uncertainties": [
+    "December grooming unverified",
+    "Side-leading expressions are performance direction only",
+    "No supplied animation reference"
+  ]
+}

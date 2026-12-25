@@ -1,0 +1,27 @@
+{
+  "episode": "both-feet-on-the-floor",
+  "next_phase": "C",
+  "selection": "Story 1",
+  "owner": "Studio",
+  "scope": "Private assembly only",
+  "stop": "Before final review",
+  "blockers": "Public use uncleared",
+  "inputs": [
+    "story.md",
+    "retention_audit.md",
+    "storyboard.md",
+    "storyboard.json",
+    "asset_plan.json",
+    "emotional_acting_plan.json",
+    "character_requirements.md",
+    "background_design.md",
+    "audio_cue_sheet.json",
+    "AUDIO_ASSET_MANIFEST.md",
+    "AUDIO_LICENSES.md",
+    "MISSING_AUDIO.md",
+    "production_plan.md"
+  ],
+  "review": [
+    "episodes/both-feet-on-the-floor/set-preview.png"
+  ]
+}

@@ -1,0 +1,985 @@
+[
+  {
+    "id": "contact_s01",
+    "category": "interaction",
+    "scenes": [
+      "S01"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Bukayo Saka",
+      "Mikel Arteta",
+      "Declan Rice",
+      "William Saliba"
+    ],
+    "path": "episodes/both-feet-on-the-floor/renders/contact_S01.mp4",
+    "positions": "F12 crown [643,1373]. F18 sock brakes left of ball.",
+    "hands": "Trainer on crown F12. Keep front seam exposed. Seat center [358,1194].",
+    "feet": "Ball center [643,1441] until tap. F12 crown [643,1373]. F18 sock brakes left of ball.",
+    "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+    "anchors": {
+      "stadium": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "match_grass": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "dugout_shell": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "bucket_pair": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "cushion_edge": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "winter_matchball": [
+        450,
+        1430,
+        136,
+        136
+      ],
+      "match_boots": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "pitch_contact": [
+        -91,
+        1349,
+        627,
+        110
+      ],
+      "stud_contact": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "rear_row": [
+        -2,
+        434,
+        466,
+        532
+      ]
+    },
+    "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+    "gaze": [
+      "ball then coach",
+      "ball",
+      "ball",
+      "coach"
+    ],
+    "poses": [
+      [
+        [
+          0,
+          "reach left sock"
+        ]
+      ],
+      [
+        [
+          0,
+          "stop under right sole"
+        ]
+      ],
+      [
+        [
+          0,
+          "sit upright"
+        ],
+        [
+          48,
+          "look down"
+        ]
+      ],
+      [
+        [
+          0,
+          "sit upright"
+        ],
+        [
+          62,
+          "watch coach"
+        ]
+      ]
+    ],
+    "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+    "occlusion": "Trainer on crown F12. Keep front seam exposed.",
+    "dependencies": [
+      "bukayo_saka",
+      "mikel_arteta",
+      "declan_rice",
+      "william_saliba",
+      "stadium",
+      "match_grass",
+      "dugout_shell",
+      "bucket_pair",
+      "cushion_edge",
+      "winter_matchball",
+      "match_boots",
+      "pitch_contact",
+      "stud_contact",
+      "rear_row"
+    ]
+  },
+  {
+    "id": "contact_s02",
+    "category": "interaction",
+    "scenes": [
+      "S02"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Bukayo Saka",
+      "Mikel Arteta",
+      "Declan Rice",
+      "William Saliba"
+    ],
+    "path": "episodes/both-feet-on-the-floor/renders/contact_S02.mp4",
+    "positions": "F96 boot loop [125,1134]. F118-146 slide x53 to -4. Tap edge near [180,1200] twice.",
+    "hands": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers. Seat center [358,1194].",
+    "feet": "Ball center [643,1441] until tap. F96 boot loop [125,1134]. F118-146 slide x53 to -4. Tap edge near [180,1200] twice.",
+    "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+    "anchors": {
+      "stadium": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "match_grass": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "dugout_shell": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "bucket_pair": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "cushion_edge": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "winter_matchball": [
+        450,
+        1430,
+        136,
+        136
+      ],
+      "match_boots": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "pitch_contact": [
+        -91,
+        1349,
+        627,
+        110
+      ],
+      "stud_contact": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "rear_row": [
+        -2,
+        434,
+        466,
+        532
+      ]
+    },
+    "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+    "gaze": [
+      "boot loops",
+      "bench",
+      "boots",
+      "pitch"
+    ],
+    "poses": [
+      [
+        [
+          90,
+          "reach left sock"
+        ],
+        [
+          96,
+          "reach for loops"
+        ]
+      ],
+      [
+        [
+          90,
+          "stop under right sole"
+        ],
+        [
+          118,
+          "slide boots then tap twice"
+        ]
+      ],
+      [
+        [
+          90,
+          "look down"
+        ],
+        [
+          168,
+          "follow boots"
+        ]
+      ],
+      [
+        [
+          90,
+          "watch coach"
+        ],
+        [
+          180,
+          "look out"
+        ]
+      ]
+    ],
+    "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+    "occlusion": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers.",
+    "dependencies": [
+      "bukayo_saka",
+      "mikel_arteta",
+      "declan_rice",
+      "william_saliba",
+      "stadium",
+      "match_grass",
+      "dugout_shell",
+      "bucket_pair",
+      "cushion_edge",
+      "winter_matchball",
+      "match_boots",
+      "pitch_contact",
+      "stud_contact",
+      "rear_row"
+    ]
+  },
+  {
+    "id": "contact_s03",
+    "category": "interaction",
+    "scenes": [
+      "S03"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Bukayo Saka",
+      "Mikel Arteta",
+      "Declan Rice"
+    ],
+    "path": "episodes/both-feet-on-the-floor/renders/contact_S03.mp4",
+    "positions": "F222 look down. F241 push toward lane.",
+    "hands": "Ball under right sole throughout. Seat center [358,1194].",
+    "feet": "Ball center [643,1441] until tap. F222 look down. F241 push toward lane.",
+    "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+    "anchors": {
+      "stadium": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "match_grass": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "dugout_shell": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "bucket_pair": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "cushion_edge": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "winter_matchball": [
+        450,
+        1430,
+        136,
+        136
+      ],
+      "match_boots": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "pitch_contact": [
+        -91,
+        1349,
+        627,
+        110
+      ],
+      "stud_contact": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "rear_row": [
+        -2,
+        434,
+        466,
+        532
+      ]
+    },
+    "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+    "gaze": [
+      "gap",
+      "Saka",
+      "gap"
+    ],
+    "poses": [
+      [
+        [
+          210,
+          "reach for loops"
+        ],
+        [
+          222,
+          "brace left palm"
+        ]
+      ],
+      [
+        [
+          210,
+          "guard ball"
+        ]
+      ],
+      [
+        [
+          210,
+          "follow boots"
+        ],
+        [
+          252,
+          "purse lips"
+        ]
+      ]
+    ],
+    "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+    "occlusion": "Ball under right sole throughout.",
+    "dependencies": [
+      "bukayo_saka",
+      "mikel_arteta",
+      "declan_rice",
+      "stadium",
+      "match_grass",
+      "dugout_shell",
+      "bucket_pair",
+      "cushion_edge",
+      "winter_matchball",
+      "match_boots",
+      "pitch_contact",
+      "stud_contact",
+      "rear_row"
+    ]
+  },
+  {
+    "id": "contact_s04",
+    "category": "interaction",
+    "scenes": [
+      "S04"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Bukayo Saka",
+      "Mikel Arteta",
+      "Declan Rice",
+      "William Saliba"
+    ],
+    "path": "episodes/both-feet-on-the-floor/renders/contact_S04.mp4",
+    "positions": "F324 point right. F376 turn. F404 weight shift.",
+    "hands": "Right index clears face F324. Heel lifts F404. Seat center [358,1194].",
+    "feet": "Ball center [643,1441] until tap. F324 point right. F376 turn. F404 weight shift.",
+    "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+    "anchors": {
+      "stadium": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "match_grass": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "dugout_shell": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "bucket_pair": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "cushion_edge": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "winter_matchball": [
+        450,
+        1430,
+        136,
+        136
+      ],
+      "match_boots": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "pitch_contact": [
+        -91,
+        1349,
+        627,
+        110
+      ],
+      "stud_contact": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "rear_row": [
+        -2,
+        434,
+        466,
+        532
+      ]
+    },
+    "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+    "gaze": [
+      "past coach then ball",
+      "right touchline",
+      "ball",
+      "empty right"
+    ],
+    "poses": [
+      [
+        [
+          300,
+          "brace left palm"
+        ],
+        [
+          305,
+          "point right"
+        ]
+      ],
+      [
+        [
+          300,
+          "guard ball"
+        ],
+        [
+          354,
+          "pivot on left leg"
+        ]
+      ],
+      [
+        [
+          300,
+          "purse lips"
+        ],
+        [
+          340,
+          "hold gaze low"
+        ]
+      ],
+      [
+        [
+          300,
+          "look out"
+        ],
+        [
+          379,
+          "turn right"
+        ]
+      ]
+    ],
+    "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+    "occlusion": "Right index clears face F324. Heel lifts F404.",
+    "dependencies": [
+      "bukayo_saka",
+      "mikel_arteta",
+      "declan_rice",
+      "william_saliba",
+      "stadium",
+      "match_grass",
+      "dugout_shell",
+      "bucket_pair",
+      "cushion_edge",
+      "winter_matchball",
+      "match_boots",
+      "pitch_contact",
+      "stud_contact",
+      "rear_row"
+    ]
+  },
+  {
+    "id": "contact_s05",
+    "category": "interaction",
+    "scenes": [
+      "S05"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Bukayo Saka",
+      "Mikel Arteta"
+    ],
+    "path": "episodes/both-feet-on-the-floor/renders/contact_S05.mp4",
+    "positions": "F437 near plant. F462 touch [575,1441]. F470 center [920,1420]. F482 center [1329,1386]. F503 exit right.",
+    "hands": "Near leg in front of ball, far leg behind. Keep exit open F482–503. Seat center [358,1194].",
+    "feet": "Ball center [643,1441] until tap. F437 near plant. F462 touch [575,1441]. F470 center [920,1420]. F482 center [1329,1386]. F503 exit right.",
+    "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+    "anchors": {
+      "stadium": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "match_grass": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "dugout_shell": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "bucket_pair": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "cushion_edge": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "winter_matchball": [
+        450,
+        1430,
+        136,
+        136
+      ],
+      "match_boots": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "pitch_contact": [
+        -91,
+        1349,
+        627,
+        110
+      ],
+      "stud_contact": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "rear_row": [
+        -2,
+        434,
+        466,
+        532
+      ]
+    },
+    "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+    "gaze": [
+      "ball lane",
+      "empty pitch"
+    ],
+    "poses": [
+      [
+        [
+          420,
+          "point right"
+        ],
+        [
+          449,
+          "sweep left instep"
+        ]
+      ],
+      [
+        [
+          420,
+          "pivot on left leg"
+        ],
+        [
+          424,
+          "plant wide"
+        ]
+      ]
+    ],
+    "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+    "occlusion": "Near leg in front of ball, far leg behind. Keep exit open F482–503.",
+    "dependencies": [
+      "bukayo_saka",
+      "mikel_arteta",
+      "stadium",
+      "match_grass",
+      "dugout_shell",
+      "bucket_pair",
+      "cushion_edge",
+      "winter_matchball",
+      "match_boots",
+      "pitch_contact",
+      "stud_contact",
+      "rear_row"
+    ]
+  },
+  {
+    "id": "contact_s06",
+    "category": "interaction",
+    "scenes": [
+      "S06"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Bukayo Saka",
+      "Mikel Arteta",
+      "Declan Rice",
+      "William Saliba"
+    ],
+    "path": "episodes/both-feet-on-the-floor/renders/contact_S06.mp4",
+    "positions": "F532 fold over lap [337,1100].",
+    "hands": "F532 overlap wrists above lap. Keep fingers visible. Seat center [358,1194]. F553 Saliba raises right hand to mouth near [332,525].",
+    "feet": "Ball center [643,1441] until tap. F532 fold over lap [337,1100].",
+    "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+    "anchors": {
+      "stadium": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "match_grass": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "dugout_shell": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "bucket_pair": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "cushion_edge": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "match_boots": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "pitch_contact": [
+        -91,
+        1349,
+        627,
+        110
+      ],
+      "stud_contact": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "rear_row": [
+        -2,
+        434,
+        466,
+        532
+      ]
+    },
+    "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+    "gaze": [
+      "coach",
+      "ground then Saka",
+      "straight ahead",
+      "empty patch"
+    ],
+    "poses": [
+      [
+        [
+          510,
+          "sweep left instep"
+        ],
+        [
+          515,
+          "fold hands"
+        ]
+      ],
+      [
+        [
+          510,
+          "plant wide"
+        ],
+        [
+          545,
+          "look back"
+        ]
+      ],
+      [
+        [
+          510,
+          "hold gaze low"
+        ],
+        [
+          558,
+          "face forward"
+        ]
+      ],
+      [
+        [
+          510,
+          "turn right"
+        ],
+        [
+          553,
+          "cover mouth"
+        ]
+      ]
+    ],
+    "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+    "occlusion": "F532 overlap wrists above lap. Keep fingers visible.",
+    "dependencies": [
+      "bukayo_saka",
+      "mikel_arteta",
+      "declan_rice",
+      "william_saliba",
+      "stadium",
+      "match_grass",
+      "dugout_shell",
+      "bucket_pair",
+      "cushion_edge",
+      "match_boots",
+      "pitch_contact",
+      "stud_contact",
+      "rear_row"
+    ]
+  },
+  {
+    "id": "contact_s07",
+    "category": "interaction",
+    "scenes": [
+      "S07"
+    ],
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "Bukayo Saka",
+      "Mikel Arteta",
+      "Declan Rice",
+      "William Saliba"
+    ],
+    "path": "episodes/both-feet-on-the-floor/renders/contact_S07.mp4",
+    "positions": "F672-699 close stance at x795.",
+    "hands": "Inner shoe edges meet F699 without overlap. Seat center [358,1194].",
+    "feet": "Ball center [643,1441] until tap. F672-699 close stance at x795.",
+    "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+    "anchors": {
+      "stadium": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "match_grass": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "dugout_shell": [
+        -108,
+        -192,
+        1296,
+        2304
+      ],
+      "bucket_pair": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "cushion_edge": [
+        -65,
+        755,
+        590,
+        674
+      ],
+      "match_boots": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "pitch_contact": [
+        -91,
+        1349,
+        627,
+        110
+      ],
+      "stud_contact": [
+        53,
+        1099,
+        157,
+        107
+      ],
+      "rear_row": [
+        -2,
+        434,
+        466,
+        532
+      ]
+    },
+    "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+    "gaze": [
+      "shoes then face",
+      "feet then forward",
+      "shoes",
+      "Saka"
+    ],
+    "poses": [
+      [
+        [
+          630,
+          "fold hands"
+        ],
+        [
+          720,
+          "cheek lifts"
+        ],
+        [
+          741,
+          "break into laughter"
+        ]
+      ],
+      [
+        [
+          630,
+          "look back"
+        ],
+        [
+          642,
+          "inspect stance"
+        ],
+        [
+          672,
+          "close stance"
+        ],
+        [
+          699,
+          "shoes together"
+        ]
+      ],
+      [
+        [
+          630,
+          "face forward"
+        ],
+        [
+          707,
+          "hold shoulders still"
+        ]
+      ],
+      [
+        [
+          630,
+          "cover mouth"
+        ],
+        [
+          744,
+          "small shoulder bounce"
+        ]
+      ]
+    ],
+    "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+    "occlusion": "Inner shoe edges meet F699 without overlap.",
+    "dependencies": [
+      "bukayo_saka",
+      "mikel_arteta",
+      "declan_rice",
+      "william_saliba",
+      "stadium",
+      "match_grass",
+      "dugout_shell",
+      "bucket_pair",
+      "cushion_edge",
+      "match_boots",
+      "pitch_contact",
+      "stud_contact",
+      "rear_row"
+    ]
+  }
+]

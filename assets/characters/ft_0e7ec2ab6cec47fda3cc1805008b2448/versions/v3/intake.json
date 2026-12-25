@@ -1,0 +1,132 @@
+{
+  "episode": null,
+  "rows": [
+    {
+      "request": {
+        "name": "Yan Diomande",
+        "kind": "master",
+        "period": "2026/27",
+        "club": "Real Madrid",
+        "animation": false,
+        "fields": [
+          "identity",
+          "appearance",
+          "anatomy",
+          "kit"
+        ]
+      },
+      "person_id": null,
+      "source": null,
+      "cache_hit": false,
+      "research": [
+        {
+          "field": "identity",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Yan Diomande Real Madrid 2026/27 official profile nationality date of birth position",
+          "url": "https://www.google.com/search?q=Yan+Diomande+Real+Madrid+2026%2F27+official+profile+nationality+date+of+birth+position"
+        },
+        {
+          "field": "appearance",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Yan Diomande Real Madrid 2026/27 dated portrait front profile haircut beard",
+          "url": "https://www.google.com/search?q=Yan+Diomande+Real+Madrid+2026%2F27+dated+portrait+front+profile+haircut+beard"
+        },
+        {
+          "field": "anatomy",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Yan Diomande Real Madrid 2026/27 match photos face smile full body walking three quarter",
+          "url": "https://www.google.com/search?q=Yan+Diomande+Real+Madrid+2026%2F27+match+photos+face+smile+full+body+walking+three+quarter"
+        },
+        {
+          "field": "kit",
+          "provider": "chrome",
+          "fallback": "web_search",
+          "query": "Yan Diomande Real Madrid 2026/27 official squad shirt number kit",
+          "url": "https://www.google.com/search?q=Yan+Diomande+Real+Madrid+2026%2F27+official+squad+shirt+number+kit"
+        }
+      ],
+      "studies": [],
+      "cached": [],
+      "action": "RESEARCH_REQUIRED",
+      "reason": "unknown or ambiguous name, confirm full identity and context",
+      "path": null,
+      "asset_id": null,
+      "player_design": {
+        "subject": "Yan Diomande",
+        "studies": [],
+        "direction": null,
+        "unverified_leads": [],
+        "method": {
+          "scope": "New player. Study techniques only. No inherited anatomy.",
+          "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+          "choices": [
+            "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+            "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+            "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+            "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+            "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+          ],
+          "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+          "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+          "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+        },
+        "next_step": "No indexed match. Use individual evidence and verify the period",
+        "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+      }
+    }
+  ],
+  "counts": {
+    "RESEARCH_REQUIRED": 1
+  },
+  "generation_requests": [],
+  "research_requests": [
+    {
+      "field": "identity",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Yan Diomande Real Madrid 2026/27 official profile nationality date of birth position",
+      "url": "https://www.google.com/search?q=Yan+Diomande+Real+Madrid+2026%2F27+official+profile+nationality+date+of+birth+position"
+    },
+    {
+      "field": "appearance",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Yan Diomande Real Madrid 2026/27 dated portrait front profile haircut beard",
+      "url": "https://www.google.com/search?q=Yan+Diomande+Real+Madrid+2026%2F27+dated+portrait+front+profile+haircut+beard"
+    },
+    {
+      "field": "anatomy",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Yan Diomande Real Madrid 2026/27 match photos face smile full body walking three quarter",
+      "url": "https://www.google.com/search?q=Yan+Diomande+Real+Madrid+2026%2F27+match+photos+face+smile+full+body+walking+three+quarter"
+    },
+    {
+      "field": "kit",
+      "provider": "chrome",
+      "fallback": "web_search",
+      "query": "Yan Diomande Real Madrid 2026/27 official squad shirt number kit",
+      "url": "https://www.google.com/search?q=Yan+Diomande+Real+Madrid+2026%2F27+official+squad+shirt+number+kit"
+    }
+  ],
+  "metrics": {
+    "total": 1,
+    "reusable": 0,
+    "reused": 0,
+    "adapted": 0,
+    "generated": 0,
+    "missing": 1,
+    "cache_hits": 0,
+    "new_research_requests": 4,
+    "duplicate_generation_prevented": 0,
+    "failed_attempts": 0,
+    "reuse_percent": 0.0,
+    "planning_seconds": 0.015,
+    "stage_seconds": null,
+    "generation_calls": null,
+    "credits": null
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "final_mix.wav": {
+    "input_i": -14.0,
+    "input_tp": -2.05,
+    "input_lra": 11.1,
+    "silence_peak": [
+      0.0,
+      0.0
+    ],
+    "sha256": "3c4d5b224b49dda5e59f5959e3acfcaa467e22002c3920a0bd3b953592e6d3bb"
+  },
+  "final_mix.m4a": {
+    "input_i": -14.05,
+    "input_tp": -1.89,
+    "input_lra": 11.2,
+    "silence_peak": [
+      5.580834113061428e-05,
+      6.340071558952332e-05
+    ],
+    "sha256": "b027ce12434eac2662f7dd858f9c39f681ce6e797c02b666b28f7fac0043868e"
+  }
+}

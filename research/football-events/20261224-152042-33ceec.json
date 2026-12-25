@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-24T15:20:42.566510+05:30",
+  "window": "24 Dec 2026 IST · 18–24 Dec priority week, expanded to 25 Nov–24 Dec for context. Ages in calendar days.",
+  "sources": {
+    "PL": {
+      "title": "Match report: Chelsea 0-2 Aston Villa",
+      "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+      "published": "2026-12-21"
+    },
+    "VAR": {
+      "title": "MW16 VAR decisions explained: Why Alysson's red card was overturned",
+      "url": "https://www.premierleague.com/en/news/4797670",
+      "published": "2026-12-21"
+    },
+    "SPL": {
+      "title": "'Absolute Cinema' - But how did Al Ittihad & Al Shabab view Game of Season? | Saudi Pro League",
+      "url": "https://www.spl.com.sa/en/news/absolute-cinema-but-how-did-al-ittihad-al-shabab-view-game-of-season",
+      "published": "2026-12-23"
+    },
+    "FCB": {
+      "title": "Reaction, Bundesliga: FC Bayern vs. Werder Bremen 2026/27",
+      "url": "https://app.fcbayern.com/en/news/2026/12/reaction-to-final-match-of-the-year-against-werder-bremen",
+      "published": "2026-12-19"
+    },
+    "BL": {
+      "title": "Luis Díaz and Dayot Upamecano send Bayern Munich past Werder Bremen | Bundesliga",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-werder-bremen-match-report-highlights-matchday-14-olise-diaz-40476",
+      "published": "2026-12-19"
+    },
+    "LAZ": {
+      "title": "EA Sports FC Supercup | Inter-Lazio 1-2, il tabellino | News",
+      "url": "https://prod.sslazio.it/it/news/match-report/ea-sports-fc-supercup-or-inter-lazio-le-formazioni-ufficiali-adw",
+      "published": "2026-12-22"
+    },
+    "SKY": {
+      "title": "Inter-Lazio 1-2: doppietta di Isaksen, la Supercoppa va a Gattuso | Sky Sport",
+      "url": "https://sport.sky.it/calcio/serie-a/2026/12/22/inter-lazio-supercoppa-risultato-gol",
+      "published": "2026-12-22"
+    },
+    "HUL": {
+      "title": "Haaland completes Premier League set by scoring against Hull",
+      "url": "https://www.premierleague.com/en/news/4798386/haaland-completes-premier-league-set-by-scoring-against-hull",
+      "published": "2026-12-19"
+    },
+    "CITY": {
+      "title": "Haaland brace sees off stubborn Hull",
+      "url": "https://www.premierleague.com/en/news/4799041/haaland-brace-sees-off-stubborn-hull",
+      "published": "2026-12-19"
+    },
+    "SAT": {
+      "title": "Key talking points from Saturday's matches",
+      "url": "https://www.premierleague.com/en/news/4798163/matchweek-16-saturday-what-we-learned/",
+      "published": "2026-12-19"
+    },
+    "COV": {
+      "title": "Silva on target as points shared with Sky Blues",
+      "url": "https://www.premierleague.com/en/news/4799050/silva-on-target-as-points-shared-with-sky-blues",
+      "published": "2026-12-19"
+    },
+    "UW": {
+      "title": "UEFA Women's Champions League Matchday 6 highlights and round-up: Bayern, Chelsea join OL Lyonnes, Barcelona in quarter-finals as Paris SG, Paris FC, Benfica, Roma seal knockout slots | UEFA Women's Champions League | UEFA.com",
+      "url": "https://www.uefa.com/womenschampionsleague/news/02ac-2252d8ef3661-bf5d35ab527f-1000--uefa-womens-champions-league-matchday-6-highlights-and-r/",
+      "published": "2026-12-16"
+    }
+  },
+  "events": {
+    "E1": {
+      "date": "2026-12-21",
+      "competition": "Premier League",
+      "clubs": [
+        "Chelsea",
+        "Aston Villa"
+      ],
+      "players": [
+        "Danny Welbeck",
+        "João Pedro"
+      ],
+      "facts": "Chelsea lost 0–2 to Villa. VAR ruled out finishes by Welbeck and João Pedro for offside.",
+      "relevance": "Two reviews make celebration risky",
+      "angle": "A high five on hold instead of a referee rant",
+      "sources": [
+        "PL",
+        "VAR"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E2": {
+      "date": "2026-12-21",
+      "competition": "Saudi Pro League",
+      "clubs": [
+        "Al Ittihad",
+        "Al Shabab"
+      ],
+      "players": [
+        "Saleh Al Shehri",
+        "Yannick Carrasco",
+        "George Ilenikhena"
+      ],
+      "facts": "Al Shabab led four times in a 4–4 draw. Carrasco made it 4–3 before Ilenikhena equalised in added time.",
+      "relevance": "Three late goals changed the outcome",
+      "angle": "Rivals wager the best seat instead of live score graphics",
+      "sources": [
+        "SPL"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E3": {
+      "date": "2026-12-18",
+      "competition": "Bundesliga",
+      "clubs": [
+        "Bayern Munich",
+        "Werder Bremen"
+      ],
+      "players": [
+        "Dayot Upamecano",
+        "Tom Bischof"
+      ],
+      "facts": "Upamecano captained Bayern for the first time and headed in the second goal in a 2–0 win over Bremen.",
+      "relevance": "A first captaincy with a goal before the break",
+      "angle": "A child copies the captain rather than a medal ceremony",
+      "sources": [
+        "BL",
+        "FCB"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E4": {
+      "date": "2026-12-22",
+      "competition": "Supercoppa Italiana",
+      "clubs": [
+        "Inter",
+        "Lazio"
+      ],
+      "players": [
+        "Gustav Isaksen",
+        "Christos Mandas",
+        "Djed Spence"
+      ],
+      "facts": "Isaksen scored twice and Mandas made key saves as Lazio beat Inter 2–1 in the Italian Super Cup.",
+      "relevance": "A final with two plausible heroes",
+      "angle": "Keeper insists on a clean sheet in the team photo instead of a trophy grab",
+      "sources": [
+        "LAZ",
+        "SKY"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E5": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "clubs": [
+        "Manchester City",
+        "Hull City"
+      ],
+      "players": [
+        "Erling Haaland"
+      ],
+      "facts": "Haaland scored both goals in a 2–1 win over Hull, completing the set of 26 Premier League opponents he had faced and scored against.",
+      "relevance": "A finite collection fans can picture",
+      "angle": "Duplicate stickers instead of a checklist montage",
+      "sources": [
+        "HUL",
+        "CITY",
+        "SAT"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E6": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "clubs": [
+        "Bournemouth",
+        "Coventry City"
+      ],
+      "players": [
+        "Tatsuhiro Sakamoto",
+        "António Silva"
+      ],
+      "facts": "Substitute Sakamoto headed a late equaliser for 1–1.",
+      "relevance": "Late recovery",
+      "angle": "A bench cushion reserved for the hero",
+      "sources": [
+        "COV",
+        "SAT"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E7": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "clubs": [
+        "Leeds",
+        "Fulham"
+      ],
+      "players": [
+        "Dominic Calvert-Lewin"
+      ],
+      "facts": "Calvert-Lewin scored twice in a 3–0 home win.",
+      "relevance": "Home form",
+      "angle": "A turnstile counts goals",
+      "sources": [
+        "SAT"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E8": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "clubs": [
+        "Newcastle",
+        "Brentford"
+      ],
+      "players": [
+        "Harvey Barnes"
+      ],
+      "facts": "Barnes scored twice and assisted another at Brentford.",
+      "relevance": "Repeat away success",
+      "angle": "A home welcome for an away player",
+      "sources": [
+        "SAT"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E9": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "clubs": [
+        "Liverpool",
+        "Tottenham"
+      ],
+      "players": [
+        "Cody Gakpo"
+      ],
+      "facts": "Gakpo scored both Liverpool goals in a win over Spurs.",
+      "relevance": "Repeated scorer",
+      "angle": "Double exposure on the celebration photo",
+      "sources": [
+        "SAT"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E10": {
+      "date": "2026-12-16",
+      "competition": "UEFA Women’s Champions League",
+      "clubs": [
+        "HB Køge",
+        "Benfica"
+      ],
+      "players": [
+        "Chandra Davidson"
+      ],
+      "facts": "Davidson headed a stoppage-time equaliser for 3–3 and a playoff spot.",
+      "relevance": "Knockout qualification",
+      "angle": "A suitcase unpacked",
+      "sources": [
+        "UW"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E11": {
+      "date": "2026-12-16",
+      "competition": "UEFA Women’s Champions League",
+      "clubs": [
+        "OL Lyonnes",
+        "Häcken"
+      ],
+      "players": [
+        "Lily Yohannes",
+        "Melchie Dumornay"
+      ],
+      "facts": "Lyonnes won 2–0 despite an early red card.",
+      "relevance": "First place",
+      "angle": "Ten players cover eleven spaces",
+      "sources": [
+        "UW"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E12": {
+      "date": "2026-12-16",
+      "competition": "UEFA Women’s Champions League",
+      "clubs": [
+        "Bayern",
+        "Barcelona"
+      ],
+      "players": [
+        "Edna Imade"
+      ],
+      "facts": "Bayern beat Barcelona 4–2 and reached the quarter-finals.",
+      "relevance": "Automatic qualification",
+      "angle": "A shortcut on a stadium map",
+      "sources": [
+        "UW"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E13": {
+      "date": "2026-12-16",
+      "competition": "UEFA Women’s Champions League",
+      "clubs": [
+        "OH Leuven",
+        "Chelsea"
+      ],
+      "players": [
+        "Alyssa Thompson"
+      ],
+      "facts": "Chelsea won 4–0 and qualified directly.",
+      "relevance": "Top four",
+      "angle": "A lift skips a floor",
+      "sources": [
+        "UW"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E14": {
+      "date": "2026-12-16",
+      "competition": "UEFA Women’s Champions League",
+      "clubs": [
+        "Inter",
+        "Arsenal"
+      ],
+      "players": [
+        "Alessia Russo"
+      ],
+      "facts": "Russo hit a hat-trick in a 6–1 win.",
+      "relevance": "League phase finale",
+      "angle": "Three match balls requested",
+      "sources": [
+        "UW"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    },
+    "E15": {
+      "date": "2026-12-16",
+      "competition": "UEFA Women’s Champions League",
+      "clubs": [
+        "Servette",
+        "Paris FC"
+      ],
+      "players": [
+        "Evelyne Viens",
+        "Anaële Le Moguédec"
+      ],
+      "facts": "Viens hit both posts with one attempt in a 1–0 Paris FC win.",
+      "relevance": "Playoff qualification",
+      "angle": "The posts exchange glances",
+      "sources": [
+        "UW"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": []
+    }
+  },
+  "coverage": "Finals E1–E5 within week. Grouped searches also covered La Liga, Ligue 1, European men’s competitions, FIFA, transfers, MLS and legends. No exhaustive survey. No standalone international or retired-player lead retained. Excluded stale Birmingham clip. E6–9 lost on repeated late goals or braces, E10–15 on age.",
+  "trend": "research/competitors/2026-12-24_story-options.md"
+}

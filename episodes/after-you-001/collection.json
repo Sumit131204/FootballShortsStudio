@@ -1,0 +1,1223 @@
+{
+  "batch": "20261224-170125-459f64",
+  "choice": 5,
+  "sources": [
+    {
+      "scope": "verified match report (Chelsea 0-2 Aston Villa, 21 Dec 2026; Welbeck 48' offside)",
+      "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+      "published": "2026-12-21"
+    },
+    {
+      "scope": "verified VAR decisions (MW16)",
+      "url": "https://www.premierleague.com/en/news/4797670",
+      "published": "2026-12-21"
+    },
+    {
+      "scope": "fictional parody screenplay and staging",
+      "path": "episodes/after-you-001/story.md"
+    },
+    {
+      "scope": "independent fact check",
+      "path": "episodes/after-you-001/fact_check.md"
+    }
+  ],
+  "assets": [
+    {
+      "id": "danny_welbeck_source",
+      "category": "reference",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/incoming/danny_welbeck_reference.png",
+      "route": "USER_INPUT_REQUIRED",
+      "essential": true,
+      "character": "Danny Welbeck",
+      "prompt": "User-supplied authorized reference photos of Danny Welbeck (clear front portrait, three-quarter angle, natural profile/smile) required for public-figure caricature animation."
+    },
+    {
+      "id": "joao_pedro_source",
+      "category": "reference",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/incoming/joao_pedro_reference.png",
+      "route": "USER_INPUT_REQUIRED",
+      "essential": true,
+      "character": "Joao Pedro",
+      "prompt": "User-supplied authorized reference photos of Jo\u00e3o Pedro (clear front portrait, three-quarter angle, natural profile/smile) required for public-figure caricature animation."
+    },
+    {
+      "id": "training_pitch_day",
+      "category": "background",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04",
+        "S06"
+      ],
+      "path": "assets/backgrounds/training_pitch_day.png",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Daylight vertical 9:16 football training pitch with striped turf, trees, fence, and soft clouds."
+    },
+    {
+      "id": "training_pitch_goal",
+      "category": "background",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/backgrounds/training_pitch_goal.png",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Daylight vertical 9:16 penalty box perspective facing empty practice goal."
+    },
+    {
+      "id": "flashback_blue_wash",
+      "category": "background",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/backgrounds/flashback_blue_wash.png",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Cool Stamford Bridge-inspired blue stadium bokeh wash with floodlight rays and scanlines."
+    },
+    {
+      "id": "prop_practice_goal_ripple",
+      "category": "prop",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/props/practice_goal_ripple.png",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "White aluminum practice goal with rippled diamond mesh on ball impact."
+    },
+    {
+      "id": "ambience_daylight",
+      "category": "audio",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "episodes/after-you-001/audio/ambience_daylight.wav",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Original synthesized daylight breeze and subtle distant bird chirps (48 kHz stereo WAV, 29.0s)."
+    },
+    {
+      "id": "sfx_backsteps",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_backsteps.wav",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Original synthesized turf back-step scuffs and rubber brake squeak (48 kHz stereo WAV, 3.0s)."
+    },
+    {
+      "id": "sfx_var_cards",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_var_cards.wav",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Original synthesized VAR double-beeps and OFFSIDE! stamp thuds (48 kHz stereo WAV, 4.0s)."
+    },
+    {
+      "id": "music_cheeky_bass",
+      "category": "audio",
+      "scenes": [
+        "S03",
+        "S04"
+      ],
+      "path": "episodes/after-you-001/audio/music_cheeky_bass.wav",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Original synthesized cheeky plucked bassline with clean dropout at nose-to-nose freeze (13.0s)."
+    },
+    {
+      "id": "sfx_freeze_skid",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_freeze_skid.wav",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Original synthesized comedic brake skid (2.0s)."
+    },
+    {
+      "id": "sfx_net_swish",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_net_swish.wav",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Original synthesized soft ball-to-mesh net swish/plop (3.0s)."
+    },
+    {
+      "id": "sfx_onside_ding",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_onside_ding.wav",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Original synthesized polite chime ding for ONSIDE parody stamp (1.5s)."
+    },
+    {
+      "id": "sfx_slow_claps",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_slow_claps.wav",
+      "route": "LOCAL_CREATE",
+      "method": "local",
+      "prompt": "Original synthesized 3 slow isolated hand claps and warm tag chord fade (3.0s)."
+    },
+    {
+      "id": "touch_ground_and_goal",
+      "category": "interaction",
+      "scenes": [
+        "S01",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "episodes/after-you-001/renders/check_touch_goal.mp4",
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "danny_welbeck",
+        "joao_pedro"
+      ],
+      "positions": "Welbeck x=300 (screen-left), Joao x=780 (screen-right), chalk line y=1320",
+      "scale": "Both ~1:2.8 oversized caricature head (~36% height) matching Bruno master",
+      "hands": "Check raised surrender palms (S01), sweeping bow (S03), Joao clap meeting frame (S06)",
+      "feet": "Heels grounded strictly behind chalk line y=1320 during S01/S03/S04 retreat",
+      "anchors": "Turf contact baseline y=1320; ball rolling vector centerline x=540",
+      "orientation": "Welbeck 3/4 right, Joao 3/4 left throughout",
+      "gaze": "Ball -> chalk line -> mutual eye contact -> empty goal",
+      "poses": "step_back_a/b, gesture_after_you, hesitate_freeze, turn_to_goal, point_goal, applaud_open/clap",
+      "layers": "bg -> chalk_line -> mannequins -> ball -> actors -> sweat_drop/badges/captions",
+      "occlusion": "Mannequins occlude lower ball rim in S01/S04; net overlays ball inside goal in S05",
+      "dependencies": [
+        "danny_welbeck",
+        "joao_pedro",
+        "prop_football",
+        "prop_practice_goal",
+        "prop_practice_goal_ripple"
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "scene": "S01",
+      "start": 0.0,
+      "end": 3.0,
+      "offset": 0.0,
+      "id": "ambience_daylight",
+      "bus": "ambience",
+      "db": -22,
+      "cue": "Daylight breeze and distant birds"
+    },
+    {
+      "scene": "S01",
+      "start": 0.0,
+      "end": 3.0,
+      "id": "sfx_backsteps",
+      "bus": "movement",
+      "db": -6,
+      "cue": "Panic backward turf scuffs + brake squeak"
+    },
+    {
+      "scene": "S02",
+      "start": 3.0,
+      "end": 7.0,
+      "offset": 3.0,
+      "id": "ambience_daylight",
+      "bus": "ambience",
+      "db": -28,
+      "cue": "Daylight bed low under flashback"
+    },
+    {
+      "scene": "S02",
+      "start": 3.0,
+      "end": 7.0,
+      "id": "sfx_var_cards",
+      "bus": "comedy",
+      "db": -4,
+      "cue": "VAR double-beeps + OFFSIDE! stamp thuds"
+    },
+    {
+      "scene": "S03",
+      "start": 7.0,
+      "end": 13.0,
+      "offset": 7.0,
+      "id": "ambience_daylight",
+      "bus": "ambience",
+      "db": -22,
+      "cue": "Daylight bed"
+    },
+    {
+      "scene": "S03",
+      "start": 7.0,
+      "end": 7.3,
+      "id": "silence",
+      "bus": "comedy",
+      "cue": "Beat of polite silence before bow"
+    },
+    {
+      "scene": "S03",
+      "start": 7.3,
+      "end": 13.0,
+      "offset": 0.3,
+      "id": "music_cheeky_bass",
+      "bus": "music",
+      "db": -12,
+      "cue": "Cheeky plucked bassline enters"
+    },
+    {
+      "scene": "S04",
+      "start": 13.0,
+      "end": 20.0,
+      "offset": 13.0,
+      "id": "ambience_daylight",
+      "bus": "ambience",
+      "db": -22,
+      "cue": "Daylight bed"
+    },
+    {
+      "scene": "S04",
+      "start": 13.0,
+      "end": 20.0,
+      "offset": 6.0,
+      "id": "music_cheeky_bass",
+      "bus": "music",
+      "db": -12,
+      "cue": "Bassline with built-in freeze gap"
+    },
+    {
+      "scene": "S04",
+      "start": 14.8,
+      "end": 16.0,
+      "id": "sfx_freeze_skid",
+      "bus": "comedy",
+      "db": -5,
+      "cue": "Nose-to-nose brake skid"
+    },
+    {
+      "scene": "S04",
+      "start": 14.9,
+      "end": 15.6,
+      "id": "silence",
+      "bus": "comedy",
+      "cue": "Hard music drop on freeze stare"
+    },
+    {
+      "scene": "S05",
+      "start": 20.0,
+      "end": 25.0,
+      "offset": 20.0,
+      "id": "ambience_daylight",
+      "bus": "ambience",
+      "db": -22,
+      "cue": "Daylight bed"
+    },
+    {
+      "scene": "S05",
+      "start": 20.0,
+      "end": 22.5,
+      "id": "sfx_net_swish",
+      "bus": "object",
+      "db": -4,
+      "cue": "Ball enters empty practice net at 21.6s"
+    },
+    {
+      "scene": "S05",
+      "start": 22.5,
+      "end": 22.95,
+      "id": "silence",
+      "bus": "comedy",
+      "cue": "Deadpan stunned silence before ding"
+    },
+    {
+      "scene": "S05",
+      "start": 23.6,
+      "end": 24.8,
+      "id": "sfx_onside_ding",
+      "bus": "comedy",
+      "db": -8,
+      "cue": "Polite chime ding for ONSIDE parody stamp"
+    },
+    {
+      "scene": "S06",
+      "start": 25.0,
+      "end": 29.0,
+      "offset": 25.0,
+      "id": "ambience_daylight",
+      "bus": "ambience",
+      "db": -22,
+      "cue": "Daylight bed"
+    },
+    {
+      "scene": "S06",
+      "start": 27.0,
+      "end": 29.0,
+      "id": "sfx_slow_claps",
+      "bus": "emotion",
+      "db": -5,
+      "cue": "Three slow respectful claps + warm fade"
+    }
+  ],
+  "overrides": {
+    "danny_welbeck": {
+      "dependencies": [
+        "danny_welbeck_source"
+      ],
+      "route": "GENERATE"
+    },
+    "joao_pedro": {
+      "dependencies": [
+        "joao_pedro_source"
+      ],
+      "route": "GENERATE"
+    },
+    "prop_football": {
+      "method": "local",
+      "route": "LOCAL_CREATE"
+    },
+    "prop_mannequin_row": {
+      "method": "local",
+      "route": "LOCAL_CREATE"
+    },
+    "prop_chalk_line": {
+      "method": "local",
+      "route": "LOCAL_CREATE"
+    },
+    "prop_practice_goal": {
+      "method": "local",
+      "route": "LOCAL_CREATE"
+    },
+    "prop_offside_card_welbeck": {
+      "method": "local",
+      "route": "LOCAL_CREATE"
+    },
+    "prop_offside_card_joao": {
+      "method": "local",
+      "route": "LOCAL_CREATE"
+    },
+    "prop_sweat_drop": {
+      "method": "local",
+      "route": "LOCAL_CREATE"
+    },
+    "prop_onside_badge": {
+      "method": "local",
+      "route": "LOCAL_CREATE"
+    },
+    "danny_welbeck_expr_alert": {
+      "path": "assets/characters/danny_welbeck/aligned-sprites/alert.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_expr_nervous": {
+      "path": "assets/characters/danny_welbeck/aligned-sprites/nervous.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_expr_awkward": {
+      "path": "assets/characters/danny_welbeck/aligned-sprites/awkward.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_expr_amused": {
+      "path": "assets/characters/danny_welbeck/aligned-sprites/amused.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_expr_shocked": {
+      "path": "assets/characters/danny_welbeck/aligned-sprites/shocked.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_expr_suspicious": {
+      "path": "assets/characters/danny_welbeck/aligned-sprites/suspicious.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_expr_confused": {
+      "path": "assets/characters/danny_welbeck/aligned-sprites/confused.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_expr_embarrassed": {
+      "path": "assets/characters/danny_welbeck/aligned-sprites/embarrassed.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_step_back_a": {
+      "path": "assets/characters/danny_welbeck/poses/step_back_a.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_step_back_b": {
+      "path": "assets/characters/danny_welbeck/poses/step_back_b.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_gesture_after_you": {
+      "path": "assets/characters/danny_welbeck/poses/gesture_after_you.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_hesitate_freeze": {
+      "path": "assets/characters/danny_welbeck/poses/hesitate_freeze.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_turn_to_goal": {
+      "path": "assets/characters/danny_welbeck/poses/turn_to_goal.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "danny_welbeck_point_goal": {
+      "path": "assets/characters/danny_welbeck/poses/point_goal.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_expr_alert": {
+      "path": "assets/characters/joao_pedro/aligned-sprites/alert.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_expr_nervous": {
+      "path": "assets/characters/joao_pedro/aligned-sprites/nervous.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_expr_awkward": {
+      "path": "assets/characters/joao_pedro/aligned-sprites/awkward.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_expr_amused": {
+      "path": "assets/characters/joao_pedro/aligned-sprites/amused.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_expr_shocked": {
+      "path": "assets/characters/joao_pedro/aligned-sprites/shocked.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_expr_suspicious": {
+      "path": "assets/characters/joao_pedro/aligned-sprites/suspicious.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_expr_confused": {
+      "path": "assets/characters/joao_pedro/aligned-sprites/confused.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_step_back_a": {
+      "path": "assets/characters/joao_pedro/poses/step_back_a.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_step_back_b": {
+      "path": "assets/characters/joao_pedro/poses/step_back_b.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_gesture_after_you": {
+      "path": "assets/characters/joao_pedro/poses/gesture_after_you.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_hesitate_freeze": {
+      "path": "assets/characters/joao_pedro/poses/hesitate_freeze.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_turn_to_goal": {
+      "path": "assets/characters/joao_pedro/poses/turn_to_goal.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_applaud_clap": {
+      "path": "assets/characters/joao_pedro/poses/applaud_clap.png",
+      "method": "existing",
+      "route": "MODIFY"
+    },
+    "joao_pedro_applaud_open": {
+      "route": "USER_INPUT_REQUIRED",
+      "prompt": "Provide one matching full-body pose of Joao Pedro (#9 Bright Royal Blue/gold Chelsea kit, flipped/facing LEFT) with palms clearly separated ~12 cm apart in front of his chest, ready to clap (paired with applaud_clap.png). Transparent PNG or flat #FFFFFF white background."
+    }
+  },
+  "reviews": {
+    "ambience_daylight": {
+      "sha256": "51c3965cd76191f2ba85a16a510b61bb095ad7431cbe2a95d885a1056c3d372e",
+      "reviewer": "antigravity_agent",
+      "evidence": "episodes/after-you-001/audio/ambience_daylight.wav",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "flashback_blue_wash": {
+      "sha256": "82912f4037eb628299c0e259e027831ca0b52c00e1100bdbebf51d55dba8d3b1",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/backgrounds/flashback_blue_wash.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "music_cheeky_bass": {
+      "sha256": "7923cfa384115e2383ea35d313ef4eda9eb793e4237597ec9876fdc77e01217a",
+      "reviewer": "antigravity_agent",
+      "evidence": "episodes/after-you-001/audio/music_cheeky_bass.wav",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_chalk_line": {
+      "sha256": "85c782787dccf38aa481ee6c9490f38b1596aabf849a007f5305298b9c24c96b",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/chalk_line.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_football": {
+      "sha256": "a92c8d4d67f7466588de96ae4cde4eeeeddc2ffe8b7dc9524415f5c75b9c6408",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/football.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_mannequin_row": {
+      "sha256": "d671e67d26e139e50ffc565dd9cbb729d6f4bb3502fd2f9d27e22064c53c8bc0",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/mannequin_row.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_offside_card_joao": {
+      "sha256": "0fc38860f99bee3a1f065a0eea9eb519bca545924bf9ee4771d5c550772abf8c",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/offside_card_joao.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_offside_card_welbeck": {
+      "sha256": "ae90c8f02a6f6750ad4b4291c26c69958216404ee759604fa4e29c970a440e15",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/offside_card_welbeck.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_onside_badge": {
+      "sha256": "7b18f087d4f8b266a4092130d688ef777ecf6479d1ae3e3644a26f2d075315f1",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/onside_badge.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_practice_goal": {
+      "sha256": "11cc2924e0f92f6456661c39385469402fc08f4463b5da9360071fe91d6e9760",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/practice_goal.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_practice_goal_ripple": {
+      "sha256": "8ebaf1bfba12917e2c5fef5fb176912744c0a75ca7df4ba956f784e14e20fab2",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/practice_goal_ripple.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "prop_sweat_drop": {
+      "sha256": "87009b715c08781fca5bd12b1f6903d387b62f54ffd865cd896d9500b9edb077",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/props/sweat_drop.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "sfx_backsteps": {
+      "sha256": "00cf305bdcd104b9aa944319c802432141a8e5e2c7840ddbdb09cc1e9e423812",
+      "reviewer": "antigravity_agent",
+      "evidence": "episodes/after-you-001/audio/sfx_backsteps.wav",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "sfx_freeze_skid": {
+      "sha256": "33230bac7ea20992e285095e2aec55ece1bb9489fb7e53c1179d723a90c83d2b",
+      "reviewer": "antigravity_agent",
+      "evidence": "episodes/after-you-001/audio/sfx_freeze_skid.wav",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "sfx_net_swish": {
+      "sha256": "d5b31b615f1ce1eb15c43749460bf6eb56ca9aa5b73ccf1bdf7d66606ba173c9",
+      "reviewer": "antigravity_agent",
+      "evidence": "episodes/after-you-001/audio/sfx_net_swish.wav",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "sfx_onside_ding": {
+      "sha256": "dce8909a7352b895d72f4edb39e5086591ed6997c13004b30c58954625ed3f3e",
+      "reviewer": "antigravity_agent",
+      "evidence": "episodes/after-you-001/audio/sfx_onside_ding.wav",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "sfx_slow_claps": {
+      "sha256": "0171ab620d07845df462bc78b7845a52eb7affdd31bd44dd102d8c6f6cc704a7",
+      "reviewer": "antigravity_agent",
+      "evidence": "episodes/after-you-001/audio/sfx_slow_claps.wav",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "sfx_var_cards": {
+      "sha256": "6817e9fbd2bacf10f5c0525a0075a8672371ed335f7160c58ba9ac13913c15a9",
+      "reviewer": "antigravity_agent",
+      "evidence": "episodes/after-you-001/audio/sfx_var_cards.wav",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "training_pitch_day": {
+      "sha256": "c9c63333ced71f1585b4ec1bcb5f263e2e40ecbb2f8675cff20839a1882dd1b0",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/backgrounds/training_pitch_day.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "training_pitch_goal": {
+      "sha256": "229dac62f6c9d72778ac7e61f3f99fd397802669a4c3ee190d98c40065166344",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/backgrounds/training_pitch_goal.png",
+      "approved": true,
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true
+    },
+    "danny_welbeck_source": {
+      "sha256": "a13cdc7f5e5611b40e858b83b2bc695aa4a79d3b1d00204fb1b3a7a29647e3cf",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/incoming/danny_welbeck_reference.png",
+      "approved": true,
+      "author": "User-supplied portrait reference",
+      "source": "user_supplied",
+      "license": "User-supplied ref / generated internal studio asset",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": false,
+      "user_supplied": true
+    },
+    "joao_pedro_source": {
+      "sha256": "6889b48720455408baa6593f82b8117abfdc063309125bc26303918e6edec87c",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/incoming/joao_pedro_reference.png",
+      "approved": true,
+      "author": "User-supplied portrait reference",
+      "source": "user_supplied",
+      "license": "User-supplied ref / generated internal studio asset",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": false,
+      "user_supplied": true
+    },
+    "danny_welbeck": {
+      "sha256": "595c04843d1468c94db194e29ae6737b7387647e5ab1f0fbb65b306271051511",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/master/front.png",
+      "approved": true,
+      "author": "FootballShortsStudio with image-generator",
+      "source": "generated",
+      "license": "User-supplied ref / generated internal studio asset",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": false
+    },
+    "joao_pedro": {
+      "sha256": "d66fe67a2796246edc1848d0878b23ef2b10592d0f1fa7812b6818627d55e723",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/master/front.png",
+      "approved": true,
+      "author": "FootballShortsStudio (user-supplied generated master)",
+      "source": "user_supplied",
+      "license": "User-supplied master caricature for studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_expr_alert": {
+      "sha256": "2a4f14c0233d03f701d97e21643cdb383edfc8242b4ee0121d02d5f4d9f7203d",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/aligned-sprites/alert.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_expr_nervous": {
+      "sha256": "5614271e8fe35b583a4133a381accbbb561aa9ff5c8b17b6e96e6878051e8d7f",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/aligned-sprites/nervous.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_expr_awkward": {
+      "sha256": "08df23dc8adb9b2cd09211f48186e97caaa5cf74bea1cdb064c61414fecf4e61",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/aligned-sprites/awkward.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_expr_amused": {
+      "sha256": "65ea06f81d56de6794fe364149e56af6b7393f1f57961136fa87c2ee5b59e32f",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/aligned-sprites/amused.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_expr_shocked": {
+      "sha256": "ac1fe2ac2d36e475ca02c2467e104a56c0b642ff7c227b83103b8c41d69b1e16",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/aligned-sprites/shocked.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_expr_suspicious": {
+      "sha256": "230c8ff0f0e4646239a982298a4d01420ebd17692a7b74a356027c0a7da34715",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/aligned-sprites/suspicious.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_expr_confused": {
+      "sha256": "d2a85728ab3dc0c962cea6696be1c083b04d3c158872c1a3d0cc1ba6b6188c4b",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/aligned-sprites/confused.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_expr_embarrassed": {
+      "sha256": "82b93f58da7a83aec9ac74a169626170c22a1968081fc7f0ddfabdb36af4a491",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/aligned-sprites/embarrassed.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_step_back_a": {
+      "sha256": "2d8cdb5663c00ad3d351946340f24440114c243b9865b89f6f713d674648e295",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/poses/step_back_a.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_step_back_b": {
+      "sha256": "d7e5e6edcb8db8e16786fa18bed087a62a5646863b9b8ea3e0803bb0a5cf4c95",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/poses/step_back_b.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_gesture_after_you": {
+      "sha256": "bf2178ed64ca3d0b7fe37d6f0de8efc830efa20a3daa836567e411e58f9db238",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/poses/gesture_after_you.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_hesitate_freeze": {
+      "sha256": "b7a296f6159cdc060b47a79fb83af64d1bfe7924db76a5e26dcea2e6484bebf2",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/poses/hesitate_freeze.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_turn_to_goal": {
+      "sha256": "6c61352347581951f15c0fd2d966cae4b5dc216e3e77fdd84ae7db0472c820b9",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/poses/turn_to_goal.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "danny_welbeck_point_goal": {
+      "sha256": "dd66c65a3b967230b9de5f0ce1bb5c52c21a4dc80b9eeb8cf9f78e2a3266b2e1",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/danny_welbeck/poses/point_goal.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_expr_alert": {
+      "sha256": "7826cc4a99d0a242353bc19b505abe7fc9edd709dbf2c2dec086bbfef72a7cac",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/aligned-sprites/alert.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_expr_nervous": {
+      "sha256": "448b3dc2fa4a06c0847f5404c5defbbd7002242a0fcf67a06ecfc6141e1d0d4a",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/aligned-sprites/nervous.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_expr_awkward": {
+      "sha256": "6127989d58ba45247bfc351b2c8a794704f103d7d83dda49356a4d4d07c3c9c9",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/aligned-sprites/awkward.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_expr_amused": {
+      "sha256": "10081ed85b8aedb3fa13ad540b84347ab46827eab8d476331510f99ad18ea69d",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/aligned-sprites/amused.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_expr_shocked": {
+      "sha256": "20f9af06ef534972182eeec2f2fad1bfaa3992cdf3bc6d997b43d1e010062897",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/aligned-sprites/shocked.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_expr_suspicious": {
+      "sha256": "23dd95c3c97ca77a1c3c395e6e51bab6a00560a06f33b9b8896c8043b2a5889e",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/aligned-sprites/suspicious.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_expr_confused": {
+      "sha256": "339c227b3c73ab2eeb3c9a6a4161b65d6980b914e96b7661b69006f167ba9c51",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/aligned-sprites/confused.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_step_back_a": {
+      "sha256": "ca21398a370927a14364dc6455b885d86d50a3c0fe1cbc0e934a83b43864aea3",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/poses/step_back_a.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_step_back_b": {
+      "sha256": "06162f3a7fd470ef2c5a142e486c568b6fe2f94e07205532ca347706715ea49f",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/poses/step_back_b.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_gesture_after_you": {
+      "sha256": "eac7ae985e53ab8449361214d3a55fb661ce3927c213d4c97c6a914813509c6b",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/poses/gesture_after_you.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_hesitate_freeze": {
+      "sha256": "606997362d3f301286628834d8cff7f793a5e46fa876662ca17b250eb763da79",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/poses/hesitate_freeze.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_turn_to_goal": {
+      "sha256": "3aae8a17463093838753991e2667d1055e7de085c9f5a75d7dd5c26d5432c340",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/poses/turn_to_goal.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    },
+    "joao_pedro_applaud_clap": {
+      "sha256": "b9cb456e1abafcdb94da7a82524c755876b1c9ef4b53d99cdd8245dc25d4cc54",
+      "reviewer": "antigravity_agent",
+      "evidence": "assets/characters/joao_pedro/poses/applaud_clap.png",
+      "approved": true,
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "rights_checked": true,
+      "reuse": true,
+      "user_supplied": true
+    }
+  },
+  "coverage_review": null
+}

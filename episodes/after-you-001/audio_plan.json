@@ -1,0 +1,160 @@
+[
+  {
+    "scene": "S01",
+    "start": 0.0,
+    "end": 3.0,
+    "offset": 0.0,
+    "id": "ambience_daylight",
+    "bus": "ambience",
+    "db": -22,
+    "cue": "Daylight breeze and distant birds"
+  },
+  {
+    "scene": "S01",
+    "start": 0.0,
+    "end": 3.0,
+    "id": "sfx_backsteps",
+    "bus": "movement",
+    "db": -6,
+    "cue": "Panic backward turf scuffs + brake squeak"
+  },
+  {
+    "scene": "S02",
+    "start": 3.0,
+    "end": 7.0,
+    "offset": 3.0,
+    "id": "ambience_daylight",
+    "bus": "ambience",
+    "db": -28,
+    "cue": "Daylight bed low under flashback"
+  },
+  {
+    "scene": "S02",
+    "start": 3.0,
+    "end": 7.0,
+    "id": "sfx_var_cards",
+    "bus": "comedy",
+    "db": -4,
+    "cue": "VAR double-beeps + OFFSIDE! stamp thuds"
+  },
+  {
+    "scene": "S03",
+    "start": 7.0,
+    "end": 13.0,
+    "offset": 7.0,
+    "id": "ambience_daylight",
+    "bus": "ambience",
+    "db": -22,
+    "cue": "Daylight bed"
+  },
+  {
+    "scene": "S03",
+    "start": 7.0,
+    "end": 7.3,
+    "id": "silence",
+    "bus": "comedy",
+    "cue": "Beat of polite silence before bow"
+  },
+  {
+    "scene": "S03",
+    "start": 7.3,
+    "end": 13.0,
+    "offset": 0.3,
+    "id": "music_cheeky_bass",
+    "bus": "music",
+    "db": -12,
+    "cue": "Cheeky plucked bassline enters"
+  },
+  {
+    "scene": "S04",
+    "start": 13.0,
+    "end": 20.0,
+    "offset": 13.0,
+    "id": "ambience_daylight",
+    "bus": "ambience",
+    "db": -22,
+    "cue": "Daylight bed"
+  },
+  {
+    "scene": "S04",
+    "start": 13.0,
+    "end": 20.0,
+    "offset": 6.0,
+    "id": "music_cheeky_bass",
+    "bus": "music",
+    "db": -12,
+    "cue": "Bassline with built-in freeze gap"
+  },
+  {
+    "scene": "S04",
+    "start": 14.8,
+    "end": 16.0,
+    "id": "sfx_freeze_skid",
+    "bus": "comedy",
+    "db": -5,
+    "cue": "Nose-to-nose brake skid"
+  },
+  {
+    "scene": "S04",
+    "start": 14.9,
+    "end": 15.6,
+    "id": "silence",
+    "bus": "comedy",
+    "cue": "Hard music drop on freeze stare"
+  },
+  {
+    "scene": "S05",
+    "start": 20.0,
+    "end": 25.0,
+    "offset": 20.0,
+    "id": "ambience_daylight",
+    "bus": "ambience",
+    "db": -22,
+    "cue": "Daylight bed"
+  },
+  {
+    "scene": "S05",
+    "start": 20.0,
+    "end": 22.5,
+    "id": "sfx_net_swish",
+    "bus": "object",
+    "db": -4,
+    "cue": "Ball enters empty practice net at 21.6s"
+  },
+  {
+    "scene": "S05",
+    "start": 22.5,
+    "end": 22.95,
+    "id": "silence",
+    "bus": "comedy",
+    "cue": "Deadpan stunned silence before ding"
+  },
+  {
+    "scene": "S05",
+    "start": 23.6,
+    "end": 24.8,
+    "id": "sfx_onside_ding",
+    "bus": "comedy",
+    "db": -8,
+    "cue": "Polite chime ding for ONSIDE parody stamp"
+  },
+  {
+    "scene": "S06",
+    "start": 25.0,
+    "end": 29.0,
+    "offset": 25.0,
+    "id": "ambience_daylight",
+    "bus": "ambience",
+    "db": -22,
+    "cue": "Daylight bed"
+  },
+  {
+    "scene": "S06",
+    "start": 27.0,
+    "end": 29.0,
+    "id": "sfx_slow_claps",
+    "bus": "emotion",
+    "db": -5,
+    "cue": "Three slow respectful claps + warm fade"
+  }
+]

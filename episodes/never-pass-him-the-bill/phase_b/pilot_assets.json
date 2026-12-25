@@ -1,0 +1,365 @@
+{
+  "episode": "never-pass-him-the-bill",
+  "scope": "pilot",
+  "fps": 30,
+  "frames": 300,
+  "ready_for_animation": false,
+  "blockers": [
+    "Supplied source for both players",
+    "Character keys and grip tests pending"
+  ],
+  "scenes": [
+    {
+      "start": 0,
+      "stop_exclusive": 45,
+      "adapted_from": "S01",
+      "view": "T",
+      "plate": "assets/backgrounds/bill_pilot/T.png",
+      "front": null,
+      "props": [
+        "assets/props/bill_pilot/T_plate.png",
+        "assets/props/bill_pilot/T_stack.png",
+        "assets/props/bill_pilot/T_fork.png",
+        "assets/props/bill_pilot/T_salt.png",
+        "assets/props/bill_pilot/T_coffee.png",
+        "assets/props/bill_pilot/T_nozzle.png"
+      ],
+      "player_assets_ready": false
+    },
+    {
+      "start": 45,
+      "stop_exclusive": 96,
+      "adapted_from": "S02",
+      "view": "M",
+      "plate": "assets/backgrounds/bill_pilot/M.png",
+      "front": "assets/backgrounds/bill_pilot/M_front.png",
+      "props": [
+        "assets/props/bill_pilot/M_plate.png",
+        "assets/props/bill_pilot/M_underside.png",
+        "assets/props/bill_pilot/M_fork.png",
+        "assets/props/bill_pilot/M_salt.png",
+        "assets/props/bill_pilot/M_coffee.png",
+        "assets/props/bill_pilot/M_ketchup.png"
+      ],
+      "player_assets_ready": false
+    },
+    {
+      "start": 96,
+      "stop_exclusive": 141,
+      "adapted_from": "S09",
+      "view": "M",
+      "plate": "assets/backgrounds/bill_pilot/M.png",
+      "front": "assets/backgrounds/bill_pilot/M_front.png",
+      "props": [
+        "assets/props/bill_pilot/M_plate.png",
+        "assets/props/bill_pilot/M_fork.png",
+        "assets/props/bill_pilot/M_salt.png",
+        "assets/props/bill_pilot/M_coffee.png",
+        "assets/props/bill_pilot/M_ketchup.png",
+        "assets/props/bill_pilot/M_bill.png",
+        "assets/props/bill_pilot/M_cuff.png",
+        "assets/props/bill_pilot/M_card.png"
+      ],
+      "player_assets_ready": false
+    },
+    {
+      "start": 141,
+      "stop_exclusive": 198,
+      "adapted_from": "S11",
+      "view": "T",
+      "plate": "assets/backgrounds/bill_pilot/T.png",
+      "front": null,
+      "props": [
+        "assets/props/bill_pilot/T_bill.png",
+        "assets/props/bill_pilot/T_card.png",
+        "assets/props/bill_pilot/T_paid.png",
+        "assets/props/bill_pilot/T_salt.png",
+        "assets/props/bill_pilot/T_coffee.png",
+        "assets/props/bill_pilot/T_nozzle.png"
+      ],
+      "player_assets_ready": false
+    },
+    {
+      "start": 198,
+      "stop_exclusive": 243,
+      "adapted_from": "S12",
+      "view": "G",
+      "plate": "assets/backgrounds/bill_pilot/G.png",
+      "front": "assets/backgrounds/bill_pilot/G_front.png",
+      "props": [],
+      "player_assets_ready": false
+    },
+    {
+      "start": 243,
+      "stop_exclusive": 300,
+      "adapted_from": "S13",
+      "view": "M",
+      "plate": "assets/backgrounds/bill_pilot/M.png",
+      "front": "assets/backgrounds/bill_pilot/M_front.png",
+      "props": [
+        "assets/props/bill_pilot/M_plate.png",
+        "assets/props/bill_pilot/M_fork.png",
+        "assets/props/bill_pilot/M_salt.png",
+        "assets/props/bill_pilot/M_coffee.png",
+        "assets/props/bill_pilot/M_ketchup.png",
+        "assets/props/bill_pilot/M_squeeze.png",
+        "assets/props/bill_pilot/M_bill.png",
+        "assets/props/bill_pilot/M_card.png"
+      ],
+      "player_assets_ready": false
+    }
+  ],
+  "audio": "pilot_mix.wav",
+  "inventory": [
+    {
+      "path": "assets/backgrounds/bill_pilot/G.png",
+      "sha256": "986a77fccef010828e4ff753102257bb727da5c08000224ee88a27630ddb48e9",
+      "bytes": 843401
+    },
+    {
+      "path": "assets/backgrounds/bill_pilot/G_front.png",
+      "sha256": "f31007ef16515897d4777e03047608cddbf5ad5eb7aff74bda1b825e1be453e0",
+      "bytes": 173390
+    },
+    {
+      "path": "assets/backgrounds/bill_pilot/M.png",
+      "sha256": "d665f265cd7e0ae2936e0d8e934d313d287cbf5ff01b5cef403d2c66802fd3c8",
+      "bytes": 1375717
+    },
+    {
+      "path": "assets/backgrounds/bill_pilot/master.png",
+      "sha256": "a4c6f2a666f058ef1d0f1167da826c064e7b187685f10e95000db5ed7062a523",
+      "bytes": 1885599
+    },
+    {
+      "path": "assets/backgrounds/bill_pilot/M_front.png",
+      "sha256": "ca6ca8c379e4e1bd8a6e721d9c80513498ab7edc543f61d9dab425fdf983f564",
+      "bytes": 484119
+    },
+    {
+      "path": "assets/backgrounds/bill_pilot/overhead.png",
+      "sha256": "a927afc42d397f93c4044ce9851735a64da733dc61d867b6a6e130ea6499d774",
+      "bytes": 1931593
+    },
+    {
+      "path": "assets/backgrounds/bill_pilot/T.png",
+      "sha256": "871e72c94ef869816b41a43559dd6e2f41dd1e3bbe38a7c90875f4fe7ac771d3",
+      "bytes": 1814988
+    },
+    {
+      "path": "assets/props/bill_pilot/extra_sheet.png",
+      "sha256": "b616dec4557d2a25447bb3528a1dcbfc46c585a4e5cf6b219ea3bc722712021e",
+      "bytes": 588830
+    },
+    {
+      "path": "assets/props/bill_pilot/M_bill.png",
+      "sha256": "5ea5ff28236d18c364a325377d1900f4cd0ac80bbf342c2d498a9d00c1670b07",
+      "bytes": 150920
+    },
+    {
+      "path": "assets/props/bill_pilot/M_card.png",
+      "sha256": "d9d2ff3bbde9189129ab7e986ec38c7033a06264253a018f0507d3e8ddbc2075",
+      "bytes": 76048
+    },
+    {
+      "path": "assets/props/bill_pilot/M_coffee.png",
+      "sha256": "0a0579712e95cf77542779dff3c8f4ce79b54017f4eb525eb78b152256914206",
+      "bytes": 121492
+    },
+    {
+      "path": "assets/props/bill_pilot/M_cuff.png",
+      "sha256": "989783e051c71006afaec637dbbd2e0cb0609e79c7ac1374237e6c2dde2a827e",
+      "bytes": 318184
+    },
+    {
+      "path": "assets/props/bill_pilot/M_fork.png",
+      "sha256": "8cf12aeb6ee2b2435770da61add41ea7c403230634425350fdef300ae00fb36f",
+      "bytes": 46473
+    },
+    {
+      "path": "assets/props/bill_pilot/M_ketchup.png",
+      "sha256": "9a72f5ff6422c9db45d0d0a03246462410bc0e6958e10b3643b7d4c67ff97784",
+      "bytes": 83627
+    },
+    {
+      "path": "assets/props/bill_pilot/M_plate.png",
+      "sha256": "21185aa88784dc576368c5c8b29335ac7392b70fcf189b750a2db2aba7de0292",
+      "bytes": 81890
+    },
+    {
+      "path": "assets/props/bill_pilot/M_salt.png",
+      "sha256": "13cc70585fb50f21124bfd8a4bdb585c451934193dd5c3c6b062efcc24a2151d",
+      "bytes": 104769
+    },
+    {
+      "path": "assets/props/bill_pilot/M_sheet.png",
+      "sha256": "760c42cf03b1d3c1f73e15636f9d908088abaa5e33d309ff4345ec9ff204f76c",
+      "bytes": 947974
+    },
+    {
+      "path": "assets/props/bill_pilot/M_squeeze.png",
+      "sha256": "d4407a4594fa70c6171c3cb29b620fe851d06f8865adfa46dde7e7637ac7b231",
+      "bytes": 87786
+    },
+    {
+      "path": "assets/props/bill_pilot/M_underside.png",
+      "sha256": "c76f920744a51699e1171531a08ed3f1c13480690e1a5b248ada09f40d32c457",
+      "bytes": 127297
+    },
+    {
+      "path": "assets/props/bill_pilot/T_bill.png",
+      "sha256": "6ab96f8aed24d6f72df8d08762f009af38ef6209455aec9079089fcdfcf481dc",
+      "bytes": 168945
+    },
+    {
+      "path": "assets/props/bill_pilot/T_card.png",
+      "sha256": "e01a7a99cc167f70fd3e74d87003fa0394deb1fd9b66ec5f3dfeebd7ed0bcb4e",
+      "bytes": 71649
+    },
+    {
+      "path": "assets/props/bill_pilot/T_coffee.png",
+      "sha256": "c9d7fc9880bae8101b3593c33693de3b039c75f43bb758035367677031dfced7",
+      "bytes": 126753
+    },
+    {
+      "path": "assets/props/bill_pilot/T_fork.png",
+      "sha256": "f40c34bc63b5a401545808ee501216078eed08d160d599c3145b25d4a7342475",
+      "bytes": 42961
+    },
+    {
+      "path": "assets/props/bill_pilot/T_ketchup.png",
+      "sha256": "9171144b00889f3fa0597449419b77f4c87cf95a35bd327b2882873d46901d6b",
+      "bytes": 75170
+    },
+    {
+      "path": "assets/props/bill_pilot/T_nozzle.png",
+      "sha256": "a4bb39c19c7597a5769d4afdbd41b461cc69054c2a5a172e602f9556fa876287",
+      "bytes": 208393
+    },
+    {
+      "path": "assets/props/bill_pilot/T_paid.png",
+      "sha256": "f7df79b818db2b6cebec7a034bc12858b12c8dcabafc485897dfa160a259e2ae",
+      "bytes": 126375
+    },
+    {
+      "path": "assets/props/bill_pilot/T_plate.png",
+      "sha256": "9834a40586c4e41eae58477df28008dbfcd94929c64d96fbe992a6df9fd47dc4",
+      "bytes": 155019
+    },
+    {
+      "path": "assets/props/bill_pilot/T_salt.png",
+      "sha256": "65169e91777792020239b9116d986ffc9474003606e848bdacf463db1995c55d",
+      "bytes": 100263
+    },
+    {
+      "path": "assets/props/bill_pilot/T_sheet.png",
+      "sha256": "eef155d7b30deaccd918d62bcc7d676d72a86170c83293b464cafa0414e5211f",
+      "bytes": 1106266
+    },
+    {
+      "path": "assets/props/bill_pilot/T_stack.png",
+      "sha256": "dd1228fd016a38fb8af13318ae98bcd612d18204120d1c5f2c47b0dd0456157e",
+      "bytes": 134695
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/1013.wav",
+      "sha256": "508e9476fedec4d8f11126aa92929cafb19e53f00ee6faabc84484db13ea0e46",
+      "bytes": 291294
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/1016.wav",
+      "sha256": "fd14797733457494de10dfddca8ae4a9a246c1e955656a99ed1dd4ec137558c8",
+      "bytes": 115720
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/1073.wav",
+      "sha256": "83b9abb8552553d411cfaddce3eced2f330041f9d1a88c7b6b743ee1258948b0",
+      "bytes": 1075230
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/131.wav",
+      "sha256": "200500a4602636f6de9292ddc708d3278012901e50dd634db7ca5b55012496be",
+      "bytes": 2142542
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/132.wav",
+      "sha256": "4392f8010dc05624f66061453ca630e94fd42d265257de2544c6d8ac9408641f",
+      "bytes": 396974
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/133.wav",
+      "sha256": "f16c073349aac79e74bdf88488ab69677e6652690e6a266c1544b1e5116f6779",
+      "bytes": 311246
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/1527.wav",
+      "sha256": "c77d0a8ec6756fd6ee69f10b38638a9bd0e051d822c92aed2fca150e14784161",
+      "bytes": 203748
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/1530.wav",
+      "sha256": "2e945267f56208884153867d062838888e6bddc92b512e130aa9566255ad36bb",
+      "bytes": 193072
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/2244.wav",
+      "sha256": "422b7384510f0b62f39a5f6ea34222f21d8a34085bd30cbac3791b6eb2240c38",
+      "bytes": 167110
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/2933.wav",
+      "sha256": "09efda1e588e5a1dedf4900d2a5806973329fd3ba78d17e7a6717ffa42a9c798",
+      "bytes": 267172
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/2935.wav",
+      "sha256": "89e5add987d8f32110de65fbcdd190d5cfa94b7dd1a8d5f3960e1b01fd7c09bd",
+      "bytes": 334536
+    },
+    {
+      "path": "assets/sound-effects/bill_pilot/444.wav",
+      "sha256": "6ec124dc7ce3f66be9859a11f113b11a020a38f9ad78b7e0cebc0d7e44e6db6f",
+      "bytes": 21168044
+    },
+    {
+      "path": "assets/music/its_mouse_business_supplied.mp3",
+      "sha256": "0210c69669593e7346b61ea7cb46b4026b22521c3efb1f592bd681beec33688c",
+      "bytes": 5901583
+    },
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_b/foley.wav",
+      "sha256": "680bf98a71ba0d3f1b827cad8fea7d2d707d0891f3636014d3bd23d977fcf2c6",
+      "bytes": 1920044
+    },
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_b/music.wav",
+      "sha256": "356a6cc60fe64d258723065fc19608fd65fc7908086d2c5524ee962cb0101bd0",
+      "bytes": 1920044
+    },
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_b/pilot_mix.wav",
+      "sha256": "ce2fa2231d871ab742165f30cf3a2849652c92014fbed2793b46dd1477138051",
+      "bytes": 1920044
+    },
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_b/room.wav",
+      "sha256": "97cf29991af1b68abdb6cdb5ee0786c36cb60255976e8c88c789b89b2e60357e",
+      "bytes": 1920044
+    },
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_b/pilot_mix.m4a",
+      "sha256": "e2151573af5e2c6974eff89a78c69cbb5f54518c70ff615764b27f8cb4dd0f83",
+      "bytes": 208879
+    },
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_b/cafe.png",
+      "sha256": "937f95e714887ff0ed2e0393e5b3fa7e8f02d3882ee8753095a0042af9673924",
+      "bytes": 804116
+    },
+    {
+      "path": "episodes/never-pass-him-the-bill/phase_b/props.png",
+      "sha256": "b95c23b25ec8300056c5d1d1dbd2429238c6064d9e5341657f7abe5bd5a51c6e",
+      "bytes": 792187
+    }
+  ]
+}

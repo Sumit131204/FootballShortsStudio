@@ -1,0 +1,72 @@
+{
+  "id": "ft_d690be2e4c0141a0955ca2c90fe1b5ba",
+  "active_master": null,
+  "assets": [
+    {
+      "id": "christmas_caller_0",
+      "version": "christmas_caller",
+      "kind": "master",
+      "path": "assets/characters/christmas_caller/master/front.png",
+      "sha256": "da7810c8f4e44ad68bdb6c450d740962f3bc1e5ffe44411a29de123b1a41cc6c",
+      "label": "front",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "christmas_caller_1",
+      "version": "christmas_caller",
+      "kind": "animation",
+      "path": "assets/characters/christmas_caller/expressions.json",
+      "sha256": "b96b16572419cfcbab511ddcd84d67d5afbb55ad3a511e0fa61ca6a83cfa38c6",
+      "label": "expressions",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "christmas_caller_2",
+      "version": "christmas_caller",
+      "kind": "animation",
+      "path": "assets/characters/christmas_caller/poses.json",
+      "sha256": "3e8d8e1425cd8d4bb1d164fe55b52d7572481c5b359f3f551384c1d0beb3fd3f",
+      "label": "poses",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "christmas_caller_3",
+      "version": "christmas_caller",
+      "kind": "animation",
+      "path": "assets/characters/christmas_caller/registration.json",
+      "sha256": "8486dc043fdad79e4b25fbb9bdb358ef87271990d39cd58fb3bef957587e1eff",
+      "label": "registration",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    },
+    {
+      "id": "christmas_caller_4",
+      "version": "christmas_caller",
+      "kind": "animation",
+      "path": "assets/characters/christmas_caller/rig/rig.json",
+      "sha256": "1945358d6a5653ae6224232efa52a7d990966fd620ff60f26a21211e6d7969ba",
+      "label": "rig",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with ImageGen",
+      "license": "Original episode artwork for internal use",
+      "provenance": "Crop from existing episode cast atlas",
+      "period": "Christmas 2026 fiction"
+    }
+  ],
+  "sources": []
+}

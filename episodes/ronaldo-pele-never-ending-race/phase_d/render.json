@@ -1,0 +1,13 @@
+{
+  "file": "E:\\FootballShortsStudio\\exports\\final\\ronaldo_pele_never_ending_race_FINAL.mp4",
+  "sha256": "dc36b0cd53231b908cb9d04b02db7c169911dd526d3768c2e63bceb332759d77",
+  "frames": 1200,
+  "min_frame_luma_sd": 35.76209532834005,
+  "blank": [],
+  "mean_absolute_luma_error": 0.5728898405349795,
+  "max_error": 0.8500925925925926,
+  "worst_frame": 45,
+  "pcm_sha256": "4610110558f737e21d9f07c9e3504756c98885798ea4ac4406b31abfa4e0c7cd",
+  "faststart": true,
+  "lock": "bfdb56124b471bab4a79067c743a8b1b5999fe4a849404efe4bb5748fbd3990a"
+}

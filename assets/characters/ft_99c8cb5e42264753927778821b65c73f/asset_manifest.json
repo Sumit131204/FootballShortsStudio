@@ -1,0 +1,91 @@
+{
+  "id": "ft_99c8cb5e42264753927778821b65c73f",
+  "active_master": null,
+  "assets": [
+    {
+      "name": "Sir Alex Ferguson",
+      "version": "hotel_01",
+      "kind": "pose",
+      "path": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/b4028ea6c8defd934cdd3e8e28ef50ef7ae03c3173279c78444902b6fe2deffd.png",
+      "label": "alarm",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Episode casting studies from supplied sources and prior approved Arsenal designs. See cast/sources.json.",
+      "period": "2026-12",
+      "candidate_original": true,
+      "episode": "united-christmas-hotel-2026",
+      "sha256": "b4028ea6c8defd934cdd3e8e28ef50ef7ae03c3173279c78444902b6fe2deffd",
+      "created": "2026-12-25T12:00:22+00:00",
+      "id": "d4028f113e6c41619f6f24c14004c298",
+      "status": "V3_CANDIDATE"
+    },
+    {
+      "name": "Sir Alex Ferguson",
+      "version": "hotel_01",
+      "kind": "pose",
+      "path": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/dc0c098b5ad3540d0027c5ece1716ec213f008550e4f0479808abf03cec9a33d.png",
+      "label": "resolve",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Episode casting studies from supplied sources and prior approved Arsenal designs. See cast/sources.json.",
+      "period": "2026-12",
+      "candidate_original": true,
+      "episode": "united-christmas-hotel-2026",
+      "sha256": "dc0c098b5ad3540d0027c5ece1716ec213f008550e4f0479808abf03cec9a33d",
+      "created": "2026-12-25T12:00:22+00:00",
+      "id": "2e908ab2bedd480ca448fe2852dfa637",
+      "status": "V3_CANDIDATE"
+    },
+    {
+      "name": "Sir Alex Ferguson",
+      "version": "hotel_01",
+      "kind": "pose",
+      "path": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/3127112860300263ca171e0de8e5df4cb54e2b9f53f65bc1c228cf24d30dc189.png",
+      "label": "shock",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Episode casting studies from supplied sources and prior approved Arsenal designs. See cast/sources.json.",
+      "period": "2026-12",
+      "candidate_original": true,
+      "episode": "united-christmas-hotel-2026",
+      "sha256": "3127112860300263ca171e0de8e5df4cb54e2b9f53f65bc1c228cf24d30dc189",
+      "created": "2026-12-25T12:00:22+00:00",
+      "id": "c3f8c68e84fe496faaa236cfd23ff98d",
+      "status": "V3_CANDIDATE"
+    },
+    {
+      "name": "Sir Alex Ferguson",
+      "version": "hotel_01",
+      "kind": "pose",
+      "path": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/poses/d8370b6ca5351f8b93ccc193f3a8207de8f45f6f35278be708f43a3e74b51d62.png",
+      "label": "urgency",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "provenance": "Episode casting studies from supplied sources and prior approved Arsenal designs. See cast/sources.json.",
+      "period": "2026-12",
+      "candidate_original": true,
+      "episode": "united-christmas-hotel-2026",
+      "sha256": "d8370b6ca5351f8b93ccc193f3a8207de8f45f6f35278be708f43a3e74b51d62",
+      "created": "2026-12-25T12:00:22+00:00",
+      "id": "0b99ccbbc6ce4b2289c65533ab5b5b94",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sir Alex Ferguson",
+      "kind": "reference",
+      "path": "assets/characters/ft_99c8cb5e42264753927778821b65c73f/versions/hotel_01/source_references/f3220d5b80883b7b5cc6e5a71fad0fc951c8d36e567303ae2ffd743097a44a59.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator attached codex-clipboard-2379ce64-79d9-4f7b-923e-01f5f8350e25.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "f3220d5b80883b7b5cc6e5a71fad0fc951c8d36e567303ae2ffd743097a44a59",
+      "created": "2026-12-25T12:00:21+00:00",
+      "id": "3e82e7d303b04feaae133aa05ff9b2ef",
+      "status": "V3_CANDIDATE"
+    }
+  ]
+}

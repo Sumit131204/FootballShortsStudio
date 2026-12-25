@@ -1,0 +1,621 @@
+{
+  "frames": 1590,
+  "fps": 30,
+  "clock": [
+    [
+      0,
+      0
+    ],
+    [
+      18,
+      30
+    ],
+    [
+      30,
+      47
+    ],
+    [
+      82,
+      104
+    ],
+    [
+      92,
+      114
+    ],
+    [
+      120,
+      154
+    ],
+    [
+      142,
+      186
+    ],
+    [
+      186,
+      242
+    ],
+    [
+      216,
+      285
+    ],
+    [
+      270,
+      345
+    ],
+    [
+      294,
+      378
+    ],
+    [
+      314,
+      405
+    ],
+    [
+      336,
+      436
+    ],
+    [
+      354,
+      465
+    ],
+    [
+      374,
+      489
+    ],
+    [
+      420,
+      545
+    ],
+    [
+      444,
+      576
+    ],
+    [
+      504,
+      648
+    ],
+    [
+      512,
+      662
+    ],
+    [
+      537,
+      694
+    ],
+    [
+      576,
+      753
+    ],
+    [
+      600,
+      790
+    ],
+    [
+      622,
+      818
+    ],
+    [
+      645,
+      851
+    ],
+    [
+      669,
+      883
+    ],
+    [
+      681,
+      895
+    ],
+    [
+      689,
+      912
+    ],
+    [
+      718,
+      948
+    ],
+    [
+      750,
+      985
+    ],
+    [
+      770,
+      1013
+    ],
+    [
+      795,
+      1041
+    ],
+    [
+      885,
+      1131
+    ],
+    [
+      915,
+      1165
+    ],
+    [
+      930,
+      1184
+    ],
+    [
+      960,
+      1227
+    ],
+    [
+      977,
+      1252
+    ],
+    [
+      991,
+      1276
+    ],
+    [
+      1012,
+      1306
+    ],
+    [
+      1038,
+      1332
+    ],
+    [
+      1050,
+      1365
+    ],
+    [
+      1056,
+      1386
+    ],
+    [
+      1075,
+      1419
+    ],
+    [
+      1104,
+      1458
+    ],
+    [
+      1140,
+      1500
+    ]
+  ],
+  "cues": [
+    {
+      "id": "hotel_lobby_pluck",
+      "frame": 0,
+      "end": 18,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_lobby_pluck.wav"
+    },
+    {
+      "id": "hotel_button",
+      "frame": 30,
+      "end": 33,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_button.wav"
+    },
+    {
+      "id": "hotel_lift_alarm",
+      "frame": 30,
+      "end": 42,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_lift_alarm.wav"
+    },
+    {
+      "id": "hotel_cable",
+      "frame": 47,
+      "end": 54,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_cable.wav"
+    },
+    {
+      "id": "hotel_fall_whistle",
+      "frame": 48,
+      "end": 99,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_fall_whistle.wav"
+    },
+    {
+      "id": "hotel_bruno_gasp",
+      "frame": 62,
+      "end": 74,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_bruno_gasp.wav"
+    },
+    {
+      "id": "hotel_lift_thud",
+      "frame": 104,
+      "end": 124,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_lift_thud.wav"
+    },
+    {
+      "id": "hotel_cake_splat",
+      "frame": 114,
+      "end": 142,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_cake_splat.wav"
+    },
+    {
+      "id": "hotel_cream_hit",
+      "frame": 114,
+      "end": 121,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_cream_hit.wav"
+    },
+    {
+      "id": "hotel_cream_bounce",
+      "frame": 114,
+      "end": 125,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_cream_bounce.wav"
+    },
+    {
+      "id": "hotel_cold_draft",
+      "frame": 154,
+      "end": 250,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_cold_draft.wav"
+    },
+    {
+      "id": "hotel_rat",
+      "frame": 187,
+      "end": 204,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_rat.wav"
+    },
+    {
+      "id": "hotel_skeleton",
+      "frame": 242,
+      "end": 260,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_skeleton.wav"
+    },
+    {
+      "id": "hotel_history_boom",
+      "frame": 285,
+      "end": 333,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_history_boom.wav"
+    },
+    {
+      "id": "hotel_horror_sting",
+      "frame": 285,
+      "end": 330,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_horror_sting.wav"
+    },
+    {
+      "id": "hotel_shaft_rise",
+      "frame": 345,
+      "end": 369,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_shaft_rise.wav"
+    },
+    {
+      "id": "hotel_party",
+      "frame": 375,
+      "end": 490,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_party.wav"
+    },
+    {
+      "id": "hotel_party_chatter",
+      "frame": 375,
+      "end": 436,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_party_chatter.wav"
+    },
+    {
+      "id": "hotel_bow_pop",
+      "frame": 436,
+      "end": 444,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_bow_pop.wav"
+    },
+    {
+      "id": "hotel_parcel_flyby",
+      "frame": 465,
+      "end": 494,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_parcel_flyby.wav"
+    },
+    {
+      "id": "hotel_pep_laugh",
+      "frame": 495,
+      "end": 523,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_pep_laugh.wav"
+    },
+    {
+      "id": "hotel_haaland_laugh",
+      "frame": 505,
+      "end": 538,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_haaland_laugh.wav"
+    },
+    {
+      "id": "hotel_parcel_down",
+      "frame": 532,
+      "end": 543,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_parcel_down.wav"
+    },
+    {
+      "id": "hotel_parcel_thump",
+      "frame": 545,
+      "end": 564,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_parcel_thump.wav"
+    },
+    {
+      "id": "hotel_heavenly_swell",
+      "frame": 576,
+      "end": 636,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_heavenly_swell.wav"
+    },
+    {
+      "id": "hotel_point_1",
+      "frame": 577,
+      "end": 586,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_point_1.wav"
+    },
+    {
+      "id": "hotel_point_2",
+      "frame": 590,
+      "end": 599,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_point_2.wav"
+    },
+    {
+      "id": "hotel_point_3",
+      "frame": 604,
+      "end": 613,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_point_3.wav"
+    },
+    {
+      "id": "hotel_paper_rip",
+      "frame": 662,
+      "end": 683,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_paper_rip.wav"
+    },
+    {
+      "id": "hotel_hinge",
+      "frame": 694,
+      "end": 712,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_hinge.wav"
+    },
+    {
+      "id": "hotel_ladder_lock",
+      "frame": 694,
+      "end": 696,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_ladder_lock.wav"
+    },
+    {
+      "id": "hotel_arteta_laugh",
+      "frame": 753,
+      "end": 777,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_arteta_laugh.wav"
+    },
+    {
+      "id": "hotel_saka_laugh",
+      "frame": 761,
+      "end": 780,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_saka_laugh.wav"
+    },
+    {
+      "id": "hotel_phone_buzz",
+      "frame": 793,
+      "end": 814,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_phone_buzz.wav"
+    },
+    {
+      "id": "hotel_bad_news",
+      "frame": 851,
+      "end": 874,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_bad_news.wav"
+    },
+    {
+      "id": "hotel_ferguson_gasp",
+      "frame": 859,
+      "end": 874,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_ferguson_gasp.wav"
+    },
+    {
+      "id": "hotel_ceramic_attack",
+      "frame": 895,
+      "end": 906,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_ceramic_attack.wav"
+    },
+    {
+      "id": "hotel_china_break",
+      "frame": 895,
+      "end": 932,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_china_break.wav"
+    },
+    {
+      "id": "hotel_rescue_dash",
+      "frame": 912,
+      "end": 973,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_rescue_dash.wav"
+    },
+    {
+      "id": "hotel_dryer_blast",
+      "frame": 948,
+      "end": 980,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_dryer_blast.wav"
+    },
+    {
+      "id": "hotel_sleigh_bells",
+      "frame": 985,
+      "end": 1048,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_sleigh_bells.wav"
+    },
+    {
+      "id": "hotel_sleigh_ride",
+      "frame": 985,
+      "end": 1150,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_sleigh_ride.wav"
+    },
+    {
+      "id": "hotel_rope_drop",
+      "frame": 1013,
+      "end": 1029,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_rope_drop.wav"
+    },
+    {
+      "id": "hotel_catch",
+      "frame": 1041,
+      "end": 1054,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_catch.wav"
+    },
+    {
+      "id": "hotel_floor_20",
+      "frame": 1054,
+      "end": 1067,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_floor_20.wav"
+    },
+    {
+      "id": "hotel_floor_19",
+      "frame": 1080,
+      "end": 1093,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_floor_19.wav"
+    },
+    {
+      "id": "hotel_floor_18",
+      "frame": 1106,
+      "end": 1119,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_floor_18.wav"
+    },
+    {
+      "id": "hotel_floor_17",
+      "frame": 1131,
+      "end": 1144,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_floor_17.wav"
+    },
+    {
+      "id": "hotel_cheer",
+      "frame": 1131,
+      "end": 1161,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_cheer.wav"
+    },
+    {
+      "id": "hotel_strain",
+      "frame": 1165,
+      "end": 1180,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_strain.wav"
+    },
+    {
+      "id": "hotel_weight",
+      "frame": 1211,
+      "end": 1244,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_weight.wav"
+    },
+    {
+      "id": "hotel_tighten",
+      "frame": 1276,
+      "end": 1287,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_tighten.wav"
+    },
+    {
+      "id": "hotel_rope_snap",
+      "frame": 1306,
+      "end": 1311,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_rope_snap.wav"
+    },
+    {
+      "id": "hotel_plunge",
+      "frame": 1308,
+      "end": 1332,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_plunge.wav"
+    },
+    {
+      "id": "hotel_metal_crash",
+      "frame": 1332,
+      "end": 1344,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_metal_crash.wav"
+    },
+    {
+      "id": "hotel_falling_cups",
+      "frame": 1332,
+      "end": 1344,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_falling_cups.wav"
+    },
+    {
+      "id": "hotel_one_ring",
+      "frame": 1386,
+      "end": 1412,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_one_ring.wav"
+    },
+    {
+      "id": "hotel_plane_tap",
+      "frame": 1458,
+      "end": 1459,
+      "source": "episodes/united-christmas-hotel-2026/audio/clips/hotel_plane_tap.wav"
+    },
+    {
+      "id": "eyes",
+      "frame": 141,
+      "end": 150.0,
+      "source": "episodes/united-christmas-hotel-2026/kit/eyes.wav",
+      "sha256": "97669f6b14b805ed502d2175148c5634b9e7f3d2227210607cf07a8e2d95febc",
+      "trim": [
+        1.27,
+        1.57
+      ],
+      "speed": 1,
+      "gain": 0.25
+    },
+    {
+      "id": "gulp",
+      "frame": 256,
+      "end": 279.784375,
+      "source": "episodes/united-christmas-hotel-2026/kit/gulp.wav",
+      "sha256": "251d6ab9330506276d8f2d319a24a97142be644ad7d5a2cf42769c2abdcc61ac",
+      "trim": [
+        0.05,
+        0.93
+      ],
+      "speed": 1.11,
+      "gain": 0.5
+    },
+    {
+      "id": "huh",
+      "frame": 713,
+      "end": 725.385625,
+      "source": "episodes/united-christmas-hotel-2026/kit/huh.wav",
+      "sha256": "e53a4e82444dc0226fd6896d0e1712dbc9b088fb80403de71308ead096571120",
+      "trim": [
+        3.39,
+        3.84
+      ],
+      "speed": 1.09,
+      "gain": 0.42
+    },
+    {
+      "id": "crowd",
+      "frame": 1196,
+      "end": 1223.9,
+      "source": "episodes/united-christmas-hotel-2026/kit/crowd.wav",
+      "sha256": "9d6853f67f9d811d281b2a69945bd1a595d22d59a04826765209595bc4a680c1",
+      "trim": [
+        4.26,
+        5.19
+      ],
+      "speed": 1,
+      "gain": 0.23
+    },
+    {
+      "id": "gulp",
+      "frame": 1425,
+      "end": 1447.6275,
+      "source": "episodes/united-christmas-hotel-2026/kit/gulp.wav",
+      "sha256": "251d6ab9330506276d8f2d319a24a97142be644ad7d5a2cf42769c2abdcc61ac",
+      "trim": [
+        0.05,
+        0.94
+      ],
+      "speed": 1.18,
+      "gain": 0.41
+    },
+    {
+      "id": "hehe",
+      "frame": 1466,
+      "end": 1586.9,
+      "source": "episodes/united-christmas-hotel-2026/kit/hehe.wav",
+      "sha256": "cc9fb2457f280504e26716478c892afdf5455cf663c3fcdb0c007634e0a94051",
+      "trim": [
+        3.45,
+        7.48
+      ],
+      "speed": 1,
+      "gain": 0.6
+    }
+  ],
+  "scenes": [
+    0,
+    154,
+    345,
+    545,
+    790,
+    985,
+    1184,
+    1365,
+    1590
+  ]
+}

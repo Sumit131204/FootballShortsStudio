@@ -1,0 +1,107 @@
+{
+  "id": "ft_0e7ec2ab6cec47fda3cc1805008b2448",
+  "full_name": "Yan Diomande",
+  "aliases": [
+    "Diomande",
+    "Yan Diomandé"
+  ],
+  "fictional": false,
+  "nationality": "Ivorian",
+  "clubs": [
+    "Real Madrid"
+  ],
+  "role": "Forward",
+  "birth_date": "",
+  "created": "2026-12-25T08:38:50+00:00",
+  "modified": "2026-12-25T08:40:01+00:00",
+  "active_master": null,
+  "history": [],
+  "sources": [],
+  "episodes": [],
+  "research": {
+    "identity": [
+      {
+        "finding": "Real Madrid 25",
+        "club": "Real Madrid",
+        "period": "2026/27",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/dorsales-del-real-madrid-para-la-temporada-2026-27-10-08-2026",
+            "context": "Club squad numbers",
+            "published": "2026-08-10"
+          }
+        ]
+      }
+    ],
+    "appearance": [
+      {
+        "finding": "Centre parted thick twists, lighter tips, low lids, high cheekbones, fine moustache",
+        "club": "Real Madrid",
+        "period": "2026/27",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File%3AYan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_%28cropped%29.jpg",
+            "context": "Bryan Berlin, CC BY-SA 4.0, study only. Original and scaled preview in backups/yan-study-*",
+            "published": "2026-06-14"
+          }
+        ]
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": "Forward. Slim bent stance is a design choice",
+        "club": "Real Madrid",
+        "period": "2026/27",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://www.realmadrid.com/en-US/football/first-team/players/yan-diomande",
+            "context": "Club profile",
+            "published": "undated"
+          }
+        ]
+      }
+    ],
+    "kit": [
+      {
+        "finding": "White with pink shoulder stripes and dark green trim",
+        "club": "Real Madrid",
+        "period": "2026/27",
+        "confidence": "medium",
+        "checked": "2026-12-25",
+        "sources": [
+          {
+            "url": "https://static.realmadrid.com/StaticFiles/RealMadridResponsive/especiales/en/shirts-and-kits/",
+            "context": "Club home kit",
+            "published": "undated"
+          }
+        ]
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "individuality": {
+      "2026/27": [
+        {
+          "version": "v3_a",
+          "date": "2026-12-25",
+          "evidence": "assets/characters/ft_0e7ec2ab6cec47fda3cc1805008b2448/versions/v3/research.json",
+          "confidence": "medium",
+          "contour": "High forehead and narrow chin framed by chunky twists, low lids",
+          "body": "Dipped shoulder, gaze left boots right",
+          "temporary": "Gold tips exaggerated. Madrid 25.",
+          "review": "Phone glance and silhouette clear. Tight vertical margins. Stylized badge, shoulder stripe count uneven."
+        }
+      ]
+    }
+  },
+  "meme_ids": []
+}

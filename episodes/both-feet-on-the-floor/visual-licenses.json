@@ -1,0 +1,329 @@
+{
+  "assets": {
+    "stadium": {
+      "id": "stadium",
+      "category": "background",
+      "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "method": "local",
+      "w": 1296,
+      "h": 2304,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/backgrounds/dugout_team_v3/stadium.svg",
+      "sha256": "b01e1380d453d669e7c2cc24869c69e8b026ffd44cd3b84fd409d5392050366a",
+      "svg_sha256": "736f9b4883a8dbac044cec1a071683a399c1815355677f598afe7201f9d7bb36",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "match_grass": {
+      "id": "match_grass",
+      "category": "background",
+      "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "method": "local",
+      "w": 1296,
+      "h": 2304,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/backgrounds/dugout_team_v3/match_grass.svg",
+      "sha256": "dd21814955430559f18dd75ce28bda194fb346146d4cc1aedd7fe1f54a004da9",
+      "svg_sha256": "226e7ed54e64decaac297620d344c029aa72cefa7461ba95af6dffc6648878fb",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "dugout_shell": {
+      "id": "dugout_shell",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/dugout_shell.png",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "method": "local",
+      "w": 1296,
+      "h": 2304,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/dugout_shell.svg",
+      "sha256": "16af95b5b25ed52fdd24c8d963378b8c7c4b8613f60be42063ab0c3f8406d393",
+      "svg_sha256": "e59621c4a8be7ce35ddfabad53fdfef12ddb92fc9f6fd134825509a65efd3d09",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "bucket_pair": {
+      "id": "bucket_pair",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/bucket_pair.png",
+      "anchors": {
+        "seat": [
+          423,
+          439
+        ],
+        "neighbor": [
+          135,
+          439
+        ],
+        "base": [
+          401,
+          661
+        ]
+      },
+      "method": "local",
+      "w": 590,
+      "h": 674,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/bucket_pair.svg",
+      "sha256": "e4dc5bcea48b8ddfa19ef1d8fa6197cca52178855ea6cde3a67d72d07bc871a5",
+      "svg_sha256": "d64dace4dca4007279ef8f7dd0c984eeaa44afcdd5e28d6be3b1faf76a8c2fdf",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "cushion_edge": {
+      "id": "cushion_edge",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/cushion_edge.png",
+      "anchors": {
+        "tap": [
+          239,
+          463
+        ]
+      },
+      "method": "local",
+      "w": 590,
+      "h": 674,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/cushion_edge.svg",
+      "sha256": "ed99faa58afd447a58f8c3afa8a97530cd1485d101daf37761c66ae9b8c5c971",
+      "svg_sha256": "3eea533aac0864d9a391979c85144313ca0f6b849fadba51f5d8678ab0256324",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "winter_matchball": {
+      "id": "winter_matchball",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/winter_matchball.png",
+      "anchors": {
+        "pivot": [
+          200,
+          200
+        ],
+        "crown": [
+          200,
+          4
+        ],
+        "ground": [
+          200,
+          396
+        ]
+      },
+      "method": "local",
+      "w": 400,
+      "h": 400,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/winter_matchball.svg",
+      "sha256": "4eb999283ac4b8b90bb0cf95f61f8453788c582526ca4f9581072c31afd4fb66",
+      "svg_sha256": "89a4c7176e9482d5fa0ddbece9ab68e6b04a15dea06ee807033c61db8d9adf53",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "match_boots": {
+      "id": "match_boots",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/match_boots.png",
+      "anchors": {
+        "loop": [
+          60,
+          108
+        ],
+        "far_loop": [
+          161,
+          63
+        ],
+        "studs": [
+          202,
+          286
+        ]
+      },
+      "method": "local",
+      "w": 436,
+      "h": 296,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/match_boots.svg",
+      "sha256": "9dda77f2c03c2658da12b93336640336c5f1d87a5d3f989142d5a24af974ea4b",
+      "svg_sha256": "6fff98f5a063bbfe0664ae1ee2752636ccf562759f9c5deed7d1ad18fa4120ce",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "pitch_contact": {
+      "id": "pitch_contact",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/pitch_contact.png",
+      "anchors": {
+        "center": [
+          310,
+          60
+        ]
+      },
+      "method": "local",
+      "w": 620,
+      "h": 120,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/pitch_contact.svg",
+      "sha256": "008213917b26355e63807b4627d573c63842588ce90fff51f0d365e26f653c6b",
+      "svg_sha256": "f5d160fa866a3cfb4961aaaf6bd1778f4cb5fcec3d3e93a5320ebfd21e1994fb",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "stud_contact": {
+      "id": "stud_contact",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/stud_contact.png",
+      "anchors": {
+        "base": [
+          177,
+          278
+        ]
+      },
+      "method": "local",
+      "w": 436,
+      "h": 296,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/stud_contact.svg",
+      "sha256": "1c2fb8ee57d9d72db5b77c15ad03fb218314e98bc4c4d29ab5ee7cd1b58edca7",
+      "svg_sha256": "3007fd5b7e5fe9e021bf5b79b72788e9874e1f3c35584e9e22ed15d2addd6725",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "rear_row": {
+      "id": "rear_row",
+      "category": "prop",
+      "path": "assets/props/dugout_team_v3/rear_row.png",
+      "anchors": {
+        "left": [
+          138,
+          438
+        ],
+        "right": [
+          423,
+          438
+        ]
+      },
+      "method": "local",
+      "w": 590,
+      "h": 674,
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/rear_row.svg",
+      "sha256": "248e78a52cec3942c93dce9e77a6efcbf17ffa2f831ba82a909cf0b05d70ef93",
+      "svg_sha256": "6f7c3621b5b1a9be7464d8d24476740ef594012cf0d7d975b583f5bb02827610",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    }
+  },
+  "tools": [
+    "Node.js runtime (bundled licences)",
+    "Sharp 0.35.6 Apache-2.0",
+    "libvips LGPL-2.1-or-later",
+    "Python PSF",
+    "Pillow HPND"
+  ],
+  "fonts": [],
+  "source": "episodes/both-feet-on-the-floor/build-set.cjs"
+}

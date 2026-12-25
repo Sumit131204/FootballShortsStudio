@@ -1,0 +1,613 @@
+{
+  "scope": "Internal study only. User-supplied recordings. Original authors and reuse rights unverified. No clip, audio, frame, logo or character may enter production from this folder. Frames include occlusions. No background reconstruction.",
+  "tools": "OpenCV Apache 2.0, Pillow HPND, Arial Bold Microsoft Windows local font. FootyToons layout.",
+  "sources": {
+    "R01": {
+      "path": "references/creative-v3/AC Milan may not beat everyone, but they sure know how to beat Inter. 🔥👹🔥_1080p.mp4",
+      "sha256": "6d04e7a6f9113e9b132a3b0f36f59795e6e88b374df8cad42d3e72364120f62c",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 1.5,
+          "label": "Ember field",
+          "frame": 45
+        },
+        {
+          "second": 3.2,
+          "label": "Opening sky",
+          "frame": 96
+        },
+        {
+          "second": 10,
+          "label": "Flame horizon",
+          "frame": 300
+        },
+        {
+          "second": 17.4,
+          "label": "Claimed ground",
+          "frame": 522
+        }
+      ],
+      "sheet_sha256": "e51b61f36016ffb5b634c3fc9b3439106bc04759de9cb768615fbbdcb042c074"
+    },
+    "R02": {
+      "path": "references/creative-v3/Barca beat Manchester City despite having a host of injured players. 🔥😎🔥_1080p.mp4",
+      "sha256": "9591a3b344e4be41567c2d91225eeea8fbdc1af25552cd9abbfc42a802bd61b3",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 1.5,
+          "label": "Port",
+          "frame": 45
+        },
+        {
+          "second": 6,
+          "label": "Injured line",
+          "frame": 180
+        },
+        {
+          "second": 11,
+          "label": "Chair cluster",
+          "frame": 330
+        },
+        {
+          "second": 15.8,
+          "label": "Fortress gate",
+          "frame": 474
+        },
+        {
+          "second": 18,
+          "label": "Covered lap",
+          "frame": 540
+        },
+        {
+          "second": 22,
+          "label": "Countermove",
+          "frame": 660
+        },
+        {
+          "second": 28,
+          "label": "Harbour return",
+          "frame": 840
+        },
+        {
+          "second": 33,
+          "label": "Cup circle",
+          "frame": 990
+        }
+      ],
+      "sheet_sha256": "5992e3b9c279a5398cbd18043c17b11f85e2fdbbf0d1ecf8496a7bd0d111cb89"
+    },
+    "R03": {
+      "path": "references/creative-v3/Flick’s Barca comeback in the second half ruined Real Madrid’s celebrations. ☠️🔥🔥_1080p.mp4",
+      "sha256": "ec9dc054a60be21e365c9315772f369a9611a5b717aeb0f41cb199144a5fa9ec",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 3,
+          "label": "Lit room",
+          "frame": 90
+        },
+        {
+          "second": 6.4,
+          "label": "Blackout",
+          "frame": 192
+        },
+        {
+          "second": 8.6,
+          "label": "Screen light",
+          "frame": 258
+        },
+        {
+          "second": 10,
+          "label": "Changed score",
+          "frame": 300
+        },
+        {
+          "second": 14,
+          "label": "Faces on screen",
+          "frame": 420
+        }
+      ],
+      "sheet_sha256": "077767a74054c27541a7a987f9e8f016e8397db3b4dae4e2f7840cf7d4c35eb1"
+    },
+    "R04": {
+      "path": "references/creative-v3/Gerard Maldini ❌ Gerard Lee ✅_1080p.mp4",
+      "sha256": "62eb4f3183a5d0d8e0c4f5e60fd8eae7a21077e337d36667190c60ffbde14ef3",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 1.5,
+          "label": "Centre line",
+          "frame": 45
+        },
+        {
+          "second": 5.8,
+          "label": "Vertical clearance",
+          "frame": 174
+        },
+        {
+          "second": 11.4,
+          "label": "Contact",
+          "frame": 342
+        },
+        {
+          "second": 13.9,
+          "label": "Touchline intrusion",
+          "frame": 417
+        },
+        {
+          "second": 18,
+          "label": "Group reset",
+          "frame": 540
+        }
+      ],
+      "sheet_sha256": "e62037c03f6b81748d1193f5f0e13e0a9791df20fde83c1c59ea2763d0595a3a"
+    },
+    "R05": {
+      "path": "references/creative-v3/Hey buddy! Do you remember me_ 🙋🏻_♂️💔_1080p.mp4",
+      "sha256": "66370de7fdb8a575da8098e96847c964ce26071fbfc4b095f2bd17bf4f129f1b",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 2,
+          "label": "Rail and goal",
+          "frame": 60
+        },
+        {
+          "second": 12,
+          "label": "Near rail",
+          "frame": 360
+        },
+        {
+          "second": 21,
+          "label": "Visitor",
+          "frame": 630
+        },
+        {
+          "second": 25,
+          "label": "Net close-up",
+          "frame": 750
+        },
+        {
+          "second": 26.6,
+          "label": "Second save",
+          "frame": 798
+        },
+        {
+          "second": 28,
+          "label": "Open field",
+          "frame": 840
+        },
+        {
+          "second": 30.9,
+          "label": "Running lane",
+          "frame": 927
+        },
+        {
+          "second": 33,
+          "label": "Goal mouth",
+          "frame": 990
+        },
+        {
+          "second": 35,
+          "label": "Cup field",
+          "frame": 1050
+        },
+        {
+          "second": 41,
+          "label": "Rail return",
+          "frame": 1230
+        },
+        {
+          "second": 44,
+          "label": "Grey hold",
+          "frame": 1320
+        }
+      ],
+      "sheet_sha256": "22d64fca463c15218be9ce010403ca674bce5c4190cb384e7ff9577f23207712"
+    },
+    "R06": {
+      "path": "references/creative-v3/Lazio 2–1 Inter. Gattuso wins the Italian Super Cup. 🏆🔥🦏🦅_1080p.mp4",
+      "sha256": "5ac042d84aa0d0872af3773acf3f737c0d4c62f49c1ecd517b5645a9a224d1d2",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 1,
+          "label": "Courtyard",
+          "frame": 30
+        },
+        {
+          "second": 6,
+          "label": "Basket plane",
+          "frame": 180
+        },
+        {
+          "second": 12,
+          "label": "Rising snake",
+          "frame": 360
+        },
+        {
+          "second": 20,
+          "label": "Catch",
+          "frame": 600
+        },
+        {
+          "second": 23,
+          "label": "Overhead arrival",
+          "frame": 690
+        }
+      ],
+      "sheet_sha256": "cb7ac8b602c07658e8e84325b26293e2e09b495acddbb9984c18cef8faaec966"
+    },
+    "R07": {
+      "path": "references/creative-v3/Mourinho_ _Without a shadow of a doubt, Bellingham is the best midfielder in the world._ 👀_1080p.mp4",
+      "sha256": "8f974c7a1ee9cab8ebaf29e9a87b5b17941e162fc8fe57e42e8aadbc3618b703",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 3,
+          "label": "Sign and bench",
+          "frame": 90
+        },
+        {
+          "second": 8,
+          "label": "Arrival",
+          "frame": 240
+        },
+        {
+          "second": 11,
+          "label": "Pitch run",
+          "frame": 330
+        },
+        {
+          "second": 16,
+          "label": "Goal view",
+          "frame": 480
+        },
+        {
+          "second": 21,
+          "label": "Celebration",
+          "frame": 630
+        },
+        {
+          "second": 24,
+          "label": "Blue seats",
+          "frame": 720
+        },
+        {
+          "second": 27,
+          "label": "Dugout",
+          "frame": 810
+        },
+        {
+          "second": 30,
+          "label": "Monitor room",
+          "frame": 900
+        },
+        {
+          "second": 34,
+          "label": "Empty ground",
+          "frame": 1020
+        },
+        {
+          "second": 39,
+          "label": "Wide comparison",
+          "frame": 1170
+        }
+      ],
+      "sheet_sha256": "41ba07809830294e9973d6f1c594a27c57aad5a6d9cd2cc46f0827bf448797f8"
+    },
+    "R08": {
+      "path": "references/creative-v3/Real Madrid ended 2026 without winning a single trophy! 🫤_1080p.mp4",
+      "sha256": "10e8eb2a1f5a24bdef903da67dd48cb6fa7c76c980f7a60d48939d09dbd37fd6",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 3,
+          "label": "Party window",
+          "frame": 90
+        },
+        {
+          "second": 9,
+          "label": "Cabinet",
+          "frame": 270
+        },
+        {
+          "second": 12,
+          "label": "Return to party",
+          "frame": 360
+        },
+        {
+          "second": 16,
+          "label": "Running strip",
+          "frame": 480
+        },
+        {
+          "second": 19,
+          "label": "Distant canyon",
+          "frame": 570
+        },
+        {
+          "second": 21,
+          "label": "Lower ledge",
+          "frame": 630
+        },
+        {
+          "second": 24,
+          "label": "Reverse group",
+          "frame": 720
+        }
+      ],
+      "sheet_sha256": "a3885d3a5c4ec936056e6d7edf85c7aca0ac6db2ca0bbc7b7a8f2756cc629650"
+    },
+    "R09": {
+      "path": "references/creative-v3/Real Madrid were coming back to life when suddenly_1080p.mp4",
+      "sha256": "19526f4d14519593d3a6ab4f89d7c7b3000f0dc5b7dc5f15dc36639b550b869d",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 2,
+          "label": "Monitor",
+          "frame": 60
+        },
+        {
+          "second": 9,
+          "label": "First bed",
+          "frame": 270
+        },
+        {
+          "second": 14,
+          "label": "Second bed",
+          "frame": 420
+        },
+        {
+          "second": 24,
+          "label": "Intervention",
+          "frame": 720
+        },
+        {
+          "second": 31,
+          "label": "Monitor return",
+          "frame": 930
+        },
+        {
+          "second": 36,
+          "label": "Viewing room",
+          "frame": 1080
+        }
+      ],
+      "sheet_sha256": "df89b0d0cb168b8bacd05025b1c9c6751d372ecbce1455f4d0c941a675bf4a78"
+    },
+    "R10": {
+      "path": "references/creative-v3/Screen Recording 2026-12-25 101603.mp4",
+      "sha256": "9b2b9c597db732e1c4173bd41654d41aa6ab0e549530d86ea2d1876e89956bee",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 3,
+          "label": "Clock room",
+          "frame": 90
+        },
+        {
+          "second": 10,
+          "label": "Night bedding",
+          "frame": 300
+        },
+        {
+          "second": 16,
+          "label": "Screen glow",
+          "frame": 480
+        },
+        {
+          "second": 23,
+          "label": "Breakfast",
+          "frame": 690
+        },
+        {
+          "second": 34,
+          "label": "Tree and covered set",
+          "frame": 1020
+        },
+        {
+          "second": 40,
+          "label": "Carry",
+          "frame": 1200
+        },
+        {
+          "second": 44,
+          "label": "Sill",
+          "frame": 1320
+        },
+        {
+          "second": 47,
+          "label": "Pavement",
+          "frame": 1410
+        },
+        {
+          "second": 51,
+          "label": "Overhead faces",
+          "frame": 1530
+        }
+      ],
+      "sheet_sha256": "02e1ffd187c3ed6fa2872c3673e23f134b5211041bcad5df96f5914170f0473e"
+    },
+    "R11": {
+      "path": "references/creative-v3/Screen Recording 2026-12-25 102033.mp4",
+      "sha256": "48b07c6d6e2c54084278e73e059cd0d8bad5fe861a97643e74d8f3154eae1ea8",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 2.4,
+          "label": "Upper tree",
+          "frame": 72
+        },
+        {
+          "second": 7,
+          "label": "Badge descent",
+          "frame": 210
+        },
+        {
+          "second": 11,
+          "label": "Tree group",
+          "frame": 330
+        },
+        {
+          "second": 16,
+          "label": "Gift close-up",
+          "frame": 480
+        },
+        {
+          "second": 21,
+          "label": "Paper turn",
+          "frame": 630
+        },
+        {
+          "second": 26,
+          "label": "Room return",
+          "frame": 780
+        }
+      ],
+      "sheet_sha256": "842cbd46878f0ac9d34580356443fa37e700d01ff96d7409754ca76fa5787f5b"
+    },
+    "R12": {
+      "path": "references/creative-v3/Screen Recording 2026-12-25 102248.mp4",
+      "sha256": "d37404aa84a4709af1b74c89721f57d054136d60f28c0850e2dd5223a024c5cb",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 2,
+          "label": "Sunset palm",
+          "frame": 60
+        },
+        {
+          "second": 6,
+          "label": "Shadow",
+          "frame": 180
+        },
+        {
+          "second": 9,
+          "label": "Giant reveal",
+          "frame": 270
+        },
+        {
+          "second": 10.7,
+          "label": "Low profiles",
+          "frame": 321
+        },
+        {
+          "second": 14,
+          "label": "Hall entrance",
+          "frame": 420
+        },
+        {
+          "second": 19,
+          "label": "Numbers",
+          "frame": 570
+        },
+        {
+          "second": 20.4,
+          "label": "Held count",
+          "frame": 612
+        }
+      ],
+      "sheet_sha256": "63b51ec3666d705e2d0186273de618c336937bb2ce3e7e0d3d926e323ba8444c"
+    },
+    "R13": {
+      "path": "references/creative-v3/The King of Europe will never die. 👑😎🔥_1080p.mp4",
+      "sha256": "1db2498183d45af297100cdd7bb379796d5898de8ff9442fe4d195484e1aa3fc",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 2,
+          "label": "Box clearing",
+          "frame": 60
+        },
+        {
+          "second": 6,
+          "label": "Lid open",
+          "frame": 180
+        },
+        {
+          "second": 11,
+          "label": "Hand entry",
+          "frame": 330
+        },
+        {
+          "second": 17,
+          "label": "Giant reveal",
+          "frame": 510
+        },
+        {
+          "second": 24,
+          "label": "Chase road",
+          "frame": 720
+        },
+        {
+          "second": 29,
+          "label": "Group wall",
+          "frame": 870
+        },
+        {
+          "second": 34,
+          "label": "Throne",
+          "frame": 1020
+        },
+        {
+          "second": 38,
+          "label": "Last reaction",
+          "frame": 1140
+        }
+      ],
+      "sheet_sha256": "d63ce3538f6d34007d638cb2a24d195b5fe0672b2140104504c1b1e8d2b4e52b"
+    },
+    "R14": {
+      "path": "references/creative-v3/The only thing Ronaldo and Messi agree on. 🤝_1080p.mp4",
+      "sha256": "302855fe51f3e81e33c2ee98b382afdfa7275acd3d34da657afde313dd0b9efe",
+      "fps": 30.0,
+      "frames": [
+        {
+          "second": 2,
+          "label": "Opposed seats",
+          "frame": 60
+        },
+        {
+          "second": 8,
+          "label": "Award space",
+          "frame": 240
+        },
+        {
+          "second": 16,
+          "label": "Centre arrival",
+          "frame": 480
+        },
+        {
+          "second": 20,
+          "label": "Face-off",
+          "frame": 600
+        },
+        {
+          "second": 24,
+          "label": "Contact",
+          "frame": 720
+        },
+        {
+          "second": 29,
+          "label": "Floor reversal",
+          "frame": 870
+        },
+        {
+          "second": 35,
+          "label": "Air gap",
+          "frame": 1050
+        },
+        {
+          "second": 39,
+          "label": "Closing pose",
+          "frame": 1170
+        }
+      ],
+      "sheet_sha256": "06fbdb85b162b53b118cd49ef6091a5afad9848a3a110eae44e0897cb7078a45"
+    }
+  }
+}

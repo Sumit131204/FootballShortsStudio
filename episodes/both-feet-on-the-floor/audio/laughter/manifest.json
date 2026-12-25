@@ -1,0 +1,47 @@
+{
+  "source": "OpenAI Sound, generated nonverbal cartoon effects for private parody. No voice references.",
+  "author": "FootballShortsStudio via Sound",
+  "license": "Private draft only. Review terms before publishing. Original mix restrictions in AUDIO_LICENSES.md apply.",
+  "files": {
+    "music-5s-be617a8fb3b2.wav": "e961c938821a9359422cb42ebb6cd2e19752b2c223a7d219cb8f6d26c02a5a06",
+    "music-5s-be617a8fb3b2.dat": "f6e2c0e89365b7d23ff551897d17cf2ac35da5b2e56fef469fed42f25fcdcc93",
+    "dugout-comedy.wav": "c3072c96b1b47fa9a5dd2f4f6ec9c9450cbc1ce119b796d9fda0dd37ccab559d",
+    "dugout-laughter.wav": "35df7074a148d5abea420692edb329e910bcc5238e1da734f4bccabe4a6f9410"
+  },
+  "cues": [
+    {
+      "cue": "Saliba snort",
+      "frame": 553,
+      "end_sample": 898234,
+      "onset_samples": 103,
+      "offset": 0.12,
+      "limit": 0.39,
+      "speed": 0.92,
+      "peak": 0.38,
+      "bed_gain": 0.8
+    },
+    {
+      "cue": "Rice giggle",
+      "frame": 707,
+      "end_sample": 1175197,
+      "onset_samples": 51,
+      "offset": 0.99,
+      "limit": 1.94,
+      "speed": 1.02,
+      "peak": 0.32,
+      "bed_gain": 1
+    },
+    {
+      "cue": "Saka laugh",
+      "frame": 741,
+      "end_sample": 1244617,
+      "onset_samples": 48,
+      "offset": 2.04,
+      "limit": 3.32,
+      "speed": 1,
+      "peak": 0.53,
+      "bed_gain": 0.12
+    }
+  ],
+  "quiet_override": "S07 giggle and laugh replace silence during their spans. Gulp scaled to 8 percent from frames 553 to 565. Existing gulp and wobble ducked."
+}

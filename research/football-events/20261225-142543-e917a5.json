@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-25T14:25:43.116537+05:30",
+  "window": "IST through 25 Dec. BBC, Guardian and Sky feeds, last day, week and month, prior season context and evergreen football routines.",
+  "sources": {
+    "19": {
+      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o",
+      "published": "2026-12-21"
+    },
+    "155": {
+      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+      "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+      "published": "2026-12-24"
+    },
+    "17": {
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+      "published": "2026-12-23"
+    },
+    "91": {
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "published": "2026-12-24"
+    },
+    "68": {
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo",
+      "published": "2026-12-22"
+    },
+    "116": {
+      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "published": "2026-12-23"
+    },
+    "105": {
+      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "published": "2026-12-23"
+    },
+    "132": {
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+      "published": "2026-12-21"
+    },
+    "41": {
+      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
+      "published": "2026-12-21"
+    }
+  },
+  "events": {
+    "E1": {
+      "date": "2026-12-21",
+      "competition": "Premier League",
+      "players": [
+        "Danny Welbeck",
+        "Joao Pedro"
+      ],
+      "clubs": [
+        "Chelsea",
+        "Aston Villa"
+      ],
+      "facts": "Both Chelsea forwards had second-half goals disallowed for offside against Villa.",
+      "unverified": [],
+      "quotes": [],
+      "angle": "Two finishes undone by starting position.",
+      "relevance": "Two finishes undone by starting position.",
+      "sources": [
+        "19",
+        "155"
+      ],
+      "checked": "2026-12-25T14:27:30.219179+05:30",
+      "evidence": "Both Chelsea forwards had second-half goals disallowed for offside against Villa. Checked report body or BBC clip description. Date for comments is report date.",
+      "verified": true
+    },
+    "E2": {
+      "date": "2026-12-23",
+      "competition": "Premier League",
+      "players": [
+        "Bukayo Saka",
+        "Mikel Arteta"
+      ],
+      "clubs": [
+        "Arsenal"
+      ],
+      "facts": "Arteta stressed caution as Saka approached a return after injury. No comeback date assumed.",
+      "unverified": [],
+      "quotes": [],
+      "angle": "Balance impatience and protection.",
+      "relevance": "Balance impatience and protection.",
+      "sources": [
+        "17",
+        "91"
+      ],
+      "checked": "2026-12-25T14:27:30.219179+05:30",
+      "evidence": "Arteta stressed caution as Saka approached a return after injury. No comeback date assumed. Checked report body or BBC clip description. Date for comments is report date.",
+      "verified": true
+    },
+    "E3": {
+      "date": "2026-12-22",
+      "competition": "WSL transfer",
+      "players": [
+        "Sam Kerr"
+      ],
+      "clubs": [
+        "Chelsea",
+        "Gotham FC"
+      ],
+      "facts": "Chelsea announced a January return for Kerr after her summer departure.",
+      "unverified": [],
+      "quotes": [],
+      "angle": "Familiar instincts after a brief absence.",
+      "relevance": "Familiar instincts after a brief absence.",
+      "sources": [
+        "68",
+        "116"
+      ],
+      "checked": "2026-12-25T14:27:30.219179+05:30",
+      "evidence": "Chelsea announced a January return for Kerr after her summer departure. Checked report body or BBC clip description. Date for comments is report date.",
+      "verified": true
+    },
+    "E4": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "players": [
+        "Cody Gakpo",
+        "James Maddison"
+      ],
+      "clubs": [
+        "Liverpool",
+        "Tottenham"
+      ],
+      "facts": "Gakpo scored either side of a Maddison equaliser, winning 2-1 with a header at the back post.",
+      "unverified": [],
+      "quotes": [],
+      "angle": "Change the point of attack.",
+      "relevance": "Change the point of attack.",
+      "sources": [
+        "105",
+        "132"
+      ],
+      "checked": "2026-12-25T14:27:30.219179+05:30",
+      "evidence": "Gakpo scored either side of a Maddison equaliser, winning 2-1 with a header at the back post. Checked report body or BBC clip description. Date for comments is report date.",
+      "verified": true
+    },
+    "E5": {
+      "date": "2026-12-21",
+      "competition": "Premier League",
+      "players": [
+        "Alan Shearer",
+        "Wayne Rooney"
+      ],
+      "clubs": [
+        "Manchester United",
+        "Arsenal"
+      ],
+      "facts": "BBC analysis published on 21 December showed both pundits arguing for a second look at the penalty awarded to Maguire.",
+      "unverified": [],
+      "quotes": [],
+      "angle": "A demand for another angle.",
+      "relevance": "A demand for another angle.",
+      "sources": [
+        "41",
+        "132"
+      ],
+      "checked": "2026-12-25T14:27:30.219179+05:30",
+      "evidence": "BBC analysis published on 21 December showed both pundits arguing for a second look at the penalty awarded to Maguire. Checked report body or BBC clip description. Date for comments is report date.",
+      "verified": true
+    }
+  }
+}

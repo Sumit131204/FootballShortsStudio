@@ -1,0 +1,56 @@
+{
+  "character_id": "",
+  "name": "",
+  "role": "",
+  "aliases": [],
+  "nationality": "",
+  "club": "",
+  "national_team": "",
+  "career_context": "",
+  "period": "",
+  "research_date": "",
+  "kit": {
+    "number": null,
+    "shirt": "",
+    "shorts": "",
+    "socks": "",
+    "accessories": ""
+  },
+  "references": [
+    {
+      "url": "",
+      "author": "",
+      "published": "",
+      "retrieved": "",
+      "angle": "",
+      "inspected": false,
+      "rights": "",
+      "observations": ""
+    }
+  ],
+  "features": {
+    "face_shape": "",
+    "head_structure": "",
+    "hairline": "",
+    "hairstyle": "",
+    "hair_colour": "",
+    "forehead": "",
+    "brow_shape": "",
+    "brow_thickness": "",
+    "eye_shape": "",
+    "eye_spacing": "",
+    "nose_shape": "",
+    "nose_size": "",
+    "cheekbones": "",
+    "jawline": "",
+    "chin": "",
+    "mouth": "",
+    "smile": "",
+    "teeth": "",
+    "facial_hair": "",
+    "skin_tone": "",
+    "distinctive_features": ""
+  },
+  "description": "",
+  "uncertainties": []
+}

@@ -1,0 +1,20 @@
+{
+  "requests": [
+    {
+      "name": "CR7",
+      "kind": "master",
+      "label": "front",
+      "animation": false,
+      "period": "2026",
+      "version": "v3_a"
+    },
+    {
+      "name": "CR7",
+      "kind": "master",
+      "label": "front",
+      "animation": false,
+      "period": "2026",
+      "version": "v3_b"
+    }
+  ]
+}

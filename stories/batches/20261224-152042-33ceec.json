@@ -1,0 +1,343 @@
+{
+  "id": "20261224-152042-33ceec",
+  "status": "pending",
+  "notes": "Original fictional pitches. Read incidents as reporting and all staged action as invention. Cached reference analysis only. No new comparable cartoon metrics. Scores are subjective. No approved cast matches or shared background and prop files found. Image estimates count a master per role, grouped expression and pose sheets, backgrounds and special inserts, assuming local simple props and reuse within shots. Public-figure animation requires supplied source material. No assets collected.",
+  "stories": [
+    {
+      "title": "The Suspended High Five",
+      "category": "Fan comedy",
+      "incident": "E1",
+      "relevance": "Two real offside reversals give even a simple celebration an element of suspense.",
+      "cast": "A Chelsea dad and his daughter, both fictional",
+      "hook": "A small palm slams on the brakes a centimetre from Dad’s hand.",
+      "storyline": "Welbeck finishes. Dad offers a high five, but his daughter points to the review graphic. When the goal disappears, she pockets her hand. Dad keeps his up, ready for next time.\n\nJoão Pedro finds the net. Dad’s arm is shaking so badly that she props up his elbow with a cushion. Another offside. At full time she finally reaches up. Instead of slapping his palm, she threads her fingers through his and walks him off the sofa.",
+      "scenes": [
+        [
+          2,
+          "Freeze just before contact."
+        ],
+        [
+          8,
+          "Cut to 0–2 and an offside flag. She withdraws."
+        ],
+        [
+          15,
+          "Dad eats crisps left-handed, right palm held high."
+        ],
+        [
+          23,
+          "Second finish. His elbow buckles. She wedges in the cushion."
+        ],
+        [
+          30,
+          "Another flag. The score freezes at 0–2. His smile fades."
+        ],
+        [
+          34,
+          "She takes his hand and pulls him up. Hold on his surprised smile."
+        ]
+      ],
+      "fiction": "[FICTIONAL PARODY] The family and the entire sofa ritual are invented. The screen uses original score graphics.",
+      "exaggeration": "A raised arm survives a long match interval through a jump cut.",
+      "payoff": "The high five becomes a handhold. She knows exactly what he needs.",
+      "realism": "4/5 · Recognisable family behavior with one extended comic hold.",
+      "seconds": 34,
+      "requirements": "2 new fictional roles, 1 lounge/background, 3 props (screen, crisps, cushion), 5 expressions from delight to sympathy. Palm alignment and elbow support, no speech, crowd cuts and a cushion squeak.",
+      "difficulty": "Low",
+      "images": "5–8",
+      "reuse": "0 approved matches",
+      "score": [
+        18,
+        15,
+        14,
+        14,
+        9,
+        8,
+        10,
+        5
+      ],
+      "reasons": [
+        "Two fresh reviews and fan discussion",
+        "Instant near-contact",
+        "Comic fatigue becomes affection",
+        "Second flag explains the handhold",
+        "One stretched pose",
+        "Familiar VAR theme, new family ending",
+        "Readable hands and faces",
+        "One fixed sofa setup"
+      ],
+      "youtube": "Chelsea’s Longest High Five | VAR Parody",
+      "appeal": "Everyone who has waited to celebrate can recognise that suspended palm."
+    },
+    {
+      "title": "Four Leads, One Chair",
+      "category": "Rivalry twist",
+      "incident": "E2",
+      "relevance": "The league revisited this extraordinary draw yesterday. A constantly changing privilege makes the late scoring easy to follow.",
+      "cast": "Two fictional flatmates in Al Shabab and Al Ittihad scarves",
+      "hook": "A supporter pulls a plush chair out from under his rival just before he sits, then offers him a stool.",
+      "storyline": "The house rule is simple. Whoever leads gets the recliner. At a draw it stays empty. A quick series of score changes shows the Al Shabab fan settling in twice and getting right back out twice.\n\nAt 3–2 he finally puts his feet up. Al Shehri makes it 3–3. Carrasco’s lob earns him one last dash for the chair. Ilenikhena equalises before the footrest clicks. The camera pulls back. They’re shoulder to shoulder on the floor, sharing the footrest. The best seat is empty.",
+      "scenes": [
+        [
+          3,
+          "Chair slides aside before anyone sits."
+        ],
+        [
+          9,
+          "At 0–1 the away scarf claims the chair. At 1–1 both point to the floor."
+        ],
+        [
+          16,
+          "Repeat at 1–2 and 2–2, faster. Both anticipate the switch."
+        ],
+        [
+          23,
+          "At 2–3 slippers go up. At 3–3 they drop."
+        ],
+        [
+          31,
+          "A looping ball icon signals 3–4. He dives for the lever. Cut to 4–4."
+        ],
+        [
+          35,
+          "Reveal four slippers on one footrest and an empty chair."
+        ]
+      ],
+      "fiction": "[FICTIONAL PARODY] Both viewers and their seating rule are invented. The score display lists Al Ittihad first.",
+      "exaggeration": "The footrest takes exactly as long as the final lead.",
+      "payoff": "Neither wins the chair. Both get comfortable.",
+      "realism": "3/5 · A ridiculous but playable house rule.",
+      "seconds": 35,
+      "requirements": "2 new fictional fans, 1 room/background, 3 props (chair, stool, screen), 6 expressions, sit/stand cycles, sliding chair, shared footrest. No speech, lever clicks and crowd bursts.",
+      "difficulty": "Medium",
+      "images": "7–11",
+      "reuse": "0 approved matches",
+      "score": [
+        16,
+        14,
+        14,
+        13,
+        8,
+        10,
+        10,
+        4
+      ],
+      "reasons": [
+        "Recent league follow-up",
+        "Chair theft reads immediately",
+        "Four escalating reversals",
+        "Score must stay legible",
+        "Playful house rule",
+        "Score determines furniture rights",
+        "Scarves and slippers tell it",
+        "Repeated action saves work"
+      ],
+      "youtube": "Al Ittihad 4–4 Al Shabab | Nobody Gets the Chair",
+      "appeal": "Fans can predict each switch and still miss the shared ending."
+    },
+    {
+      "title": "The Other Captain",
+      "category": "Emotional",
+      "incident": "E3",
+      "relevance": "A first captaincy and a goal make the armband more interesting than a generic victory celebration.",
+      "cast": "Dayot Upamecano and two fictional young supporters",
+      "hook": "A child tugs a striped sock up over a sleeve to match Upamecano’s armband.",
+      "storyline": "From the railing a child copies every move the Bayern captain makes. When a header makes it 2–0, the child copies that too, nearly losing the improvised band.\n\nAnother child behind the railing keeps jumping for a view. The first starts to mimic the captain’s wave, notices the smaller fan, then steps aside and waves them forward instead. From the pitch Upamecano copies the child’s gesture. For the first time the imitation runs the other way.",
+      "scenes": [
+        [
+          3,
+          "Match-cut real band to striped sock."
+        ],
+        [
+          9,
+          "Child mirrors a shoulder roll and an armband adjustment."
+        ],
+        [
+          16,
+          "A header silhouette and 2–0. The sock slips and gets rescued."
+        ],
+        [
+          24,
+          "A smaller child bobs behind the rail. The first stops celebrating."
+        ],
+        [
+          32,
+          "Make room at the front and beckon the smaller fan over."
+        ],
+        [
+          38,
+          "Upamecano mirrors that beckoning hand. Hold two seconds on the child’s face."
+        ]
+      ],
+      "fiction": "[FICTIONAL PARODY] The spectators, imitation and acknowledgment are imagined. No claim of an actual encounter.",
+      "exaggeration": "Perfectly matched poses across the pitch and stand.",
+      "payoff": "The child stops copying a captain and starts acting like one.",
+      "realism": "4/5 · Making space for a smaller fan is an ordinary act of leadership.",
+      "seconds": 38,
+      "requirements": "3 new roles, 1 stadium with 2 backgrounds, 2 props (sock, rail), 6 expressions, head movement, sidestep and mirrored hands. No contact or speech. Crowd fades into a quiet final beat.",
+      "difficulty": "Medium",
+      "images": "8–12",
+      "reuse": "0 approved matches",
+      "score": [
+        15,
+        12,
+        15,
+        14,
+        9,
+        9,
+        9,
+        3
+      ],
+      "reasons": [
+        "Six days old, still a milestone",
+        "Sock needs a matching cut",
+        "Earned recognition",
+        "Reversal rewards attention",
+        "Small credible kindness",
+        "Child leads the imitation",
+        "Sleeve motif crosses shots",
+        "Three roles and two angles"
+      ],
+      "youtube": "Bayern’s Other Captain | A Fictional Matchday Story",
+      "appeal": "The armband means something different by the final shot."
+    },
+    {
+      "title": "One More Save",
+      "category": "Physical comedy",
+      "incident": "E4",
+      "relevance": "Coverage of the final celebrates the two goals and the keeper’s saves. The photo gives both players a job.",
+      "cast": "Gustav Isaksen and Christos Mandas",
+      "hook": "A phone balanced on a folded towel tips forward with three seconds on the selfie timer.",
+      "storyline": "Isaksen steadies the phone, selects a longer timer and sprints back to pose with two fingers raised. Mandas keeps looking past him. Isaksen moves the cup into the centre. Mandas leans farther out.\n\nThe towel unfolds. Mandas lunges and catches the falling phone in one glove at the shutter click. Isaksen races over expecting a ruined picture. There on screen is a perfect close-up of the glove with a tiny, impeccably posed Isaksen between two fingers.",
+      "scenes": [
+        [
+          3,
+          "Phone tilts, timer at three."
+        ],
+        [
+          9,
+          "Reset. Isaksen runs back to the cup."
+        ],
+        [
+          16,
+          "Two fingers up. Mandas tracks a wobble with his eyes."
+        ],
+        [
+          23,
+          "Isaksen shifts the trophy. A towel corner slips."
+        ],
+        [
+          30,
+          "Glove shoots into frame. Freeze on the click."
+        ],
+        [
+          33,
+          "Reveal the two-finger pose framed by two enormous gloved fingers."
+        ]
+      ],
+      "fiction": "[FICTIONAL PARODY] The selfie and catch are invented after the real final.",
+      "exaggeration": "The lens catches a comically perfect frame between the fingers.",
+      "payoff": "The scorer still gets his portrait, but the keeper takes up most of it.",
+      "realism": "3/5 · A plausible reflex with unlikely photographic luck.",
+      "seconds": 33,
+      "requirements": "2 new roles, 1 stadium corner/background, 3 props (phone, towel, cup), 5 expressions, sprint and foreshortened glove catch. No speech, timer and shutter.",
+      "difficulty": "High",
+      "images": "8–13",
+      "reuse": "0 approved matches",
+      "score": [
+        18,
+        14,
+        12,
+        12,
+        7,
+        8,
+        10,
+        2
+      ],
+      "reasons": [
+        "Recent trophy decision",
+        "Falling phone sets stakes",
+        "A save after full time",
+        "Glove framing needs precision",
+        "Lucky shutter timing",
+        "Scorer and keeper share the gag",
+        "Strong final still",
+        "Difficult lens perspective"
+      ],
+      "youtube": "Lazio’s Last Save Came After the Final | Parody",
+      "appeal": "A goalkeeper can rescue a team photo with the same reflex that rescues a match."
+    },
+    {
+      "title": "Already Got Him",
+      "category": "Collector comedy",
+      "incident": "E5",
+      "relevance": "Scoring against all 26 league opponents gives Haaland a collection to complete.",
+      "cast": "Erling Haaland and a fictional young sticker collector",
+      "hook": "A child guards the last Hull sticker as a huge hand slides a stack of swaps across a fan-zone table.",
+      "storyline": "Haaland opens a homemade album of opponents he’s scored against. Twenty-five slots are full. The child has the missing Hull sticker. Haaland offers a shiny portrait of himself. The child flips open a book already full of him.\n\nHe tries another pose. Same answer. He turns his pockets out and a plain sticker of the City mascot falls out. The child’s eyes widen. They swap. Haaland presses Hull into place and notices where the child sticks the mascot. It goes right over his face on the cover.",
+      "scenes": [
+        [
+          3,
+          "A Hull sticker retreats from an enormous pile."
+        ],
+        [
+          9,
+          "Show the lone empty space, 26, beside a ball icon."
+        ],
+        [
+          16,
+          "A foil Haaland meets a page of identical faces."
+        ],
+        [
+          23,
+          "Second pose, second matching page. His shoulders sag."
+        ],
+        [
+          29,
+          "A mascot falls out. One instant swap."
+        ],
+        [
+          34,
+          "Hull fills the gap. The mascot covers Haaland’s grin. His real grin fades."
+        ]
+      ],
+      "fiction": "[FICTIONAL PARODY] The collector, public swap and album are fictional. Use an original generic mascot icon.",
+      "exaggeration": "A whole book of the same striker.",
+      "payoff": "The rarest player in the room is the least valuable sticker.",
+      "realism": "3/5 · Familiar playground economics and an invented collector habit.",
+      "seconds": 34,
+      "requirements": "2 new roles, 1 fan-zone background, 4 prop groups (albums, portraits, Hull label, mascot), 5 expressions. Tabletop swap and sticker placement, no speech, foil rustle and peel.",
+      "difficulty": "Medium",
+      "images": "6–10",
+      "reuse": "0 approved matches",
+      "score": [
+        14,
+        11,
+        12,
+        11,
+        8,
+        9,
+        8,
+        4
+      ],
+      "reasons": [
+        "Fresh scoring milestone",
+        "Collecting premise needs context",
+        "A star loses bargaining power",
+        "Two albums must look different",
+        "Credible swap logic",
+        "Reverses scarcity",
+        "Repeated faces work silently",
+        "Reusable portrait art"
+      ],
+      "youtube": "Haaland’s 26th Opponent and His Toughest Swap | Parody",
+      "appeal": "A football record becomes a playground negotiation that even a great scorer can lose."
+    }
+  ],
+  "recommendations": {
+    "overall": "1 · Its paused gesture carries both joke and ending.",
+    "comedy": "1 · The cushion turns waiting into visible effort.",
+    "emotional": "3 · The copied gesture changes direction.",
+    "easiest": "1 · Two fictional roles, one camera setup, no likeness dependency."
+  }
+}

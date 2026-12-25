@@ -1,0 +1,991 @@
+{
+  "batch": "20261224-193120-c388bb",
+  "choice": 4,
+  "sources": [
+    {
+      "scope": "On 19 December 2026 Liverpool beat Tottenham 2–1 at Anfield. Cody Gakpo scored both. Florian Wirtz set up the first. Checked 24 December against the [Premier League analysis by Tom Hancock](https://www.premierleague.com/en/news/4798163/matchweek-16-saturday-what-we-learned/) and [Liverpool match centre](https://www.liverpoolfc.com/matches/mens-team/liverpool-v-tottenham-hotspur-english-premier-league-20261219?tab=post-match), both dated 19 December 2026. The league identifies the assist. The club confirms the brace and result. No second Wirtz assist implied.",
+      "path": "episodes\\never-pass-him-the-bill\\story.md"
+    },
+    {
+      "scope": "Entire breakfast and all gestures invented. No quotations.",
+      "path": "episodes\\never-pass-him-the-bill\\rights.md"
+    }
+  ],
+  "assets": [
+    {
+      "id": "florian_wirtz_source",
+      "category": "reference",
+      "path": "assets/characters/incoming/florian_wirtz_supplied.png",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S13"
+      ],
+      "route": "USER_INPUT_REQUIRED"
+    },
+    {
+      "id": "cody_gakpo_source",
+      "category": "reference",
+      "path": "assets/characters/incoming/cody_gakpo_supplied.png",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S09",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "route": "USER_INPUT_REQUIRED"
+    },
+    {
+      "id": "cafe_bg_t",
+      "category": "background",
+      "path": "assets/backgrounds/cafe_T.png",
+      "scenes": [
+        "S01",
+        "S03",
+        "S11"
+      ],
+      "route": "GENERATE",
+      "prompt": "Apply design.md common brief plus T view. Locked overhead 90°, seam at x50%, gap y53%, space right for trap"
+    },
+    {
+      "id": "assist_line",
+      "category": "graphic",
+      "path": "assets/props/cafe_lettering.png",
+      "scenes": [
+        "S01",
+        "S02"
+      ],
+      "route": "LOCAL_CREATE"
+    },
+    {
+      "id": "test_s01",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S01.mp4",
+      "scenes": [
+        "S01"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Hands only.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "0 fork enters from R. 6 W left wrist angles right to clear ketchup space. 18 G right fork pins three pancake coins, 23 lifts. 36 W pulls bare plate back, 47 G sets ketchup in the vacated spot with his left.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Locked overhead 90°, seam at x50%, gap y53%, space right for trap",
+      "gaze": "Hands only, W thumb goes rigid on return. G fork arcs out top right.",
+      "poses": "push_rim/take_stack",
+      "layers": [
+        "Near salt pot toe",
+        "Oak seam and moving hands",
+        "Far curved apron and tile glimpse"
+      ],
+      "occlusion": "Object under gripping fingertips. Near salt pot toe"
+    },
+    {
+      "id": "mix_room",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_room.wav",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "S11",
+        "S13"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "mix_skid",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_skid.wav",
+      "scenes": [
+        "S01",
+        "S01",
+        "S06",
+        "S10"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "mix_metal",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_metal.wav",
+      "scenes": [
+        "S01",
+        "S02"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "mix_base",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_base.wav",
+      "scenes": [
+        "S01",
+        "S02",
+        "S09"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "cafe_bg_m",
+      "category": "background",
+      "path": "assets/backgrounds/cafe_M.png",
+      "scenes": [
+        "S02",
+        "S05",
+        "S09",
+        "S13"
+      ],
+      "route": "GENERATE",
+      "prompt": "Apply design.md common brief plus M view. Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins"
+    },
+    {
+      "id": "test_s02",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S02.mp4",
+      "scenes": [
+        "S02"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Shoulders at far edge.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "60 G finishes bite, 72 lowers fork by cup. 81 extends bottle another inch. 94 W rolls rim, 112 sets it down. G picks up his own menu at 120.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins",
+      "gaze": "G right cheek high, eyes warm on W. W left brow up, eyes plate to G to underside. Shoulders follow late.",
+      "poses": "tilt_rim/offer",
+      "layers": [
+        "Table lip and clipped napkin",
+        "Chairs, shoulders and tabletop",
+        "Scarf, arch and window"
+      ],
+      "occlusion": "Object under gripping fingertips. Table lip and clipped napkin"
+    },
+    {
+      "id": "mix_score",
+      "category": "audio",
+      "path": "assets/music/cafe_score.wav",
+      "scenes": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S10",
+        "S11"
+      ],
+      "route": "USER_INPUT_REQUIRED",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "mix_chew",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_chew.wav",
+      "scenes": [
+        "S02",
+        "S04",
+        "S04"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "test_s03",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S03.mp4",
+      "scenes": [
+        "S03"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Hands only.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "135 W left pinch, 148 feint, 152 G right index follows. 166 release, 177 pinch across seam. 189 G lifts toward mouth. W traces the empty path.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Locked overhead 90°, seam at x50%, gap y53%, space right for trap",
+      "gaze": "Hands only. G left braces menu, W palm opens in disbelief.",
+      "poses": "dummy/pinch",
+      "layers": [
+        "Near salt pot toe",
+        "Oak seam and moving hands",
+        "Far curved apron and tile glimpse"
+      ],
+      "occlusion": "Object under gripping fingertips. Near salt pot toe"
+    },
+    {
+      "id": "mix_tap",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_tap.wav",
+      "scenes": [
+        "S03",
+        "S03",
+        "S11",
+        "S11"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "mix_chip",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_chip.wav",
+      "scenes": [
+        "S03"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "cafe_bg_g",
+      "category": "background",
+      "path": "assets/backgrounds/cafe_G.png",
+      "scenes": [
+        "S04",
+        "S12"
+      ],
+      "route": "GENERATE",
+      "prompt": "Apply design.md common brief plus G view. G right three-quarter close, table +38 cm, level, eyes x60%, look room left"
+    },
+    {
+      "id": "test_s04",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S04.mp4",
+      "scenes": [
+        "S04"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Only G in crop.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "210 G right thumb feeds chip. 222 first bite, 231 left thumb rolls page, 243 lips tuck last piece. 252 page settles.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "G right three-quarter close, table +38 cm, level, eyes x60%, look room left",
+      "gaze": "G eyes track print, right cheek pushes lower lid, opposite brow relaxed. Wrist drops.",
+      "poses": "-/read",
+      "layers": [
+        "Page or receipt",
+        "G cheek, cup and hand",
+        "Quiet ochre plaster"
+      ],
+      "occlusion": "Object under gripping fingertips. Page or receipt"
+    },
+    {
+      "id": "mix_page",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_page.wav",
+      "scenes": [
+        "S04"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "test_s05",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S05.mp4",
+      "scenes": [
+        "S05"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Shoulders at far edge.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "270 W slides toast from side dish to plate. 286 points to chest. 300 G lays his menu down, 311 palms up. 322 W folds tent, 345 seats it along right rim.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins",
+      "gaze": "W left lid narrows, chin tucks behind toast. G gaze toast to W, crooked oath smile with raised right cheek.",
+      "poses": "guard/oath",
+      "layers": [
+        "Table lip and clipped napkin",
+        "Chairs, shoulders and tabletop",
+        "Scarf, arch and window"
+      ],
+      "occlusion": "Object under gripping fingertips. Table lip and clipped napkin"
+    },
+    {
+      "id": "mix_chair",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_chair.wav",
+      "scenes": [
+        "S05"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "mix_fold",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_fold.wav",
+      "scenes": [
+        "S05",
+        "S05",
+        "S05",
+        "S10"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "cafe_bg_l",
+      "category": "background",
+      "path": "assets/backgrounds/cafe_L.png",
+      "scenes": [
+        "S06",
+        "S07"
+      ],
+      "route": "GENERATE",
+      "prompt": "Apply design.md common brief plus L view. Low two-shot down seam, table +9 cm, 5° up, tent ridge central, far end visible"
+    },
+    {
+      "id": "test_s06",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S06.mp4",
+      "scenes": [
+        "S06"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Shoulders at far edge.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "360 W right reaches across, left cuff drags rim at 374. 389 toast crosses seam under tent. 403 G right hand drops from oath, fingers curl round far end.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Low two-shot down seam, table +9 cm, 5° up, tent ridge central, far end visible",
+      "gaze": "W eyes on bottle, chin above fold. G eyes drop before his hand, right brow ticks up.",
+      "poses": "snag/reach",
+      "layers": [
+        "Table grain and near pot",
+        "Tent tunnel and faces",
+        "Arch above ridge"
+      ],
+      "occlusion": "Object under gripping fingertips. Table grain and near pot"
+    },
+    {
+      "id": "test_s07",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S07.mp4",
+      "scenes": [
+        "S07"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Shoulders at far edge.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "420 right thumb under crust, 427 lift clear, 437 bite in upper right, 448 crumb lands. Rack from corner to ridge at 448. W stops squeezing before sauce comes out.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Low two-shot down seam, table +9 cm, 5° up, tent ridge central, far end visible + 12% push on bite",
+      "gaze": "G leans down into bite, jaw lifts unevenly. W tracks hand too late, nose almost meets ridge.",
+      "poses": "freeze/bite",
+      "layers": [
+        "Table grain and near pot",
+        "Tent tunnel and faces",
+        "Arch above ridge"
+      ],
+      "occlusion": "Object under gripping fingertips. Table grain and near pot"
+    },
+    {
+      "id": "mix_toast",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_toast.wav",
+      "scenes": [
+        "S07",
+        "S13"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "cafe_bg_w",
+      "category": "background",
+      "path": "assets/backgrounds/cafe_W.png",
+      "scenes": [
+        "S08",
+        "S10"
+      ],
+      "route": "GENERATE",
+      "prompt": "Apply design.md common brief plus W view. W left three-quarter close, table +38 cm, level, eyes x38%, look room right"
+    },
+    {
+      "id": "test_s08",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S08.mp4",
+      "scenes": [
+        "S08"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz"
+      ],
+      "positions": "W left to right, G right to left. Only W in crop.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "480 W lowers shoulders. 498 eyes converge. 510 left lid folds, 522 chin sinks. 534 wallet shadow.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "W left three-quarter close, table +38 cm, level, eyes x38%, look room right",
+      "gaze": "W looks down right, compressed lower lip slides left, shoulders slack.",
+      "poses": "nod/-",
+      "layers": [
+        "Tent edge or collapsed fold",
+        "W cheek and active wrist",
+        "Soft window jamb"
+      ],
+      "occlusion": "Object under gripping fingertips. Tent edge or collapsed fold"
+    },
+    {
+      "id": "test_s09",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S09.mp4",
+      "scenes": [
+        "S09"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Shoulders at far edge.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "540 cuff enters lower left, 552 folder stops. 561 G right index taps cup, 570 left hand shows card. 579 W left guards folder, right sets ketchup back. 590 cuff exits.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins",
+      "gaze": "G still chewing, eyes on server. W scowls at intruding shape then spots the card.",
+      "poses": "shield/card_out",
+      "layers": [
+        "Table lip and clipped napkin",
+        "Chairs, shoulders and tabletop",
+        "Scarf, arch and window"
+      ],
+      "occlusion": "Object under gripping fingertips. Table lip and clipped napkin"
+    },
+    {
+      "id": "mix_folder",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_folder.wav",
+      "scenes": [
+        "S09",
+        "S11"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "mix_paper",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_paper.wav",
+      "scenes": [
+        "S09",
+        "S12"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "test_s10",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S10.mp4",
+      "scenes": [
+        "S10"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz"
+      ],
+      "positions": "W left to right, G right to left. Only W in crop.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "600 glance right, 611 down, 621 left brow unknots. 629 right palm flattens tent away, crumb falls onto plate. 645 pulls plate left.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "W left three-quarter close, table +38 cm, level, eyes x38%, look room right",
+      "gaze": "W cheek catches up with left half smile. Shoulders square, eyes lead wrist.",
+      "poses": "scheme/-",
+      "layers": [
+        "Tent edge or collapsed fold",
+        "W cheek and active wrist",
+        "Soft window jamb"
+      ],
+      "occlusion": "Object under gripping fingertips. Tent edge or collapsed fold"
+    },
+    {
+      "id": "test_s11",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S11.mp4",
+      "scenes": [
+        "S11"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Hands only.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "660 W left squares near corner. 677 dummy left. 693 two fingers release right. 710 G right fingertips cushion folder. 723 left card taps pad. 738 green tick beside the long breakfast receipt.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Locked overhead 90°, seam at x50%, gap y53%, space right for trap",
+      "gaze": "Hands only. W follow-through points straight at tick, G thumb remains on card.",
+      "poses": "assist/tap",
+      "layers": [
+        "Near salt pot toe",
+        "Oak seam and moving hands",
+        "Far curved apron and tile glimpse"
+      ],
+      "occlusion": "Object under gripping fingertips. Near salt pot toe"
+    },
+    {
+      "id": "mix_reader",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_reader.wav",
+      "scenes": [
+        "S11"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    },
+    {
+      "id": "test_s12",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S12.mp4",
+      "scenes": [
+        "S12"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Only G in crop.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "750 start on pictograms, tilt to eyes by 768. 777 jaw arrests, 790 one slow blink, 804 eyes cut left, 816 head follows.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "G right three-quarter close, table +38 cm, level, eyes x60%, look room left + tilt as timed",
+      "gaze": "Right cheek stays puffed as left eye widens. Card hand suspended below chin. Smile leaks out at one corner.",
+      "poses": "-/reckon",
+      "layers": [
+        "Page or receipt",
+        "G cheek, cup and hand",
+        "Quiet ochre plaster"
+      ],
+      "occlusion": "Object under gripping fingertips. Page or receipt"
+    },
+    {
+      "id": "test_s13",
+      "category": "interaction",
+      "path": "episodes/never-pass-him-the-bill/renders/check_S13.mp4",
+      "scenes": [
+        "S13"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "positions": "W left to right, G right to left. Shoulders at far edge.",
+      "scale": "19 cm plate, 12 cm folder",
+      "hands": "825 W right grips bottle, 843 lift, 849 squeeze. 852 G nods, 858 right pinches crumb from near plate edge. 871 offers at centre, 879 W leans. 888 G doubles back, 894 crumb gone.",
+      "feet": "Seated, grounded below crop",
+      "anchors": "See design.md grip points and seam y4",
+      "orientation": "Seated two-shot, table +42 cm, 9° down, W x28% G x70%, daylight between chins",
+      "gaze": "W left brow triumph to open hope to flat stare. G meets eyes, right cheek kicks up again. Left hand lowers card.",
+      "poses": "cup_lift/last_crumb",
+      "layers": [
+        "Table lip and clipped napkin",
+        "Chairs, shoulders and tabletop",
+        "Scarf, arch and window"
+      ],
+      "occlusion": "Object under gripping fingertips. Table lip and clipped napkin"
+    },
+    {
+      "id": "mix_squeeze",
+      "category": "audio",
+      "path": "assets/sound-effects/cafe_squeeze.wav",
+      "scenes": [
+        "S13"
+      ],
+      "route": "RESEARCH",
+      "prompt": "See audio.md. Use authorized library files only."
+    }
+  ],
+  "overrides": {
+    "florian_wirtz": {
+      "dependencies": [
+        "florian_wirtz_source"
+      ],
+      "prompt": "December 2026 seated master only. See design.md and rights.md. Hold for supplied source."
+    },
+    "cody_gakpo": {
+      "dependencies": [
+        "cody_gakpo_source"
+      ],
+      "prompt": "December 2026 seated master only. See design.md and rights.md. Hold for supplied source."
+    }
+  },
+  "audio": [
+    {
+      "id": "mix_room",
+      "scene": "S01",
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "id": "mix_skid",
+      "scene": "S01",
+      "start": 0.2,
+      "end": 0.5
+    },
+    {
+      "id": "mix_metal",
+      "scene": "S01",
+      "start": 0.6,
+      "end": 0.9
+    },
+    {
+      "id": "mix_skid",
+      "scene": "S01",
+      "start": 1.2,
+      "end": 1.5
+    },
+    {
+      "id": "mix_base",
+      "scene": "S01",
+      "start": 1.5666666666666667,
+      "end": 1.8666666666666667
+    },
+    {
+      "id": "mix_room",
+      "scene": "S02",
+      "start": 2.0,
+      "end": 4.5
+    },
+    {
+      "id": "mix_score",
+      "scene": "S02",
+      "start": 3.0,
+      "end": 4.5
+    },
+    {
+      "id": "mix_chew",
+      "scene": "S02",
+      "start": 2.0,
+      "end": 2.3
+    },
+    {
+      "id": "mix_metal",
+      "scene": "S02",
+      "start": 2.4,
+      "end": 2.7
+    },
+    {
+      "id": "mix_base",
+      "scene": "S02",
+      "start": 3.7333333333333334,
+      "end": 4.033333333333333
+    },
+    {
+      "id": "mix_room",
+      "scene": "S03",
+      "start": 4.5,
+      "end": 7.0
+    },
+    {
+      "id": "mix_score",
+      "scene": "S03",
+      "start": 4.5,
+      "end": 7.0
+    },
+    {
+      "id": "mix_tap",
+      "scene": "S03",
+      "start": 4.933333333333334,
+      "end": 5.233333333333333
+    },
+    {
+      "id": "mix_tap",
+      "scene": "S03",
+      "start": 5.533333333333333,
+      "end": 5.833333333333333
+    },
+    {
+      "id": "mix_chip",
+      "scene": "S03",
+      "start": 6.9,
+      "end": 7.0
+    },
+    {
+      "id": "mix_room",
+      "scene": "S04",
+      "start": 7.0,
+      "end": 9.0
+    },
+    {
+      "id": "mix_score",
+      "scene": "S04",
+      "start": 7.0,
+      "end": 9.0
+    },
+    {
+      "id": "mix_chew",
+      "scene": "S04",
+      "start": 7.4,
+      "end": 7.7
+    },
+    {
+      "id": "mix_page",
+      "scene": "S04",
+      "start": 7.7,
+      "end": 8.0
+    },
+    {
+      "id": "mix_chew",
+      "scene": "S04",
+      "start": 8.1,
+      "end": 8.4
+    },
+    {
+      "id": "mix_room",
+      "scene": "S05",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "id": "mix_score",
+      "scene": "S05",
+      "start": 9.0,
+      "end": 12.0
+    },
+    {
+      "id": "mix_chair",
+      "scene": "S05",
+      "start": 9.533333333333333,
+      "end": 9.833333333333334
+    },
+    {
+      "id": "mix_fold",
+      "scene": "S05",
+      "start": 10.0,
+      "end": 10.3
+    },
+    {
+      "id": "mix_fold",
+      "scene": "S05",
+      "start": 10.733333333333333,
+      "end": 11.033333333333333
+    },
+    {
+      "id": "mix_fold",
+      "scene": "S05",
+      "start": 11.5,
+      "end": 11.8
+    },
+    {
+      "id": "mix_room",
+      "scene": "S06",
+      "start": 12.0,
+      "end": 14.0
+    },
+    {
+      "id": "mix_score",
+      "scene": "S06",
+      "start": 12.0,
+      "end": 14.0
+    },
+    {
+      "id": "mix_skid",
+      "scene": "S06",
+      "start": 12.466666666666667,
+      "end": 12.766666666666667
+    },
+    {
+      "id": "mix_room",
+      "scene": "S07",
+      "start": 14.0,
+      "end": 16.0
+    },
+    {
+      "id": "mix_score",
+      "scene": "S07",
+      "start": 14.0,
+      "end": 14.6
+    },
+    {
+      "id": "mix_toast",
+      "scene": "S07",
+      "start": 14.566666666666666,
+      "end": 14.866666666666667
+    },
+    {
+      "id": "silence",
+      "scene": "S08",
+      "start": 16.0,
+      "end": 18.0
+    },
+    {
+      "id": "mix_room",
+      "scene": "S09",
+      "start": 18.0,
+      "end": 20.0
+    },
+    {
+      "id": "mix_folder",
+      "scene": "S09",
+      "start": 18.4,
+      "end": 18.7
+    },
+    {
+      "id": "mix_base",
+      "scene": "S09",
+      "start": 18.7,
+      "end": 19.0
+    },
+    {
+      "id": "mix_paper",
+      "scene": "S09",
+      "start": 19.0,
+      "end": 19.3
+    },
+    {
+      "id": "mix_room",
+      "scene": "S10",
+      "start": 20.0,
+      "end": 22.0
+    },
+    {
+      "id": "mix_score",
+      "scene": "S10",
+      "start": 20.7,
+      "end": 22.0
+    },
+    {
+      "id": "mix_fold",
+      "scene": "S10",
+      "start": 20.966666666666665,
+      "end": 21.266666666666666
+    },
+    {
+      "id": "mix_skid",
+      "scene": "S10",
+      "start": 21.5,
+      "end": 21.8
+    },
+    {
+      "id": "mix_room",
+      "scene": "S11",
+      "start": 22.0,
+      "end": 25.0
+    },
+    {
+      "id": "mix_score",
+      "scene": "S11",
+      "start": 22.0,
+      "end": 23.1
+    },
+    {
+      "id": "mix_tap",
+      "scene": "S11",
+      "start": 22.566666666666666,
+      "end": 22.866666666666667
+    },
+    {
+      "id": "mix_folder",
+      "scene": "S11",
+      "start": 23.1,
+      "end": 23.4
+    },
+    {
+      "id": "mix_tap",
+      "scene": "S11",
+      "start": 24.1,
+      "end": 24.4
+    },
+    {
+      "id": "mix_reader",
+      "scene": "S11",
+      "start": 24.6,
+      "end": 24.9
+    },
+    {
+      "id": "silence",
+      "scene": "S12",
+      "start": 25.0,
+      "end": 27.0
+    },
+    {
+      "id": "mix_paper",
+      "scene": "S12",
+      "start": 27.066666666666666,
+      "end": 27.366666666666667
+    },
+    {
+      "id": "mix_room",
+      "scene": "S13",
+      "start": 27.5,
+      "end": 30.0
+    },
+    {
+      "id": "mix_squeeze",
+      "scene": "S13",
+      "start": 28.3,
+      "end": 28.6
+    },
+    {
+      "id": "mix_toast",
+      "scene": "S13",
+      "start": 29.8,
+      "end": 30.0
+    }
+  ]
+}

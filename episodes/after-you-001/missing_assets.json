@@ -1,0 +1,443 @@
+[
+  {
+    "id": "joao_pedro_applaud_open",
+    "name": "joao pedro applaud open",
+    "category": "pose",
+    "scenes": [
+      "S06"
+    ],
+    "path": null,
+    "expected_path": "assets/characters/incoming/joao_pedro_applaud_open.png",
+    "sha256": null,
+    "author": null,
+    "source": null,
+    "license": null,
+    "attribution": null,
+    "version": 1,
+    "method": "USER_INPUT_REQUIRED",
+    "essential": true,
+    "dependencies": [
+      "joao_pedro"
+    ],
+    "technical": false,
+    "metadata": null,
+    "reviewed": false,
+    "quality": "pending",
+    "reason": "User-supplied material required at assets/characters/incoming/joao_pedro_applaud_open.png",
+    "status": "USER_INPUT_REQUIRED",
+    "anchors": null,
+    "character": "Joao Pedro",
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_chalk_line",
+    "name": "chalk_line",
+    "category": "prop",
+    "scenes": [
+      "S01",
+      "S03",
+      "S04"
+    ],
+    "path": "assets/props/chalk_line.png",
+    "expected_path": "assets/props/chalk_line.png",
+    "sha256": "85c782787dccf38aa481ee6c9490f38b1596aabf849a007f5305298b9c24c96b",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        1080,
+        72
+      ],
+      "alpha": [
+        0,
+        238
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_football",
+    "name": "football",
+    "category": "prop",
+    "scenes": [
+      "S01",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "path": "assets/props/football.png",
+    "expected_path": "assets/props/football.png",
+    "sha256": "a92c8d4d67f7466588de96ae4cde4eeeeddc2ffe8b7dc9524415f5c75b9c6408",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        260,
+        260
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_mannequin_row",
+    "name": "mannequin_row",
+    "category": "prop",
+    "scenes": [
+      "S01",
+      "S03",
+      "S04"
+    ],
+    "path": "assets/props/mannequin_row.png",
+    "expected_path": "assets/props/mannequin_row.png",
+    "sha256": "d671e67d26e139e50ffc565dd9cbb729d6f4bb3502fd2f9d27e22064c53c8bc0",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        920,
+        420
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_offside_card_joao",
+    "name": "offside_card_joao",
+    "category": "prop",
+    "scenes": [
+      "S02"
+    ],
+    "path": "assets/props/offside_card_joao.png",
+    "expected_path": "assets/props/offside_card_joao.png",
+    "sha256": "0fc38860f99bee3a1f065a0eea9eb519bca545924bf9ee4771d5c550772abf8c",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        894,
+        668
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_offside_card_welbeck",
+    "name": "offside_card_welbeck",
+    "category": "prop",
+    "scenes": [
+      "S02"
+    ],
+    "path": "assets/props/offside_card_welbeck.png",
+    "expected_path": "assets/props/offside_card_welbeck.png",
+    "sha256": "ae90c8f02a6f6750ad4b4291c26c69958216404ee759604fa4e29c970a440e15",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        898,
+        672
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_onside_badge",
+    "name": "onside_badge",
+    "category": "prop",
+    "scenes": [
+      "S05"
+    ],
+    "path": "assets/props/onside_badge.png",
+    "expected_path": "assets/props/onside_badge.png",
+    "sha256": "7b18f087d4f8b266a4092130d688ef777ecf6479d1ae3e3644a26f2d075315f1",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        440,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_practice_goal",
+    "name": "practice_goal",
+    "category": "prop",
+    "scenes": [
+      "S05",
+      "S06"
+    ],
+    "path": "assets/props/practice_goal.png",
+    "expected_path": "assets/props/practice_goal.png",
+    "sha256": "11cc2924e0f92f6456661c39385469402fc08f4463b5da9360071fe91d6e9760",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        920,
+        560
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_practice_goal_ripple",
+    "name": "prop practice goal ripple",
+    "category": "prop",
+    "scenes": [
+      "S05"
+    ],
+    "path": "assets/props/practice_goal_ripple.png",
+    "expected_path": "assets/props/practice_goal_ripple.png",
+    "sha256": "8ebaf1bfba12917e2c5fef5fb176912744c0a75ca7df4ba956f784e14e20fab2",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        920,
+        560
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "prop_sweat_drop",
+    "name": "sweat_drop",
+    "category": "prop",
+    "scenes": [
+      "S04"
+    ],
+    "path": "assets/props/sweat_drop.png",
+    "expected_path": "assets/props/sweat_drop.png",
+    "sha256": "87009b715c08781fca5bd12b1f6903d387b62f54ffd865cd896d9500b9edb077",
+    "author": "FootballShortsStudio (local procedural)",
+    "source": "episodes/after-you-001/build_assets.py",
+    "license": "Original local asset (CC0 / commercial OK)",
+    "attribution": "none",
+    "version": 1,
+    "method": "local",
+    "essential": true,
+    "dependencies": [],
+    "technical": true,
+    "metadata": {
+      "size": [
+        160,
+        160
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "reviewed": true,
+    "quality": "approved",
+    "reason": "Define anchors",
+    "status": "MODIFY",
+    "anchors": null,
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  },
+  {
+    "id": "touch_ground_and_goal",
+    "name": "touch ground and goal",
+    "category": "interaction",
+    "scenes": [
+      "S01",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "path": null,
+    "expected_path": "episodes/after-you-001/renders/check_touch_goal.mp4",
+    "sha256": null,
+    "author": null,
+    "source": null,
+    "license": null,
+    "attribution": null,
+    "version": 1,
+    "method": "LOCAL_CREATE",
+    "essential": true,
+    "dependencies": [
+      "danny_welbeck",
+      "joao_pedro",
+      "prop_football",
+      "prop_practice_goal",
+      "prop_practice_goal_ripple"
+    ],
+    "technical": false,
+    "metadata": null,
+    "reviewed": false,
+    "quality": "pending",
+    "reason": "Missing or empty file | needs prop_football | needs prop_practice_goal | needs prop_practice_goal_ripple",
+    "status": "LOCAL_CREATE",
+    "anchors": "Turf contact baseline y=1320; ball rolling vector centerline x=540",
+    "character": null,
+    "reuse_candidate": false,
+    "component": null,
+    "ready": false,
+    "reusable": false
+  }
+]

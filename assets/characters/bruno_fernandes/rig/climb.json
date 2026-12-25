@@ -1,0 +1,58 @@
+{
+  "source": "assets/characters/bruno_fernandes/originals/climb.png",
+  "output": "assets/characters/bruno_fernandes/poses",
+  "canvas": [
+    720,
+    1320
+  ],
+  "anchor": [
+    360,
+    820
+  ],
+  "target_span": 230,
+  "contact_sheet": "assets/characters/bruno_fernandes/previews/climb.png",
+  "cells": [
+    {
+      "id": "brace",
+      "crop": [
+        0,
+        0,
+        510,
+        1024
+      ],
+      "anchor": [
+        194,
+        662
+      ],
+      "span": 230
+    },
+    {
+      "id": "reach",
+      "crop": [
+        510,
+        0,
+        978,
+        1024
+      ],
+      "anchor": [
+        710,
+        565
+      ],
+      "span": 228
+    },
+    {
+      "id": "slip",
+      "crop": [
+        978,
+        0,
+        1536,
+        1024
+      ],
+      "anchor": [
+        1243,
+        528
+      ],
+      "span": 234
+    }
+  ]
+}

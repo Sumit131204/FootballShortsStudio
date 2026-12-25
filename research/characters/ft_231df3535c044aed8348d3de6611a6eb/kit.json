@@ -1,0 +1,29 @@
+[
+  {
+    "period": "2025/26",
+    "checked": "2026-12-25",
+    "confidence": "high",
+    "finding": "Two shades of pink with vertical stripes. Interpret as 25/26.",
+    "sources": [
+      {
+        "url": "https://www.adidas.com/qa/en/inter-miami-cf-25-26-messi-home-jersey/JI6817.html",
+        "context": "adidas 25/26",
+        "published": "Product page undated"
+      }
+    ]
+  },
+  {
+    "finding": "Pale pink polo, black shoulder stripes, XBTO, Miami badge",
+    "period": "2023",
+    "club": "Inter Miami",
+    "checked": "2026-12-25",
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://www.intermiamicf.com/club/about",
+        "published": "undated club history",
+        "context": "Club identity only. Visual source C:/Users/sumit/AppData/Local/Temp/codex-clipboard-4313788f-aa20-4350-864e-66a9565e9292.png and R14 study for caricature."
+      }
+    ]
+  }
+]

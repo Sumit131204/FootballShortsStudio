@@ -1,0 +1,1 @@
+Standalone Messi C. Use supplied pink polo photo for identity and kit. R14 study only. Nose leads a skeptical lean, ear and quiff counterbalance. Short body and close elbows. Full figure on white. Check small silhouette and face. 45/50, shorts and boots interpreted. No animation.

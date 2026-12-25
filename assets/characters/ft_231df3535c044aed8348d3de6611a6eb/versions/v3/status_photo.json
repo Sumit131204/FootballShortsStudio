@@ -1,0 +1,10 @@
+{
+  "prompt": "prompt_photo.txt",
+  "references": [
+    "User-supplied still photograph of Messi in pink XBTO kit, for likeness only",
+    "Studio Ronaldo F for cartoon style"
+  ],
+  "request_id": "31e8f1bd-9da8-4f0d-aa10-347aa84a1008",
+  "result": "ImageGen public-figure input rejection",
+  "images": 0
+}

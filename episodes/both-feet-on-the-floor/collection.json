@@ -1,0 +1,3404 @@
+{
+  "batch": "20261225-142543-e917a5",
+  "choice": 1,
+  "sources": [
+    {
+      "scope": "Fictional bench incident. Rechecked December 25, 2026.",
+      "path": "episodes\\both-feet-on-the-floor\\story.md",
+      "reports": [
+        "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "bukayo_saka_source",
+      "category": "reference",
+      "path": "assets/characters/incoming/bukayo_saka_reference.png",
+      "route": "USER_INPUT_REQUIRED",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "mikel_arteta_source",
+      "category": "reference",
+      "path": "assets/characters/incoming/mikel_arteta_reference.png",
+      "route": "USER_INPUT_REQUIRED",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "contact_s01",
+      "category": "interaction",
+      "scenes": [
+        "S01"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S01.mp4",
+      "positions": "F12 crown [643,1373]. F18 sock brakes left of ball.",
+      "hands": "Trainer on crown F12. Keep front seam exposed. Seat center [358,1194].",
+      "feet": "Ball center [643,1441] until tap. F12 crown [643,1373]. F18 sock brakes left of ball.",
+      "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "ball then coach",
+        "ball",
+        "ball",
+        "coach"
+      ],
+      "poses": [
+        [
+          [
+            0,
+            "reach left sock"
+          ]
+        ],
+        [
+          [
+            0,
+            "stop under right sole"
+          ]
+        ],
+        [
+          [
+            0,
+            "sit upright"
+          ],
+          [
+            48,
+            "look down"
+          ]
+        ],
+        [
+          [
+            0,
+            "sit upright"
+          ],
+          [
+            62,
+            "watch coach"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Trainer on crown F12. Keep front seam exposed.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s02",
+      "category": "interaction",
+      "scenes": [
+        "S02"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S02.mp4",
+      "positions": "F96 boot loop [125,1134]. F118-146 slide x53 to -4. Tap edge near [180,1200] twice.",
+      "hands": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers. Seat center [358,1194].",
+      "feet": "Ball center [643,1441] until tap. F96 boot loop [125,1134]. F118-146 slide x53 to -4. Tap edge near [180,1200] twice.",
+      "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "boot loops",
+        "bench",
+        "boots",
+        "pitch"
+      ],
+      "poses": [
+        [
+          [
+            90,
+            "reach left sock"
+          ],
+          [
+            96,
+            "reach for loops"
+          ]
+        ],
+        [
+          [
+            90,
+            "stop under right sole"
+          ],
+          [
+            118,
+            "slide boots then tap twice"
+          ]
+        ],
+        [
+          [
+            90,
+            "look down"
+          ],
+          [
+            168,
+            "follow boots"
+          ]
+        ],
+        [
+          [
+            90,
+            "watch coach"
+          ],
+          [
+            180,
+            "look out"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s03",
+      "category": "interaction",
+      "scenes": [
+        "S03"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S03.mp4",
+      "positions": "F222 look down. F241 push toward lane.",
+      "hands": "Ball under right sole throughout. Seat center [358,1194].",
+      "feet": "Ball center [643,1441] until tap. F222 look down. F241 push toward lane.",
+      "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "gap",
+        "Saka",
+        "gap"
+      ],
+      "poses": [
+        [
+          [
+            210,
+            "reach for loops"
+          ],
+          [
+            222,
+            "brace left palm"
+          ]
+        ],
+        [
+          [
+            210,
+            "guard ball"
+          ]
+        ],
+        [
+          [
+            210,
+            "follow boots"
+          ],
+          [
+            252,
+            "purse lips"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Ball under right sole throughout.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s04",
+      "category": "interaction",
+      "scenes": [
+        "S04"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S04.mp4",
+      "positions": "F324 point right. F376 turn. F404 weight shift.",
+      "hands": "Right index clears face F324. Heel lifts F404. Seat center [358,1194].",
+      "feet": "Ball center [643,1441] until tap. F324 point right. F376 turn. F404 weight shift.",
+      "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "past coach then ball",
+        "right touchline",
+        "ball",
+        "empty right"
+      ],
+      "poses": [
+        [
+          [
+            300,
+            "brace left palm"
+          ],
+          [
+            305,
+            "point right"
+          ]
+        ],
+        [
+          [
+            300,
+            "guard ball"
+          ],
+          [
+            354,
+            "pivot on left leg"
+          ]
+        ],
+        [
+          [
+            300,
+            "purse lips"
+          ],
+          [
+            340,
+            "hold gaze low"
+          ]
+        ],
+        [
+          [
+            300,
+            "look out"
+          ],
+          [
+            379,
+            "turn right"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Right index clears face F324. Heel lifts F404.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s05",
+      "category": "interaction",
+      "scenes": [
+        "S05"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S05.mp4",
+      "positions": "F437 near plant. F462 touch [575,1441]. F470 center [920,1420]. F482 center [1329,1386]. F503 exit right.",
+      "hands": "Near leg in front of ball, far leg behind. Keep exit open F482–503. Seat center [358,1194].",
+      "feet": "Ball center [643,1441] until tap. F437 near plant. F462 touch [575,1441]. F470 center [920,1420]. F482 center [1329,1386]. F503 exit right.",
+      "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "ball lane",
+        "empty pitch"
+      ],
+      "poses": [
+        [
+          [
+            420,
+            "point right"
+          ],
+          [
+            449,
+            "sweep left instep"
+          ]
+        ],
+        [
+          [
+            420,
+            "pivot on left leg"
+          ],
+          [
+            424,
+            "plant wide"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Near leg in front of ball, far leg behind. Keep exit open F482–503.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s06",
+      "category": "interaction",
+      "scenes": [
+        "S06"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S06.mp4",
+      "positions": "F532 fold over lap [337,1100].",
+      "hands": "F532 overlap wrists above lap. Keep fingers visible. Seat center [358,1194]. F553 Saliba raises right hand to mouth near [332,525].",
+      "feet": "Ball center [643,1441] until tap. F532 fold over lap [337,1100].",
+      "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "coach",
+        "ground then Saka",
+        "straight ahead",
+        "empty patch"
+      ],
+      "poses": [
+        [
+          [
+            510,
+            "sweep left instep"
+          ],
+          [
+            515,
+            "fold hands"
+          ]
+        ],
+        [
+          [
+            510,
+            "plant wide"
+          ],
+          [
+            545,
+            "look back"
+          ]
+        ],
+        [
+          [
+            510,
+            "hold gaze low"
+          ],
+          [
+            558,
+            "face forward"
+          ]
+        ],
+        [
+          [
+            510,
+            "turn right"
+          ],
+          [
+            553,
+            "cover mouth"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "F532 overlap wrists above lap. Keep fingers visible.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s07",
+      "category": "interaction",
+      "scenes": [
+        "S07"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S07.mp4",
+      "positions": "F672-699 close stance at x795.",
+      "hands": "Inner shoe edges meet F699 without overlap. Seat center [358,1194].",
+      "feet": "Ball center [643,1441] until tap. F672-699 close stance at x795.",
+      "scale": "Logical 1080x1920, ball 136, seats 590. Right bleed on pass.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "shoes then face",
+        "feet then forward",
+        "shoes",
+        "Saka"
+      ],
+      "poses": [
+        [
+          [
+            630,
+            "fold hands"
+          ],
+          [
+            720,
+            "cheek lifts"
+          ],
+          [
+            741,
+            "break into laughter"
+          ]
+        ],
+        [
+          [
+            630,
+            "look back"
+          ],
+          [
+            642,
+            "inspect stance"
+          ],
+          [
+            672,
+            "close stance"
+          ],
+          [
+            699,
+            "shoes together"
+          ]
+        ],
+        [
+          [
+            630,
+            "face forward"
+          ],
+          [
+            707,
+            "hold shoulders still"
+          ]
+        ],
+        [
+          [
+            630,
+            "cover mouth"
+          ],
+          [
+            744,
+            "small shoulder bounce"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Inner shoe edges meet F699 without overlap.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "declan_rice_source",
+      "category": "reference",
+      "path": "assets/characters/incoming/declan_rice_reference.png",
+      "route": "USER_INPUT_REQUIRED",
+      "scenes": [
+        "S01",
+        "S02",
+        "S04",
+        "S06",
+        "S07",
+        "S03"
+      ]
+    },
+    {
+      "id": "william_saliba_source",
+      "category": "reference",
+      "path": "assets/characters/incoming/william_saliba_reference.png",
+      "route": "USER_INPUT_REQUIRED",
+      "scenes": [
+        "S01",
+        "S02",
+        "S04",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "fx_stand",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 3.0
+    },
+    {
+      "id": "fx_roll",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_roll.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.4
+    },
+    {
+      "id": "fx_stop",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stop.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.4
+    },
+    {
+      "id": "comic_brake",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_brake.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.23333333333333334
+    },
+    {
+      "id": "comic_look",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_look.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.3
+    },
+    {
+      "id": "fx_stand2",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand2.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 4.0
+    },
+    {
+      "id": "comic_pluck",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_pluck.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.36666666666666664
+    },
+    {
+      "id": "fx_stud",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stud.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.9333333333333333
+    },
+    {
+      "id": "comic_zip",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_zip.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.6666666666666666
+    },
+    {
+      "id": "fx_tap1",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_tap1.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.26666666666666666
+    },
+    {
+      "id": "fx_tap2",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_tap2.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.3
+    },
+    {
+      "id": "comic_idea",
+      "category": "audio",
+      "scenes": [
+        "S03"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_idea.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.8666666666666667
+    },
+    {
+      "id": "fx_stand3",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand3.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 2.533333333333333
+    },
+    {
+      "id": "comic_point",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_point.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.3333333333333333
+    },
+    {
+      "id": "fx_pivot",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_pivot.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.5666666666666667
+    },
+    {
+      "id": "comic_turn",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_turn.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.5
+    },
+    {
+      "id": "fx_stand4",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand4.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 1.9
+    },
+    {
+      "id": "comic_pulse",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_pulse.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.4
+    },
+    {
+      "id": "fx_1922",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/sound-effects/ronaldo_pele/1922.wav",
+      "method": "existing",
+      "route": "LOCAL_CREATE",
+      "duration": 0.43333333333333335
+    },
+    {
+      "id": "fx_2108",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/sound-effects/ronaldo_pele/2108.wav",
+      "method": "existing",
+      "route": "LOCAL_CREATE",
+      "duration": 0.5
+    },
+    {
+      "id": "comic_slip",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_slip.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.6666666666666666
+    },
+    {
+      "id": "fx_away",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_away.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.8666666666666667
+    },
+    {
+      "id": "fx_stand5",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand5.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 1.1666666666666667
+    },
+    {
+      "id": "fx_sleeve",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_sleeve.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.4
+    },
+    {
+      "id": "comic_gulp",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_gulp.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.43333333333333335
+    },
+    {
+      "id": "comic_blink",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_blink.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.2
+    },
+    {
+      "id": "fx_close",
+      "category": "audio",
+      "scenes": [
+        "S07"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/fx_close.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.9333333333333333
+    },
+    {
+      "id": "comic_squeak",
+      "category": "audio",
+      "scenes": [
+        "S07"
+      ],
+      "path": "assets/sound-effects/bill_pilot/1013.wav",
+      "method": "existing",
+      "route": "LOCAL_CREATE",
+      "duration": 0.16666666666666666
+    },
+    {
+      "id": "comic_wobble",
+      "category": "audio",
+      "scenes": [
+        "S07"
+      ],
+      "path": "episodes/both-feet-on-the-floor/audio/comic_wobble.wav",
+      "method": "local",
+      "route": "LOCAL_CREATE",
+      "duration": 0.9333333333333333
+    }
+  ],
+  "audio": [
+    {
+      "scene": "S01",
+      "id": "fx_stand",
+      "start": 0.0,
+      "end": 3.0,
+      "cue": "distant stadium behind dugout",
+      "offset": 0,
+      "peak": 0.048
+    },
+    {
+      "scene": "S01",
+      "id": "fx_roll",
+      "start": 0.0,
+      "end": 0.4,
+      "cue": "rolling approach",
+      "offset": 0,
+      "peak": 0.094
+    },
+    {
+      "scene": "S01",
+      "id": "fx_stop",
+      "start": 0.4,
+      "end": 0.8,
+      "cue": "sole stop",
+      "offset": 0,
+      "peak": 0.62
+    },
+    {
+      "scene": "S01",
+      "id": "comic_brake",
+      "start": 0.6,
+      "end": 0.8333333333333334,
+      "cue": "Sock stops short",
+      "offset": 0,
+      "peak": 0.22
+    },
+    {
+      "scene": "S01",
+      "id": "comic_look",
+      "start": 1.6,
+      "end": 1.9,
+      "cue": "Eyes dart up to the coach",
+      "offset": 0,
+      "peak": 0.24
+    },
+    {
+      "scene": "S02",
+      "id": "fx_stand2",
+      "start": 3.0,
+      "end": 7.0,
+      "cue": "distant stadium behind dugout",
+      "offset": 0,
+      "peak": 0.042
+    },
+    {
+      "scene": "S02",
+      "id": "comic_pluck",
+      "start": 3.2,
+      "end": 3.566666666666667,
+      "cue": "Finger catches boot loop",
+      "offset": 0,
+      "peak": 0.225
+    },
+    {
+      "scene": "S02",
+      "id": "fx_stud",
+      "start": 3.933333333333333,
+      "end": 4.866666666666666,
+      "cue": "studs slide",
+      "offset": 0,
+      "peak": 0.079
+    },
+    {
+      "scene": "S02",
+      "id": "comic_zip",
+      "start": 4.0,
+      "end": 4.666666666666667,
+      "cue": "Boots whisked away",
+      "offset": 0,
+      "peak": 0.22
+    },
+    {
+      "scene": "S02",
+      "id": "fx_tap1",
+      "start": 5.333333333333333,
+      "end": 5.6,
+      "cue": "first tap",
+      "offset": 0,
+      "peak": 0.34
+    },
+    {
+      "scene": "S02",
+      "id": "fx_tap2",
+      "start": 5.866666666666666,
+      "end": 6.166666666666667,
+      "cue": "second tap",
+      "offset": 0,
+      "peak": 0.27
+    },
+    {
+      "scene": "S03",
+      "id": "silence",
+      "start": 7.0,
+      "end": 8.4,
+      "cue": "Hold the expression"
+    },
+    {
+      "scene": "S03",
+      "id": "comic_idea",
+      "start": 8.4,
+      "end": 9.266666666666667,
+      "cue": "Rice spots the lane before the grin",
+      "offset": 0,
+      "peak": 0.245
+    },
+    {
+      "scene": "S03",
+      "id": "silence",
+      "start": 9.266666666666667,
+      "end": 10.0,
+      "cue": "Hold the expression"
+    },
+    {
+      "scene": "S04",
+      "id": "fx_stand3",
+      "start": 10.0,
+      "end": 12.533333333333333,
+      "cue": "distant stadium behind dugout",
+      "offset": 0,
+      "peak": 0.033
+    },
+    {
+      "scene": "S04",
+      "id": "comic_point",
+      "start": 10.8,
+      "end": 11.133333333333333,
+      "cue": "Index finger shoots out",
+      "offset": 0,
+      "peak": 0.26
+    },
+    {
+      "scene": "S04",
+      "id": "fx_pivot",
+      "start": 12.533333333333333,
+      "end": 13.1,
+      "cue": "pivot",
+      "offset": 0,
+      "peak": 0.065
+    },
+    {
+      "scene": "S04",
+      "id": "comic_turn",
+      "start": 12.633333333333333,
+      "end": 13.133333333333333,
+      "cue": "Saliba falls for it too",
+      "offset": 0,
+      "peak": 0.245
+    },
+    {
+      "scene": "S05",
+      "id": "fx_stand4",
+      "start": 14.0,
+      "end": 15.9,
+      "cue": "distant stadium behind dugout",
+      "offset": 0,
+      "peak": 0.028
+    },
+    {
+      "scene": "S05",
+      "id": "comic_pulse",
+      "start": 14.133333333333333,
+      "end": 14.533333333333333,
+      "cue": "Sole lifts, the lane opens",
+      "offset": 0,
+      "peak": 0.22
+    },
+    {
+      "scene": "S05",
+      "id": "fx_1922",
+      "start": 14.566666666666666,
+      "end": 15.0,
+      "cue": "shoe plants",
+      "offset": 0.09895833333333333,
+      "peak": 0.34
+    },
+    {
+      "scene": "S05",
+      "id": "fx_2108",
+      "start": 15.4,
+      "end": 15.9,
+      "cue": "sock meets ball",
+      "offset": 0.13541666666666666,
+      "peak": 0.51
+    },
+    {
+      "scene": "S05",
+      "id": "comic_slip",
+      "start": 15.666666666666666,
+      "end": 16.333333333333332,
+      "cue": "Ball slips through and escapes",
+      "offset": 0,
+      "peak": 0.235
+    },
+    {
+      "scene": "S05",
+      "id": "fx_away",
+      "start": 15.9,
+      "end": 16.766666666666666,
+      "cue": "ball leaves frame",
+      "offset": 0,
+      "peak": 0.116
+    },
+    {
+      "scene": "S06",
+      "id": "fx_stand5",
+      "start": 17.0,
+      "end": 18.166666666666668,
+      "cue": "distant stadium behind dugout",
+      "offset": 0,
+      "peak": 0.024
+    },
+    {
+      "scene": "S06",
+      "id": "fx_sleeve",
+      "start": 17.733333333333334,
+      "end": 18.133333333333333,
+      "cue": "folded sleeves",
+      "offset": 0,
+      "peak": 0.108
+    },
+    {
+      "scene": "S06",
+      "id": "comic_gulp",
+      "start": 18.433333333333334,
+      "end": 18.866666666666667,
+      "cue": "Hand stifles the reaction",
+      "offset": 0,
+      "peak": 0.25
+    },
+    {
+      "scene": "S06",
+      "id": "silence",
+      "start": 18.866666666666667,
+      "end": 19.933333333333334,
+      "cue": "Hold the expression"
+    },
+    {
+      "scene": "S06",
+      "id": "comic_blink",
+      "start": 19.933333333333334,
+      "end": 20.133333333333333,
+      "cue": "Saka blinks once",
+      "offset": 0,
+      "peak": 0.115
+    },
+    {
+      "scene": "S06",
+      "id": "silence",
+      "start": 20.133333333333333,
+      "end": 21.0,
+      "cue": "Hold the expression"
+    },
+    {
+      "scene": "S07",
+      "id": "silence",
+      "start": 21.0,
+      "end": 22.4,
+      "cue": "Hold the expression"
+    },
+    {
+      "scene": "S07",
+      "id": "fx_close",
+      "start": 22.4,
+      "end": 23.333333333333332,
+      "cue": "close stance",
+      "offset": 0,
+      "peak": 0.19
+    },
+    {
+      "scene": "S07",
+      "id": "comic_squeak",
+      "start": 23.3,
+      "end": 23.466666666666665,
+      "cue": "Shoes finally touch",
+      "offset": 1.165,
+      "peak": 0.31
+    },
+    {
+      "scene": "S07",
+      "id": "silence",
+      "start": 23.466666666666665,
+      "end": 24.8,
+      "cue": "Hold the expression"
+    },
+    {
+      "scene": "S07",
+      "id": "comic_wobble",
+      "start": 24.8,
+      "end": 25.733333333333334,
+      "cue": "Shoulder bounce after held silence",
+      "offset": 0,
+      "peak": 0.235
+    },
+    {
+      "scene": "S07",
+      "id": "silence",
+      "start": 25.733333333333334,
+      "end": 26.0,
+      "cue": "Hold the expression"
+    }
+  ],
+  "overrides": {
+    "bukayo_saka": {
+      "dependencies": [
+        "bukayo_saka_source"
+      ]
+    },
+    "mikel_arteta": {
+      "dependencies": [
+        "mikel_arteta_source"
+      ]
+    },
+    "declan_rice": {
+      "dependencies": [
+        "declan_rice_source"
+      ]
+    },
+    "william_saliba": {
+      "dependencies": [
+        "william_saliba_source"
+      ]
+    },
+    "bukayo_saka_pose_3": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png",
+      "label": "pose_3"
+    },
+    "bukayo_saka_pose_10": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png",
+      "label": "pose_10"
+    },
+    "bukayo_saka_pose_6": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "label": "pose_6"
+    },
+    "bukayo_saka_look_3": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png",
+      "label": "look_3"
+    },
+    "bukayo_saka_look_10": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png",
+      "label": "look_10"
+    },
+    "bukayo_saka_look_6": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+      "label": "look_6"
+    },
+    "mikel_arteta_pose_1": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "label": "pose_1"
+    },
+    "mikel_arteta_look_1": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+      "label": "look_1"
+    },
+    "declan_rice_pose_1": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+      "label": "pose_1"
+    },
+    "declan_rice_look_1": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+      "label": "look_1"
+    },
+    "william_saliba_pose_1": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+      "label": "pose_1"
+    },
+    "william_saliba_pose_2": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png",
+      "label": "pose_2"
+    },
+    "william_saliba_look_1": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+      "label": "look_1"
+    },
+    "william_saliba_look_2": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png",
+      "label": "look_2"
+    },
+    "bukayo_saka_pose_2": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png",
+      "label": "pose_2"
+    },
+    "bukayo_saka_pose_7": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png",
+      "label": "pose_7"
+    },
+    "bukayo_saka_look_2": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png",
+      "label": "look_2"
+    },
+    "bukayo_saka_look_7": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png",
+      "label": "look_7"
+    },
+    "mikel_arteta_pose_10": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png",
+      "label": "pose_10"
+    },
+    "mikel_arteta_pose_11": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png",
+      "label": "pose_11"
+    },
+    "mikel_arteta_look_10": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png",
+      "label": "look_10"
+    },
+    "mikel_arteta_look_11": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png",
+      "label": "look_11"
+    },
+    "declan_rice_pose_2": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png",
+      "label": "pose_2"
+    },
+    "declan_rice_look_2": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png",
+      "label": "look_2"
+    },
+    "william_saliba_pose_3": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png",
+      "label": "pose_3"
+    },
+    "william_saliba_look_3": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png",
+      "label": "look_3"
+    },
+    "bukayo_saka_pose_13": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png",
+      "label": "pose_13"
+    },
+    "bukayo_saka_look_13": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png",
+      "label": "look_13"
+    },
+    "declan_rice_pose_3": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png",
+      "label": "pose_3"
+    },
+    "declan_rice_look_3": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png",
+      "label": "look_3"
+    },
+    "bukayo_saka_pose_11": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png",
+      "label": "pose_11"
+    },
+    "bukayo_saka_pose_12": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png",
+      "label": "pose_12"
+    },
+    "bukayo_saka_look_11": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png",
+      "label": "look_11"
+    },
+    "bukayo_saka_look_12": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png",
+      "label": "look_12"
+    },
+    "mikel_arteta_pose_5": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png",
+      "label": "pose_5"
+    },
+    "mikel_arteta_pose_12": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png",
+      "label": "pose_12"
+    },
+    "mikel_arteta_look_5": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png",
+      "label": "look_5"
+    },
+    "mikel_arteta_look_12": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png",
+      "label": "look_12"
+    },
+    "declan_rice_pose_4": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png",
+      "label": "pose_4"
+    },
+    "declan_rice_look_4": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png",
+      "label": "look_4"
+    },
+    "william_saliba_pose_4": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png",
+      "label": "pose_4"
+    },
+    "william_saliba_look_4": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png",
+      "label": "look_4"
+    },
+    "bukayo_saka_pose_5": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png",
+      "label": "pose_5"
+    },
+    "bukayo_saka_look_5": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png",
+      "label": "look_5"
+    },
+    "mikel_arteta_pose_13": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png",
+      "label": "pose_13"
+    },
+    "mikel_arteta_look_13": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png",
+      "label": "look_13"
+    },
+    "mikel_arteta_pose_7": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png",
+      "label": "pose_7"
+    },
+    "mikel_arteta_pose_8": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png",
+      "label": "pose_8"
+    },
+    "mikel_arteta_look_7": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png",
+      "label": "look_7"
+    },
+    "mikel_arteta_look_8": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png",
+      "label": "look_8"
+    },
+    "declan_rice_pose_5": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png",
+      "label": "pose_5"
+    },
+    "declan_rice_pose_6": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png",
+      "label": "pose_6"
+    },
+    "declan_rice_look_5": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png",
+      "label": "look_5"
+    },
+    "declan_rice_look_6": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png",
+      "label": "look_6"
+    },
+    "william_saliba_pose_5": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png",
+      "label": "pose_5"
+    },
+    "william_saliba_pose_6": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png",
+      "label": "pose_6"
+    },
+    "william_saliba_pose_8": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png",
+      "label": "pose_8"
+    },
+    "william_saliba_look_5": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png",
+      "label": "look_5"
+    },
+    "william_saliba_look_6": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png",
+      "label": "look_6"
+    },
+    "william_saliba_look_8": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png",
+      "label": "look_8"
+    },
+    "bukayo_saka_pose_8": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png",
+      "label": "pose_8"
+    },
+    "bukayo_saka_pose_9": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png",
+      "label": "pose_9"
+    },
+    "bukayo_saka_look_8": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png",
+      "label": "look_8"
+    },
+    "bukayo_saka_look_9": {
+      "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png",
+      "label": "look_9"
+    },
+    "mikel_arteta_pose_9": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png",
+      "label": "pose_9"
+    },
+    "mikel_arteta_look_9": {
+      "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png",
+      "label": "look_9"
+    },
+    "declan_rice_pose_7": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png",
+      "label": "pose_7"
+    },
+    "declan_rice_pose_8": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png",
+      "label": "pose_8"
+    },
+    "declan_rice_look_7": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png",
+      "label": "look_7"
+    },
+    "declan_rice_look_8": {
+      "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png",
+      "label": "look_8"
+    },
+    "william_saliba_pose_9": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png",
+      "label": "pose_9"
+    },
+    "william_saliba_look_9": {
+      "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png",
+      "label": "look_9"
+    }
+  },
+  "reviews": {
+    "stadium": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/backgrounds/dugout_team_v3/stadium.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "b01e1380d453d669e7c2cc24869c69e8b026ffd44cd3b84fd409d5392050366a"
+    },
+    "match_grass": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/backgrounds/dugout_team_v3/match_grass.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "dd21814955430559f18dd75ce28bda194fb346146d4cc1aedd7fe1f54a004da9"
+    },
+    "dugout_shell": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/dugout_shell.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "16af95b5b25ed52fdd24c8d963378b8c7c4b8613f60be42063ab0c3f8406d393"
+    },
+    "bucket_pair": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/bucket_pair.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "e4dc5bcea48b8ddfa19ef1d8fa6197cca52178855ea6cde3a67d72d07bc871a5"
+    },
+    "cushion_edge": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/cushion_edge.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "ed99faa58afd447a58f8c3afa8a97530cd1485d101daf37761c66ae9b8c5c971"
+    },
+    "winter_matchball": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/winter_matchball.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "4eb999283ac4b8b90bb0cf95f61f8453788c582526ca4f9581072c31afd4fb66"
+    },
+    "match_boots": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/match_boots.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "9dda77f2c03c2658da12b93336640336c5f1d87a5d3f989142d5a24af974ea4b"
+    },
+    "pitch_contact": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/pitch_contact.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "008213917b26355e63807b4627d573c63842588ce90fff51f0d365e26f653c6b"
+    },
+    "stud_contact": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/stud_contact.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "1c2fb8ee57d9d72db5b77c15ad03fb218314e98bc4c4d29ab5ee7cd1b58edca7"
+    },
+    "rear_row": {
+      "author": "FootballShortsStudio / Codex",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "source": "assets/props/dugout_team_v3/rear_row.svg",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex set inspection 25 December 2026",
+      "evidence": "episodes/both-feet-on-the-floor/visual-review.md",
+      "sha256": "248e78a52cec3942c93dce9e77a6efcbf17ffa2f831ba82a909cf0b05d70ef93"
+    },
+    "fx_stand": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "f7c815c08ceef500b6070857775a36b2641236178a8013e1c234f096d570fd16",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_roll": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "af21948f7a79d438a4d329deb076cce6ed38b86d5e4e4fbcc3502328f39ff626",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_stop": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "4c5c1e7998c0256b8423cffa42505109db82e1ca0a3d9d4390f94b318e146278",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_stand2": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "0653a50312ecbc6c6f4167f3f538ad992709e1c855c0bfa3ded5bc0e6984934c",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_stud": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "d8460091abf0fc0d142f5acd423ff15d2077b1e735eb622dd9fc1b3214c198fe",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_tap1": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "bf8a657999eb359e46d5fac5d025bbef6cb21d618f5583f3cdf45b0259e72712",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_tap2": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "9c3b6759706d92af90ed3c3b650617574da25667c9ca66c84231dd7f8843c285",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_stand3": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "f5785d797c9d7739905bce7ea09dd2870dbd9d1c31bdd346bc55491f792a5aa2",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_pivot": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "48a8af4cce4e83708fb8077cc24b14f35d82f1eb77f4bb4a92dfda932054a11a",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_stand4": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "3b0fd09b532e752fed4523a589fa07b17ecd03054bd9e9140f53e8c9119434bc",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_1922": {
+      "author": "Mixkit, individual unlisted",
+      "source": "https://mixkit.co/free-sound-effects/footsteps/",
+      "license": "Mixkit Sound Effects Free License",
+      "attribution": "Mixkit - Heavy grass step",
+      "sha256": "2050df8162220a7441a65ba80a2722255278eddca24ae3c4ca84a290c880df0e",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_2108": {
+      "author": "Mixkit, individual unlisted",
+      "source": "https://mixkit.co/free-sound-effects/soccer/",
+      "license": "Mixkit Sound Effects Free License",
+      "attribution": "Mixkit - Soccer ball quick kick",
+      "sha256": "ab761dc7126ca1f0425dbd1b0cea3ccbab71ff156602d0a6953a140b8c55f659",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_away": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "a4172114fb30d904845b252fe2c04500e6783314cfa3b88c88cc7e3d10b11696",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_stand5": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "93c7206102784e3ef19e619bfbed4b92d130f26a31ba39c41f3aa6c8b0e80ec6",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_sleeve": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "115ae10ec45619dace2495d870267a42b6c54b9e200f4e447c0c315fb2475bb2",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "fx_close": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/make_foley.py",
+      "license": "Original procedural effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "a7ce5ed0652cdea0371ec3a5559175f84d9be078f38fa079ab365461e6756b5d",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_brake": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "48c4edd3c3e78c8aa0e66130defc7b347edabb2b68b3de138350f4a59fe9d5d0",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_look": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "8b9c496e49789489fe45b0f4b4206ca467d65f7a598068a7d41afffc6e5c4290",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_pluck": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "24dc1f2b9d8f13cfae316141a326b4aa93a1e06291dc89a7f1b5d994d35b1533",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_zip": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "28b8c5befcfd9bbb7e7fc14e4208d2aedc399f7cb4106e93b95c01dcd89deeb1",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_idea": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "74fb8e3b7372344becc4629385d2cca8ea96be39754d29716dcfadea583ca633",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_point": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "02dc5f5f150d97b0e743e1bce4cb7ea1447ed559c34bd6ba97064e851af858e4",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_turn": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "36f2cfcd9f12f8c3e68529bdae62174c00e248054e00ce60ff15dc0269231b9f",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_pulse": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "06ced474443cbf5832234bde8f0cdc7cb88427843741ba936e3cceb596d30893",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_slip": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "f08778f3cfe0f84f83eb2eb9d9c2b5988903518685e50f4f28df70e72c377a52",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_gulp": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "432741261cdaba4f5a5886b5cb0f3fc70d7a4ea5d1787123fa8e9283c93414b2",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_blink": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "9aa53ecb36a6c9639ab87842294a7c5c3c703348463b4c8465cbdf5308e454d4",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_squeak": {
+      "author": "Mixkit, individual unlisted",
+      "source": "https://mixkit.co/free-sound-effects/squeak/",
+      "license": "Mixkit Sound Effects Free License",
+      "attribution": "Mixkit - Rubber fast squeak",
+      "sha256": "508e9476fedec4d8f11126aa92929cafb19e53f00ee6faabc84484db13ea0e46",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "comic_wobble": {
+      "author": "FootballShortsStudio / Codex",
+      "source": "episodes/both-feet-on-the-floor/audio/comedy.py",
+      "license": "Original procedural sound effect for studio use",
+      "attribution": "No external credit",
+      "sha256": "94eea1e49eba96019d412b4bf0240e7678949a49cf946c0db3eb97b49188e4f2",
+      "approved": true,
+      "rights_checked": true,
+      "reviewer": "Codex 25 Dec 2026. Audition and catalogue hash check.",
+      "evidence": "episodes/both-feet-on-the-floor/audio/sound-log.json"
+    },
+    "bukayo_saka_source": {
+      "sha256": "5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c",
+      "user_supplied": true,
+      "approved": true,
+      "reviewer": "Codex supplied portrait and hash check 2026-12-25",
+      "evidence": "episodes/both-feet-on-the-floor/cast/sources.json",
+      "source": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3/source_references/5f5dbfebc74d940ae98516cc95c6b699a42f3bef8bb41493071cf70bce447d8c.png",
+      "author": "User supplied, photographer unverified",
+      "license": "Internal animation reference supplied by user. Original photo excluded from export.",
+      "attribution": "Review before public use",
+      "rights_checked": true
+    },
+    "mikel_arteta_source": {
+      "sha256": "75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4",
+      "user_supplied": true,
+      "approved": true,
+      "reviewer": "Codex supplied portrait and hash check 2026-12-25",
+      "evidence": "episodes/both-feet-on-the-floor/cast/sources.json",
+      "source": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3/source_references/75874c14832c5f6c00d3aca13534ed754583a873228782142446a95deed330f4.png",
+      "author": "User supplied, photographer unverified",
+      "license": "Internal animation reference supplied by user. Original photo excluded from export.",
+      "attribution": "Review before public use",
+      "rights_checked": true
+    },
+    "declan_rice_source": {
+      "sha256": "1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131",
+      "user_supplied": true,
+      "approved": true,
+      "reviewer": "Codex supplied portrait and hash check 2026-12-25",
+      "evidence": "episodes/both-feet-on-the-floor/cast/sources.json",
+      "source": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3/source_references/1a34c478b27ea2fe6ba29d3c3f65b4bf426c72748bdecd23250558848210c131.png",
+      "author": "User supplied, photographer unverified",
+      "license": "Internal animation reference supplied by user. Original photo excluded from export.",
+      "attribution": "Review before public use",
+      "rights_checked": true
+    },
+    "william_saliba_source": {
+      "sha256": "540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082",
+      "user_supplied": true,
+      "approved": true,
+      "reviewer": "Codex supplied portrait and hash check 2026-12-25",
+      "evidence": "episodes/both-feet-on-the-floor/cast/sources.json",
+      "source": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3/source_references/540ae454427ac4173dfb52d8e8f5ed173b7b3ae874d28c21a4050c4def01d082.png",
+      "author": "User supplied, photographer unverified",
+      "license": "Internal animation reference supplied by user. Original photo excluded from export.",
+      "attribution": "Review before public use",
+      "rights_checked": true
+    },
+    "bukayo_saka": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_10": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_3": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_6": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_10": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_3": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_6": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_1": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_1": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_look_1": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_pose_1": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_look_1": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_look_2": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_pose_1": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_pose_2": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_2": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_7": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_2": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_7": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_10": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_11": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_10": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_11": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_look_2": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_pose_2": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_look_3": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_pose_3": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_13": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_13": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_look_3": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_pose_3": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_11": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_12": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_11": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_12": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_12": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_5": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_12": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_5": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_look_4": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_pose_4": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_look_4": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_pose_4": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_5": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_5": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_13": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_13": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_7": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_8": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_7": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_8": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_look_5": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_look_6": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_pose_5": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_pose_6": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_look_5": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_look_6": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_look_8": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_pose_5": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_pose_6": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_pose_8": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_8": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_look_9": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_8": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "bukayo_saka_pose_9": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_look_9": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "mikel_arteta_pose_9": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_look_7": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_look_8": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_pose_7": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "declan_rice_pose_8": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_look_9": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "william_saliba_pose_9": {
+      "approved": true,
+      "rights_checked": true,
+      "sha256": "77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380",
+      "source": "episodes/both-feet-on-the-floor/cast/draft-approval.md",
+      "author": "FootballShortsStudio via ImageGen",
+      "license": "Private draft only both-feet-on-the-floor",
+      "attribution": "No publication",
+      "reviewer": "User approval and Codex inspection",
+      "evidence": "episodes/both-feet-on-the-floor/cast/draft-approval.md"
+    },
+    "contact_s01": {
+      "approved": true,
+      "sha256": "f0a9d78288077c6c217c7562d84b7c28f99f2873f6a87f7265b3a2c708e05b0e",
+      "reviewer": "Codex private draft inspection",
+      "evidence": "episodes/both-feet-on-the-floor/contact-review.md",
+      "rights_checked": true,
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "author": "FootballShortsStudio",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "movement_inspected": true,
+      "test_context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+    },
+    "contact_s02": {
+      "approved": true,
+      "sha256": "b63383bce46c4456182d8dbb53bcf86dae6761a5d387d7983ca49be462b5ab74",
+      "reviewer": "Codex private draft inspection",
+      "evidence": "episodes/both-feet-on-the-floor/contact-review.md",
+      "rights_checked": true,
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "author": "FootballShortsStudio",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "movement_inspected": true,
+      "test_context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+    },
+    "contact_s03": {
+      "approved": true,
+      "sha256": "f0077f0be00b5054b04a7999de046bfb6fd51625046492b03008921cc8101c7a",
+      "reviewer": "Codex private draft inspection",
+      "evidence": "episodes/both-feet-on-the-floor/contact-review.md",
+      "rights_checked": true,
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "author": "FootballShortsStudio",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "movement_inspected": true,
+      "test_context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+    },
+    "contact_s04": {
+      "approved": true,
+      "sha256": "d646e008a89c95add868ec387fee31d61c52950bc23fd2974498b8025f20dad1",
+      "reviewer": "Codex private draft inspection",
+      "evidence": "episodes/both-feet-on-the-floor/contact-review.md",
+      "rights_checked": true,
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "author": "FootballShortsStudio",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "movement_inspected": true,
+      "test_context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+    },
+    "contact_s05": {
+      "approved": true,
+      "sha256": "26a1cf65b049c42a52308a1cc7c319c95320f913cbe2bd005abbd55362855911",
+      "reviewer": "Codex private draft inspection",
+      "evidence": "episodes/both-feet-on-the-floor/contact-review.md",
+      "rights_checked": true,
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "author": "FootballShortsStudio",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "movement_inspected": true,
+      "test_context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+    },
+    "contact_s06": {
+      "approved": true,
+      "sha256": "027694fb7955377f728c569508ad9d34805fec4cfe54394e513a4e863e8d0aa2",
+      "reviewer": "Codex private draft inspection",
+      "evidence": "episodes/both-feet-on-the-floor/contact-review.md",
+      "rights_checked": true,
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "author": "FootballShortsStudio",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "movement_inspected": true,
+      "test_context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+    },
+    "contact_s07": {
+      "approved": true,
+      "sha256": "f8f40fbe87aa3d3ff47f65760df6c259ccc1342a193420202fc07a66152282d3",
+      "reviewer": "Codex private draft inspection",
+      "evidence": "episodes/both-feet-on-the-floor/contact-review.md",
+      "rights_checked": true,
+      "source": "episodes/both-feet-on-the-floor/assemble.py",
+      "author": "FootballShortsStudio",
+      "license": "Private draft only",
+      "attribution": "Internal",
+      "movement_inspected": true,
+      "test_context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+    }
+  },
+  "coverage_review": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9"
+}

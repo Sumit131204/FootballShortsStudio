@@ -1,0 +1,2661 @@
+{
+  "fps": 30,
+  "frames": 1200,
+  "camera": [
+    {
+      "start": 0,
+      "end": 36,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 medium shelf · both handles stop at gap, eyes to lens",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up.",
+      "keys": [
+        [
+          0,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 36,
+      "end": 90,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 low full · bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell.",
+      "keys": [
+        [
+          36,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 90,
+      "end": 180,
+      "shot": "reaction",
+      "cut": "sound",
+      "why": "9:16 insert to chest · buzz freezes wrists, set base flat then release, phone to sky",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there.",
+      "keys": [
+        [
+          90,
+          270,
+          480,
+          1.12,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 180,
+      "end": 240,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 wide low · inside boot nudges right, glove misses low, turn 1 to 2",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+      "keys": [
+        [
+          180,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 240,
+      "end": 330,
+      "shot": "two",
+      "cut": "hard",
+      "why": "9:16 medium two · smile at keeper, chin dips to line, second pass exits right",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+      "keys": [
+        [
+          240,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 330,
+      "end": 378,
+      "shot": "extreme",
+      "cut": "sound",
+      "why": "9:16 phone insert · thumb arrests below 23 DEC 2026 on hat trick alert",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date.",
+      "keys": [
+        [
+          330,
+          270,
+          480,
+          1.14,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 378,
+      "end": 480,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 chest to full · portrait to ceiling, pocket then hook laces and exit right",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out.",
+      "keys": [
+        [
+          378,
+          270,
+          480,
+          1.06,
+          0
+        ],
+        [
+          422,
+          270,
+          480,
+          1.06,
+          0
+        ],
+        [
+          451,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 480,
+      "end": 540,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 wide side · left plant, right instep drives through centre, net bows",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "Training cones. Ronaldo runs hard and drives a ball into the practice net.",
+      "keys": [
+        [
+          480,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 540,
+      "end": 600,
+      "shot": "wide",
+      "cut": "match",
+      "why": "9:16 wide side · straw stays at lip as open boot redirects right, gloves extend, four",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+      "keys": [
+        [
+          540,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 600,
+      "end": 660,
+      "shot": "wide",
+      "cut": "match",
+      "why": "9:16 wide side · weight over planted foot, second strike then hands on knees",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "A soaked Ronaldo drags himself upright and hammers another. He folds over his knees.",
+      "keys": [
+        [
+          600,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 660,
+      "end": 720,
+      "shot": "wide",
+      "cut": "match",
+      "why": "9:16 wide side · heel flick right, keeper down, five with straw still",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+      "keys": [
+        [
+          660,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 720,
+      "end": 810,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 medium line · pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+      "keys": [
+        [
+          720,
+          270,
+          480,
+          1.08,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 810,
+      "end": 900,
+      "shot": "close",
+      "cut": "hard",
+      "why": "9:16 low close · raise chin to clouds while knees support hands, hold last 15",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty.",
+      "keys": [
+        [
+          810,
+          270,
+          480,
+          1.16,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 900,
+      "end": 975,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 high medium · look down left, corner curls up, cloud supports thighs",
+      "continuity": {
+        "place": "seat"
+      },
+      "bridge": "On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**",
+      "keys": [
+        [
+          900,
+          270,
+          480,
+          1.08,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 975,
+      "end": 1020,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 wide side · knee hinge sends ball off lip, six after line",
+      "continuity": {
+        "place": "seat"
+      },
+      "bridge": "Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six.",
+      "keys": [
+        [
+          975,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 1020,
+      "end": 1065,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 wide low · right boot strike then both heels planted wide, arms back",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air.",
+      "keys": [
+        [
+          1020,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 1065,
+      "end": 1095,
+      "shot": "extreme",
+      "cut": "sound",
+      "why": "9:16 insert · cloud badge six interrupts before shout, thumb clear",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6.",
+      "keys": [
+        [
+          1065,
+          270,
+          480,
+          1.12,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 1095,
+      "end": 1164,
+      "shot": "close",
+      "cut": "hard",
+      "why": "9:16 tight face · jaw closes, eyes alone move upward then freeze",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence.",
+      "keys": [
+        [
+          1095,
+          270,
+          480,
+          1.18,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 1164,
+      "end": 1200,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 medium low · inhale, fingers cup ball from below, lean into next step",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick.",
+      "keys": [
+        [
+          1164,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "id": "room0",
+      "keys": [
+        [
+          0,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 0,
+      "end": 36,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "room36",
+      "keys": [
+        [
+          36,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 36,
+      "end": 90,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "room90",
+      "keys": [
+        [
+          90,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 90,
+      "end": 180,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "heaven180",
+      "keys": [
+        [
+          180,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 180,
+      "end": 240,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "heaven240",
+      "keys": [
+        [
+          240,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 240,
+      "end": 330,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "room330",
+      "keys": [
+        [
+          330,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 330,
+      "end": 378,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "room378",
+      "keys": [
+        [
+          378,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 378,
+      "end": 480,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "training480",
+      "keys": [
+        [
+          480,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 480,
+      "end": 540,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "heaven540",
+      "keys": [
+        [
+          540,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 540,
+      "end": 600,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "training600",
+      "keys": [
+        [
+          600,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 600,
+      "end": 660,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "heaven660",
+      "keys": [
+        [
+          660,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 660,
+      "end": 720,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "heaven720",
+      "keys": [
+        [
+          720,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 720,
+      "end": 810,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "training810",
+      "keys": [
+        [
+          810,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 810,
+      "end": 900,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "seat900",
+      "keys": [
+        [
+          900,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 900,
+      "end": 975,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "seat"
+        ]
+      ]
+    },
+    {
+      "id": "seat975",
+      "keys": [
+        [
+          975,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 975,
+      "end": 1020,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "seat"
+        ]
+      ]
+    },
+    {
+      "id": "training1020",
+      "keys": [
+        [
+          1020,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 1020,
+      "end": 1065,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "training1065",
+      "keys": [
+        [
+          1065,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 1065,
+      "end": 1095,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "training1095",
+      "keys": [
+        [
+          1095,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 1095,
+      "end": 1164,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "training1164",
+      "keys": [
+        [
+          1164,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 1164,
+      "end": 1200,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "board0",
+      "keys": [
+        [
+          0,
+          267,
+          121,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -166.0,
+        -75.43489583333333
+      ],
+      "size": [
+        332,
+        150.86979166666666
+      ],
+      "start": 0,
+      "end": 90,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "board"
+        ]
+      ]
+    },
+    {
+      "id": "bench90",
+      "keys": [
+        [
+          90,
+          278,
+          735,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -214.5,
+        -214.5
+      ],
+      "size": [
+        429,
+        429.0
+      ],
+      "start": 90,
+      "end": 180,
+      "z": 3,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "bench"
+        ]
+      ]
+    },
+    {
+      "id": "counter180",
+      "keys": [
+        [
+          180,
+          254,
+          200,
+          1,
+          0
+        ],
+        [
+          185,
+          254,
+          200,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -57.485026041666664
+      ],
+      "size": [
+        253,
+        114.97005208333333
+      ],
+      "start": 180,
+      "end": 225,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "counter"
+        ]
+      ]
+    },
+    {
+      "id": "two225",
+      "keys": [
+        [
+          225,
+          254,
+          200,
+          0.87,
+          0
+        ],
+        [
+          230,
+          254,
+          200,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -56.33203125
+      ],
+      "size": [
+        253,
+        112.6640625
+      ],
+      "start": 225,
+      "end": 330,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "two"
+        ]
+      ]
+    },
+    {
+      "id": "four586",
+      "keys": [
+        [
+          586,
+          254,
+          200,
+          0.87,
+          0
+        ],
+        [
+          591,
+          254,
+          200,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -56.33203125
+      ],
+      "size": [
+        253,
+        112.6640625
+      ],
+      "start": 586,
+      "end": 600,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "four"
+        ]
+      ]
+    },
+    {
+      "id": "five705",
+      "keys": [
+        [
+          705,
+          254,
+          200,
+          0.87,
+          0
+        ],
+        [
+          710,
+          254,
+          200,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -54.849609375
+      ],
+      "size": [
+        253,
+        109.69921875
+      ],
+      "start": 705,
+      "end": 810,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "five"
+        ]
+      ]
+    },
+    {
+      "id": "last1009",
+      "keys": [
+        [
+          1009,
+          254,
+          200,
+          0.87,
+          0
+        ],
+        [
+          1014,
+          254,
+          200,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -54.849609375
+      ],
+      "size": [
+        253,
+        109.69921875
+      ],
+      "start": 1009,
+      "end": 1020,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "last"
+        ]
+      ]
+    },
+    {
+      "id": "cones480",
+      "keys": [
+        [
+          480,
+          429,
+          719,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -58.5,
+        -58.5
+      ],
+      "size": [
+        117,
+        117.0
+      ],
+      "start": 480,
+      "end": 540,
+      "z": 4,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "cones"
+        ]
+      ]
+    },
+    {
+      "id": "cones600",
+      "keys": [
+        [
+          600,
+          429,
+          719,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -58.5,
+        -58.5
+      ],
+      "size": [
+        117,
+        117.0
+      ],
+      "start": 600,
+      "end": 660,
+      "z": 4,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "cones"
+        ]
+      ]
+    },
+    {
+      "id": "cones1020",
+      "keys": [
+        [
+          1020,
+          429,
+          719,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -58.5,
+        -58.5
+      ],
+      "size": [
+        117,
+        117.0
+      ],
+      "start": 1020,
+      "end": 1065,
+      "z": 4,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "cones"
+        ]
+      ]
+    },
+    {
+      "id": "cones1164",
+      "keys": [
+        [
+          1164,
+          429,
+          719,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -58.5,
+        -58.5
+      ],
+      "size": [
+        117,
+        117.0
+      ],
+      "start": 1164,
+      "end": 1200,
+      "z": 4,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "cones"
+        ]
+      ]
+    },
+    {
+      "id": "practice_goal180",
+      "keys": [
+        [
+          180,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          210,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          212,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          217,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 180,
+      "end": 240,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          70
+        ]
+      }
+    },
+    {
+      "id": "football180",
+      "keys": [
+        [
+          189,
+          245,
+          647,
+          1,
+          0
+        ],
+        [
+          210,
+          448,
+          518,
+          0.78,
+          420,
+          "linear",
+          3
+        ],
+        [
+          213,
+          459,
+          521,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          239,
+          422,
+          519,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -33.0,
+        -33.0
+      ],
+      "size": [
+        66,
+        66.0
+      ],
+      "start": 180,
+      "end": 240,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal240",
+      "keys": [
+        [
+          240,
+          377,
+          448,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 240,
+      "end": 330,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ]
+    },
+    {
+      "id": "football295",
+      "keys": [
+        [
+          295,
+          -36,
+          628,
+          1,
+          0
+        ],
+        [
+          317,
+          241,
+          628,
+          1,
+          438,
+          "out"
+        ],
+        [
+          329,
+          584,
+          622,
+          0.91,
+          980,
+          "linear",
+          16
+        ]
+      ],
+      "offset": [
+        -33.5,
+        -33.5
+      ],
+      "size": [
+        67,
+        67.0
+      ],
+      "start": 295,
+      "end": 330,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ]
+    },
+    {
+      "id": "practice_goal480",
+      "keys": [
+        [
+          480,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          525,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          527,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          532,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 480,
+      "end": 540,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          -53
+        ]
+      }
+    },
+    {
+      "id": "football480",
+      "keys": [
+        [
+          516,
+          245,
+          647,
+          1,
+          0
+        ],
+        [
+          525,
+          448,
+          395,
+          0.78,
+          420,
+          "linear",
+          38
+        ],
+        [
+          528,
+          459,
+          398,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          539,
+          422,
+          462,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -33.0,
+        -33.0
+      ],
+      "size": [
+        66,
+        66.0
+      ],
+      "start": 480,
+      "end": 540,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal540",
+      "keys": [
+        [
+          540,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          579,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          581,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          586,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 540,
+      "end": 600,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          52
+        ]
+      }
+    },
+    {
+      "id": "football540",
+      "keys": [
+        [
+          540,
+          -33,
+          647,
+          1,
+          -410
+        ],
+        [
+          562,
+          245,
+          647,
+          1,
+          0
+        ],
+        [
+          579,
+          448,
+          500,
+          0.78,
+          420,
+          "linear",
+          8
+        ],
+        [
+          582,
+          459,
+          503,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          599,
+          422,
+          519,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -33.0,
+        -33.0
+      ],
+      "size": [
+        66,
+        66.0
+      ],
+      "start": 540,
+      "end": 600,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal600",
+      "keys": [
+        [
+          600,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          627,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          629,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          634,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 600,
+      "end": 660,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          -25
+        ]
+      }
+    },
+    {
+      "id": "football600",
+      "keys": [
+        [
+          618,
+          245,
+          647,
+          1,
+          0
+        ],
+        [
+          627,
+          448,
+          423,
+          0.78,
+          420,
+          "linear",
+          24
+        ],
+        [
+          630,
+          459,
+          426,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          659,
+          422,
+          490,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -33.0,
+        -33.0
+      ],
+      "size": [
+        66,
+        66.0
+      ],
+      "start": 600,
+      "end": 660,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal660",
+      "keys": [
+        [
+          660,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          698,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          700,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          705,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 660,
+      "end": 720,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          68
+        ]
+      }
+    },
+    {
+      "id": "football660",
+      "keys": [
+        [
+          660,
+          -33,
+          647,
+          1,
+          -410
+        ],
+        [
+          680,
+          245,
+          647,
+          1,
+          0
+        ],
+        [
+          698,
+          448,
+          516,
+          0.78,
+          420,
+          "linear",
+          5
+        ],
+        [
+          701,
+          459,
+          519,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          719,
+          422,
+          519,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -33.0,
+        -33.0
+      ],
+      "size": [
+        66,
+        66.0
+      ],
+      "start": 660,
+      "end": 720,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal720",
+      "keys": [
+        [
+          720,
+          377,
+          448,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 720,
+      "end": 810,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ]
+    },
+    {
+      "id": "practice_goal975",
+      "keys": [
+        [
+          975,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          1001,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          1003,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          1008,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 975,
+      "end": 1020,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          53
+        ]
+      }
+    },
+    {
+      "id": "football975",
+      "keys": [
+        [
+          984,
+          245,
+          372,
+          1,
+          0
+        ],
+        [
+          1001,
+          448,
+          501,
+          0.78,
+          420,
+          "linear",
+          35
+        ],
+        [
+          1004,
+          459,
+          504,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          1019,
+          422,
+          519,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -33.0,
+        -33.0
+      ],
+      "size": [
+        66,
+        66.0
+      ],
+      "start": 975,
+      "end": 1020,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal1020",
+      "keys": [
+        [
+          1020,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          1033,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          1035,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          1040,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 1020,
+      "end": 1065,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          -38
+        ]
+      }
+    },
+    {
+      "id": "football1020",
+      "keys": [
+        [
+          1025,
+          245,
+          647,
+          1,
+          0
+        ],
+        [
+          1033,
+          448,
+          410,
+          0.78,
+          420,
+          "linear",
+          30
+        ],
+        [
+          1036,
+          459,
+          413,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          1064,
+          422,
+          477,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -33.0,
+        -33.0
+      ],
+      "size": [
+        66,
+        66.0
+      ],
+      "start": 1020,
+      "end": 1065,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "gloves743",
+      "keys": [
+        [
+          743,
+          282,
+          400,
+          1,
+          -28
+        ],
+        [
+          750,
+          301,
+          527,
+          1,
+          5,
+          "in"
+        ],
+        [
+          754,
+          306,
+          527,
+          1,
+          0,
+          "out",
+          6
+        ]
+      ],
+      "offset": [
+        -47.5,
+        -47.5
+      ],
+      "size": [
+        95,
+        95.0
+      ],
+      "start": 743,
+      "end": 810,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "gloves"
+        ]
+      ],
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          69,
+          28
+        ],
+        [
+          54,
+          48
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          37,
+          65
+        ],
+        [
+          37,
+          95
+        ],
+        [
+          0,
+          95
+        ]
+      ]
+    },
+    {
+      "id": "gloves756",
+      "keys": [
+        [
+          756,
+          311,
+          400,
+          1,
+          -28
+        ],
+        [
+          763,
+          330,
+          516,
+          1,
+          5,
+          "in"
+        ],
+        [
+          767,
+          335,
+          516,
+          1,
+          0,
+          "out",
+          6
+        ]
+      ],
+      "offset": [
+        -47.5,
+        -47.5
+      ],
+      "size": [
+        95,
+        95.0
+      ],
+      "start": 756,
+      "end": 810,
+      "z": 5,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "gloves"
+        ]
+      ],
+      "mask": [
+        [
+          69,
+          0
+        ],
+        [
+          69,
+          28
+        ],
+        [
+          54,
+          48
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          37,
+          65
+        ],
+        [
+          37,
+          95
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          95,
+          0
+        ]
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "net180",
+      "start": 210,
+      "end": 211,
+      "a": [
+        "football180",
+        "center"
+      ],
+      "b": [
+        "practice_goal180",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net480",
+      "start": 525,
+      "end": 526,
+      "a": [
+        "football480",
+        "center"
+      ],
+      "b": [
+        "practice_goal480",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net540",
+      "start": 579,
+      "end": 580,
+      "a": [
+        "football540",
+        "center"
+      ],
+      "b": [
+        "practice_goal540",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net600",
+      "start": 627,
+      "end": 628,
+      "a": [
+        "football600",
+        "center"
+      ],
+      "b": [
+        "practice_goal600",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net660",
+      "start": 698,
+      "end": 699,
+      "a": [
+        "football660",
+        "center"
+      ],
+      "b": [
+        "practice_goal660",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net975",
+      "start": 1001,
+      "end": 1002,
+      "a": [
+        "football975",
+        "center"
+      ],
+      "b": [
+        "practice_goal975",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net1020",
+      "start": 1033,
+      "end": 1034,
+      "a": [
+        "football1020",
+        "center"
+      ],
+      "b": [
+        "practice_goal1020",
+        "target"
+      ],
+      "tolerance": 0.1
+    }
+  ],
+  "audio": [],
+  "effects": [],
+  "performance": [],
+  "captions": [
+    {
+      "start": 0,
+      "end": 33,
+      "text": "PARODY",
+      "y": 96
+    },
+    {
+      "start": 47,
+      "end": 89,
+      "text": "SIUUU!",
+      "y": 96
+    },
+    {
+      "start": 254,
+      "end": 295,
+      "text": "That counts too, right?",
+      "y": 96
+    },
+    {
+      "start": 814,
+      "end": 882,
+      "text": "Pelé! You’re supposed",
+      "y": 96
+    },
+    {
+      "start": 814,
+      "end": 882,
+      "text": "to be retired!",
+      "y": 140
+    },
+    {
+      "start": 908,
+      "end": 969,
+      "text": "Retired from Earth,",
+      "y": 96
+    },
+    {
+      "start": 908,
+      "end": 969,
+      "text": "my friend.",
+      "y": 140
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-24T17:01:25.566875+05:30",
+  "window": "24 December 2026 IST · Five incidents from 16–22 December. Original 15-event shortlist reused. Direct reports checked again on 24 December.",
+  "sources": {
+    "PL": {
+      "title": "Match report: Chelsea 0-2 Aston Villa",
+      "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+      "published": "2026-12-21"
+    },
+    "VAR": {
+      "title": "MW16 VAR decisions explained: Why Alysson's red card was overturned",
+      "url": "https://www.premierleague.com/en/news/4797670",
+      "published": "2026-12-21"
+    },
+    "UW": {
+      "title": "UEFA Women's Champions League Matchday 6 highlights and round-up: Bayern, Chelsea join OL Lyonnes, Barcelona in quarter-finals as Paris SG, Paris FC, Benfica, Roma seal knockout slots | UEFA Women's Champions League | UEFA.com",
+      "url": "https://www.uefa.com/womenschampionsleague/news/02ac-2252d8ef3661-bf5d35ab527f-1000--uefa-womens-champions-league-matchday-6-highlights-and-r/",
+      "published": "2026-12-16"
+    },
+    "CITY": {
+      "title": "Haaland brace sees off stubborn Hull",
+      "url": "https://www.premierleague.com/en/news/4799041/haaland-brace-sees-off-stubborn-hull",
+      "published": "2026-12-19"
+    },
+    "LAZ": {
+      "title": "EA Sports FC Supercup | Inter-Lazio 1-2, il tabellino | News",
+      "url": "https://prod.sslazio.it/it/news/match-report/ea-sports-fc-supercup-or-inter-lazio-le-formazioni-ufficiali-adw",
+      "published": "2026-12-22"
+    },
+    "SKY": {
+      "title": "Inter-Lazio 1-2: doppietta di Isaksen, la Supercoppa va a Gattuso | Sky Sport",
+      "url": "https://sport.sky.it/calcio/serie-a/2026/12/22/inter-lazio-supercoppa-risultato-gol",
+      "published": "2026-12-22"
+    },
+    "HULL": {
+      "title": "Sky Sports · Man City 2–1 Hull",
+      "published": "2026-12-19",
+      "url": "https://www.skysports.com/football/man-city-vs-hull-city/report/559601"
+    }
+  },
+  "events": {
+    "E5": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "clubs": [
+        "Manchester City",
+        "Hull City"
+      ],
+      "players": [
+        "Erling Haaland",
+        "Enzo Fernández"
+      ],
+      "facts": "Manchester City beat Hull 2–1. Goal-line technology confirmed Haaland’s header was in before Fernández finished the rebound. Fernández set up Haaland’s second.",
+      "relevance": "Who owns the celebration?",
+      "angle": "Who owns the celebration?",
+      "sources": [
+        "CITY",
+        "HULL"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "evidence": "Manchester City beat Hull 2–1. Goal-line technology confirmed Haaland’s header was in before Fernández finished the rebound. Fernández set up Haaland’s second."
+    },
+    "E14": {
+      "date": "2026-12-16",
+      "competition": "UEFA Women’s Champions League",
+      "clubs": [
+        "Inter",
+        "Arsenal"
+      ],
+      "players": [
+        "Alessia Russo",
+        "Stina Blackstenius"
+      ],
+      "facts": "Inter 1–6 Arsenal in the Women’s Champions League. Russo completed a hat-trick with a penalty. Blackstenius scored on her return with the last kick.",
+      "relevance": "A hat-trick ball doubles as a comeback souvenir.",
+      "angle": "A hat-trick ball doubles as a comeback souvenir.",
+      "sources": [
+        "UW"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "evidence": "Inter 1–6 Arsenal in the Women’s Champions League. Russo completed a hat-trick with a penalty. Blackstenius scored on her return with the last kick."
+    },
+    "E4": {
+      "date": "2026-12-22",
+      "competition": "Supercoppa Italiana",
+      "clubs": [
+        "Inter",
+        "Lazio"
+      ],
+      "players": [
+        "Gennaro Gattuso",
+        "Gustav Isaksen"
+      ],
+      "facts": "Gattuso’s Lazio beat Inter 2–1 in the Italian Super Cup. Isaksen scored both Lazio goals, the first with a chip.",
+      "relevance": "Can a coach teach the tiny touch that beat a keeper?",
+      "angle": "Can a coach teach the tiny touch that beat a keeper?",
+      "sources": [
+        "LAZ",
+        "SKY"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "evidence": "Gattuso’s Lazio beat Inter 2–1 in the Italian Super Cup. Isaksen scored both Lazio goals, the first with a chip."
+    },
+    "E1": {
+      "date": "2026-12-21",
+      "competition": "Premier League",
+      "clubs": [
+        "Chelsea",
+        "Aston Villa"
+      ],
+      "players": [
+        "Danny Welbeck",
+        "João Pedro"
+      ],
+      "facts": "Chelsea lost 0–2 to Aston Villa. VAR reviews overturned Welbeck’s 48th-minute and João Pedro’s 74th-minute finishes for offside.",
+      "relevance": "Two forwards try to stay out of each other’s offside trap.",
+      "angle": "Two forwards try to stay out of each other’s offside trap.",
+      "sources": [
+        "PL",
+        "VAR"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "evidence": "Chelsea lost 0–2 to Aston Villa. VAR reviews overturned Welbeck’s 48th-minute and João Pedro’s 74th-minute finishes for offside."
+    },
+    "E10": {
+      "date": "2026-12-16",
+      "competition": "UEFA Women’s Champions League",
+      "clubs": [
+        "HB Køge",
+        "Benfica"
+      ],
+      "players": [
+        "Nadia Nadim",
+        "Chandra Davidson"
+      ],
+      "facts": "HB Køge 3–3 Benfica. Nadim scored twice in six minutes to put Køge ahead. Substitute Davidson headed Benfica into the play-offs five minutes into stoppage time. UEFA named Nadim player of the match.",
+      "relevance": "The winner of the individual award goes out.",
+      "angle": "The winner of the individual award goes out.",
+      "sources": [
+        "UW"
+      ],
+      "verified": true,
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "evidence": "HB Køge 3–3 Benfica. Nadim scored twice in six minutes to put Køge ahead. Substitute Davidson headed Benfica into the play-offs five minutes into stoppage time. UEFA named Nadim player of the match."
+    }
+  },
+  "query": "Footballer-led alternatives. Reopen league, UEFA and Lazio reports. Check Hull rebound and second assist in Sky Sports."
+}

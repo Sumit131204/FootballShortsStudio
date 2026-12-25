@@ -1,0 +1,20 @@
+{
+  "stage": "fixture",
+  "score": 85,
+  "checks": {
+    "assets": "PASS",
+    "technical": "PASS",
+    "facts": "NOT_VERIFIED",
+    "identity": "PASS",
+    "rights": "BLOCKED",
+    "audio": "PASS",
+    "captions": "PASS",
+    "contacts": "NEEDS_CORRECTION",
+    "parody": "PASS",
+    "disclosure": "NOT_VERIFIED",
+    "file": "BLOCKED",
+    "package": "NOT_VERIFIED"
+  },
+  "corrections": [],
+  "status": "BLOCKED"
+}

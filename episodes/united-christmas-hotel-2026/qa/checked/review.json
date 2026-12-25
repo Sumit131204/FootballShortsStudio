@@ -1,0 +1,256 @@
+{
+  "reference_checks": {
+    "duplicate features": {
+      "test": "Count one functioning face per visible plane at the swap",
+      "example": "R09",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "identity drift": {
+      "test": "Compare silhouette and profile between distances",
+      "example": "R12",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "unmotivated change": {
+      "test": "Identify the information the actor acquired",
+      "example": "R10",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "excess motion": {
+      "test": "Find distracting movement during the read",
+      "example": "R11",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "stiff acting": {
+      "test": "Inspect compression and recovery in different joints",
+      "example": "R04",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "contact loss": {
+      "test": "Check palm, weight, occlusion and release across adjacent frames",
+      "example": "R05",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "eye line": {
+      "test": "Trace pupils to the same depth as the target",
+      "example": "R14",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "neck": {
+      "test": "Check collar attachment as jaw tilts",
+      "example": "R10",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "weak joke": {
+      "test": "Retell the reversal muted",
+      "example": "R03",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "repeated structure": {
+      "test": "Compare the causal device against previous batch and opening",
+      "example": "R08",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "missing cue": {
+      "test": "Hear impact or justify withholding it",
+      "example": "R06",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "music conflict": {
+      "test": "Check score ducking and planned silence",
+      "example": "R03",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    },
+    "generic art": {
+      "test": "Recognize from negative space and posture without kit text",
+      "example": "R07",
+      "status": "NOT_VERIFIED",
+      "second": null,
+      "evidence": ""
+    }
+  },
+  "acting_review": "Bruno checks the escape then looks down before hugging. The free wrist jumps at the grip. The cup and rope travel in the correct direction. Ferguson charges as a single drawing.",
+  "sha256": "c7bb7c26be98773d61c56298c4fdd65003cc2a2587610523bc88940815456da3",
+  "threshold": 85,
+  "target": -12.0,
+  "tolerance": 4,
+  "peak_limit": -1.0,
+  "feasibility": [
+    3,
+    "Private 720p reproduction verified. Native release workflow unavailable for this direct selection."
+  ],
+  "scores": {
+    "concept": [
+      19,
+      31.6,
+      "Twenty titles physically prevent escape from twentieth."
+    ],
+    "hook": [
+      13,
+      0.6,
+      "Lit 3-2 button and hovering cake are legible. Narrow panel at left."
+    ],
+    "identity": [
+      13,
+      35.9,
+      "Ronaldo changes expression while retaining jaw and hairline. Small balcony witnesses."
+    ],
+    "impact": [
+      14,
+      36.8,
+      "Phone goes to airplane mode on a dry tap and holds."
+    ],
+    "animation": [
+      9,
+      26.5,
+      "Taut loop improves the catch. Grip transfer and run use held cutouts."
+    ],
+    "cinema": [
+      8,
+      12.46,
+      "The gift crosses both balconies on the same axis. Some tight cuts at the lift."
+    ],
+    "world": [
+      4,
+      7.6,
+      "Calendar and shirt reveal the basement history. Sparse walls in wide shots."
+    ],
+    "sound": [
+      5,
+      33.73,
+      "The crack and falling whistle separate cleanly after the held breath."
+    ]
+  },
+  "perspectives": {
+    "casual": "Cake and splat read immediately",
+    "expert": "Twenty titles explain the weight",
+    "international": "No dialogue, English signs",
+    "newcomer": "The 1936 joke assumes context",
+    "animation": "Hand changes are abrupt",
+    "comedy": "Deadpan tap has clean silence",
+    "editor": "Parcel now continues downward",
+    "mobile": "Small team sign at left"
+  },
+  "coverage": {
+    "motion": "32 contact or edit triplets in early.jpg and late.jpg",
+    "listening": "Complete 38 s audio auditioned in four windows. 15 sync comparisons.",
+    "muted": "38 muted samples and 96 adjacent images.",
+    "retention_plan": "Compared retention_audit.md to decoded sequence.",
+    "mobile": "Phone-scale frame grids with separate audio windows. No physical phone playback."
+  },
+  "gates": {
+    "assets": [
+      "PASS",
+      "Private input digests verified."
+    ],
+    "technical": [
+      "PASS",
+      "1140 frames H264 30 fps 38 s AAC"
+    ],
+    "facts": [
+      "NOT_VERIFIED",
+      "Episode sources.json on file. No live verification for release."
+    ],
+    "identity": [
+      "PASS",
+      "Episode-specific cast and supplied images"
+    ],
+    "rights": [
+      "BLOCKED",
+      "Private only, publication permission absent."
+    ],
+    "audio": [
+      "PASS",
+      "-15.40 LUFS and -1.70 dBTP"
+    ],
+    "captions": [
+      "PASS",
+      "Wordless. Diegetic phone and score text."
+    ],
+    "contacts": [
+      "NEEDS_CORRECTION",
+      "A cut implies the grip and handoffs. Full articulated motion remains unresolved."
+    ],
+    "parody": [
+      "PASS",
+      "Fictional hotel league and Santa rescue."
+    ],
+    "disclosure": [
+      "NOT_VERIFIED",
+      "No publishing package for private draft."
+    ],
+    "file": [
+      "BLOCKED",
+      "Missing native render.json and validation.json"
+    ]
+  },
+  "policy_date": "",
+  "checked_urls": [],
+  "issues": [],
+  "metadata": {
+    "titles": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recommended": "",
+    "description": "",
+    "hashtags": [],
+    "tags": [],
+    "cover_second": null,
+    "pinned": "",
+    "topic": "",
+    "audience": "",
+    "timing": null,
+    "sources": [],
+    "attribution": "",
+    "disclosure": "",
+    "published": null
+  },
+  "creative": {
+    "footballers": null,
+    "clubs": null,
+    "category": null,
+    "incident": null,
+    "hook": null,
+    "comedy": null,
+    "emotion": null,
+    "scenes": null,
+    "dialogue": null,
+    "animation": null,
+    "camera": null,
+    "punchline": null,
+    "loop": null,
+    "sound": null,
+    "complexity": null,
+    "freshness": null,
+    "editing": null,
+    "rivalry": null
+  },
+  "events": []
+}

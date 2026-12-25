@@ -1,0 +1,455 @@
+{
+  "sources": {
+    "references/creative-v3/AC Milan may not beat everyone, but they sure know how to beat Inter. 🔥👹🔥_1080p.mp4": {
+      "id": "R01",
+      "sha256": "6d04e7a6f9113e9b132a3b0f36f59795e6e88b374df8cad42d3e72364120f62c"
+    },
+    "references/creative-v3/Barca beat Manchester City despite having a host of injured players. 🔥😎🔥_1080p.mp4": {
+      "id": "R02",
+      "sha256": "9591a3b344e4be41567c2d91225eeea8fbdc1af25552cd9abbfc42a802bd61b3"
+    },
+    "references/creative-v3/Flick’s Barca comeback in the second half ruined Real Madrid’s celebrations. ☠️🔥🔥_1080p.mp4": {
+      "id": "R03",
+      "sha256": "ec9dc054a60be21e365c9315772f369a9611a5b717aeb0f41cb199144a5fa9ec"
+    },
+    "references/creative-v3/Gerard Maldini ❌ Gerard Lee ✅_1080p.mp4": {
+      "id": "R04",
+      "sha256": "62eb4f3183a5d0d8e0c4f5e60fd8eae7a21077e337d36667190c60ffbde14ef3"
+    },
+    "references/creative-v3/Hey buddy! Do you remember me_ 🙋🏻_♂️💔_1080p.mp4": {
+      "id": "R05",
+      "sha256": "66370de7fdb8a575da8098e96847c964ce26071fbfc4b095f2bd17bf4f129f1b"
+    },
+    "references/creative-v3/Lazio 2–1 Inter. Gattuso wins the Italian Super Cup. 🏆🔥🦏🦅_1080p.mp4": {
+      "id": "R06",
+      "sha256": "5ac042d84aa0d0872af3773acf3f737c0d4c62f49c1ecd517b5645a9a224d1d2"
+    },
+    "references/creative-v3/Mourinho_ _Without a shadow of a doubt, Bellingham is the best midfielder in the world._ 👀_1080p.mp4": {
+      "id": "R07",
+      "sha256": "8f974c7a1ee9cab8ebaf29e9a87b5b17941e162fc8fe57e42e8aadbc3618b703"
+    },
+    "references/creative-v3/Real Madrid ended 2026 without winning a single trophy! 🫤_1080p.mp4": {
+      "id": "R08",
+      "sha256": "10e8eb2a1f5a24bdef903da67dd48cb6fa7c76c980f7a60d48939d09dbd37fd6"
+    },
+    "references/creative-v3/Real Madrid were coming back to life when suddenly_1080p.mp4": {
+      "id": "R09",
+      "sha256": "19526f4d14519593d3a6ab4f89d7c7b3000f0dc5b7dc5f15dc36639b550b869d"
+    },
+    "references/creative-v3/Screen Recording 2026-12-25 101603.mp4": {
+      "id": "R10",
+      "sha256": "9b2b9c597db732e1c4173bd41654d41aa6ab0e549530d86ea2d1876e89956bee"
+    },
+    "references/creative-v3/Screen Recording 2026-12-25 102033.mp4": {
+      "id": "R11",
+      "sha256": "48b07c6d6e2c54084278e73e059cd0d8bad5fe861a97643e74d8f3154eae1ea8"
+    },
+    "references/creative-v3/Screen Recording 2026-12-25 102248.mp4": {
+      "id": "R12",
+      "sha256": "d37404aa84a4709af1b74c89721f57d054136d60f28c0850e2dd5223a024c5cb"
+    },
+    "references/creative-v3/The King of Europe will never die. 👑😎🔥_1080p.mp4": {
+      "id": "R13",
+      "sha256": "1db2498183d45af297100cdd7bb379796d5898de8ff9442fe4d195484e1aa3fc"
+    },
+    "references/creative-v3/The only thing Ronaldo and Messi agree on. 🤝_1080p.mp4": {
+      "id": "R14",
+      "sha256": "302855fe51f3e81e33c2ee98b382afdfa7275acd3d34da657afde313dd0b9efe"
+    }
+  },
+  "overlap_candidates": {
+    "R01 R01": [
+      [
+        7.47,
+        5.33,
+        4.27
+      ],
+      [
+        7.73,
+        4.8,
+        4.27
+      ],
+      [
+        7.47,
+        5.07,
+        4.0
+      ],
+      [
+        13.87,
+        11.73,
+        3.2
+      ]
+    ],
+    "R02 R02": [
+      [
+        32.8,
+        30.67,
+        4.0
+      ],
+      [
+        33.07,
+        30.67,
+        3.73
+      ],
+      [
+        33.33,
+        30.67,
+        3.47
+      ],
+      [
+        33.6,
+        30.67,
+        3.2
+      ]
+    ],
+    "R04 R04": [
+      [
+        5.87,
+        1.33,
+        3.73
+      ],
+      [
+        5.87,
+        1.07,
+        3.73
+      ],
+      [
+        5.87,
+        0.53,
+        3.73
+      ],
+      [
+        5.87,
+        0.8,
+        3.47
+      ]
+    ],
+    "R05 R05": [
+      [
+        9.87,
+        7.73,
+        7.47
+      ],
+      [
+        10.13,
+        7.73,
+        7.2
+      ],
+      [
+        10.4,
+        7.73,
+        6.93
+      ],
+      [
+        10.67,
+        7.73,
+        6.67
+      ]
+    ],
+    "R06 R06": [
+      [
+        10.67,
+        8.53,
+        10.13
+      ],
+      [
+        10.67,
+        8.27,
+        10.13
+      ],
+      [
+        11.47,
+        8.8,
+        9.07
+      ],
+      [
+        12.8,
+        9.87,
+        7.73
+      ]
+    ],
+    "R07 R07": [
+      [
+        38.13,
+        36.0,
+        6.93
+      ],
+      [
+        38.4,
+        36.0,
+        6.67
+      ],
+      [
+        38.67,
+        36.0,
+        6.4
+      ],
+      [
+        38.93,
+        36.0,
+        6.13
+      ]
+    ],
+    "R08 R08": [
+      [
+        2.4,
+        0.27,
+        2.67
+      ],
+      [
+        2.67,
+        0.27,
+        2.4
+      ],
+      [
+        2.93,
+        0.27,
+        2.4
+      ],
+      [
+        3.2,
+        0.27,
+        2.4
+      ]
+    ],
+    "R09 R09": [
+      [
+        3.73,
+        1.07,
+        8.8
+      ],
+      [
+        3.73,
+        0.8,
+        8.8
+      ],
+      [
+        4.53,
+        1.33,
+        8.0
+      ],
+      [
+        4.8,
+        1.33,
+        7.73
+      ]
+    ],
+    "R10 R10": [
+      [
+        21.6,
+        19.47,
+        9.33
+      ],
+      [
+        21.87,
+        19.47,
+        9.07
+      ],
+      [
+        22.13,
+        19.47,
+        8.8
+      ],
+      [
+        22.4,
+        19.47,
+        8.53
+      ]
+    ],
+    "R11 R11": [
+      [
+        18.67,
+        16.0,
+        5.87
+      ],
+      [
+        18.93,
+        16.0,
+        5.6
+      ],
+      [
+        19.2,
+        16.0,
+        5.33
+      ],
+      [
+        19.47,
+        17.33,
+        5.07
+      ]
+    ],
+    "R12 R12": [
+      [
+        2.13,
+        0.0,
+        3.2
+      ],
+      [
+        2.4,
+        0.0,
+        2.93
+      ],
+      [
+        22.93,
+        2.67,
+        2.4
+      ],
+      [
+        22.93,
+        2.4,
+        2.4
+      ]
+    ],
+    "R13 R13": [
+      [
+        34.13,
+        32.0,
+        5.87
+      ],
+      [
+        34.4,
+        32.0,
+        5.6
+      ],
+      [
+        34.67,
+        32.0,
+        5.33
+      ],
+      [
+        34.93,
+        32.0,
+        5.07
+      ]
+    ],
+    "R14 R14": [
+      [
+        9.6,
+        7.47,
+        10.93
+      ],
+      [
+        9.87,
+        7.47,
+        10.67
+      ],
+      [
+        7.73,
+        5.07,
+        9.6
+      ],
+      [
+        8.0,
+        5.07,
+        9.33
+      ]
+    ]
+  },
+  "checked_pairs": [
+    "R01 R01",
+    "R01 R02",
+    "R01 R03",
+    "R01 R04",
+    "R01 R05",
+    "R01 R06",
+    "R01 R07",
+    "R01 R08",
+    "R01 R09",
+    "R01 R10",
+    "R01 R11",
+    "R01 R12",
+    "R01 R13",
+    "R01 R14",
+    "R02 R02",
+    "R02 R03",
+    "R02 R04",
+    "R02 R05",
+    "R02 R06",
+    "R02 R07",
+    "R02 R08",
+    "R02 R09",
+    "R02 R10",
+    "R02 R11",
+    "R02 R12",
+    "R02 R13",
+    "R02 R14",
+    "R03 R03",
+    "R03 R04",
+    "R03 R05",
+    "R03 R06",
+    "R03 R07",
+    "R03 R08",
+    "R03 R09",
+    "R03 R10",
+    "R03 R11",
+    "R03 R12",
+    "R03 R13",
+    "R03 R14",
+    "R04 R04",
+    "R04 R05",
+    "R04 R06",
+    "R04 R07",
+    "R04 R08",
+    "R04 R09",
+    "R04 R10",
+    "R04 R11",
+    "R04 R12",
+    "R04 R13",
+    "R04 R14",
+    "R05 R05",
+    "R05 R06",
+    "R05 R07",
+    "R05 R08",
+    "R05 R09",
+    "R05 R10",
+    "R05 R11",
+    "R05 R12",
+    "R05 R13",
+    "R05 R14",
+    "R06 R06",
+    "R06 R07",
+    "R06 R08",
+    "R06 R09",
+    "R06 R10",
+    "R06 R11",
+    "R06 R12",
+    "R06 R13",
+    "R06 R14",
+    "R07 R07",
+    "R07 R08",
+    "R07 R09",
+    "R07 R10",
+    "R07 R11",
+    "R07 R12",
+    "R07 R13",
+    "R07 R14",
+    "R08 R08",
+    "R08 R09",
+    "R08 R10",
+    "R08 R11",
+    "R08 R12",
+    "R08 R13",
+    "R08 R14",
+    "R09 R09",
+    "R09 R10",
+    "R09 R11",
+    "R09 R12",
+    "R09 R13",
+    "R09 R14",
+    "R10 R10",
+    "R10 R11",
+    "R10 R12",
+    "R10 R13",
+    "R10 R14",
+    "R11 R11",
+    "R11 R12",
+    "R11 R13",
+    "R11 R14",
+    "R12 R12",
+    "R12 R13",
+    "R12 R14",
+    "R13 R13",
+    "R13 R14",
+    "R14 R14"
+  ]
+}

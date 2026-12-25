@@ -1,0 +1,7053 @@
+{
+  "fps": 30,
+  "frames": 1200,
+  "camera": [
+    {
+      "start": 0,
+      "end": 36,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 medium shelf · both handles stop at gap, eyes to lens",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up.",
+      "keys": [
+        [
+          0,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 36,
+      "end": 90,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 low full · bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell.",
+      "keys": [
+        [
+          36,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 90,
+      "end": 180,
+      "shot": "reaction",
+      "cut": "sound",
+      "why": "9:16 insert to chest · buzz freezes wrists, set base flat then release, phone to sky",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there.",
+      "keys": [
+        [
+          90,
+          270,
+          480,
+          1.12,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 180,
+      "end": 240,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 wide low · inside boot nudges right, glove misses low, turn 1 to 2",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+      "keys": [
+        [
+          180,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 240,
+      "end": 330,
+      "shot": "two",
+      "cut": "hard",
+      "why": "9:16 medium two · smile at keeper, chin dips to line, second pass exits right",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+      "keys": [
+        [
+          240,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 330,
+      "end": 378,
+      "shot": "extreme",
+      "cut": "sound",
+      "why": "9:16 phone insert · thumb arrests below 23 DEC 2026 on hat trick alert",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date.",
+      "keys": [
+        [
+          330,
+          270,
+          480,
+          1.14,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 378,
+      "end": 480,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 chest to full · portrait to ceiling, pocket then hook laces and exit right",
+      "continuity": {
+        "place": "room"
+      },
+      "bridge": "He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out.",
+      "keys": [
+        [
+          378,
+          270,
+          480,
+          1.06,
+          0
+        ],
+        [
+          422,
+          270,
+          480,
+          1.06,
+          0
+        ],
+        [
+          451,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 480,
+      "end": 540,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 wide side · left plant, right instep drives through centre, net bows",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "Training cones. Ronaldo runs hard and drives a ball into the practice net.",
+      "keys": [
+        [
+          480,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 540,
+      "end": 600,
+      "shot": "wide",
+      "cut": "match",
+      "why": "9:16 wide side · straw stays at lip as open boot redirects right, gloves extend, four",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+      "keys": [
+        [
+          540,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 600,
+      "end": 660,
+      "shot": "wide",
+      "cut": "match",
+      "why": "9:16 wide side · weight over planted foot, second strike then hands on knees",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "A soaked Ronaldo drags himself upright and hammers another. He folds over his knees.",
+      "keys": [
+        [
+          600,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 660,
+      "end": 720,
+      "shot": "wide",
+      "cut": "match",
+      "why": "9:16 wide side · heel flick right, keeper down, five with straw still",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+      "keys": [
+        [
+          660,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 720,
+      "end": 810,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 medium line · pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "continuity": {
+        "place": "heaven"
+      },
+      "bridge": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+      "keys": [
+        [
+          720,
+          270,
+          480,
+          1.08,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 810,
+      "end": 900,
+      "shot": "close",
+      "cut": "hard",
+      "why": "9:16 low close · raise chin to clouds while knees support hands, hold last 15",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty.",
+      "keys": [
+        [
+          810,
+          270,
+          480,
+          1.16,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 900,
+      "end": 975,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 high medium · look down left, corner curls up, cloud supports thighs",
+      "continuity": {
+        "place": "seat"
+      },
+      "bridge": "On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**",
+      "keys": [
+        [
+          900,
+          270,
+          480,
+          1.08,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 975,
+      "end": 1020,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 wide side · knee hinge sends ball off lip, six after line",
+      "continuity": {
+        "place": "seat"
+      },
+      "bridge": "Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six.",
+      "keys": [
+        [
+          975,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 1020,
+      "end": 1065,
+      "shot": "wide",
+      "cut": "hard",
+      "why": "9:16 wide low · right boot strike then both heels planted wide, arms back",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air.",
+      "keys": [
+        [
+          1020,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 1065,
+      "end": 1095,
+      "shot": "extreme",
+      "cut": "sound",
+      "why": "9:16 insert · cloud badge six interrupts before shout, thumb clear",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6.",
+      "keys": [
+        [
+          1065,
+          270,
+          480,
+          1.12,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 1095,
+      "end": 1164,
+      "shot": "close",
+      "cut": "hard",
+      "why": "9:16 tight face · jaw closes, eyes alone move upward then freeze",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence.",
+      "keys": [
+        [
+          1095,
+          270,
+          480,
+          1.18,
+          0
+        ]
+      ]
+    },
+    {
+      "start": 1164,
+      "end": 1200,
+      "shot": "medium",
+      "cut": "hard",
+      "why": "9:16 medium low · inhale, fingers cup ball from below, lean into next step",
+      "continuity": {
+        "place": "training"
+      },
+      "bridge": "A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick.",
+      "keys": [
+        [
+          1164,
+          270,
+          480,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "id": "room0",
+      "keys": [
+        [
+          0,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 0,
+      "end": 36,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "room36",
+      "keys": [
+        [
+          36,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 36,
+      "end": 90,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "room90",
+      "keys": [
+        [
+          90,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 90,
+      "end": 180,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "heaven180",
+      "keys": [
+        [
+          180,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 180,
+      "end": 240,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "heaven240",
+      "keys": [
+        [
+          240,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 240,
+      "end": 330,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "room330",
+      "keys": [
+        [
+          330,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 330,
+      "end": 378,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "room378",
+      "keys": [
+        [
+          378,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 378,
+      "end": 480,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "room"
+        ]
+      ]
+    },
+    {
+      "id": "training480",
+      "keys": [
+        [
+          480,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 480,
+      "end": 540,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "heaven540",
+      "keys": [
+        [
+          540,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 540,
+      "end": 600,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "training600",
+      "keys": [
+        [
+          600,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 600,
+      "end": 660,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "heaven660",
+      "keys": [
+        [
+          660,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 660,
+      "end": 720,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "heaven720",
+      "keys": [
+        [
+          720,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 720,
+      "end": 810,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "heaven"
+        ]
+      ]
+    },
+    {
+      "id": "training810",
+      "keys": [
+        [
+          810,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 810,
+      "end": 900,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "seat900",
+      "keys": [
+        [
+          900,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 900,
+      "end": 975,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "seat"
+        ]
+      ]
+    },
+    {
+      "id": "seat975",
+      "keys": [
+        [
+          975,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 975,
+      "end": 1020,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "seat"
+        ]
+      ]
+    },
+    {
+      "id": "training1020",
+      "keys": [
+        [
+          1020,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 1020,
+      "end": 1065,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "training1065",
+      "keys": [
+        [
+          1065,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 1065,
+      "end": 1095,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "training1095",
+      "keys": [
+        [
+          1095,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 1095,
+      "end": 1164,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "training1164",
+      "keys": [
+        [
+          1164,
+          270,
+          480,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -275.0,
+        -552.6570048309179
+      ],
+      "size": [
+        550,
+        1105.3140096618358
+      ],
+      "start": 1164,
+      "end": 1200,
+      "z": 0,
+      "depth": 0.5,
+      "opaque": true,
+      "frame_events": [
+        [
+          0,
+          "training"
+        ]
+      ]
+    },
+    {
+      "id": "board0",
+      "keys": [
+        [
+          0,
+          248,
+          177,
+          0.91,
+          0
+        ]
+      ],
+      "offset": [
+        -166.0,
+        -75.43489583333333
+      ],
+      "size": [
+        332,
+        150.86979166666666
+      ],
+      "start": 0,
+      "end": 36,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "board"
+        ]
+      ]
+    },
+    {
+      "id": "bench90",
+      "keys": [
+        [
+          111,
+          377,
+          778,
+          0.93,
+          0
+        ]
+      ],
+      "offset": [
+        -214.5,
+        -214.5
+      ],
+      "size": [
+        429,
+        429.0
+      ],
+      "start": 111,
+      "end": 123,
+      "z": 18,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "bench"
+        ]
+      ]
+    },
+    {
+      "id": "counter180",
+      "keys": [
+        [
+          180,
+          267,
+          200,
+          1,
+          0
+        ],
+        [
+          185,
+          267,
+          200,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -57.485026041666664
+      ],
+      "size": [
+        253,
+        114.97005208333333
+      ],
+      "start": 180,
+      "end": 225,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "counter"
+        ]
+      ]
+    },
+    {
+      "id": "two225",
+      "keys": [
+        [
+          225,
+          242,
+          212,
+          0.87,
+          0
+        ],
+        [
+          230,
+          242,
+          212,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -56.33203125
+      ],
+      "size": [
+        253,
+        112.6640625
+      ],
+      "start": 225,
+      "end": 240,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "two"
+        ]
+      ]
+    },
+    {
+      "id": "four586",
+      "keys": [
+        [
+          586,
+          267,
+          200,
+          0.87,
+          0
+        ],
+        [
+          591,
+          267,
+          200,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -56.33203125
+      ],
+      "size": [
+        253,
+        112.6640625
+      ],
+      "start": 586,
+      "end": 600,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "four"
+        ]
+      ]
+    },
+    {
+      "id": "five705",
+      "keys": [
+        [
+          705,
+          242,
+          148,
+          0.87,
+          0
+        ],
+        [
+          710,
+          242,
+          148,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -54.849609375
+      ],
+      "size": [
+        253,
+        109.69921875
+      ],
+      "start": 705,
+      "end": 810,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "five"
+        ]
+      ]
+    },
+    {
+      "id": "last1009",
+      "keys": [
+        [
+          1009,
+          374,
+          241,
+          0.83,
+          0
+        ],
+        [
+          1014,
+          374,
+          241,
+          1,
+          0,
+          "overshoot"
+        ]
+      ],
+      "offset": [
+        -126.5,
+        -54.849609375
+      ],
+      "size": [
+        253,
+        109.69921875
+      ],
+      "start": 1009,
+      "end": 1020,
+      "z": 6,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "last"
+        ]
+      ]
+    },
+    {
+      "id": "cones480",
+      "keys": [
+        [
+          480,
+          429,
+          719,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -58.5,
+        -58.5
+      ],
+      "size": [
+        117,
+        117.0
+      ],
+      "start": 480,
+      "end": 540,
+      "z": 4,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "cones"
+        ]
+      ]
+    },
+    {
+      "id": "cones600",
+      "keys": [
+        [
+          600,
+          429,
+          719,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -58.5,
+        -58.5
+      ],
+      "size": [
+        117,
+        117.0
+      ],
+      "start": 600,
+      "end": 660,
+      "z": 4,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "cones"
+        ]
+      ]
+    },
+    {
+      "id": "cones1020",
+      "keys": [
+        [
+          1020,
+          429,
+          719,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -58.5,
+        -58.5
+      ],
+      "size": [
+        117,
+        117.0
+      ],
+      "start": 1020,
+      "end": 1065,
+      "z": 4,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "cones"
+        ]
+      ]
+    },
+    {
+      "id": "cones1164",
+      "keys": [
+        [
+          1164,
+          429,
+          719,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -58.5,
+        -58.5
+      ],
+      "size": [
+        117,
+        117.0
+      ],
+      "start": 1164,
+      "end": 1200,
+      "z": 4,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "cones"
+        ]
+      ]
+    },
+    {
+      "id": "practice_goal180",
+      "keys": [
+        [
+          180,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          210,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          212,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          217,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 180,
+      "end": 240,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          70
+        ]
+      }
+    },
+    {
+      "id": "football180",
+      "keys": [
+        [
+          189,
+          266.12,
+          632.43,
+          1,
+          0,
+          "out"
+        ],
+        [
+          210,
+          448,
+          518,
+          0.78,
+          420,
+          "linear",
+          3
+        ],
+        [
+          213,
+          476,
+          511,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          239,
+          468,
+          515,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -40.754066985645935,
+        -40.754066985645935
+      ],
+      "size": [
+        81.50813397129187,
+        81.50813397129187
+      ],
+      "start": 180,
+      "end": 240,
+      "z": 11,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal240",
+      "keys": [
+        [
+          240,
+          377,
+          448,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 240,
+      "end": 330,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ]
+    },
+    {
+      "id": "football295",
+      "keys": [
+        [
+          295,
+          -32,
+          661.35,
+          1,
+          -500
+        ],
+        [
+          317,
+          270.4,
+          661.35,
+          1,
+          0,
+          "out"
+        ],
+        [
+          329,
+          584,
+          622,
+          0.91,
+          980,
+          "linear",
+          16
+        ]
+      ],
+      "offset": [
+        -42.54545454545454,
+        -42.54545454545454
+      ],
+      "size": [
+        85.09090909090908,
+        85.09090909090908
+      ],
+      "start": 295,
+      "end": 330,
+      "z": 11,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ]
+    },
+    {
+      "id": "practice_goal480",
+      "keys": [
+        [
+          480,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          525,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          527,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          532,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 480,
+      "end": 540,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          -53
+        ]
+      }
+    },
+    {
+      "id": "football480",
+      "keys": [
+        [
+          516,
+          336.2906478191744,
+          617.7104631151793,
+          1,
+          0,
+          "out"
+        ],
+        [
+          525,
+          448,
+          395,
+          0.78,
+          420,
+          "linear",
+          38
+        ],
+        [
+          528,
+          459,
+          398,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          539,
+          422,
+          462,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -41.239234449760765,
+        -41.239234449760765
+      ],
+      "size": [
+        82.47846889952153,
+        82.47846889952153
+      ],
+      "start": 480,
+      "end": 540,
+      "z": 11,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal540",
+      "keys": [
+        [
+          540,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          579,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          581,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          586,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 540,
+      "end": 600,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          52
+        ]
+      }
+    },
+    {
+      "id": "football540",
+      "keys": [
+        [
+          540,
+          -32,
+          602.02,
+          1,
+          -500
+        ],
+        [
+          562,
+          362.19,
+          602.02,
+          1,
+          0,
+          "out"
+        ],
+        [
+          579,
+          448,
+          500,
+          0.78,
+          420,
+          "linear",
+          8
+        ],
+        [
+          582,
+          476,
+          511,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          599,
+          468,
+          515,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -44.15023923444976,
+        -44.15023923444976
+      ],
+      "size": [
+        88.30047846889951,
+        88.30047846889951
+      ],
+      "start": 540,
+      "end": 600,
+      "z": 11,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal600",
+      "keys": [
+        [
+          600,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          627,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          629,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          634,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 600,
+      "end": 660,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          -25
+        ]
+      }
+    },
+    {
+      "id": "football600",
+      "keys": [
+        [
+          618,
+          350.0792894042829,
+          616.074854195253,
+          1,
+          0,
+          "out"
+        ],
+        [
+          627,
+          448,
+          423,
+          0.78,
+          420,
+          "linear",
+          24
+        ],
+        [
+          630,
+          459,
+          426,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          659,
+          422,
+          490,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -44.6354066985646,
+        -44.6354066985646
+      ],
+      "size": [
+        89.2708133971292,
+        89.2708133971292
+      ],
+      "start": 600,
+      "end": 660,
+      "z": 11,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal660",
+      "keys": [
+        [
+          660,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          698,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          700,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          705,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 660,
+      "end": 720,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          68
+        ]
+      }
+    },
+    {
+      "id": "football660",
+      "keys": [
+        [
+          660,
+          -32,
+          598.86,
+          1,
+          -500
+        ],
+        [
+          680,
+          291.48,
+          598.86,
+          1,
+          0,
+          "out"
+        ],
+        [
+          698,
+          448,
+          516,
+          0.78,
+          420,
+          "linear",
+          5
+        ],
+        [
+          701,
+          459,
+          519,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          719,
+          475,
+          519,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -45.60574162679425,
+        -45.60574162679425
+      ],
+      "size": [
+        91.2114832535885,
+        91.2114832535885
+      ],
+      "start": 660,
+      "end": 720,
+      "z": 11,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal720",
+      "keys": [
+        [
+          720,
+          377,
+          448,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 720,
+      "end": 810,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ]
+    },
+    {
+      "id": "practice_goal975",
+      "keys": [
+        [
+          975,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          1001,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          1003,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          1008,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 975,
+      "end": 1020,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          53
+        ]
+      }
+    },
+    {
+      "id": "football975",
+      "keys": [
+        [
+          975,
+          245,
+          478,
+          0.94,
+          0
+        ],
+        [
+          984,
+          368.03,
+          428.85,
+          1,
+          0,
+          "linear",
+          14
+        ],
+        [
+          1001,
+          448,
+          501,
+          0.78,
+          420,
+          "linear",
+          35
+        ],
+        [
+          1004,
+          459,
+          504,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          1019,
+          422,
+          519,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -49.97224880382775,
+        -49.97224880382775
+      ],
+      "size": [
+        99.9444976076555,
+        99.9444976076555
+      ],
+      "start": 975,
+      "end": 1020,
+      "z": 11,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "practice_goal1020",
+      "keys": [
+        [
+          1020,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          1033,
+          377,
+          448,
+          1,
+          0
+        ],
+        [
+          1035,
+          380,
+          447,
+          1.015,
+          0,
+          "out"
+        ],
+        [
+          1040,
+          377,
+          448,
+          1,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -158.0,
+        -96.17391304347827
+      ],
+      "size": [
+        316,
+        192.34782608695653
+      ],
+      "start": 1020,
+      "end": 1065,
+      "z": 2,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "practice_goal"
+        ]
+      ],
+      "anchors": {
+        "target": [
+          71,
+          -38
+        ]
+      }
+    },
+    {
+      "id": "football1020",
+      "keys": [
+        [
+          1025,
+          345.2906478191744,
+          623.7104631151793,
+          1,
+          0,
+          "out"
+        ],
+        [
+          1033,
+          448,
+          410,
+          0.78,
+          420,
+          "linear",
+          30
+        ],
+        [
+          1036,
+          459,
+          413,
+          0.74,
+          464,
+          "out"
+        ],
+        [
+          1064,
+          422,
+          477,
+          0.78,
+          488,
+          "in"
+        ]
+      ],
+      "offset": [
+        -41.239234449760765,
+        -41.239234449760765
+      ],
+      "size": [
+        82.47846889952153,
+        82.47846889952153
+      ],
+      "start": 1020,
+      "end": 1065,
+      "z": 11,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "football"
+        ]
+      ],
+      "anchors": {
+        "center": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "gloves743",
+      "keys": [
+        [
+          743,
+          284,
+          409,
+          1,
+          -28
+        ],
+        [
+          750,
+          251,
+          552,
+          1,
+          5,
+          "in"
+        ],
+        [
+          754,
+          251,
+          552,
+          1,
+          0,
+          "out",
+          6
+        ]
+      ],
+      "offset": [
+        -47.5,
+        -47.5
+      ],
+      "size": [
+        95,
+        95.0
+      ],
+      "start": 743,
+      "end": 810,
+      "z": 16,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "gloves"
+        ]
+      ],
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          69,
+          28
+        ],
+        [
+          54,
+          48
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          37,
+          65
+        ],
+        [
+          37,
+          95
+        ],
+        [
+          0,
+          95
+        ]
+      ]
+    },
+    {
+      "id": "gloves756",
+      "keys": [
+        [
+          756,
+          304,
+          399,
+          1,
+          -28
+        ],
+        [
+          763,
+          271,
+          542,
+          1,
+          5,
+          "in"
+        ],
+        [
+          767,
+          271,
+          542,
+          1,
+          0,
+          "out",
+          6
+        ]
+      ],
+      "offset": [
+        -47.5,
+        -47.5
+      ],
+      "size": [
+        95,
+        95.0
+      ],
+      "start": 756,
+      "end": 810,
+      "z": 16,
+      "depth": 1,
+      "opaque": false,
+      "frame_events": [
+        [
+          0,
+          "gloves"
+        ]
+      ],
+      "mask": [
+        [
+          69,
+          0
+        ],
+        [
+          69,
+          28
+        ],
+        [
+          54,
+          48
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          37,
+          65
+        ],
+        [
+          37,
+          95
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          95,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "cast_lift0",
+      "start": 0,
+      "end": 36,
+      "keys": [
+        [
+          0,
+          263,
+          840,
+          1.32,
+          -2
+        ],
+        [
+          16,
+          263,
+          840,
+          1.32,
+          0
+        ],
+        [
+          35,
+          263,
+          840,
+          1.32,
+          0
+        ]
+      ],
+      "offset": [
+        -263.0,
+        -467
+      ],
+      "size": [
+        512,
+        479
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_lift"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          276
+        ],
+        [
+          224,
+          276
+        ],
+        [
+          304,
+          276
+        ],
+        [
+          512,
+          276
+        ],
+        [
+          512,
+          479
+        ],
+        [
+          0,
+          479
+        ]
+      ]
+    },
+    {
+      "id": "cast_dip36",
+      "start": 36,
+      "end": 46,
+      "keys": [
+        [
+          36,
+          268,
+          841,
+          1.37,
+          1
+        ],
+        [
+          41,
+          268,
+          841,
+          1.2878,
+          -2
+        ],
+        [
+          45,
+          268,
+          841,
+          1.4111000000000002,
+          0,
+          "in"
+        ]
+      ],
+      "offset": [
+        -240.5,
+        -452
+      ],
+      "size": [
+        512,
+        479
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_dip"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_jump46",
+      "start": 46,
+      "end": 61,
+      "keys": [
+        [
+          46,
+          264,
+          825,
+          1.29,
+          -4
+        ],
+        [
+          53,
+          266,
+          747,
+          1.29,
+          1,
+          "out"
+        ],
+        [
+          60,
+          267,
+          829,
+          1.29,
+          2,
+          "in"
+        ]
+      ],
+      "offset": [
+        -244.0,
+        -524
+      ],
+      "size": [
+        512,
+        546
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_jump"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_siuuu61",
+      "start": 61,
+      "end": 80,
+      "keys": [
+        [
+          61,
+          267,
+          848,
+          1.32,
+          0
+        ],
+        [
+          64,
+          267,
+          848,
+          1.2672,
+          -2
+        ],
+        [
+          68,
+          267,
+          848,
+          1.3332000000000002,
+          1.5
+        ],
+        [
+          72,
+          267,
+          848,
+          1.32,
+          -0.8
+        ],
+        [
+          78,
+          267,
+          848,
+          1.32,
+          0
+        ]
+      ],
+      "offset": [
+        -232.5,
+        -543
+      ],
+      "size": [
+        512,
+        546
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_siuuu"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_hero80",
+      "start": 80,
+      "end": 92,
+      "keys": [
+        [
+          80,
+          270,
+          997,
+          1.96,
+          -2
+        ],
+        [
+          87,
+          270,
+          997,
+          2.009,
+          0
+        ]
+      ],
+      "offset": [
+        -271.0,
+        -413
+      ],
+      "size": [
+        512,
+        424
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_hero"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "insertphone90",
+      "start": 90,
+      "end": 111,
+      "offset": [
+        -369,
+        -443
+      ],
+      "size": [
+        630,
+        887
+      ],
+      "frame_events": [
+        [
+          0,
+          "insertphone"
+        ]
+      ],
+      "z": 40,
+      "keys": [
+        [
+          90,
+          257,
+          498,
+          0.6612,
+          -6
+        ],
+        [
+          93,
+          276,
+          456,
+          0.76,
+          3,
+          "out"
+        ],
+        [
+          95,
+          266,
+          456,
+          0.76,
+          -2
+        ],
+        [
+          98,
+          270,
+          456,
+          0.76,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "cast_lower111",
+      "start": 111,
+      "end": 123,
+      "keys": [
+        [
+          111,
+          232,
+          785,
+          1.36,
+          -5
+        ],
+        [
+          115,
+          248,
+          824,
+          1.36,
+          0,
+          "in"
+        ],
+        [
+          118,
+          248,
+          819,
+          1.36,
+          -1
+        ],
+        [
+          122,
+          248,
+          822,
+          1.36,
+          0
+        ]
+      ],
+      "offset": [
+        -251.0,
+        -498
+      ],
+      "size": [
+        512,
+        511
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_lower"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_confusion123",
+      "start": 123,
+      "end": 151,
+      "keys": [
+        [
+          123,
+          257,
+          992,
+          1.91,
+          6
+        ],
+        [
+          137,
+          257,
+          992,
+          1.91,
+          -2
+        ],
+        [
+          148,
+          257,
+          992,
+          1.91,
+          -2
+        ]
+      ],
+      "offset": [
+        -220.5,
+        -415
+      ],
+      "size": [
+        512,
+        424
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_confusion"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_up151",
+      "start": 151,
+      "end": 180,
+      "keys": [
+        [
+          151,
+          250,
+          1182,
+          2.39,
+          2
+        ],
+        [
+          162,
+          250,
+          1182,
+          2.39,
+          -3
+        ]
+      ],
+      "offset": [
+        -221.5,
+        -408
+      ],
+      "size": [
+        418,
+        416
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_up"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_set180",
+      "start": 180,
+      "end": 195,
+      "keys": [
+        [
+          180,
+          411,
+          544,
+          0.44,
+          5
+        ],
+        [
+          189,
+          411,
+          544,
+          0.44,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -213.5,
+        -466
+      ],
+      "size": [
+        428,
+        478
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_set"
+        ]
+      ],
+      "z": 9
+    },
+    {
+      "id": "cast_dive195",
+      "start": 195,
+      "end": 240,
+      "keys": [
+        [
+          195,
+          404,
+          496,
+          0.37,
+          21
+        ],
+        [
+          201,
+          398,
+          432,
+          0.36,
+          5,
+          "out"
+        ],
+        [
+          207,
+          373,
+          468,
+          0.37,
+          -4,
+          "in"
+        ],
+        [
+          214,
+          336,
+          572,
+          0.37,
+          -6,
+          "in"
+        ],
+        [
+          218,
+          331,
+          565,
+          0.37,
+          -2,
+          "out"
+        ],
+        [
+          221,
+          330,
+          572,
+          0.37,
+          0
+        ]
+      ],
+      "offset": [
+        -311.5,
+        -392
+      ],
+      "size": [
+        652,
+        478
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_dive"
+        ]
+      ],
+      "z": 9
+    },
+    {
+      "id": "cast_play240",
+      "start": 240,
+      "end": 307,
+      "keys": [
+        [
+          240,
+          150,
+          735,
+          1.11,
+          -6
+        ],
+        [
+          249,
+          150,
+          735,
+          1.11,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -213.5,
+        -411
+      ],
+      "size": [
+        418,
+        418
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_play"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          84
+        ],
+        [
+          268,
+          84
+        ],
+        [
+          257,
+          149
+        ],
+        [
+          244,
+          166
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          226,
+          246
+        ],
+        [
+          418,
+          260
+        ],
+        [
+          418,
+          418
+        ],
+        [
+          0,
+          418
+        ]
+      ]
+    },
+    {
+      "id": "cast_dive240",
+      "start": 240,
+      "end": 294,
+      "keys": [
+        [
+          240,
+          360,
+          580,
+          0.34,
+          0
+        ],
+        [
+          263,
+          360,
+          580,
+          0.34,
+          0
+        ],
+        [
+          284,
+          360,
+          580,
+          0.34,
+          -4
+        ]
+      ],
+      "offset": [
+        -311.5,
+        -392
+      ],
+      "size": [
+        652,
+        478
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_dive"
+        ]
+      ],
+      "z": 8
+    },
+    {
+      "id": "cast_nod294",
+      "start": 294,
+      "end": 330,
+      "keys": [
+        [
+          294,
+          394,
+          575,
+          0.55,
+          5
+        ],
+        [
+          300,
+          394,
+          575,
+          0.535,
+          -4
+        ],
+        [
+          306,
+          394,
+          575,
+          0.56,
+          0
+        ]
+      ],
+      "offset": [
+        -225.0,
+        -455
+      ],
+      "size": [
+        456,
+        478
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_nod"
+        ]
+      ],
+      "z": 8
+    },
+    {
+      "id": "inserthat330",
+      "start": 330,
+      "end": 353,
+      "offset": [
+        -260,
+        -443
+      ],
+      "size": [
+        517,
+        887
+      ],
+      "frame_events": [
+        [
+          0,
+          "inserthat"
+        ]
+      ],
+      "z": 40,
+      "keys": [
+        [
+          330,
+          257,
+          508,
+          0.6786,
+          -6
+        ],
+        [
+          333,
+          276,
+          466,
+          0.78,
+          3,
+          "out"
+        ],
+        [
+          335,
+          266,
+          466,
+          0.78,
+          -2
+        ],
+        [
+          338,
+          270,
+          466,
+          0.78,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "cast_phone353",
+      "start": 353,
+      "end": 378,
+      "keys": [
+        [
+          353,
+          240,
+          1007,
+          1.79,
+          6
+        ],
+        [
+          362,
+          240,
+          1007,
+          1.79,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -205.5,
+        -498
+      ],
+      "size": [
+        512,
+        511
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_phone"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_portrait378",
+      "start": 378,
+      "end": 480,
+      "keys": [
+        [
+          378,
+          121,
+          399,
+          0.73,
+          0
+        ]
+      ],
+      "offset": [
+        -213.5,
+        -379
+      ],
+      "size": [
+        418,
+        418
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_portrait"
+        ]
+      ],
+      "z": 7
+    },
+    {
+      "id": "cast_up378",
+      "start": 378,
+      "end": 426,
+      "keys": [
+        [
+          378,
+          335,
+          799,
+          1.27,
+          -5
+        ],
+        [
+          398,
+          335,
+          799,
+          1.27,
+          -3
+        ],
+        [
+          410,
+          335,
+          799,
+          1.27,
+          4
+        ],
+        [
+          425,
+          335,
+          799,
+          1.27,
+          4
+        ]
+      ],
+      "offset": [
+        -221.5,
+        -408
+      ],
+      "size": [
+        418,
+        416
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_up"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_pocket426",
+      "start": 426,
+      "end": 449,
+      "keys": [
+        [
+          426,
+          327,
+          817,
+          1.08,
+          -3
+        ],
+        [
+          441,
+          327,
+          817,
+          1.08,
+          0
+        ]
+      ],
+      "offset": [
+        -265.5,
+        -576
+      ],
+      "size": [
+        512,
+        583
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_pocket"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_boots449",
+      "start": 449,
+      "end": 480,
+      "keys": [
+        [
+          449,
+          283,
+          827,
+          1.04,
+          -4
+        ],
+        [
+          460,
+          348,
+          818,
+          1.04,
+          2
+        ],
+        [
+          466,
+          399,
+          827,
+          1.04,
+          0
+        ],
+        [
+          479,
+          740,
+          822,
+          1.04,
+          3,
+          "in"
+        ]
+      ],
+      "offset": [
+        -305.0,
+        -605
+      ],
+      "size": [
+        627,
+        615
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_boots"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_run480",
+      "start": 480,
+      "end": 511,
+      "keys": [
+        [
+          480,
+          3,
+          670,
+          0.88,
+          -7
+        ],
+        [
+          487,
+          50,
+          645,
+          0.88,
+          0
+        ],
+        [
+          494,
+          88,
+          670,
+          0.88,
+          2
+        ],
+        [
+          502,
+          125,
+          642,
+          0.88,
+          -2
+        ],
+        [
+          510,
+          151,
+          670,
+          0.88,
+          1
+        ]
+      ],
+      "offset": [
+        -191.0,
+        -392
+      ],
+      "size": [
+        418,
+        416
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_run"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          267
+        ],
+        [
+          221,
+          230
+        ],
+        [
+          175,
+          253
+        ],
+        [
+          166,
+          300
+        ],
+        [
+          166,
+          416
+        ],
+        [
+          0,
+          416
+        ]
+      ]
+    },
+    {
+      "id": "cast_run480joint",
+      "start": 480,
+      "end": 511,
+      "keys": [
+        [
+          480,
+          -8.0,
+          -154,
+          1,
+          35
+        ],
+        [
+          487,
+          -8.0,
+          -154,
+          1,
+          -5
+        ],
+        [
+          494,
+          -8.0,
+          -154,
+          1,
+          39
+        ],
+        [
+          502,
+          -8.0,
+          -154,
+          1,
+          -7
+        ],
+        [
+          510,
+          -8.0,
+          -154,
+          1,
+          42
+        ]
+      ],
+      "offset": [
+        -183,
+        -238
+      ],
+      "size": [
+        418,
+        416
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_run"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_run480",
+      "mask": [
+        [
+          150,
+          230
+        ],
+        [
+          226,
+          236
+        ],
+        [
+          418,
+          277
+        ],
+        [
+          418,
+          416
+        ],
+        [
+          166,
+          416
+        ],
+        [
+          165,
+          284
+        ]
+      ]
+    },
+    {
+      "id": "cast_shoot511",
+      "start": 511,
+      "end": 540,
+      "keys": [
+        [
+          511,
+          96,
+          674,
+          0.85,
+          0
+        ]
+      ],
+      "offset": [
+        -112,
+        -387
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_shoot"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          110
+        ],
+        [
+          325,
+          167
+        ],
+        [
+          270,
+          186
+        ],
+        [
+          210,
+          196
+        ],
+        [
+          224,
+          250
+        ],
+        [
+          217,
+          273
+        ],
+        [
+          218,
+          405
+        ],
+        [
+          0,
+          405
+        ]
+      ]
+    },
+    {
+      "id": "cast_shoot511joint",
+      "start": 511,
+      "end": 540,
+      "keys": [
+        [
+          511,
+          84,
+          -164,
+          1,
+          65
+        ],
+        [
+          516,
+          84,
+          -164,
+          1,
+          43,
+          "in"
+        ],
+        [
+          520,
+          84,
+          -164,
+          1,
+          -6,
+          "out"
+        ],
+        [
+          539,
+          84,
+          -164,
+          1,
+          3
+        ]
+      ],
+      "offset": [
+        -196,
+        -223
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_shoot"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_shoot511",
+      "mask": [
+        [
+          158,
+          230
+        ],
+        [
+          207,
+          197
+        ],
+        [
+          270,
+          186
+        ],
+        [
+          325,
+          167
+        ],
+        [
+          418,
+          110
+        ],
+        [
+          418,
+          405
+        ],
+        [
+          218,
+          405
+        ],
+        [
+          213,
+          259
+        ],
+        [
+          162,
+          251
+        ]
+      ]
+    },
+    {
+      "id": "cast_shoot613",
+      "start": 613,
+      "end": 636,
+      "keys": [
+        [
+          613,
+          90,
+          677,
+          0.92,
+          0
+        ]
+      ],
+      "offset": [
+        -112,
+        -387
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_shoot"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          110
+        ],
+        [
+          325,
+          167
+        ],
+        [
+          270,
+          186
+        ],
+        [
+          210,
+          196
+        ],
+        [
+          224,
+          250
+        ],
+        [
+          217,
+          273
+        ],
+        [
+          218,
+          405
+        ],
+        [
+          0,
+          405
+        ]
+      ]
+    },
+    {
+      "id": "cast_shoot613joint",
+      "start": 613,
+      "end": 636,
+      "keys": [
+        [
+          613,
+          84,
+          -164,
+          1,
+          65
+        ],
+        [
+          618,
+          84,
+          -164,
+          1,
+          43,
+          "in"
+        ],
+        [
+          622,
+          84,
+          -164,
+          1,
+          -6,
+          "out"
+        ],
+        [
+          635,
+          84,
+          -164,
+          1,
+          3
+        ]
+      ],
+      "offset": [
+        -196,
+        -223
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_shoot"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_shoot613",
+      "mask": [
+        [
+          158,
+          230
+        ],
+        [
+          207,
+          197
+        ],
+        [
+          270,
+          186
+        ],
+        [
+          325,
+          167
+        ],
+        [
+          418,
+          110
+        ],
+        [
+          418,
+          405
+        ],
+        [
+          218,
+          405
+        ],
+        [
+          213,
+          259
+        ],
+        [
+          162,
+          251
+        ]
+      ]
+    },
+    {
+      "id": "cast_shoot1020",
+      "start": 1020,
+      "end": 1047,
+      "keys": [
+        [
+          1020,
+          105,
+          680,
+          0.85,
+          0
+        ]
+      ],
+      "offset": [
+        -112,
+        -387
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_shoot"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          110
+        ],
+        [
+          325,
+          167
+        ],
+        [
+          270,
+          186
+        ],
+        [
+          210,
+          196
+        ],
+        [
+          224,
+          250
+        ],
+        [
+          217,
+          273
+        ],
+        [
+          218,
+          405
+        ],
+        [
+          0,
+          405
+        ]
+      ]
+    },
+    {
+      "id": "cast_shoot1020joint",
+      "start": 1020,
+      "end": 1047,
+      "keys": [
+        [
+          1020,
+          84,
+          -164,
+          1,
+          65
+        ],
+        [
+          1025,
+          84,
+          -164,
+          1,
+          43,
+          "in"
+        ],
+        [
+          1029,
+          84,
+          -164,
+          1,
+          -6,
+          "out"
+        ],
+        [
+          1046,
+          84,
+          -164,
+          1,
+          3
+        ]
+      ],
+      "offset": [
+        -196,
+        -223
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_shoot"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_shoot1020",
+      "mask": [
+        [
+          158,
+          230
+        ],
+        [
+          207,
+          197
+        ],
+        [
+          270,
+          186
+        ],
+        [
+          325,
+          167
+        ],
+        [
+          418,
+          110
+        ],
+        [
+          418,
+          405
+        ],
+        [
+          218,
+          405
+        ],
+        [
+          213,
+          259
+        ],
+        [
+          162,
+          251
+        ]
+      ]
+    },
+    {
+      "id": "cast_spent600",
+      "start": 600,
+      "end": 613,
+      "keys": [
+        [
+          600,
+          180,
+          680,
+          0.94,
+          -6
+        ],
+        [
+          609,
+          180,
+          680,
+          0.94,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -197.0,
+        -389
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_spent"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_spent636",
+      "start": 636,
+      "end": 660,
+      "keys": [
+        [
+          636,
+          190,
+          741,
+          1.29,
+          9
+        ],
+        [
+          645,
+          190,
+          741,
+          1.29,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -197.0,
+        -389
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_spent"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_roll180",
+      "start": 180,
+      "end": 240,
+      "keys": [
+        [
+          180,
+          146,
+          657,
+          0.91,
+          3
+        ],
+        [
+          189,
+          146,
+          657,
+          0.91,
+          0
+        ],
+        [
+          195,
+          146,
+          657,
+          0.91,
+          -2
+        ],
+        [
+          239,
+          146,
+          657,
+          0.91,
+          0
+        ]
+      ],
+      "offset": [
+        -198,
+        -409
+      ],
+      "size": [
+        418,
+        418
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_roll"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_roll307",
+      "start": 307,
+      "end": 330,
+      "keys": [
+        [
+          307,
+          145,
+          687,
+          0.95,
+          3
+        ],
+        [
+          317,
+          145,
+          687,
+          0.95,
+          0
+        ],
+        [
+          323,
+          145,
+          687,
+          0.95,
+          -2
+        ],
+        [
+          329,
+          145,
+          687,
+          0.95,
+          0
+        ]
+      ],
+      "offset": [
+        -198,
+        -409
+      ],
+      "size": [
+        418,
+        418
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_roll"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_tap562",
+      "start": 562,
+      "end": 600,
+      "keys": [
+        [
+          562,
+          172,
+          673,
+          0.91,
+          0
+        ],
+        [
+          568,
+          172,
+          673,
+          0.91,
+          -2
+        ],
+        [
+          599,
+          172,
+          673,
+          0.91,
+          0
+        ]
+      ],
+      "offset": [
+        -184,
+        -411
+      ],
+      "size": [
+        418,
+        420
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_tap"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          269
+        ],
+        [
+          285,
+          283
+        ],
+        [
+          256,
+          310
+        ],
+        [
+          218,
+          420
+        ],
+        [
+          0,
+          420
+        ]
+      ]
+    },
+    {
+      "id": "cast_heel680",
+      "start": 680,
+      "end": 720,
+      "keys": [
+        [
+          680,
+          158,
+          675,
+          0.94,
+          0
+        ],
+        [
+          686,
+          158,
+          675,
+          0.94,
+          -2
+        ],
+        [
+          719,
+          158,
+          675,
+          0.94,
+          0
+        ]
+      ],
+      "offset": [
+        -165,
+        -410
+      ],
+      "size": [
+        418,
+        420
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_heel"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          273
+        ],
+        [
+          208,
+          284
+        ],
+        [
+          208,
+          316
+        ],
+        [
+          202,
+          333
+        ],
+        [
+          202,
+          420
+        ],
+        [
+          0,
+          420
+        ]
+      ]
+    },
+    {
+      "id": "cast_seatedkick984",
+      "start": 984,
+      "end": 1020,
+      "keys": [
+        [
+          984,
+          161,
+          434,
+          1.03,
+          0
+        ],
+        [
+          990,
+          161,
+          434,
+          1.03,
+          -2
+        ],
+        [
+          1019,
+          161,
+          434,
+          1.03,
+          0
+        ]
+      ],
+      "offset": [
+        -174,
+        -280
+      ],
+      "size": [
+        418,
+        416
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_seatedkick"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          250
+        ],
+        [
+          232,
+          250
+        ],
+        [
+          222,
+          282
+        ],
+        [
+          216,
+          416
+        ],
+        [
+          0,
+          416
+        ]
+      ]
+    },
+    {
+      "id": "cast_sip540",
+      "start": 540,
+      "end": 562,
+      "keys": [
+        [
+          540,
+          173,
+          673,
+          0.91,
+          -3
+        ],
+        [
+          549,
+          173,
+          673,
+          0.91,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -188.0,
+        -411
+      ],
+      "size": [
+        418,
+        418
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_sip"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_set540",
+      "start": 540,
+      "end": 562,
+      "keys": [
+        [
+          540,
+          420,
+          546,
+          0.43,
+          1
+        ],
+        [
+          549,
+          420,
+          546,
+          0.43,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -213.5,
+        -466
+      ],
+      "size": [
+        428,
+        478
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_set"
+        ]
+      ],
+      "z": 8
+    },
+    {
+      "id": "cast_dive562",
+      "start": 562,
+      "end": 600,
+      "keys": [
+        [
+          562,
+          404,
+          496,
+          0.37,
+          21
+        ],
+        [
+          568,
+          398,
+          432,
+          0.36,
+          5,
+          "out"
+        ],
+        [
+          574,
+          373,
+          468,
+          0.37,
+          -4,
+          "in"
+        ],
+        [
+          581,
+          336,
+          563,
+          0.37,
+          -6,
+          "in"
+        ],
+        [
+          585,
+          331,
+          556,
+          0.37,
+          -2,
+          "out"
+        ],
+        [
+          588,
+          330,
+          563,
+          0.37,
+          0
+        ]
+      ],
+      "offset": [
+        -311.5,
+        -392
+      ],
+      "size": [
+        652,
+        478
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_dive"
+        ]
+      ],
+      "z": 9
+    },
+    {
+      "id": "cast_sip660",
+      "start": 660,
+      "end": 680,
+      "keys": [
+        [
+          660,
+          155,
+          675,
+          0.94,
+          2
+        ],
+        [
+          669,
+          155,
+          675,
+          0.94,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -188.0,
+        -411
+      ],
+      "size": [
+        418,
+        418
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_sip"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_kneel660",
+      "start": 660,
+      "end": 720,
+      "keys": [
+        [
+          660,
+          350,
+          560,
+          0.5,
+          -6
+        ],
+        [
+          669,
+          350,
+          560,
+          0.5,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -247.0,
+        -524
+      ],
+      "size": [
+        428,
+        546
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_kneel"
+        ]
+      ],
+      "z": 8
+    },
+    {
+      "id": "cast_sip720",
+      "start": 720,
+      "end": 792,
+      "keys": [
+        [
+          720,
+          103,
+          720,
+          0.87,
+          0
+        ],
+        [
+          729,
+          103,
+          720,
+          0.87,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -188.0,
+        -411
+      ],
+      "size": [
+        418,
+        418
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_sip"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_watch792",
+      "start": 792,
+      "end": 810,
+      "keys": [
+        [
+          792,
+          111,
+          720,
+          0.56,
+          -4
+        ],
+        [
+          801,
+          111,
+          720,
+          0.56,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -323.0,
+        -631
+      ],
+      "size": [
+        627,
+        639
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_watch"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_first720",
+      "start": 720,
+      "end": 743,
+      "keys": [
+        [
+          720,
+          328,
+          581,
+          0.69,
+          -4
+        ],
+        [
+          729,
+          328,
+          581,
+          0.69,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -270.5,
+        -519
+      ],
+      "size": [
+        512,
+        529
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_first"
+        ]
+      ],
+      "z": 10
+    },
+    {
+      "id": "cast_peel746",
+      "start": 743,
+      "end": 758,
+      "keys": [
+        [
+          746,
+          328,
+          581,
+          0.69,
+          -4
+        ],
+        [
+          755,
+          328,
+          581,
+          0.69,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -332.5,
+        -526
+      ],
+      "size": [
+        652,
+        546
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_peel"
+        ]
+      ],
+      "z": 10
+    },
+    {
+      "id": "cast_drop758",
+      "start": 758,
+      "end": 776,
+      "keys": [
+        [
+          758,
+          328,
+          581,
+          0.69,
+          -4
+        ],
+        [
+          767,
+          328,
+          581,
+          0.69,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -240.5,
+        -523
+      ],
+      "size": [
+        512,
+        529
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_drop"
+        ]
+      ],
+      "z": 10,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          512,
+          0
+        ],
+        [
+          512,
+          529
+        ],
+        [
+          190,
+          529
+        ],
+        [
+          190,
+          443
+        ],
+        [
+          207,
+          381
+        ],
+        [
+          0,
+          375
+        ]
+      ]
+    },
+    {
+      "id": "cast_walk776",
+      "start": 776,
+      "end": 810,
+      "keys": [
+        [
+          776,
+          346,
+          583,
+          0.69,
+          1
+        ],
+        [
+          786,
+          407,
+          575,
+          0.69,
+          0
+        ],
+        [
+          793,
+          464,
+          583,
+          0.69,
+          1
+        ],
+        [
+          801,
+          537,
+          576,
+          0.69,
+          2
+        ],
+        [
+          809,
+          622,
+          583,
+          0.69,
+          1
+        ]
+      ],
+      "offset": [
+        -190.5,
+        -526
+      ],
+      "size": [
+        456,
+        546
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_walk"
+        ]
+      ],
+      "z": 10,
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          456,
+          0
+        ],
+        [
+          456,
+          304
+        ],
+        [
+          240,
+          304
+        ],
+        [
+          196,
+          333
+        ],
+        [
+          197,
+          385
+        ],
+        [
+          195,
+          546
+        ],
+        [
+          0,
+          546
+        ]
+      ]
+    },
+    {
+      "id": "cast_spent810",
+      "start": 810,
+      "end": 817,
+      "keys": [
+        [
+          810,
+          257,
+          1005,
+          2.0,
+          0
+        ],
+        [
+          816,
+          257,
+          1005,
+          2.0,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -197.0,
+        -389
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_spent"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_call817",
+      "start": 817,
+      "end": 900,
+      "keys": [
+        [
+          817,
+          255,
+          1057,
+          2.02,
+          5
+        ],
+        [
+          826,
+          255,
+          1057,
+          2.02,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -161.5,
+        -389
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_call"
+        ]
+      ],
+      "z": 12,
+      "mask": [
+        [
+          0,
+          93
+        ],
+        [
+          184,
+          109
+        ],
+        [
+          192,
+          129
+        ],
+        [
+          213,
+          116
+        ],
+        [
+          222,
+          124
+        ],
+        [
+          418,
+          138
+        ],
+        [
+          418,
+          405
+        ],
+        [
+          0,
+          405
+        ]
+      ]
+    },
+    {
+      "id": "cast_reply900",
+      "start": 900,
+      "end": 975,
+      "keys": [
+        [
+          900,
+          234,
+          654,
+          1.14,
+          -4
+        ],
+        [
+          916,
+          234,
+          654,
+          1.14,
+          0
+        ],
+        [
+          938,
+          234,
+          654,
+          1.14,
+          2
+        ],
+        [
+          958,
+          234,
+          654,
+          1.14,
+          0
+        ]
+      ],
+      "offset": [
+        -268,
+        -417
+      ],
+      "size": [
+        627,
+        639
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_reply"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_seat975",
+      "start": 975,
+      "end": 984,
+      "keys": [
+        [
+          975,
+          161,
+          434,
+          1.03,
+          0
+        ]
+      ],
+      "offset": [
+        -205,
+        -281
+      ],
+      "size": [
+        418,
+        416
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_seat"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_inhale1047",
+      "start": 1047,
+      "end": 1065,
+      "keys": [
+        [
+          1047,
+          260,
+          830,
+          1.43,
+          -2
+        ],
+        [
+          1064,
+          260,
+          830,
+          1.5587,
+          0
+        ]
+      ],
+      "offset": [
+        -220.0,
+        -417
+      ],
+      "size": [
+        418,
+        433
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_inhale"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "insertsix1065",
+      "start": 1065,
+      "end": 1095,
+      "offset": [
+        -259,
+        -443
+      ],
+      "size": [
+        627,
+        887
+      ],
+      "frame_events": [
+        [
+          0,
+          "insertsix"
+        ]
+      ],
+      "z": 40,
+      "keys": [
+        [
+          1065,
+          257,
+          508,
+          0.6786,
+          -6
+        ],
+        [
+          1068,
+          276,
+          466,
+          0.78,
+          3,
+          "out"
+        ],
+        [
+          1070,
+          266,
+          466,
+          0.78,
+          -2
+        ],
+        [
+          1073,
+          270,
+          466,
+          0.78,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "cast_inhale1095",
+      "start": 1095,
+      "end": 1103,
+      "keys": [
+        [
+          1095,
+          265,
+          1192,
+          2.52,
+          0
+        ],
+        [
+          1102,
+          265,
+          1209,
+          2.4948,
+          0
+        ]
+      ],
+      "offset": [
+        -220.0,
+        -417
+      ],
+      "size": [
+        418,
+        433
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_inhale"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_deadpan1103",
+      "start": 1103,
+      "end": 1164,
+      "keys": [
+        [
+          1103,
+          250,
+          1182,
+          2.5,
+          2
+        ],
+        [
+          1116,
+          250,
+          1182,
+          2.5,
+          0
+        ]
+      ],
+      "offset": [
+        -190.5,
+        -418
+      ],
+      "size": [
+        418,
+        433
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_deadpan"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_pickup1164",
+      "start": 1164,
+      "end": 1186,
+      "keys": [
+        [
+          1164,
+          236,
+          827,
+          1.04,
+          6
+        ],
+        [
+          1173,
+          236,
+          827,
+          1.04,
+          0,
+          "settle"
+        ]
+      ],
+      "offset": [
+        -278.0,
+        -590
+      ],
+      "size": [
+        627,
+        615
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_pickup"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "cast_carry1186",
+      "start": 1186,
+      "end": 1200,
+      "keys": [
+        [
+          1186,
+          248,
+          834,
+          1.46,
+          -3
+        ],
+        [
+          1193,
+          290,
+          822,
+          1.46,
+          1
+        ],
+        [
+          1199,
+          333,
+          834,
+          1.46,
+          0
+        ]
+      ],
+      "offset": [
+        -182.0,
+        -419
+      ],
+      "size": [
+        418,
+        433
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_carry"
+        ]
+      ],
+      "z": 12
+    },
+    {
+      "id": "floor",
+      "start": 0,
+      "end": 80,
+      "z": 1,
+      "keys": [
+        [
+          0,
+          268,
+          841,
+          0.87,
+          0
+        ],
+        [
+          44,
+          268,
+          841,
+          1,
+          0
+        ],
+        [
+          53,
+          268,
+          841,
+          0.6,
+          0
+        ],
+        [
+          61,
+          268,
+          841,
+          1.19,
+          0
+        ],
+        [
+          69,
+          268,
+          841,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf180",
+      "start": 180,
+      "end": 240,
+      "z": 1,
+      "keys": [
+        [
+          180,
+          149,
+          655,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf240",
+      "start": 240,
+      "end": 330,
+      "z": 1,
+      "keys": [
+        [
+          240,
+          151,
+          722,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf480",
+      "start": 480,
+      "end": 540,
+      "z": 1,
+      "keys": [
+        [
+          480,
+          128,
+          675,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf540",
+      "start": 540,
+      "end": 600,
+      "z": 1,
+      "keys": [
+        [
+          540,
+          180,
+          674,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf600",
+      "start": 600,
+      "end": 636,
+      "z": 1,
+      "keys": [
+        [
+          600,
+          137,
+          678,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf636",
+      "start": 636,
+      "end": 660,
+      "z": 1,
+      "keys": [
+        [
+          636,
+          197,
+          741,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf660",
+      "start": 660,
+      "end": 720,
+      "z": 1,
+      "keys": [
+        [
+          660,
+          158,
+          675,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf720",
+      "start": 720,
+      "end": 810,
+      "z": 1,
+      "keys": [
+        [
+          720,
+          104,
+          719,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf1020",
+      "start": 1020,
+      "end": 1047,
+      "z": 1,
+      "keys": [
+        [
+          1020,
+          110,
+          680,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf1047",
+      "start": 1047,
+      "end": 1065,
+      "z": 1,
+      "keys": [
+        [
+          1047,
+          259,
+          830,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "turf1164",
+      "start": 1164,
+      "end": 1186,
+      "z": 1,
+      "keys": [
+        [
+          1164,
+          243,
+          827,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "cast_lift0joint",
+      "start": 0,
+      "end": 36,
+      "keys": [
+        [
+          0,
+          2.0,
+          -177,
+          1,
+          -7
+        ],
+        [
+          16,
+          2.0,
+          -177,
+          1,
+          3,
+          "out"
+        ],
+        [
+          20,
+          2.0,
+          -177,
+          1,
+          -1
+        ],
+        [
+          30,
+          2.0,
+          -177,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -265,
+        -290
+      ],
+      "size": [
+        512,
+        479
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_lift"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_lift0",
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          512,
+          0
+        ],
+        [
+          512,
+          274
+        ],
+        [
+          307,
+          274
+        ],
+        [
+          304,
+          288
+        ],
+        [
+          224,
+          288
+        ],
+        [
+          219,
+          276
+        ],
+        [
+          0,
+          276
+        ]
+      ]
+    },
+    {
+      "id": "cast_play240joint",
+      "start": 240,
+      "end": 307,
+      "keys": [
+        [
+          240,
+          31.5,
+          -221,
+          1,
+          19
+        ],
+        [
+          256,
+          31.5,
+          -221,
+          1,
+          -7
+        ],
+        [
+          277,
+          31.5,
+          -221,
+          1,
+          0
+        ],
+        [
+          295,
+          31.5,
+          -221,
+          1,
+          0
+        ],
+        [
+          305,
+          31.5,
+          -221,
+          1,
+          11
+        ]
+      ],
+      "offset": [
+        -245,
+        -190
+      ],
+      "size": [
+        418,
+        418
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_play"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_play240",
+      "mask": [
+        [
+          225,
+          197
+        ],
+        [
+          244,
+          160
+        ],
+        [
+          257,
+          149
+        ],
+        [
+          268,
+          84
+        ],
+        [
+          418,
+          84
+        ],
+        [
+          418,
+          260
+        ],
+        [
+          226,
+          246
+        ]
+      ]
+    },
+    {
+      "id": "cast_walk776joint",
+      "start": 776,
+      "end": 810,
+      "keys": [
+        [
+          776,
+          9.5,
+          -188,
+          1,
+          24
+        ],
+        [
+          786,
+          9.5,
+          -188,
+          1,
+          0
+        ],
+        [
+          795,
+          9.5,
+          -188,
+          1,
+          28
+        ],
+        [
+          804,
+          9.5,
+          -188,
+          1,
+          0
+        ]
+      ],
+      "offset": [
+        -200,
+        -338
+      ],
+      "size": [
+        456,
+        546
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_walk"
+        ]
+      ],
+      "z": 11,
+      "parent": "cast_walk776",
+      "mask": [
+        [
+          186,
+          330
+        ],
+        [
+          245,
+          304
+        ],
+        [
+          456,
+          304
+        ],
+        [
+          456,
+          546
+        ],
+        [
+          199,
+          546
+        ],
+        [
+          196,
+          396
+        ],
+        [
+          186,
+          380
+        ]
+      ]
+    },
+    {
+      "id": "cast_call817joint",
+      "start": 817,
+      "end": 900,
+      "keys": [
+        [
+          817,
+          31.5,
+          -266,
+          1,
+          5
+        ],
+        [
+          826,
+          31.5,
+          -266,
+          1,
+          -3
+        ],
+        [
+          837,
+          31.5,
+          -266,
+          1,
+          2
+        ],
+        [
+          851,
+          31.5,
+          -266,
+          1,
+          -3
+        ],
+        [
+          861,
+          31.5,
+          -266,
+          1,
+          0
+        ],
+        [
+          871,
+          31.5,
+          -266,
+          1,
+          -3
+        ],
+        [
+          883,
+          31.5,
+          -266,
+          1,
+          1
+        ]
+      ],
+      "offset": [
+        -193,
+        -123
+      ],
+      "size": [
+        418,
+        405
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_call"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_call817",
+      "mask": [
+        [
+          0,
+          0
+        ],
+        [
+          418,
+          0
+        ],
+        [
+          418,
+          138
+        ],
+        [
+          224,
+          131
+        ],
+        [
+          214,
+          124
+        ],
+        [
+          189,
+          139
+        ],
+        [
+          182,
+          113
+        ],
+        [
+          0,
+          93
+        ]
+      ]
+    },
+    {
+      "id": "cast_tap562joint",
+      "start": 562,
+      "end": 600,
+      "keys": [
+        [
+          562,
+          92,
+          -116,
+          1,
+          0
+        ],
+        [
+          568,
+          92,
+          -116,
+          1,
+          -9
+        ],
+        [
+          588,
+          92,
+          -116,
+          1,
+          13
+        ]
+      ],
+      "offset": [
+        -276,
+        -295
+      ],
+      "size": [
+        418,
+        420
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_tap"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_tap562",
+      "mask": [
+        [
+          251,
+          303
+        ],
+        [
+          285,
+          283
+        ],
+        [
+          418,
+          269
+        ],
+        [
+          418,
+          420
+        ],
+        [
+          221,
+          420
+        ]
+      ]
+    },
+    {
+      "id": "cast_heel680joint",
+      "start": 680,
+      "end": 720,
+      "keys": [
+        [
+          680,
+          37,
+          -108,
+          1,
+          0
+        ],
+        [
+          686,
+          37,
+          -108,
+          1,
+          -11
+        ],
+        [
+          705,
+          37,
+          -108,
+          1,
+          5
+        ]
+      ],
+      "offset": [
+        -202,
+        -302
+      ],
+      "size": [
+        418,
+        420
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_heel"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_heel680",
+      "mask": [
+        [
+          194,
+          290
+        ],
+        [
+          418,
+          273
+        ],
+        [
+          418,
+          420
+        ],
+        [
+          204,
+          420
+        ],
+        [
+          204,
+          330
+        ]
+      ]
+    },
+    {
+      "id": "cast_seatedkick984joint",
+      "start": 984,
+      "end": 1020,
+      "keys": [
+        [
+          984,
+          58,
+          -2,
+          1,
+          0
+        ],
+        [
+          989,
+          58,
+          -2,
+          1,
+          -9
+        ],
+        [
+          1003,
+          58,
+          -2,
+          1,
+          15
+        ]
+      ],
+      "offset": [
+        -232,
+        -278
+      ],
+      "size": [
+        418,
+        416
+      ],
+      "frame_events": [
+        [
+          0,
+          "cast_seatedkick"
+        ]
+      ],
+      "z": 13,
+      "parent": "cast_seatedkick984",
+      "mask": [
+        [
+          212,
+          269
+        ],
+        [
+          234,
+          250
+        ],
+        [
+          418,
+          250
+        ],
+        [
+          418,
+          416
+        ],
+        [
+          213,
+          416
+        ]
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "net180",
+      "start": 210,
+      "end": 211,
+      "a": [
+        "football180",
+        "center"
+      ],
+      "b": [
+        "practice_goal180",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net480",
+      "start": 525,
+      "end": 526,
+      "a": [
+        "football480",
+        "center"
+      ],
+      "b": [
+        "practice_goal480",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net540",
+      "start": 579,
+      "end": 580,
+      "a": [
+        "football540",
+        "center"
+      ],
+      "b": [
+        "practice_goal540",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net600",
+      "start": 627,
+      "end": 628,
+      "a": [
+        "football600",
+        "center"
+      ],
+      "b": [
+        "practice_goal600",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net660",
+      "start": 698,
+      "end": 699,
+      "a": [
+        "football660",
+        "center"
+      ],
+      "b": [
+        "practice_goal660",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net975",
+      "start": 1001,
+      "end": 1002,
+      "a": [
+        "football975",
+        "center"
+      ],
+      "b": [
+        "practice_goal975",
+        "target"
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "net1020",
+      "start": 1033,
+      "end": 1034,
+      "a": [
+        "football1020",
+        "center"
+      ],
+      "b": [
+        "practice_goal1020",
+        "target"
+      ],
+      "tolerance": 0.1
+    }
+  ],
+  "audio": [],
+  "effects": [],
+  "performance": [],
+  "captions": [
+    {
+      "start": 0,
+      "end": 33,
+      "text": "PARODY",
+      "y": 90
+    },
+    {
+      "start": 47,
+      "end": 80,
+      "text": "SIUUU!",
+      "y": 641
+    },
+    {
+      "start": 254,
+      "end": 295,
+      "text": "That counts too, right?",
+      "y": 96
+    },
+    {
+      "start": 814,
+      "end": 882,
+      "text": "Pelé! You’re supposed",
+      "y": 96
+    },
+    {
+      "start": 814,
+      "end": 882,
+      "text": "to be retired!",
+      "y": 140
+    },
+    {
+      "start": 908,
+      "end": 969,
+      "text": "Retired from Earth,",
+      "y": 96
+    },
+    {
+      "start": 908,
+      "end": 969,
+      "text": "my friend.",
+      "y": 140
+    }
+  ],
+  "acting_beats": [
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 0,
+      "delay": 0,
+      "transition": 18,
+      "hold": 18,
+      "trigger": "both handles stop at gap, eyes to lens",
+      "knowledge": "One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up.",
+      "intent": "One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up.",
+      "previous": "entry",
+      "state": "lift",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up.",
+      "reason": "both handles stop at gap, eyes to lens",
+      "gaze": "R centre, gaze up right",
+      "head": "R:lift",
+      "body": "both handles stop at gap, eyes to lens",
+      "drawing": "lift",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 36,
+      "delay": 0,
+      "transition": 25,
+      "hold": 29,
+      "trigger": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+      "knowledge": "Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell.",
+      "intent": "Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell.",
+      "previous": "lift",
+      "state": "hero",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell.",
+      "reason": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+      "gaze": "R centre, gaze up right",
+      "head": "R:dip jump siuuu hero",
+      "body": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+      "drawing": "hero",
+      "intensity": "exaggerated"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 90,
+      "delay": 0,
+      "transition": 16,
+      "hold": 74,
+      "trigger": "buzz freezes wrists, set base flat then release, phone to sky",
+      "knowledge": "BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there.",
+      "intent": "BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there.",
+      "previous": "hero",
+      "state": "up",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there.",
+      "reason": "buzz freezes wrists, set base flat then release, phone to sky",
+      "gaze": "R centre, gaze up right",
+      "head": "R:lower confusion up",
+      "body": "buzz freezes wrists, set base flat then release, phone to sky",
+      "drawing": "up",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Pelé",
+      "trigger_frame": 180,
+      "delay": 0,
+      "transition": 45,
+      "hold": 15,
+      "trigger": "inside boot nudges right, glove misses low, turn 1 to 2",
+      "knowledge": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+      "intent": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+      "previous": "entry",
+      "state": "roll",
+      "personality": "playful",
+      "relationship": "rivalry for goals",
+      "significance": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+      "reason": "inside boot nudges right, glove misses low, turn 1 to 2",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:roll G:set dive",
+      "body": "inside boot nudges right, glove misses low, turn 1 to 2",
+      "drawing": "roll",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Angel goalkeeper",
+      "trigger_frame": 180,
+      "delay": 5,
+      "transition": 40,
+      "hold": 15,
+      "trigger": "inside boot nudges right, glove misses low, turn 1 to 2",
+      "knowledge": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+      "intent": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+      "previous": "entry",
+      "state": "dive",
+      "personality": "duty giving way to fatigue",
+      "relationship": "rivalry for goals",
+      "significance": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+      "reason": "inside boot nudges right, glove misses low, turn 1 to 2",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:roll G:set dive",
+      "body": "inside boot nudges right, glove misses low, turn 1 to 2",
+      "drawing": "dive",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Pelé",
+      "trigger_frame": 240,
+      "delay": 0,
+      "transition": 60,
+      "hold": 30,
+      "trigger": "smile at keeper, chin dips to line, second pass exits right",
+      "knowledge": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+      "intent": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+      "previous": "roll",
+      "state": "roll",
+      "personality": "playful",
+      "relationship": "rivalry for goals",
+      "significance": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+      "reason": "smile at keeper, chin dips to line, second pass exits right",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:play roll G:dive nod",
+      "body": "smile at keeper, chin dips to line, second pass exits right",
+      "drawing": "roll",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Angel goalkeeper",
+      "trigger_frame": 240,
+      "delay": 5,
+      "transition": 55,
+      "hold": 30,
+      "trigger": "smile at keeper, chin dips to line, second pass exits right",
+      "knowledge": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+      "intent": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+      "previous": "dive",
+      "state": "nod",
+      "personality": "duty giving way to fatigue",
+      "relationship": "rivalry for goals",
+      "significance": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+      "reason": "smile at keeper, chin dips to line, second pass exits right",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:play roll G:dive nod",
+      "body": "smile at keeper, chin dips to line, second pass exits right",
+      "drawing": "nod",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 330,
+      "delay": 0,
+      "transition": 22,
+      "hold": 26,
+      "trigger": "thumb arrests below 23 DEC 2026 on hat trick alert",
+      "knowledge": "Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date.",
+      "intent": "Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date.",
+      "previous": "up",
+      "state": "phone",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date.",
+      "reason": "thumb arrests below 23 DEC 2026 on hat trick alert",
+      "gaze": "R centre, gaze up right",
+      "head": "R:phone",
+      "body": "thumb arrests below 23 DEC 2026 on hat trick alert",
+      "drawing": "phone",
+      "intensity": "subtle"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 378,
+      "delay": 0,
+      "transition": 44,
+      "hold": 58,
+      "trigger": "portrait to ceiling, pocket then hook laces and exit right",
+      "knowledge": "He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out.",
+      "intent": "He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out.",
+      "previous": "phone",
+      "state": "boots",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out.",
+      "reason": "portrait to ceiling, pocket then hook laces and exit right",
+      "gaze": "R centre, gaze up right",
+      "head": "R:up pocket boots",
+      "body": "portrait to ceiling, pocket then hook laces and exit right",
+      "drawing": "boots",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 480,
+      "delay": 0,
+      "transition": 45,
+      "hold": 15,
+      "trigger": "left plant, right instep drives through centre, net bows",
+      "knowledge": "Training cones. Ronaldo runs hard and drives a ball into the practice net.",
+      "intent": "Training cones. Ronaldo runs hard and drives a ball into the practice net.",
+      "previous": "boots",
+      "state": "shoot",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "Training cones. Ronaldo runs hard and drives a ball into the practice net.",
+      "reason": "left plant, right instep drives through centre, net bows",
+      "gaze": "R centre, gaze up right",
+      "head": "R:run shoot",
+      "body": "left plant, right instep drives through centre, net bows",
+      "drawing": "shoot",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Pelé",
+      "trigger_frame": 540,
+      "delay": 0,
+      "transition": 46,
+      "hold": 14,
+      "trigger": "straw stays at lip as open boot redirects right, gloves extend, four",
+      "knowledge": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+      "intent": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+      "previous": "roll",
+      "state": "tap",
+      "personality": "playful",
+      "relationship": "rivalry for goals",
+      "significance": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+      "reason": "straw stays at lip as open boot redirects right, gloves extend, four",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:sip tap G:dive",
+      "body": "straw stays at lip as open boot redirects right, gloves extend, four",
+      "drawing": "tap",
+      "intensity": "exaggerated"
+    },
+    {
+      "character": "Angel goalkeeper",
+      "trigger_frame": 540,
+      "delay": 5,
+      "transition": 41,
+      "hold": 14,
+      "trigger": "straw stays at lip as open boot redirects right, gloves extend, four",
+      "knowledge": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+      "intent": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+      "previous": "nod",
+      "state": "dive",
+      "personality": "duty giving way to fatigue",
+      "relationship": "rivalry for goals",
+      "significance": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+      "reason": "straw stays at lip as open boot redirects right, gloves extend, four",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:sip tap G:dive",
+      "body": "straw stays at lip as open boot redirects right, gloves extend, four",
+      "drawing": "dive",
+      "intensity": "exaggerated"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 600,
+      "delay": 0,
+      "transition": 45,
+      "hold": 15,
+      "trigger": "weight over planted foot, second strike then hands on knees",
+      "knowledge": "A soaked Ronaldo drags himself upright and hammers another. He folds over his knees.",
+      "intent": "A soaked Ronaldo drags himself upright and hammers another. He folds over his knees.",
+      "previous": "shoot",
+      "state": "spent",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "A soaked Ronaldo drags himself upright and hammers another. He folds over his knees.",
+      "reason": "weight over planted foot, second strike then hands on knees",
+      "gaze": "R centre, gaze up right",
+      "head": "R:shoot spent",
+      "body": "weight over planted foot, second strike then hands on knees",
+      "drawing": "spent",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Pelé",
+      "trigger_frame": 660,
+      "delay": 0,
+      "transition": 45,
+      "hold": 15,
+      "trigger": "heel flick right, keeper down, five with straw still",
+      "knowledge": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+      "intent": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+      "previous": "tap",
+      "state": "heel",
+      "personality": "playful",
+      "relationship": "rivalry for goals",
+      "significance": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+      "reason": "heel flick right, keeper down, five with straw still",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:heel G:kneel",
+      "body": "heel flick right, keeper down, five with straw still",
+      "drawing": "heel",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Angel goalkeeper",
+      "trigger_frame": 660,
+      "delay": 5,
+      "transition": 40,
+      "hold": 15,
+      "trigger": "heel flick right, keeper down, five with straw still",
+      "knowledge": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+      "intent": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+      "previous": "dive",
+      "state": "kneel",
+      "personality": "duty giving way to fatigue",
+      "relationship": "rivalry for goals",
+      "significance": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+      "reason": "heel flick right, keeper down, five with straw still",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:heel G:kneel",
+      "body": "heel flick right, keeper down, five with straw still",
+      "drawing": "kneel",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Angel goalkeeper",
+      "trigger_frame": 720,
+      "delay": 0,
+      "transition": 72,
+      "hold": 18,
+      "trigger": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "knowledge": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+      "intent": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+      "previous": "kneel",
+      "state": "walk",
+      "personality": "duty giving way to fatigue",
+      "relationship": "rivalry for goals",
+      "significance": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+      "reason": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "G:first peel drop walk P:sip watch",
+      "body": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "drawing": "walk",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Pelé",
+      "trigger_frame": 720,
+      "delay": 72,
+      "transition": 0,
+      "hold": 18,
+      "trigger": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "knowledge": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+      "intent": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+      "previous": "heel",
+      "state": "watch",
+      "personality": "playful",
+      "relationship": "rivalry for goals",
+      "significance": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+      "reason": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "G:first peel drop walk P:sip watch",
+      "body": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "drawing": "watch",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 810,
+      "delay": 0,
+      "transition": 8,
+      "hold": 82,
+      "trigger": "raise chin to clouds while knees support hands, hold last 15",
+      "knowledge": "Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty.",
+      "intent": "Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty.",
+      "previous": "spent",
+      "state": "call",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty.",
+      "reason": "raise chin to clouds while knees support hands, hold last 15",
+      "gaze": "R centre, gaze up right",
+      "head": "R:call",
+      "body": "raise chin to clouds while knees support hands, hold last 15",
+      "drawing": "call",
+      "intensity": "exaggerated"
+    },
+    {
+      "character": "Pelé",
+      "trigger_frame": 900,
+      "delay": 0,
+      "transition": 16,
+      "hold": 59,
+      "trigger": "look down left, corner curls up, cloud supports thighs",
+      "knowledge": "On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**",
+      "intent": "On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**",
+      "previous": "watch",
+      "state": "seat",
+      "personality": "playful",
+      "relationship": "rivalry for goals",
+      "significance": "On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**",
+      "reason": "look down left, corner curls up, cloud supports thighs",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:reply seat",
+      "body": "look down left, corner curls up, cloud supports thighs",
+      "drawing": "seat",
+      "intensity": "subtle"
+    },
+    {
+      "character": "Pelé",
+      "trigger_frame": 975,
+      "delay": 0,
+      "transition": 34,
+      "hold": 11,
+      "trigger": "knee hinge sends ball off lip, six after line",
+      "knowledge": "Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six.",
+      "intent": "Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six.",
+      "previous": "seat",
+      "state": "seatedkick",
+      "personality": "playful",
+      "relationship": "rivalry for goals",
+      "significance": "Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six.",
+      "reason": "knee hinge sends ball off lip, six after line",
+      "gaze": "P left looking right or down to Earth, G right facing left",
+      "head": "P:seatedkick",
+      "body": "knee hinge sends ball off lip, six after line",
+      "drawing": "seatedkick",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 1020,
+      "delay": 0,
+      "transition": 30,
+      "hold": 15,
+      "trigger": "right boot strike then both heels planted wide, arms back",
+      "knowledge": "Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air.",
+      "intent": "Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air.",
+      "previous": "call",
+      "state": "inhale",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air.",
+      "reason": "right boot strike then both heels planted wide, arms back",
+      "gaze": "R centre, gaze up right",
+      "head": "R:shoot inhale",
+      "body": "right boot strike then both heels planted wide, arms back",
+      "drawing": "inhale",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 1065,
+      "delay": 0,
+      "transition": 3,
+      "hold": 27,
+      "trigger": "cloud badge six interrupts before shout, thumb clear",
+      "knowledge": "BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6.",
+      "intent": "BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6.",
+      "previous": "inhale",
+      "state": "phone",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6.",
+      "reason": "cloud badge six interrupts before shout, thumb clear",
+      "gaze": "R centre, gaze up right",
+      "head": "R:phone",
+      "body": "cloud badge six interrupts before shout, thumb clear",
+      "drawing": "phone",
+      "intensity": "moderate"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 1095,
+      "delay": 0,
+      "transition": 21,
+      "hold": 48,
+      "trigger": "jaw closes, eyes alone move upward then freeze",
+      "knowledge": "His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence.",
+      "intent": "His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence.",
+      "previous": "phone",
+      "state": "deadpan",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence.",
+      "reason": "jaw closes, eyes alone move upward then freeze",
+      "gaze": "R centre, gaze up right",
+      "head": "R:deadpan",
+      "body": "jaw closes, eyes alone move upward then freeze",
+      "drawing": "deadpan",
+      "intensity": "subtle"
+    },
+    {
+      "character": "Cristiano Ronaldo",
+      "trigger_frame": 1164,
+      "delay": 0,
+      "transition": 22,
+      "hold": 14,
+      "trigger": "inhale, fingers cup ball from below, lean into next step",
+      "knowledge": "A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick.",
+      "intent": "A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick.",
+      "previous": "deadpan",
+      "state": "carry",
+      "personality": "competitive",
+      "relationship": "rivalry for goals",
+      "significance": "A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick.",
+      "reason": "inhale, fingers cup ball from below, lean into next step",
+      "gaze": "R centre, gaze up right",
+      "head": "R:pickup carry",
+      "body": "inhale, fingers cup ball from below, lean into next step",
+      "drawing": "carry",
+      "intensity": "moderate"
+    }
+  ],
+  "sync_frames": [
+    [
+      18,
+      18
+    ],
+    [
+      61,
+      61
+    ],
+    [
+      66,
+      66
+    ],
+    [
+      90,
+      90
+    ],
+    [
+      94,
+      94
+    ],
+    [
+      112,
+      112
+    ],
+    [
+      189,
+      189
+    ],
+    [
+      210,
+      210
+    ],
+    [
+      214,
+      214
+    ],
+    [
+      225,
+      225
+    ],
+    [
+      317,
+      317
+    ],
+    [
+      330,
+      330
+    ],
+    [
+      334,
+      334
+    ],
+    [
+      516,
+      516
+    ],
+    [
+      525,
+      525
+    ],
+    [
+      562,
+      562
+    ],
+    [
+      579,
+      579
+    ],
+    [
+      581,
+      581
+    ],
+    [
+      586,
+      586
+    ],
+    [
+      590,
+      590
+    ],
+    [
+      618,
+      618
+    ],
+    [
+      627,
+      627
+    ],
+    [
+      680,
+      680
+    ],
+    [
+      698,
+      698
+    ],
+    [
+      705,
+      705
+    ],
+    [
+      709,
+      709
+    ],
+    [
+      984,
+      984
+    ],
+    [
+      1001,
+      1001
+    ],
+    [
+      1009,
+      1009
+    ],
+    [
+      1025,
+      1025
+    ],
+    [
+      1033,
+      1033
+    ],
+    [
+      1047,
+      1047
+    ],
+    [
+      1065,
+      1065
+    ],
+    [
+      1069,
+      1069
+    ]
+  ]
+}

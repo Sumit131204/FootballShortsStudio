@@ -1,0 +1,171 @@
+{
+  "sha256": "8c201ce571aed2688684e15554cc5434ecfe872088bdbbb55b1e869faf55cbb9",
+  "threshold": 85,
+  "target": -12.0,
+  "tolerance": 4,
+  "peak_limit": -1.0,
+  "feasibility": [
+    4,
+    "Matched uploads, verified local assets, decoded frames. Closed bite drawing still absent."
+  ],
+  "scores": {
+    "concept": [
+      null,
+      null,
+      ""
+    ],
+    "hook": [
+      null,
+      null,
+      ""
+    ],
+    "identity": [
+      null,
+      null,
+      ""
+    ],
+    "impact": [
+      null,
+      null,
+      ""
+    ],
+    "animation": [
+      null,
+      null,
+      ""
+    ],
+    "cinema": [
+      null,
+      null,
+      ""
+    ],
+    "world": [
+      null,
+      null,
+      ""
+    ],
+    "sound": [
+      null,
+      null,
+      ""
+    ]
+  },
+  "perspectives": {
+    "casual": "",
+    "expert": "",
+    "international": "",
+    "newcomer": "",
+    "animation": "",
+    "comedy": "",
+    "editor": "",
+    "mobile": ""
+  },
+  "coverage": {
+    "motion": "Frame deltas and sampled sequences, no real-time synchronized playback",
+    "listening": "Approved mix auditioned separately on locked preview. Measured lag against source.",
+    "muted": "Sampled cuts without audio",
+    "retention_plan": "Plate intercept, payment echo, silent stare",
+    "mobile": "Small portrait sheets only"
+  },
+  "gates": {
+    "assets": [
+      "PASS",
+      "90 hashes checked by pilot.py"
+    ],
+    "technical": [
+      "PASS",
+      "10 seconds at 30 fps with AAC"
+    ],
+    "facts": [
+      "NOT_VERIFIED",
+      ""
+    ],
+    "identity": [
+      "NOT_VERIFIED",
+      ""
+    ],
+    "rights": [
+      "NOT_VERIFIED",
+      ""
+    ],
+    "audio": [
+      "PASS",
+      "Zero sample lag and silence around the stare"
+    ],
+    "captions": [
+      "PASS",
+      "Role labels below action"
+    ],
+    "contacts": [
+      "NEEDS_CORRECTION",
+      "Cut before full jaw closure. Additional drawing needed for continuous swallow."
+    ],
+    "parody": [
+      "PASS",
+      "Fictional parody tag in opening"
+    ],
+    "disclosure": [
+      "NOT_VERIFIED",
+      ""
+    ],
+    "file": [
+      "NOT_VERIFIED",
+      ""
+    ]
+  },
+  "policy_date": "",
+  "checked_urls": [],
+  "issues": [
+    {
+      "kind": "pose",
+      "second": 1.8,
+      "shot": 2,
+      "fix": "For continuous eating add a closed-mouth extraction drawing before the reverse cut."
+    }
+  ],
+  "metadata": {
+    "titles": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recommended": "",
+    "description": "",
+    "hashtags": [],
+    "tags": [],
+    "cover_second": null,
+    "pinned": "",
+    "topic": "",
+    "audience": "",
+    "timing": null,
+    "sources": [],
+    "attribution": "",
+    "disclosure": "",
+    "published": null
+  },
+  "creative": {
+    "footballers": null,
+    "clubs": null,
+    "category": null,
+    "incident": null,
+    "hook": null,
+    "comedy": null,
+    "emotion": null,
+    "scenes": null,
+    "dialogue": null,
+    "animation": null,
+    "camera": null,
+    "punchline": null,
+    "loop": null,
+    "sound": null,
+    "complexity": null,
+    "freshness": null,
+    "editing": null,
+    "rivalry": null
+  },
+  "events": [],
+  "acting_review": "F225 stare, F243 held grin, F274 paired hold. Cheek and jaw volume change at F207.",
+  "acting_notes": []
+}

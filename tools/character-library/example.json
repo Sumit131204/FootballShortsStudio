@@ -1,0 +1,40 @@
+{
+  "requests": [
+    {
+      "name": "CR7",
+      "period": "June 2018",
+      "kind": "expression",
+      "label": "doubtful sideways glance",
+      "gaze": "left"
+    },
+    {
+      "name": "Saka",
+      "period": "2026-27",
+      "kind": "master",
+      "fields": [
+        "identity",
+        "anatomy"
+      ]
+    },
+    {
+      "name": "Saka",
+      "period": "2026-27",
+      "kind": "master",
+      "fields": [
+        "identity",
+        "appearance",
+        "anatomy"
+      ]
+    },
+    {
+      "name": "Welbz",
+      "period": "2026-27",
+      "kind": "master"
+    },
+    {
+      "name": "Nico Flint",
+      "kind": "master",
+      "label": "front"
+    }
+  ]
+}

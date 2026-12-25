@@ -1,0 +1,1158 @@
+{
+  "scope": "Timing only. Identity transforms until artwork placement.",
+  "shots": [
+    {
+      "frames": 120,
+      "nodes": {
+        "Mikel Arteta": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              4,
+              "sly focus"
+            ]
+          ]
+        },
+        "Bruno Fernandes": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              37,
+              "alarm"
+            ],
+            [
+              93,
+              "disbelief"
+            ]
+          ]
+        }
+      },
+      "beats": [
+        {
+          "event": 0,
+          "perception": 4,
+          "realization": 4,
+          "reaction": 4,
+          "hold": 9,
+          "recovery": 119,
+          "node": "Mikel Arteta",
+          "cause": "F0 score panel left, cake centre / button",
+          "target": "button",
+          "study": "R04",
+          "state": "sly focus",
+          "reason": "F0 score panel left, cake centre / button",
+          "gaze": "button"
+        },
+        {
+          "event": 30,
+          "perception": 37,
+          "realization": 37,
+          "reaction": 37,
+          "hold": 42,
+          "recovery": 93,
+          "node": "Bruno Fernandes",
+          "cause": "F0 score panel left, cake centre / cake",
+          "target": "cake",
+          "study": "R04",
+          "state": "alarm",
+          "reason": "F0 score panel left, cake centre / cake",
+          "gaze": "cake"
+        },
+        {
+          "event": 92,
+          "perception": 93,
+          "realization": 93,
+          "reaction": 93,
+          "hold": 98,
+          "recovery": 119,
+          "node": "Bruno Fernandes",
+          "cause": "F0 score panel left, cake centre / icing",
+          "target": "icing",
+          "study": "R04",
+          "state": "disbelief",
+          "reason": "F0 score panel left, cake centre / icing",
+          "gaze": "icing"
+        }
+      ],
+      "audio": [
+        {
+          "frame": 18,
+          "id": "button alarm"
+        },
+        {
+          "frame": 31,
+          "id": "fall whistle"
+        },
+        {
+          "frame": 82,
+          "id": "lift thud"
+        },
+        {
+          "frame": 92,
+          "id": "wet splat"
+        }
+      ]
+    },
+    {
+      "frames": 150,
+      "nodes": {
+        "Mauricio Pochettino": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              27,
+              "unease"
+            ]
+          ]
+        },
+        "Bruno Fernandes": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "disbelief"
+            ],
+            [
+              72,
+              "dread"
+            ]
+          ]
+        }
+      },
+      "beats": [
+        {
+          "event": 22,
+          "perception": 27,
+          "realization": 27,
+          "reaction": 27,
+          "hold": 32,
+          "recovery": 149,
+          "node": "Mauricio Pochettino",
+          "cause": "F120 doors open / rat",
+          "target": "rat",
+          "study": "R11",
+          "state": "unease",
+          "reason": "F120 doors open / rat",
+          "gaze": "rat"
+        },
+        {
+          "event": 66,
+          "perception": 72,
+          "realization": 72,
+          "reaction": 72,
+          "hold": 77,
+          "recovery": 149,
+          "node": "Bruno Fernandes",
+          "cause": "F120 doors open / calendar",
+          "target": "calendar",
+          "study": "R11",
+          "state": "dread",
+          "reason": "F120 doors open / calendar",
+          "gaze": "calendar"
+        }
+      ],
+      "audio": [
+        {
+          "frame": 0,
+          "id": "cold draft"
+        },
+        {
+          "frame": 23,
+          "id": "rat squeak"
+        },
+        {
+          "frame": 96,
+          "id": "horror sting"
+        }
+      ]
+    },
+    {
+      "frames": 150,
+      "nodes": {
+        "Mikel Arteta": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "sly focus"
+            ],
+            [
+              27,
+              "curiosity"
+            ]
+          ]
+        },
+        "Bukayo Saka": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              48,
+              "mischief"
+            ]
+          ]
+        },
+        "Pep Guardiola": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              108,
+              "amusement"
+            ]
+          ]
+        },
+        "Erling Haaland": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              117,
+              "laughter"
+            ]
+          ]
+        }
+      },
+      "beats": [
+        {
+          "event": 24,
+          "perception": 27,
+          "realization": 27,
+          "reaction": 27,
+          "hold": 32,
+          "recovery": 149,
+          "node": "Mikel Arteta",
+          "cause": "F270 ride up / shaft",
+          "target": "shaft",
+          "study": "R03",
+          "state": "curiosity",
+          "reason": "F270 ride up / shaft",
+          "gaze": "shaft"
+        },
+        {
+          "event": 44,
+          "perception": 48,
+          "realization": 48,
+          "reaction": 48,
+          "hold": 53,
+          "recovery": 149,
+          "node": "Bukayo Saka",
+          "cause": "F270 ride up / Arteta",
+          "target": "Arteta",
+          "study": "R03",
+          "state": "mischief",
+          "reason": "F270 ride up / Arteta",
+          "gaze": "Arteta"
+        },
+        {
+          "event": 104,
+          "perception": 108,
+          "realization": 108,
+          "reaction": 108,
+          "hold": 113,
+          "recovery": 149,
+          "node": "Pep Guardiola",
+          "cause": "F270 ride up / box",
+          "target": "box",
+          "study": "R03",
+          "state": "amusement",
+          "reason": "F270 ride up / box",
+          "gaze": "box"
+        },
+        {
+          "event": 104,
+          "perception": 117,
+          "realization": 117,
+          "reaction": 117,
+          "hold": 122,
+          "recovery": 149,
+          "node": "Erling Haaland",
+          "cause": "F270 ride up / Pep",
+          "target": "Pep",
+          "study": "R03",
+          "state": "laughter",
+          "reason": "F270 ride up / Pep",
+          "gaze": "Pep"
+        }
+      ],
+      "audio": [
+        {
+          "frame": 22,
+          "id": "party chatter"
+        },
+        {
+          "frame": 84,
+          "id": "air rush"
+        },
+        {
+          "frame": 109,
+          "id": "two staggered chuckles"
+        }
+      ]
+    },
+    {
+      "frames": 180,
+      "nodes": {
+        "Bruno Fernandes": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "dread"
+            ],
+            [
+              29,
+              "hope"
+            ],
+            [
+              121,
+              "deflation"
+            ]
+          ]
+        },
+        "Mauricio Pochettino": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "unease"
+            ],
+            [
+              56,
+              "delight"
+            ]
+          ]
+        },
+        "Mikel Arteta": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "curiosity"
+            ],
+            [
+              157,
+              "laughter"
+            ]
+          ]
+        },
+        "Bukayo Saka": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "mischief"
+            ],
+            [
+              159,
+              "laughter"
+            ]
+          ]
+        }
+      },
+      "beats": [
+        {
+          "event": 24,
+          "perception": 29,
+          "realization": 29,
+          "reaction": 29,
+          "hold": 34,
+          "recovery": 121,
+          "node": "Bruno Fernandes",
+          "cause": "F420 landing / gold points",
+          "target": "gold points",
+          "study": "R01",
+          "state": "hope",
+          "reason": "F420 landing / gold points",
+          "gaze": "gold points"
+        },
+        {
+          "event": 48,
+          "perception": 56,
+          "realization": 56,
+          "reaction": 56,
+          "hold": 61,
+          "recovery": 179,
+          "node": "Mauricio Pochettino",
+          "cause": "F420 landing / third dot",
+          "target": "third dot",
+          "study": "R01",
+          "state": "delight",
+          "reason": "F420 landing / third dot",
+          "gaze": "third dot"
+        },
+        {
+          "event": 117,
+          "perception": 121,
+          "realization": 121,
+          "reaction": 121,
+          "hold": 126,
+          "recovery": 179,
+          "node": "Bruno Fernandes",
+          "cause": "F420 landing / top rung",
+          "target": "top rung",
+          "study": "R01",
+          "state": "deflation",
+          "reason": "F420 landing / top rung",
+          "gaze": "top rung"
+        },
+        {
+          "event": 156,
+          "perception": 157,
+          "realization": 157,
+          "reaction": 157,
+          "hold": 162,
+          "recovery": 179,
+          "node": "Mikel Arteta",
+          "cause": "F420 landing / Saka",
+          "target": "Saka",
+          "study": "R01",
+          "state": "laughter",
+          "reason": "F420 landing / Saka",
+          "gaze": "Saka"
+        },
+        {
+          "event": 156,
+          "perception": 159,
+          "realization": 159,
+          "reaction": 159,
+          "hold": 164,
+          "recovery": 179,
+          "node": "Bukayo Saka",
+          "cause": "F420 landing / Arteta",
+          "target": "Arteta",
+          "study": "R01",
+          "state": "laughter",
+          "reason": "F420 landing / Arteta",
+          "gaze": "Arteta"
+        }
+      ],
+      "audio": [
+        {
+          "frame": 0,
+          "id": "parcel thump"
+        },
+        {
+          "frame": 24,
+          "id": "heavenly swell"
+        },
+        {
+          "frame": 84,
+          "id": "hard mute"
+        },
+        {
+          "frame": 117,
+          "id": "hinge squeak"
+        },
+        {
+          "frame": 156,
+          "id": "laughter burst"
+        }
+      ]
+    },
+    {
+      "frames": 150,
+      "nodes": {
+        "Bruno Fernandes": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "deflation"
+            ],
+            [
+              1,
+              "resolve"
+            ]
+          ]
+        },
+        "Sir Alex Ferguson": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              50,
+              "shock"
+            ],
+            [
+              91,
+              "resolve"
+            ]
+          ]
+        }
+      },
+      "beats": [
+        {
+          "event": 0,
+          "perception": 1,
+          "realization": 1,
+          "reaction": 1,
+          "hold": 6,
+          "recovery": 149,
+          "node": "Bruno Fernandes",
+          "cause": "F600 contact tile / call tile",
+          "target": "call tile",
+          "study": "R10",
+          "state": "resolve",
+          "reason": "F600 contact tile / call tile",
+          "gaze": "call tile"
+        },
+        {
+          "event": 45,
+          "perception": 50,
+          "realization": 50,
+          "reaction": 50,
+          "hold": 55,
+          "recovery": 91,
+          "node": "Sir Alex Ferguson",
+          "cause": "F600 contact tile / bottom row",
+          "target": "bottom row",
+          "study": "R10",
+          "state": "shock",
+          "reason": "F600 contact tile / bottom row",
+          "gaze": "bottom row"
+        },
+        {
+          "event": 89,
+          "perception": 91,
+          "realization": 91,
+          "reaction": 91,
+          "hold": 96,
+          "recovery": 149,
+          "node": "Sir Alex Ferguson",
+          "cause": "F600 contact tile / door",
+          "target": "door",
+          "study": "R10",
+          "state": "resolve",
+          "reason": "F600 contact tile / door",
+          "gaze": "door"
+        }
+      ],
+      "audio": [
+        {
+          "frame": 2,
+          "id": "phone buzz"
+        },
+        {
+          "frame": 81,
+          "id": "china break"
+        },
+        {
+          "frame": 118,
+          "id": "dryer blast"
+        }
+      ]
+    },
+    {
+      "frames": 180,
+      "nodes": {
+        "Santa": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              4,
+              "focus"
+            ]
+          ]
+        },
+        "Sir Alex Ferguson": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "resolve"
+            ],
+            [
+              24,
+              "urgency"
+            ]
+          ]
+        },
+        "Mauricio Pochettino": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "delight"
+            ],
+            [
+              46,
+              "effort"
+            ]
+          ]
+        },
+        "Bruno Fernandes": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "resolve"
+            ],
+            [
+              140,
+              "relief"
+            ]
+          ]
+        }
+      },
+      "beats": [
+        {
+          "event": 0,
+          "perception": 4,
+          "realization": 4,
+          "reaction": 4,
+          "hold": 9,
+          "recovery": 179,
+          "node": "Santa",
+          "cause": "F750 sleigh silhouette / line",
+          "target": "line",
+          "study": "R13",
+          "state": "focus",
+          "reason": "F750 sleigh silhouette / line",
+          "gaze": "line"
+        },
+        {
+          "event": 20,
+          "perception": 24,
+          "realization": 24,
+          "reaction": 24,
+          "hold": 29,
+          "recovery": 179,
+          "node": "Sir Alex Ferguson",
+          "cause": "F750 sleigh silhouette / shaft",
+          "target": "shaft",
+          "study": "R13",
+          "state": "urgency",
+          "reason": "F750 sleigh silhouette / shaft",
+          "gaze": "shaft"
+        },
+        {
+          "event": 45,
+          "perception": 46,
+          "realization": 46,
+          "reaction": 46,
+          "hold": 51,
+          "recovery": 179,
+          "node": "Mauricio Pochettino",
+          "cause": "F750 sleigh silhouette / rope",
+          "target": "rope",
+          "study": "R13",
+          "state": "effort",
+          "reason": "F750 sleigh silhouette / rope",
+          "gaze": "rope"
+        },
+        {
+          "event": 135,
+          "perception": 140,
+          "realization": 140,
+          "reaction": 140,
+          "hold": 145,
+          "recovery": 179,
+          "node": "Bruno Fernandes",
+          "cause": "F750 sleigh silhouette / green stripe",
+          "target": "green stripe",
+          "study": "R13",
+          "state": "relief",
+          "reason": "F750 sleigh silhouette / green stripe",
+          "gaze": "green stripe"
+        }
+      ],
+      "audio": [
+        {
+          "frame": 0,
+          "id": "bells"
+        },
+        {
+          "frame": 45,
+          "id": "rope catch"
+        },
+        {
+          "frame": 135,
+          "id": "short cheer"
+        },
+        {
+          "frame": 165,
+          "id": "strain then quiet"
+        }
+      ]
+    },
+    {
+      "frames": 120,
+      "nodes": {
+        "Mauricio Pochettino": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "effort"
+            ],
+            [
+              4,
+              "worry"
+            ]
+          ]
+        },
+        "Sir Alex Ferguson": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "urgency"
+            ],
+            [
+              30,
+              "alarm"
+            ]
+          ]
+        },
+        "Bruno Fernandes": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "relief"
+            ],
+            [
+              47,
+              "defiance"
+            ]
+          ]
+        }
+      },
+      "beats": [
+        {
+          "event": 0,
+          "perception": 4,
+          "realization": 4,
+          "reaction": 4,
+          "hold": 9,
+          "recovery": 119,
+          "node": "Mauricio Pochettino",
+          "cause": "F930 tilt / rail",
+          "target": "rail",
+          "study": "R09",
+          "state": "worry",
+          "reason": "F930 tilt / rail",
+          "gaze": "rail"
+        },
+        {
+          "event": 14,
+          "perception": 30,
+          "realization": 30,
+          "reaction": 30,
+          "hold": 35,
+          "recovery": 119,
+          "node": "Sir Alex Ferguson",
+          "cause": "F930 tilt / cabinet",
+          "target": "cabinet",
+          "study": "R09",
+          "state": "alarm",
+          "reason": "F930 tilt / cabinet",
+          "gaze": "cabinet"
+        },
+        {
+          "event": 30,
+          "perception": 47,
+          "realization": 47,
+          "reaction": 47,
+          "hold": 52,
+          "recovery": 119,
+          "node": "Bruno Fernandes",
+          "cause": "F930 tilt / 17th then plaque",
+          "target": "17th then plaque",
+          "study": "R09",
+          "state": "defiance",
+          "reason": "F930 tilt / 17th then plaque",
+          "gaze": "17th then plaque"
+        }
+      ],
+      "audio": [
+        {
+          "frame": 0,
+          "id": "silence"
+        },
+        {
+          "frame": 82,
+          "id": "rope snap"
+        },
+        {
+          "frame": 108,
+          "id": "metal crash"
+        }
+      ]
+    },
+    {
+      "frames": 90,
+      "nodes": {
+        "Bruno Fernandes": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "desperation"
+            ]
+          ]
+        },
+        "Cristiano Ronaldo": {
+          "keys": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "step"
+            ]
+          ],
+          "drawings": [
+            [
+              0,
+              "at rest"
+            ],
+            [
+              8,
+              "pleasure"
+            ],
+            [
+              28,
+              "deadpan"
+            ]
+          ]
+        }
+      },
+      "beats": [
+        {
+          "event": 0,
+          "perception": 0,
+          "realization": 0,
+          "reaction": 0,
+          "hold": 5,
+          "recovery": 89,
+          "node": "Bruno Fernandes",
+          "cause": "F1050 dial / phone",
+          "target": "phone",
+          "study": "R14",
+          "state": "desperation",
+          "reason": "F1050 dial / phone",
+          "gaze": "phone"
+        },
+        {
+          "event": 6,
+          "perception": 8,
+          "realization": 8,
+          "reaction": 8,
+          "hold": 13,
+          "recovery": 28,
+          "node": "Cristiano Ronaldo",
+          "cause": "F1050 dial / caller",
+          "target": "caller",
+          "study": "R14",
+          "state": "pleasure",
+          "reason": "F1050 dial / caller",
+          "gaze": "caller"
+        },
+        {
+          "event": 25,
+          "perception": 28,
+          "realization": 28,
+          "reaction": 28,
+          "hold": 33,
+          "recovery": 89,
+          "node": "Cristiano Ronaldo",
+          "cause": "F1050 dial / table then phone",
+          "target": "table then phone",
+          "study": "R14",
+          "state": "deadpan",
+          "reason": "F1050 dial / table then phone",
+          "gaze": "table then phone"
+        }
+      ],
+      "audio": [
+        {
+          "frame": 6,
+          "id": "one ring"
+        },
+        {
+          "frame": 54,
+          "id": "dry tap"
+        },
+        {
+          "frame": 55,
+          "id": "silence"
+        }
+      ]
+    }
+  ]
+}

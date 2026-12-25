@@ -1,0 +1,68 @@
+{
+  "id": "ft_d7201dd581b04288b3c33a71635ec1b4",
+  "full_name": "Pep Guardiola",
+  "aliases": [],
+  "fictional": false,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T12:00:21+00:00",
+  "modified": "2026-12-25T12:33:03+00:00",
+  "active_master": null,
+  "history": [],
+  "sources": [
+    {
+      "name": "Pep Guardiola",
+      "kind": "reference",
+      "path": "assets/characters/ft_d7201dd581b04288b3c33a71635ec1b4/versions/hotel_01/source_references/6b3927e2b34b2d14464193ecdaa191dc5e32f10149fdccfd2afda7f28c014306.png",
+      "period": "2026-12",
+      "episode": "united-christmas-hotel-2026",
+      "user_supplied": true,
+      "authorization": "animation",
+      "provenance": "Creator attached codex-clipboard-0292b069-42bb-45f2-9c92-7ba94f13aed6.png for this private draft. Private design and animation only for united-christmas-hotel-2026. No publishing or other episode.",
+      "version": "hotel_01",
+      "sha256": "6b3927e2b34b2d14464193ecdaa191dc5e32f10149fdccfd2afda7f28c014306",
+      "created": "2026-12-25T12:00:21+00:00",
+      "id": "e314c70ef44940aba4f68c42cb683f96",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "episodes": [],
+  "research": {
+    "identity": [
+      {
+        "finding": "Pep Guardiola as identified in creator materials. City team selected by Maresca. Pep is a fictional guest.",
+        "checked": "2026-12-25",
+        "period": "2026-12",
+        "confidence": "high",
+        "sources": [
+          {
+            "url": "https://live.mancity.com/news/mens/city-v-hull-match-preview-pl-19-dec-63932956",
+            "published": "2026-12-19",
+            "context": "City team selected by Maresca. Pep is a fictional guest."
+          }
+        ]
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "individuality": {
+      "2026-12": [
+        {
+          "date": "2026-12-25",
+          "episode": "united-christmas-hotel-2026",
+          "choice": "Bald dome, grey stubble and hunched black collar. Fold low over the rail.",
+          "status": "candidate",
+          "evidence": "cast/brief.md and supplied reference"
+        }
+      ]
+    }
+  },
+  "meme_ids": [
+    "hotel-20261225-guest"
+  ]
+}

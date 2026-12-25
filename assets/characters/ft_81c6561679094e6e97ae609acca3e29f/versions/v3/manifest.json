@@ -1,0 +1,66 @@
+{
+  "requests": 2,
+  "tool": "OpenAI ImageGen, service terms, transparent_background true, text only",
+  "outputs": [
+    {
+      "record": {
+        "name": "Cristiano Ronaldo",
+        "kind": "master",
+        "version": "v3_a",
+        "label": "A - Recognition",
+        "period": "2026",
+        "face_mode": "complete",
+        "baked_outfit": true,
+        "view": "three-quarter right",
+        "author": "FootyToons via OpenAI ImageGen",
+        "license": "Internal still candidate only. No animation, endorsement or publication clearance.",
+        "provenance": "Phase 3A, original text-to-image. See assets\\characters\\ft_81c6561679094e6e97ae609acca3e29f\\versions\\v3\\prompt_a.txt",
+        "path": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/v3_a/master/8c426b46208c789fd408ee66636d44c528975e0dbc2abbe6999a1f20ea190e83.png",
+        "study_dir": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/v3",
+        "candidate_original": true,
+        "sha256": "8c426b46208c789fd408ee66636d44c528975e0dbc2abbe6999a1f20ea190e83",
+        "created": "2026-12-25T06:27:28+00:00",
+        "id": "b6969b92c3f04a3fa7ce8f17736833a0",
+        "status": "V3_CANDIDATE"
+      },
+      "original": "exec-f4f845e0-9168-4a32-a42a-efb030eba8f6.png",
+      "copy": "version_a.png",
+      "prompt": "prompt_a.txt"
+    },
+    {
+      "record": {
+        "name": "Cristiano Ronaldo",
+        "kind": "master",
+        "version": "v3_b",
+        "label": "B - Comedy",
+        "period": "2026",
+        "face_mode": "complete",
+        "baked_outfit": true,
+        "view": "near profile right, torso three-quarter",
+        "author": "FootyToons via OpenAI ImageGen",
+        "license": "Internal still candidate only. No animation, endorsement or publication clearance.",
+        "provenance": "Phase 3A, original text-to-image. See assets\\characters\\ft_81c6561679094e6e97ae609acca3e29f\\versions\\v3\\prompt_b.txt",
+        "path": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/v3_b/master/b40fa02a6008ae6f57289fae46cabf6d783a3252a8997b92dab6cfa25fc74513.png",
+        "study_dir": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/v3",
+        "candidate_original": true,
+        "sha256": "b40fa02a6008ae6f57289fae46cabf6d783a3252a8997b92dab6cfa25fc74513",
+        "created": "2026-12-25T06:27:28+00:00",
+        "id": "1e56c911f9c8455497b422fbc44df639",
+        "status": "V3_CANDIDATE"
+      },
+      "original": "exec-21c7c8b9-1c7a-48f7-9a0c-5fbf74b6018b.png",
+      "copy": "version_b.png",
+      "prompt": "prompt_b.txt"
+    }
+  ],
+  "analysis": "Internal only. Sheet design FootyToons. Pillow HPND, OpenCV Apache 2.0, NumPy BSD-3, Arial Bold Microsoft Windows local font. No redistribution of study imagery or font.",
+  "photos": "photo-credits.json relative to episodes/ronaldo-pele-never-ending-race. Internal thumbnails only. Retain original attribution and share-alike where marked.",
+  "legacy": "Studio archive. See assets/characters/asset_manifest.json and study.py for filenames.",
+  "recordings": "R12 9s and 18s, R14 16s in research/reference-intelligence/registry.json. User supplied, authors and rights unverified. Internal comparison only. No export.",
+  "audit": {
+    "people": 14,
+    "assets": 224,
+    "sources": 6,
+    "errors": []
+  }
+}

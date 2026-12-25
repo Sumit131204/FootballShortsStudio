@@ -1,0 +1,52 @@
+[
+  {
+    "finding": {
+      "face_shape": "",
+      "head_structure": "",
+      "hairline": "",
+      "hairstyle": "",
+      "hair_colour": "",
+      "forehead": "",
+      "brow_shape": "",
+      "brow_thickness": "",
+      "eye_shape": "",
+      "eye_spacing": "",
+      "nose_shape": "",
+      "nose_size": "",
+      "cheekbones": "",
+      "jawline": "",
+      "chin": "",
+      "mouth": "",
+      "smile": "",
+      "teeth": "",
+      "facial_hair": "",
+      "skin_tone": "",
+      "distinctive_features": ""
+    },
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg",
+        "published": "2018-07-16",
+        "context": "CC BY-SA 3.0, observation only"
+      }
+    ],
+    "period": "July 2018",
+    "checked": "2026-12-24",
+    "confidence": "low",
+    "club": ""
+  },
+  {
+    "period": "2025/26",
+    "club": "Real Madrid",
+    "finding": "R10 caricature study, rounded forehead and low ear, tall narrow throat. Use a lifted cheek and relaxed hands.",
+    "confidence": "medium",
+    "checked": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File%3AKylian_Mbappe_at_Real_Madrid%27s_game_versus_Juventus_Turin_on_22_October_2025_%283%29.jpeg",
+        "published": "2026-06-23",
+        "context": "Real Madrid vs Juventus October 22 2025. Photo metadata only, no artwork input."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1506 @@
+{
+  "keys": {
+    "bukayo_saka": {
+      "2": {
+        "pose": {
+          "label": "pose_2",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 2",
+            "gaze": "key 2",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_2",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 2",
+            "gaze": "key 2",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "3": {
+        "pose": {
+          "label": "pose_3",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 3",
+            "gaze": "key 3",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_3",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 3",
+            "gaze": "key 3",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "5": {
+        "pose": {
+          "label": "pose_5",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 5",
+            "gaze": "key 5",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_5",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 5",
+            "gaze": "key 5",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "6": {
+        "pose": {
+          "label": "pose_6",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 6",
+            "gaze": "key 6",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_6",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 6",
+            "gaze": "key 6",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "master": {
+        "label": "front",
+        "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png",
+        "traits": {
+          "view": "right",
+          "head_angle": "per drawing 6",
+          "gaze": "key 6",
+          "intensity": "moderate",
+          "eyelids": "drawn",
+          "mouth": "drawn",
+          "eyebrows": "drawn",
+          "neck": "connected",
+          "posture": "seated",
+          "transition": "whole replacement"
+        }
+      },
+      "7": {
+        "pose": {
+          "label": "pose_7",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 7",
+            "gaze": "key 7",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_7",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 7",
+            "gaze": "key 7",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "8": {
+        "pose": {
+          "label": "pose_8",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 8",
+            "gaze": "key 8",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_8",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 8",
+            "gaze": "key 8",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "9": {
+        "pose": {
+          "label": "pose_9",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 9",
+            "gaze": "key 9",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_9",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 9",
+            "gaze": "key 9",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "10": {
+        "pose": {
+          "label": "pose_10",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 10",
+            "gaze": "key 10",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_10",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 10",
+            "gaze": "key 10",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "11": {
+        "pose": {
+          "label": "pose_11",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 11",
+            "gaze": "key 11",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_11",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 11",
+            "gaze": "key 11",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "12": {
+        "pose": {
+          "label": "pose_12",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 12",
+            "gaze": "key 12",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_12",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 12",
+            "gaze": "key 12",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "13": {
+        "pose": {
+          "label": "pose_13",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 13",
+            "gaze": "key 13",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_13",
+          "path": "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 13",
+            "gaze": "key 13",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      }
+    },
+    "mikel_arteta": {
+      "1": {
+        "pose": {
+          "label": "pose_1",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 1",
+            "gaze": "key 1",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_1",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 1",
+            "gaze": "key 1",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "master": {
+        "label": "front",
+        "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png",
+        "traits": {
+          "view": "left",
+          "head_angle": "per drawing 1",
+          "gaze": "key 1",
+          "intensity": "moderate",
+          "eyelids": "drawn",
+          "mouth": "drawn",
+          "eyebrows": "drawn",
+          "neck": "connected",
+          "posture": "standing",
+          "transition": "whole replacement"
+        }
+      },
+      "5": {
+        "pose": {
+          "label": "pose_5",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 5",
+            "gaze": "key 5",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_5",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 5",
+            "gaze": "key 5",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "7": {
+        "pose": {
+          "label": "pose_7",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 7",
+            "gaze": "key 7",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_7",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 7",
+            "gaze": "key 7",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "8": {
+        "pose": {
+          "label": "pose_8",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 8",
+            "gaze": "key 8",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_8",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 8",
+            "gaze": "key 8",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "9": {
+        "pose": {
+          "label": "pose_9",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 9",
+            "gaze": "key 9",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_9",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 9",
+            "gaze": "key 9",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "10": {
+        "pose": {
+          "label": "pose_10",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 10",
+            "gaze": "key 10",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_10",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 10",
+            "gaze": "key 10",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "11": {
+        "pose": {
+          "label": "pose_11",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 11",
+            "gaze": "key 11",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_11",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 11",
+            "gaze": "key 11",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "12": {
+        "pose": {
+          "label": "pose_12",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 12",
+            "gaze": "key 12",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_12",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 12",
+            "gaze": "key 12",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "13": {
+        "pose": {
+          "label": "pose_13",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 13",
+            "gaze": "key 13",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_13",
+          "path": "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png",
+          "traits": {
+            "view": "left",
+            "head_angle": "per drawing 13",
+            "gaze": "key 13",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "standing",
+            "transition": "whole replacement"
+          }
+        }
+      }
+    },
+    "declan_rice": {
+      "1": {
+        "pose": {
+          "label": "pose_1",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 1",
+            "gaze": "key 1",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_1",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 1",
+            "gaze": "key 1",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "master": {
+        "label": "front",
+        "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png",
+        "traits": {
+          "view": "right",
+          "head_angle": "per drawing 1",
+          "gaze": "key 1",
+          "intensity": "moderate",
+          "eyelids": "drawn",
+          "mouth": "drawn",
+          "eyebrows": "drawn",
+          "neck": "connected",
+          "posture": "seated",
+          "transition": "whole replacement"
+        }
+      },
+      "2": {
+        "pose": {
+          "label": "pose_2",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 2",
+            "gaze": "key 2",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_2",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 2",
+            "gaze": "key 2",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "3": {
+        "pose": {
+          "label": "pose_3",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 3",
+            "gaze": "key 3",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_3",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 3",
+            "gaze": "key 3",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "4": {
+        "pose": {
+          "label": "pose_4",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 4",
+            "gaze": "key 4",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_4",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 4",
+            "gaze": "key 4",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "5": {
+        "pose": {
+          "label": "pose_5",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 5",
+            "gaze": "key 5",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_5",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 5",
+            "gaze": "key 5",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "6": {
+        "pose": {
+          "label": "pose_6",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 6",
+            "gaze": "key 6",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_6",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 6",
+            "gaze": "key 6",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "7": {
+        "pose": {
+          "label": "pose_7",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 7",
+            "gaze": "key 7",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_7",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 7",
+            "gaze": "key 7",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "8": {
+        "pose": {
+          "label": "pose_8",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 8",
+            "gaze": "key 8",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_8",
+          "path": "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 8",
+            "gaze": "key 8",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      }
+    },
+    "william_saliba": {
+      "1": {
+        "pose": {
+          "label": "pose_1",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 1",
+            "gaze": "key 1",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_1",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 1",
+            "gaze": "key 1",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "master": {
+        "label": "front",
+        "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png",
+        "traits": {
+          "view": "right",
+          "head_angle": "per drawing 1",
+          "gaze": "key 1",
+          "intensity": "moderate",
+          "eyelids": "drawn",
+          "mouth": "drawn",
+          "eyebrows": "drawn",
+          "neck": "connected",
+          "posture": "seated",
+          "transition": "whole replacement"
+        }
+      },
+      "2": {
+        "pose": {
+          "label": "pose_2",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 2",
+            "gaze": "key 2",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_2",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 2",
+            "gaze": "key 2",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "3": {
+        "pose": {
+          "label": "pose_3",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 3",
+            "gaze": "key 3",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_3",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 3",
+            "gaze": "key 3",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "4": {
+        "pose": {
+          "label": "pose_4",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 4",
+            "gaze": "key 4",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_4",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 4",
+            "gaze": "key 4",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "5": {
+        "pose": {
+          "label": "pose_5",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 5",
+            "gaze": "key 5",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_5",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 5",
+            "gaze": "key 5",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "6": {
+        "pose": {
+          "label": "pose_6",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 6",
+            "gaze": "key 6",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_6",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 6",
+            "gaze": "key 6",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "8": {
+        "pose": {
+          "label": "pose_8",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 8",
+            "gaze": "key 8",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_8",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 8",
+            "gaze": "key 8",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      },
+      "9": {
+        "pose": {
+          "label": "pose_9",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 9",
+            "gaze": "key 9",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        },
+        "expression": {
+          "label": "look_9",
+          "path": "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png",
+          "traits": {
+            "view": "right",
+            "head_angle": "per drawing 9",
+            "gaze": "key 9",
+            "intensity": "moderate",
+            "eyelids": "drawn",
+            "mouth": "drawn",
+            "eyebrows": "drawn",
+            "neck": "connected",
+            "posture": "seated",
+            "transition": "whole replacement"
+          }
+        }
+      }
+    }
+  },
+  "timeline": [
+    [
+      [
+        0,
+        3
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        48,
+        6
+      ],
+      [
+        96,
+        2
+      ],
+      [
+        114,
+        3
+      ],
+      [
+        156,
+        6
+      ],
+      [
+        198,
+        7
+      ],
+      [
+        202,
+        6
+      ],
+      [
+        222,
+        3
+      ],
+      [
+        266,
+        13
+      ],
+      [
+        305,
+        6
+      ],
+      [
+        324,
+        11
+      ],
+      [
+        398,
+        12
+      ],
+      [
+        430,
+        3
+      ],
+      [
+        462,
+        5
+      ],
+      [
+        490,
+        10
+      ],
+      [
+        515,
+        6
+      ],
+      [
+        598,
+        7
+      ],
+      [
+        603,
+        6
+      ],
+      [
+        720,
+        8
+      ],
+      [
+        741,
+        9
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        118,
+        10
+      ],
+      [
+        151,
+        11
+      ],
+      [
+        190,
+        1
+      ],
+      [
+        354,
+        5
+      ],
+      [
+        376,
+        12
+      ],
+      [
+        437,
+        13
+      ],
+      [
+        545,
+        7
+      ],
+      [
+        571,
+        8
+      ],
+      [
+        642,
+        7
+      ],
+      [
+        672,
+        8
+      ],
+      [
+        699,
+        9
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        168,
+        2
+      ],
+      [
+        252,
+        3
+      ],
+      [
+        340,
+        4
+      ],
+      [
+        521,
+        5
+      ],
+      [
+        558,
+        6
+      ],
+      [
+        699,
+        7
+      ],
+      [
+        707,
+        8
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        62,
+        2
+      ],
+      [
+        180,
+        3
+      ],
+      [
+        379,
+        4
+      ],
+      [
+        545,
+        5
+      ],
+      [
+        550,
+        6
+      ],
+      [
+        553,
+        8
+      ],
+      [
+        744,
+        9
+      ]
+    ]
+  ]
+}

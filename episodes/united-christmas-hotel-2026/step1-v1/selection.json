@@ -1,0 +1,39 @@
+{
+  "batch": "direct-united-christmas-hotel-2026",
+  "choice": 1,
+  "origin": "User selected the attached screenplay directly. Single story, no generated slate.",
+  "sha256": "8905d8b251f4158a79c7dcfbac74c7634decdbc16a347c28f3864c946918dc4b",
+  "concept": {
+    "title": "Manchester United’s Christmas Disaster",
+    "leads": [
+      "Bruno Fernandes"
+    ],
+    "meme_subjects": [
+      "Bruno Fernandes",
+      "Mauricio Pochettino",
+      "Mikel Arteta",
+      "Bukayo Saka",
+      "Pep Guardiola",
+      "Erling Haaland",
+      "Sir Alex Ferguson",
+      "Cristiano Ronaldo"
+    ],
+    "meme_ids": [
+      "united",
+      "ears",
+      "hotel-20261225-cold",
+      "dec25-e2-2026",
+      "ref-london",
+      "hotel-20261225-guest",
+      "ref-depleted",
+      "hotel-20261225-dryer",
+      "cup",
+      "siu",
+      "ref-provocation"
+    ],
+    "meme_decision": "Use the captain protecting history and the literal hairdryer. No signature voice or recycled celebration.",
+    "visible_cause": "Bruno keeps the weight despite the open hand signal.",
+    "hold_reason": "Leave the plaque legible before his choice.",
+    "silent_payoff": "The plane icon replaces the ringing phone."
+  }
+}

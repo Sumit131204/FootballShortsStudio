@@ -1,0 +1,76 @@
+[
+  {
+    "finding": {
+      "face_shape": "",
+      "head_structure": "",
+      "hairline": "",
+      "hairstyle": "",
+      "hair_colour": "",
+      "forehead": "",
+      "brow_shape": "",
+      "brow_thickness": "",
+      "eye_shape": "",
+      "eye_spacing": "",
+      "nose_shape": "",
+      "nose_size": "",
+      "cheekbones": "",
+      "jawline": "",
+      "chin": "",
+      "mouth": "",
+      "smile": "",
+      "teeth": "",
+      "facial_hair": "",
+      "skin_tone": "",
+      "distinctive_features": ""
+    },
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Portugal.jpg",
+        "published": "2018-06-30 capture, publication unverified",
+        "context": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Iran_vs_Portugal.jpg",
+        "published": "2018-06-26 Commons, capture 2018-06-25",
+        "context": "CC BY 4.0"
+      }
+    ],
+    "period": "June 2018",
+    "checked": "2026-12-24",
+    "confidence": "low",
+    "club": ""
+  },
+  {
+    "period": "2026",
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_benched.jpg",
+        "published": "Publication unverified. Photographed 2026-09-27",
+        "context": "Hair, serious gaze / references/ronaldo/expressions/2026-1.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075.jpg",
+        "published": "Publication unverified. Photographed 2026-07-02",
+        "context": "Standing front / references/ronaldo/identity/2026-4.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-087.jpg",
+        "published": "Publication unverified. Photographed 2026-07-02",
+        "context": "Side stride / references/ronaldo/identity/2026-6.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-154_(cropped_3).jpg",
+        "published": "Publication unverified. Photographed 2026-07-02",
+        "context": "Three-quarter / references/ronaldo/identity/2026-7.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:2025_Cristiano_Ronaldo_(cropped).jpg",
+        "published": "Publication unverified. Photographed 2025-11-18",
+        "context": "Smile / references/ronaldo/identity/2025-0.jpg"
+      }
+    ],
+    "finding": "Long straight bridge with blunt tip, raised cheek planes, wide mandible ending in squared chin. Full lower lip, outer smile rises into cheek. Strong neck and high chest over narrow waist. Smile checked against November 2025.",
+    "checked": "2026-12-25",
+    "confidence": "high"
+  }
+]

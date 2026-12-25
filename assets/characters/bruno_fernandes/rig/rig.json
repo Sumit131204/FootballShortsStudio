@@ -1,0 +1,34 @@
+{
+  "canvas": [
+    1024,
+    1536
+  ],
+  "head_anchor": [
+    505,
+    304
+  ],
+  "sprite_anchor": [
+    160,
+    212
+  ],
+  "sprite_scale": 1.55,
+  "neck": [
+    505,
+    553
+  ],
+  "feet": [
+    [
+      363,
+      1514
+    ],
+    [
+      649,
+      1514
+    ]
+  ],
+  "head_mode": "replace",
+  "alignment": [
+    "assets/characters/bruno_fernandes/rig/heads.json",
+    "assets/characters/bruno_fernandes/rig/climb.json"
+  ]
+}

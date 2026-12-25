@@ -1,0 +1,172 @@
+{
+  "id": "ft_70c3fc6596ca42c6a34b8594f2e14bd2",
+  "full_name": "Danny Welbeck",
+  "aliases": [
+    "Danny",
+    "Danny Welbeck",
+    "Danny Welbeck 18",
+    "Welbeck",
+    "Welbz",
+    "danny_welbeck"
+  ],
+  "fictional": false,
+  "nationality": "England",
+  "clubs": [
+    "Chelsea FC"
+  ],
+  "role": "Striker",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T06:06:14+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "danny_welbeck",
+      "status": "LEGACY",
+      "original_status": "legacy",
+      "identity": "assets/characters/danny_welbeck/identity.json",
+      "period": "2026-27 Chelsea home kit, user-supplied portrait reference"
+    }
+  ],
+  "sources": [
+    {
+      "path": "assets/characters/incoming/danny_welbeck_reference.png",
+      "sha256": "a13cdc7f5e5611b40e858b83b2bc695aa4a79d3b1d00204fb1b3a7a29647e3cf",
+      "authorization": "animation",
+      "user_supplied": true,
+      "period": "2026-27",
+      "provenance": "User-supplied portrait reference and externally generated sprite atlases for internal studio production. Original reference photography rights not independently cleared for redistribution.",
+      "evidence": "assets/characters/danny_welbeck/identity.json"
+    }
+  ],
+  "episodes": [
+    "after-you-001"
+  ],
+  "research": {
+    "identity": [
+      {
+        "finding": "Danny Welbeck",
+        "sources": [
+          {
+            "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+            "published": "2026-12-21",
+            "context": "Information only; cannot substitute for user-supplied animation source photos"
+          },
+          {
+            "url": "https://www.chelseafc.com",
+            "published": "2026-12-24",
+            "context": "Text facts only; USER_INPUT_REQUIRED photo source pending"
+          }
+        ],
+        "period": "2026-27",
+        "checked": "2026-12-24",
+        "confidence": "medium",
+        "club": "Chelsea FC"
+      }
+    ],
+    "anatomy": [
+      {
+        "finding": {
+          "face_shape": "Oval-to-elongated athletic face with prominent cheekbones and broad smile creases",
+          "head_structure": "Tall clean oval head scaled to ~36% of caricature standing height",
+          "hairline": "Neat mature square-curved hairline with tight short curly texture and clean side fade",
+          "hairstyle": "Very short tight curly crop with low side fade",
+          "hair_colour": "Black",
+          "forehead": "Smooth tall forehead, expressive for raised-brow panic and deadpan reactions",
+          "brow_shape": "Gentle straight dark brows",
+          "brow_thickness": "Medium",
+          "eye_shape": "Warm dark brown alert oval eyes with expressive smile creases beneath",
+          "eye_spacing": "Balanced, medium spacing",
+          "nose_shape": "Straight broad-tipped rounded nose",
+          "nose_size": "Medium-broad",
+          "cheekbones": "Strong rounded athletic cheekbones with deep dimples when smiling",
+          "jawline": "Clean tapered athletic jawline",
+          "chin": "Firm rounded chin",
+          "mouth": "Wide expressive toothy smile capable of strong deadpan contrast",
+          "smile": "Bright broad toothy grin with neat dimples",
+          "teeth": "Bright even straight white teeth",
+          "facial_hair": "Clean-shaven cheeks and upper lip with only a very light sparse chin tuft",
+          "skin_tone": "Deep warm brown complexion",
+          "distinctive_features": "Very short tight curly crop, deep dimple smile lines, broad toothy grin, very light chin tuft, Chelsea #18"
+        },
+        "sources": [
+          {
+            "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+            "published": "2026-12-21",
+            "context": "Information only; cannot substitute for user-supplied animation source photos"
+          },
+          {
+            "url": "https://www.chelseafc.com",
+            "published": "2026-12-24",
+            "context": "Text facts only; USER_INPUT_REQUIRED photo source pending"
+          }
+        ],
+        "period": "2026-27",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": "Chelsea FC"
+      }
+    ],
+    "kit": [
+      {
+        "finding": {
+          "number": 18,
+          "shirt": "Chelsea 2026/27 Bright Blue home shirt with subtle two-tone pattern, button-down collar, and Midwest Gold retro rampant lion crest accents",
+          "shorts": "Chelsea Bright Blue shorts with Midwest Gold trim",
+          "socks": "Chelsea Bright Blue/white trim socks",
+          "accessories": "No headband, modern low-profile football boots"
+        },
+        "sources": [
+          {
+            "url": "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa",
+            "published": "2026-12-21",
+            "context": "Information only; cannot substitute for user-supplied animation source photos"
+          },
+          {
+            "url": "https://www.chelseafc.com",
+            "published": "2026-12-24",
+            "context": "Text facts only; USER_INPUT_REQUIRED photo source pending"
+          }
+        ],
+        "period": "2026-27",
+        "checked": "2026-12-24",
+        "confidence": "low",
+        "club": "Chelsea FC"
+      }
+    ]
+  },
+  "studies": [],
+  "legacy_research": [
+    "research/characters/danny_welbeck/2026-27.json"
+  ],
+  "missing": [
+    "Confirm period and intended use",
+    "V3 visual approval"
+  ],
+  "design": {
+    "danny_welbeck": {
+      "appearance_period": "2026-27 Chelsea home kit, user-supplied portrait reference",
+      "face_characteristics": "Tall oval face, deep warm brown complexion, straight dark brows, expressive dark oval eyes with smile creases, straight medium-broad rounded nose, deep cheek dimples, wide bright toothy grin, clean-shaven cheeks with light sparse chin tuft.",
+      "rig": {
+        "canvas": [
+          832,
+          1248
+        ],
+        "pose_canvas": [
+          640,
+          800
+        ],
+        "pose_baseline_y": 772,
+        "head_canvas": [
+          512,
+          512
+        ],
+        "head_mode": "replace",
+        "alignment": []
+      },
+      "reference": "assets/characters/incoming/danny_welbeck_reference.png (user-supplied)",
+      "license": "User-supplied portrait reference and externally generated sprite atlases for internal studio production. Original reference photography rights not independently cleared for redistribution."
+    }
+  },
+  "meme_ids": []
+}

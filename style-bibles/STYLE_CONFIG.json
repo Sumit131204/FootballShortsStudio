@@ -1,0 +1,66 @@
+{
+  "version": "3.0.0",
+  "channel_defaults": {
+    "aspect_ratio": "9:16",
+    "final_resolution": {
+      "width": 1080,
+      "height": 1920
+    },
+    "preview_resolution": {
+      "width": 540,
+      "height": 960
+    },
+    "fps": 30,
+    "duration_sec": {
+      "min": 20,
+      "ideal_min": 25,
+      "ideal_max": 38,
+      "max": 45
+    },
+    "container": "mp4",
+    "video_codec": "libx264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 48000,
+    "audio_bitrate": "192k",
+    "watermark": false,
+    "local_rendering_only": true,
+    "hardware_baseline": {
+      "os": "Windows",
+      "gpu": "NVIDIA RTX 3050 (4 GB VRAM)",
+      "ram_gb": 16
+    }
+  },
+  "safe_zones_1080x1920": {
+    "top_margin_px": 180,
+    "bottom_ui_reserved_px": 460,
+    "left_margin_px": 70,
+    "right_ui_reserved_px": 170,
+    "caption_y_range_px": [
+      1260,
+      1440
+    ],
+    "hero_face_y_range_px": [
+      340,
+      1180
+    ]
+  },
+  "visual_style": {
+    "character_standard": "reference-first",
+    "guide": "style-bibles/CHARACTER_DESIGN_V3.md",
+    "frames": "references/images/v3",
+    "environment": "style-bibles/CREATIVE_DIRECTION_V3.md",
+    "facial_acting": "style-bibles/CHARACTER_ACTING_V3.md",
+    "facial_evidence": "references/images/v3/faces.jpg"
+  },
+  "audio_standards": {
+    "target_integrated_lufs": -12.0,
+    "max_true_peak_dbtp": -1.0,
+    "sfx_sync_tolerance_ms": 33
+  },
+  "pipeline": {
+    "primary": "HyperFrames + Modular SVG / Layered-PNG Rigs + Sprite FX + FFmpeg",
+    "fallback": "Python (.venv Pillow/OpenCV/NumPy) Layered Compositor + FFmpeg",
+    "installed_status": "Existing local HyperFrames pipeline. Verify before production."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ft_d07ca6c00ee845f885752775114a7edc",
+  "active_master": null,
+  "assets": [
+    {
+      "id": "kylian_mbappe_rf2018_0",
+      "version": "kylian_mbappe_rf2018",
+      "kind": "master",
+      "path": "assets/characters/kylian_mbappe_rf2018/master/front.png",
+      "sha256": "60ef80dcec6076c91b1195b22b21f205a92f1d54bd3d6bc0be2fcd2e30f8ca63",
+      "label": "front",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+      "provenance": "OpenAI ImageGen, reference-first organic acting study",
+      "period": "July 2018"
+    },
+    {
+      "id": "kylian_mbappe_rf2018_1",
+      "version": "kylian_mbappe_rf2018",
+      "kind": "animation",
+      "path": "assets/characters/kylian_mbappe_rf2018/expressions.json",
+      "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+      "label": "expressions",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+      "provenance": "OpenAI ImageGen, reference-first organic acting study",
+      "period": "July 2018"
+    },
+    {
+      "id": "kylian_mbappe_rf2018_2",
+      "version": "kylian_mbappe_rf2018",
+      "kind": "animation",
+      "path": "assets/characters/kylian_mbappe_rf2018/poses.json",
+      "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+      "label": "poses",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+      "provenance": "OpenAI ImageGen, reference-first organic acting study",
+      "period": "July 2018"
+    },
+    {
+      "id": "kylian_mbappe_rf2018_3",
+      "version": "kylian_mbappe_rf2018",
+      "kind": "animation",
+      "path": "assets/characters/kylian_mbappe_rf2018/rig/rig.json",
+      "sha256": "26169dfac71a87be14abcb791e1204f4a732363b40604524c544917bd46463d6",
+      "label": "rig",
+      "status": "LEGACY",
+      "author": "FootballShortsStudio with OpenAI ImageGen",
+      "license": "Applicable OpenAI service terms. Visual approval only. Release rights require separate review.",
+      "provenance": "OpenAI ImageGen, reference-first organic acting study",
+      "period": "July 2018"
+    },
+    {
+      "name": "Kylian Mbappé",
+      "kind": "original",
+      "label": "A - Real Madrid side glance",
+      "version": "v3_a",
+      "period": "2025/26",
+      "author": "FootyToons via OpenAI ImageGen",
+      "license": "Internal still review only. No publication or endorsement clearance.",
+      "provenance": "Ronaldo F visual style reference. See prompt_a.txt and research.json.",
+      "path": "assets/characters/ft_d07ca6c00ee845f885752775114a7edc/versions/v3_a/originals/0857e340aef265145c0ef42b8b3025e3531bf22b67e71e6e3e344403e9a5e102.png",
+      "sha256": "0857e340aef265145c0ef42b8b3025e3531bf22b67e71e6e3e344403e9a5e102",
+      "created": "2026-12-25T07:48:55+00:00",
+      "id": "1eb56ba135fd484888d8b1614a0579d2",
+      "status": "V3_CANDIDATE"
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,10 @@
+{
+  "character_id": "ronaldo_race_2026",
+  "character_name": "Cristiano Ronaldo",
+  "appearance_period": "2026",
+  "status": "candidate",
+  "description": "Tall and angular, close fade, uneven curled hairline, tapered jaw, red green gold 7.",
+  "master": "assets/characters/ronaldo_race_2026/master/front.png",
+  "reference": "episodes/ronaldo-pele-never-ending-race/references/index.json",
+  "inspection": "episodes/ronaldo-pele-never-ending-race/phase_b/README.md"
+}

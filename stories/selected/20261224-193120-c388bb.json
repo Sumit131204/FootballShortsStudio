@@ -1,0 +1,78 @@
+{
+  "batch": "20261224-193120-c388bb",
+  "choice": 4,
+  "when": "2026-12-24T19:46:00.396620+05:30",
+  "concept": {
+    "title": "Never Pass Him the Bill",
+    "category": "Double-act comedy",
+    "incident": "FINISH",
+    "relevance": "A provider and a finisher have incompatible lunch plans.",
+    "leads": [
+      "Florian Wirtz",
+      "Cody Gakpo"
+    ],
+    "cast": "Florian Wirtz and Cody Gakpo in simplified travel clothes. Two new identities.",
+    "fan_led": false,
+    "hook": "A full plate slides right and comes back bare while Wirtz still grips it. • Overhead snap cut on ceramic scrape. One crunch.",
+    "storyline": "Wirtz slides his breakfast plate past Gakpo to make room for the ketchup. The plate comes back empty before Wirtz lets go. Gakpo is still chewing. Wirtz tests the rule with one chip. Gakpo intercepts it without looking up from the menu. Wirtz builds a little menu wall around his last piece of toast.\n\nHe shifts the plate across the centre seam by mistake. A hand snakes around the wall. A single crumb lands on the top of the menu. The bill arrives. Wirtz starts to hide it, catches himself and slowly clears a passing lane. Gakpo traps the wallet with the hand already holding his contactless card. The reader inside beeps before he looks down. Wirtz celebrates the assist with the ketchup bottle. Gakpo studies the last crumb.",
+    "scenes": [
+      [
+        2,
+        "A full plate slides right and comes back bare while Wirtz still grips it. • Overhead snap cut on ceramic scrape. One crunch."
+      ],
+      [
+        7,
+        "Tilt up to Gakpo chewing behind his menu, bank card between two fingers. Wirtz tests one chip. It vanishes. • Dry, sneaky music starts at 3s. Fingertip tap and second crunch."
+      ],
+      [
+        13,
+        "Wirtz barricades the last toast with the menu. His elbow nudges the plate across the seam. • Level with the tabletop. Folded card thumps, music quickens."
+      ],
+      [
+        18,
+        "A sleeve curls around the barrier. A crumb lands on top. Wirtz stares at it. • Macro focus shift. One crisp snap, no music from 16–18s."
+      ],
+      [
+        23,
+        "A bill wallet lands on the left. Wirtz’s worried brow relaxes into a crooked smile. He carefully squares it to the seam. • Return to the opening overhead. Repeat the scrape."
+      ],
+      [
+        29,
+        "Gakpo traps the open wallet with his card. The reader flashes green. His chewing stops. Wirtz raises the ketchup like a trophy. • Payment beep at 25s, silent reaction through 27s, final bottle squeak."
+      ]
+    ],
+    "fiction": "Original fictional parody. No actual conversation or backstage behavior asserted.",
+    "exaggeration": "Whatever Wirtz passes across the table, Gakpo finishes.",
+    "payoff": "Gakpo traps the wallet with the hand already holding his contactless card. The reader inside beeps before he looks down. Wirtz celebrates the assist with the ketchup bottle. Gakpo studies the last crumb.",
+    "realism": "3 · Ordinary diner with exaggerated timing.",
+    "seconds": 29,
+    "requirements": "One red vinyl diner booth, rainy window, pale tabletop and a strong centre seam. Keep the counter empty except for the next pass. Two plates, toast, chips, ketchup bottle, folded menu, bill wallet, payment card and a reader inside the wallet. One repeatable left-to-right slide. Florian Wirtz and Cody Gakpo in simplified travel clothes. Two new identities. Silent acting. See timed effects and music plan.",
+    "difficulty": "Low",
+    "images": "10–14",
+    "reuse": "One stable camera, repeating arm positions and plate assets within the short. No existing cast art.",
+    "score": [
+      17,
+      14,
+      13
+    ],
+    "reasons": [
+      "The assist becomes an everyday reflex. The final bill is a familiar gag.",
+      "An empty plate arriving before the arm retracts is a clear contradiction.",
+      "The deliberate final pass rewards the pattern."
+    ],
+    "youtube": "Wirtz Finds One Thing Gakpo Can’t Resist Finishing | Parody",
+    "appeal": "The third pass invites viewers to predict the interception. Keep the wallet hidden until Wirtz has the idea.",
+    "premise": "Whatever Wirtz passes across the table, Gakpo finishes.",
+    "motivation": "Wirtz slides his breakfast plate past Gakpo to make room for the ketchup. The plate comes back empty before Wirtz lets go. Gakpo is still chewing.",
+    "interaction": "Wirtz tests the rule with one chip. Gakpo intercepts it without looking up from the menu. Wirtz builds a little menu wall around his last piece of toast.",
+    "escalation": "He shifts the plate across the centre seam by mistake. A hand snakes around the wall. A single crumb lands on the top of the menu.",
+    "turn": "The bill arrives. Wirtz starts to hide it, catches himself and slowly clears a passing lane.",
+    "mute": "A full plate slides right and comes back bare while Wirtz still grips it. The bill arrives. Wirtz starts to hide it, catches himself and slowly clears a passing lane. Gakpo traps the wallet with the hand already holding his contactless card. The reader inside beeps before he looks down. Wirtz celebrates the assist with the ketchup bottle. Gakpo studies the last crumb.",
+    "feasibility": 4,
+    "punchline": "Gakpo traps the wallet with the hand already holding his contactless card. The reader inside beeps before he looks down. Wirtz celebrates the assist with the ketchup bottle. Gakpo studies the last crumb.",
+    "blockers": "The payment needs a visible confirmation light. Keep all food motion behind the menu for a simpler production. Relevant user-supplied material is required before animating each public figure. No release rights assumed.",
+    "duration_reason": "",
+    "world": "One red vinyl diner booth, rainy window, pale tabletop and a strong centre seam. Keep the counter empty except for the next pass.",
+    "props": "Two plates, toast, chips, ketchup bottle, folded menu, bill wallet, payment card and a reader inside the wallet. One repeatable left-to-right slide."
+  }
+}

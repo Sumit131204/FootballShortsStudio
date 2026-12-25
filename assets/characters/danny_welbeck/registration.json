@@ -1,0 +1,72 @@
+{
+  "character_id": "danny_welbeck",
+  "character_name": "Danny Welbeck",
+  "aliases": [
+    "Danny Welbeck",
+    "Welbeck",
+    "Danny",
+    "Welbz",
+    "Danny Welbeck 18"
+  ],
+  "role": "striker",
+  "appearance_period": "2026-27 Chelsea home kit, user-supplied portrait reference",
+  "status": "legacy",
+  "style_reference": false,
+  "master": "assets/characters/danny_welbeck/master/front.png",
+  "face_characteristics": "Tall oval face, deep warm brown complexion, straight dark brows, expressive dark oval eyes with smile creases, straight medium-broad rounded nose, deep cheek dimples, wide bright toothy grin, clean-shaven cheeks with light sparse chin tuft.",
+  "hairstyle": "Very short tight curly black crop with clean low side fade",
+  "body_proportions": "Master 832x1248 RGBA; poses normalized to 640x800 (foot baseline y=772); heads 512x512 centered",
+  "outfit": "Crestless Chelsea 2026/27 Bright Royal Blue polo-collar shirt #18 with Midwest Gold trim, blue shorts with gold trim, blue socks with gold/white bands, black/blue/gold boots",
+  "national_team": "England",
+  "colour_palette": "Deep warm brown skin, black crop, Bright Royal Blue kit, Midwest Gold accents, crisp white #18",
+  "line_style": "Tapered near-black ink with fine interior contours and warm dimensional cel shading",
+  "author": "FootballShortsStudio (master via image-generator; atlases user-supplied external ImageGen)",
+  "license": "User-supplied portrait reference and externally generated sprite atlases for internal studio production. Original reference photography rights not independently cleared for redistribution.",
+  "research_date": "2026-12-24",
+  "sources": [
+    "https://www.premierleague.com/en/news/4803216/match-report-chelsea-0-2-aston-villa"
+  ],
+  "reference": "assets/characters/incoming/danny_welbeck_reference.png (user-supplied)",
+  "generation_prompt": "Master + 4x2 whole-head expression atlas + 3x2 action pose atlas matching Bruno master B style.",
+  "generation_method": "Master via Antigravity image-generator; 2 atlases user-supplied, sliced/cleaned/normalized via episodes/after-you-001/process_atlases.py & polish_poses.py.",
+  "expression_library": {
+    "alert": "assets/characters/danny_welbeck/aligned-sprites/alert.png",
+    "nervous": "assets/characters/danny_welbeck/aligned-sprites/nervous.png",
+    "awkward": "assets/characters/danny_welbeck/aligned-sprites/awkward.png",
+    "amused": "assets/characters/danny_welbeck/aligned-sprites/amused.png",
+    "shocked": "assets/characters/danny_welbeck/aligned-sprites/shocked.png",
+    "suspicious": "assets/characters/danny_welbeck/aligned-sprites/suspicious.png",
+    "confused": "assets/characters/danny_welbeck/aligned-sprites/confused.png",
+    "embarrassed": "assets/characters/danny_welbeck/aligned-sprites/embarrassed.png"
+  },
+  "pose_library": {
+    "stand_neutral": "assets/characters/danny_welbeck/master/front.png",
+    "step_back_a": "assets/characters/danny_welbeck/poses/step_back_a.png",
+    "step_back_b": "assets/characters/danny_welbeck/poses/step_back_b.png",
+    "gesture_after_you": "assets/characters/danny_welbeck/poses/gesture_after_you.png",
+    "hesitate_freeze": "assets/characters/danny_welbeck/poses/hesitate_freeze.png",
+    "turn_to_goal": "assets/characters/danny_welbeck/poses/turn_to_goal.png",
+    "point_goal": "assets/characters/danny_welbeck/poses/point_goal.png"
+  },
+  "sequences": {},
+  "rig": {
+    "canvas": [
+      832,
+      1248
+    ],
+    "pose_canvas": [
+      640,
+      800
+    ],
+    "pose_baseline_y": 772,
+    "head_canvas": [
+      512,
+      512
+    ],
+    "head_mode": "replace",
+    "alignment": []
+  },
+  "quality": "All 15 files (master + 8 whole heads + 6 poses) visually inspected PASS. Motion lines, burst ticks, and mini background goal removed.",
+  "animation_readiness": "100% of screenplay poses and expressions ready.",
+  "design_standard": "legacy"
+}

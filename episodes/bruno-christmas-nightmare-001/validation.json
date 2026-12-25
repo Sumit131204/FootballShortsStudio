@@ -1,0 +1,52 @@
+{
+  "duration": 6,
+  "source_scene": "S05",
+  "head_track": [
+    [
+      0,
+      "confident"
+    ],
+    [
+      24,
+      "half_blink"
+    ],
+    [
+      25,
+      "closed_blink"
+    ],
+    [
+      27,
+      "half_blink"
+    ],
+    [
+      28,
+      "confident"
+    ],
+    [
+      49,
+      "look_down_right"
+    ],
+    [
+      76,
+      "smile_fades"
+    ],
+    [
+      88,
+      "confused"
+    ],
+    [
+      116,
+      "startled"
+    ],
+    [
+      125,
+      "surprised"
+    ],
+    [
+      136,
+      "shock"
+    ]
+  ],
+  "prop": "gift and map",
+  "action": "lean toward box then recoil"
+}

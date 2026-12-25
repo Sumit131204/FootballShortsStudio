@@ -1,0 +1,71 @@
+[
+  {
+    "id": "hotel-20261225-cold",
+    "subjects": [
+      "Mauricio Pochettino"
+    ],
+    "tags": [
+      "context"
+    ],
+    "origin": "20 December match, Christmas bottom, Pochettino, 1936 comparison",
+    "context": "20 December match, Christmas bottom, Pochettino, 1936 comparison",
+    "application": "Warm hands, then count points with the same fingers.",
+    "confidence": "High on dated context only",
+    "relevance": "User story, invented performance",
+    "event": "2026-12-23",
+    "verified": "2026-12-25",
+    "classification": "fact",
+    "sources": [
+      {
+        "url": "https://www.premierleague.com/en/news/4802729/how-many-teams-in-premier-league-bottom-three-at-christmas-avoid-relegation",
+        "published": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "hotel-20261225-guest",
+    "subjects": [
+      "Pep Guardiola"
+    ],
+    "tags": [
+      "context"
+    ],
+    "origin": "City team selected by Maresca. Pep is a fictional guest.",
+    "context": "City team selected by Maresca. Pep is a fictional guest.",
+    "application": "Treat Pep as a party guest. No current coach label or uniform.",
+    "confidence": "High on dated context only",
+    "relevance": "User story, invented performance",
+    "event": "2026-12-19",
+    "verified": "2026-12-25",
+    "classification": "no-match",
+    "sources": [
+      {
+        "url": "https://live.mancity.com/news/mens/city-v-hull-match-preview-pl-19-dec-63932956",
+        "published": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "hotel-20261225-dryer",
+    "subjects": [
+      "Sir Alex Ferguson"
+    ],
+    "tags": [
+      "context"
+    ],
+    "origin": "Ferguson hairdryer joke",
+    "context": "Ferguson hairdryer joke",
+    "application": "Make the familiar hairdryer gag a visual prop. No rant or voice impersonation.",
+    "confidence": "High on dated context only",
+    "relevance": "User story, invented performance",
+    "event": "2013-03-08",
+    "verified": "2026-12-25",
+    "classification": "fact",
+    "sources": [
+      {
+        "url": "https://www.theguardian.com/football/2013/mar/08/the-fiver-sir-alex-ferguson",
+        "published": "2013-03-08"
+      }
+    ]
+  }
+]

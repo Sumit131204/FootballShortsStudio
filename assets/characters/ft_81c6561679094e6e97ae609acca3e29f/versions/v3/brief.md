@@ -1,0 +1,4 @@
+# Phase 3A | standalone still brief
+CR7, 2026 interpretation. His rival has just boasted off to the right. One lifted brow, raised chin and a half-suppressed grin say he already knows the result. The gaze must land before the number gives him away. Full-length three-quarter view, separated limbs, yellow and blue 7 on transparency. No props, text beyond number, episode or motion.
+A tests recognition with moderate distortion. B pushes eye disparity, forward planes, chin and neck against the same stance. Two deliberate independent requests in one test despite shared identity. Historical work stays retired.
+Study R12 9/18 for jaw shelf and open throat, R14 16 for high sternum, R11 10 for unequal lids, R10 5.83 for collar anchor. Preserve a readable air gap beside neck and arms. Compare at native size and phone scale. Reject generic symmetry, painted modelling or cropped extremities. No ratio targets. Hold for owner choice.

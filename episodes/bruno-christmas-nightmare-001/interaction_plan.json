@@ -1,0 +1,217 @@
+[
+  {
+    "id": "mic_contact",
+    "category": "interaction",
+    "path": "episodes/bruno-christmas-nightmare-001/renders/check_mic_contact.mp4",
+    "scenes": [
+      "S01"
+    ],
+    "participants": [
+      "Reporter",
+      "Bruno"
+    ],
+    "positions": null,
+    "scale": null,
+    "hands": null,
+    "feet": null,
+    "anchors": null,
+    "orientation": null,
+    "gaze": [
+      "forward",
+      "Bruno"
+    ],
+    "poses": "lean, extend, withdraw",
+    "layers": null,
+    "occlusion": null,
+    "dependencies": [
+      "reporter",
+      "prop_mic"
+    ],
+    "route": "LOCAL_CREATE",
+    "prompt": "Inspect hand to mic handle throughout lean, extend, withdraw. Record positions, scale, contacts and layer order before movement review."
+  },
+  {
+    "id": "ladder_hand_grip",
+    "category": "interaction",
+    "path": "episodes/bruno-christmas-nightmare-001/renders/check_ladder_hand_grip.mp4",
+    "scenes": [
+      "S02",
+      "S03"
+    ],
+    "participants": [
+      "Bruno"
+    ],
+    "positions": null,
+    "scale": null,
+    "hands": null,
+    "feet": null,
+    "anchors": null,
+    "orientation": null,
+    "gaze": [
+      "upper rung then down"
+    ],
+    "poses": "brace, reach, slip",
+    "layers": null,
+    "occlusion": null,
+    "dependencies": [
+      "prop_ladder",
+      "bruno_fernandes_reach",
+      "bruno_fernandes_brace"
+    ],
+    "route": "LOCAL_CREATE",
+    "prompt": "Inspect palms to moving rung, sack tension throughout brace, reach, slip. Record positions, scale, contacts and layer order before movement review."
+  },
+  {
+    "id": "ladder_foot_contact",
+    "category": "interaction",
+    "path": "episodes/bruno-christmas-nightmare-001/renders/check_ladder_foot_contact.mp4",
+    "scenes": [
+      "S03"
+    ],
+    "participants": [
+      "Bruno"
+    ],
+    "positions": null,
+    "scale": null,
+    "hands": null,
+    "feet": null,
+    "anchors": null,
+    "orientation": null,
+    "gaze": [
+      "upper rung then down"
+    ],
+    "poses": "plant, climb, release",
+    "layers": null,
+    "occlusion": null,
+    "dependencies": [
+      "prop_ladder",
+      "bruno_fernandes_slip"
+    ],
+    "route": "LOCAL_CREATE",
+    "prompt": "Inspect boot soles to rung tops throughout plant, climb, release. Record positions, scale, contacts and layer order before movement review."
+  },
+  {
+    "id": "card_grip",
+    "category": "interaction",
+    "path": "episodes/bruno-christmas-nightmare-001/renders/check_card_grip.mp4",
+    "scenes": [
+      "S04"
+    ],
+    "participants": [
+      "Bruno"
+    ],
+    "positions": null,
+    "scale": null,
+    "hands": null,
+    "feet": null,
+    "anchors": null,
+    "orientation": null,
+    "gaze": [
+      "screen then table",
+      "toward camera"
+    ],
+    "poses": "lift, present, hold",
+    "layers": null,
+    "occlusion": null,
+    "dependencies": [
+      "bruno_fernandes_hold_card",
+      "prop_rank_card"
+    ],
+    "route": "LOCAL_CREATE",
+    "prompt": "Inspect fingers around card edges throughout lift, present, hold. Record positions, scale, contacts and layer order before movement review."
+  },
+  {
+    "id": "gift_handoff",
+    "category": "interaction",
+    "path": "episodes/bruno-christmas-nightmare-001/renders/check_gift_handoff.mp4",
+    "scenes": [
+      "S05"
+    ],
+    "participants": [
+      "Santa",
+      "Bruno"
+    ],
+    "positions": null,
+    "scale": null,
+    "hands": null,
+    "feet": null,
+    "anchors": null,
+    "orientation": null,
+    "gaze": [
+      "box",
+      "Bruno"
+    ],
+    "poses": "offer, receive, release",
+    "layers": null,
+    "occlusion": null,
+    "dependencies": [
+      "santa_claus_offer_box",
+      "bruno_fernandes_receive",
+      "prop_gift"
+    ],
+    "route": "LOCAL_CREATE",
+    "prompt": "Inspect match both grips on closed box throughout offer, receive, release. Record positions, scale, contacts and layer order before movement review."
+  },
+  {
+    "id": "gift_open",
+    "category": "interaction",
+    "path": "episodes/bruno-christmas-nightmare-001/renders/check_gift_open.mp4",
+    "scenes": [
+      "S05"
+    ],
+    "participants": [
+      "Bruno"
+    ],
+    "positions": null,
+    "scale": null,
+    "hands": null,
+    "feet": null,
+    "anchors": null,
+    "orientation": null,
+    "gaze": [
+      "box",
+      "Bruno"
+    ],
+    "poses": "hold, lift, reveal, recoil",
+    "layers": null,
+    "occlusion": null,
+    "dependencies": [
+      "gift_handoff",
+      "bruno_fernandes_raise_lid",
+      "prop_map"
+    ],
+    "route": "LOCAL_CREATE",
+    "prompt": "Inspect one hand on base, other on lid throughout hold, lift, reveal, recoil. Record positions, scale, contacts and layer order before movement review."
+  },
+  {
+    "id": "reveal",
+    "category": "interaction",
+    "path": "episodes/bruno-christmas-nightmare-001/renders/check_reveal.mp4",
+    "scenes": [
+      "S06"
+    ],
+    "participants": [
+      "Bruno",
+      "Santa"
+    ],
+    "positions": null,
+    "scale": null,
+    "hands": null,
+    "feet": null,
+    "anchors": null,
+    "orientation": null,
+    "gaze": [
+      "Santa then camera",
+      "Bruno"
+    ],
+    "poses": "map, glance, retreat, freeze",
+    "layers": null,
+    "occlusion": null,
+    "dependencies": [
+      "santa_claus_sheepish",
+      "bruno_fernandes_look_right"
+    ],
+    "route": "LOCAL_CREATE",
+    "prompt": "Inspect map edge and boots on ground throughout map, glance, retreat, freeze. Record positions, scale, contacts and layer order before movement review."
+  }
+]

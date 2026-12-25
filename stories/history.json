@@ -1,0 +1,133 @@
+{
+  "batches": {
+    "20261224-152042-33ceec": [
+      {
+        "title": "The Suspended High Five",
+        "category": "Fan comedy",
+        "status": "proposed"
+      },
+      {
+        "title": "Four Leads, One Chair",
+        "category": "Rivalry twist",
+        "status": "proposed"
+      },
+      {
+        "title": "The Other Captain",
+        "category": "Emotional",
+        "status": "proposed"
+      },
+      {
+        "title": "One More Save",
+        "category": "Physical comedy",
+        "status": "proposed"
+      },
+      {
+        "title": "Already Got Him",
+        "category": "Collector comedy",
+        "status": "proposed"
+      }
+    ],
+    "20261224-170125-459f64": [
+      {
+        "title": "You Can Have the Celebration",
+        "category": "Comedy",
+        "status": "rejected"
+      },
+      {
+        "title": "Save Me a Panel",
+        "category": "Warm comedy",
+        "status": "rejected"
+      },
+      {
+        "title": "How Hard Did You Hit It?",
+        "category": "Manager comedy",
+        "status": "rejected"
+      },
+      {
+        "title": "One More Minute",
+        "category": "Emotional",
+        "status": "rejected"
+      },
+      {
+        "title": "After You",
+        "category": "Training comedy",
+        "status": "selected"
+      }
+    ],
+    "20261224-193120-c388bb": [
+      {
+        "title": "The Only One in Focus",
+        "category": "Team comedy",
+        "status": "rejected"
+      },
+      {
+        "title": "The Last Candle",
+        "category": "Birthday comedy",
+        "status": "rejected"
+      },
+      {
+        "title": "One Point Home",
+        "category": "Emotional comedy",
+        "status": "rejected"
+      },
+      {
+        "title": "Never Pass Him the Bill",
+        "category": "Double-act comedy",
+        "status": "selected"
+      },
+      {
+        "title": "Mind the Gap",
+        "category": "Rivalry and twist",
+        "status": "rejected"
+      }
+    ],
+    "20261225-142543-e917a5": [
+      {
+        "title": "Both Feet on the Floor",
+        "category": "Comedy",
+        "status": "selected"
+      },
+      {
+        "title": "Check the Other End",
+        "category": "Physical comedy",
+        "status": "rejected"
+      },
+      {
+        "title": "The Stubborn Locker",
+        "category": "Emotional",
+        "status": "rejected"
+      },
+      {
+        "title": "Go to the Monitor",
+        "category": "Studio comedy",
+        "status": "rejected"
+      },
+      {
+        "title": "Mark Him Here",
+        "category": "Tactical comedy",
+        "status": "rejected"
+      }
+    ]
+  },
+  "preferences": [
+    {
+      "batch": "20261224-170125-459f64",
+      "feedback": "Prioritize recognizable football personalities and meaningful football exchanges. Four real-led minimum, three exchanges minimum, one fan-led maximum. Feasibility capped at five."
+    },
+    {
+      "batch": "20261224-170125-459f64",
+      "selected": 5,
+      "category": "Training comedy"
+    },
+    {
+      "batch": "20261224-193120-c388bb",
+      "selected": 4,
+      "category": "Double-act comedy"
+    },
+    {
+      "batch": "20261225-142543-e917a5",
+      "selected": 1,
+      "category": "Comedy"
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "technical": {
+    "lift": {
+      "size": [
+        1296,
+        2304
+      ],
+      "alpha": [
+        255,
+        255
+      ]
+    },
+    "jambs": {
+      "size": [
+        1336,
+        2324
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "fairy_lights": {
+      "size": [
+        1330,
+        171
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "doors": {
+      "size": [
+        750,
+        1298
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "counter_15": {
+      "size": [
+        320,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "counter_16": {
+      "size": [
+        320,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "counter_17": {
+      "size": [
+        320,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "counter_18": {
+      "size": [
+        320,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "counter_19": {
+      "size": [
+        320,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "counter_20": {
+      "size": [
+        320,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "score_0": {
+      "size": [
+        332,
+        272
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "score_1": {
+      "size": [
+        332,
+        272
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "cable": {
+      "size": [
+        34,
+        711
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "fray": {
+      "size": [
+        72,
+        288
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "cake": {
+      "size": [
+        402,
+        259
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "icing": {
+      "size": [
+        310,
+        164
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "cellar": {
+      "size": [
+        1296,
+        2304
+      ],
+      "alpha": [
+        255,
+        255
+      ]
+    },
+    "frost_pipe": {
+      "size": [
+        1332,
+        221
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "cracks": {
+      "size": [
+        738,
+        126
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "calendar": {
+      "size": [
+        406,
+        398
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "candle": {
+      "size": [
+        742,
+        742
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "blanket": {
+      "size": [
+        462,
+        363
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "rat": {
+      "size": [
+        289,
+        85
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "last_guest": {
+      "size": [
+        473,
+        1003
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "football_tree": {
+      "size": [
+        442,
+        691
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "suite": {
+      "size": [
+        1296,
+        2304
+      ],
+      "alpha": [
+        255,
+        255
+      ]
+    },
+    "velvet": {
+      "size": [
+        1332,
+        472
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "balcony": {
+      "size": [
+        1232,
+        292
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "spyglass": {
+      "size": [
+        294,
+        114
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "box": {
+      "size": [
+        352,
+        364
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "torn_box": {
+      "size": [
+        490,
+        256
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "suite_sign": {
+      "size": [
+        514,
+        114
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "ladder": {
+      "size": [
+        272,
+        304
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "ladder_folded": {
+      "size": [
+        88,
+        294
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "fantasy": {
+      "size": [
+        1682,
+        1759
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "dining": {
+      "size": [
+        1296,
+        2304
+      ],
+      "alpha": [
+        255,
+        255
+      ]
+    },
+    "team_photo": {
+      "size": [
+        428,
+        264
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "hairdryer": {
+      "size": [
+        287,
+        232
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "table": {
+      "size": [
+        1338,
+        947
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "cup": {
+      "size": [
+        254,
+        241
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "shards": {
+      "size": [
+        341,
+        118
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "napkin": {
+      "size": [
+        272,
+        134
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "roof": {
+      "size": [
+        1296,
+        2304
+      ],
+      "alpha": [
+        255,
+        255
+      ]
+    },
+    "sleigh": {
+      "size": [
+        661,
+        335
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "shaft": {
+      "size": [
+        1296,
+        2304
+      ],
+      "alpha": [
+        255,
+        255
+      ]
+    },
+    "floor_17": {
+      "size": [
+        1332,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "floor_18": {
+      "size": [
+        1332,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "floor_19": {
+      "size": [
+        1332,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "floor_20": {
+      "size": [
+        1332,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "rope": {
+      "size": [
+        40,
+        2552
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "rescue_line": {
+      "size": [
+        38,
+        980
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "loop": {
+      "size": [
+        350,
+        208
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "snap": {
+      "size": [
+        258,
+        240
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "shaft_mask": {
+      "size": [
+        1330,
+        1133
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "cabinet": {
+      "size": [
+        876,
+        866
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "lounge": {
+      "size": [
+        1296,
+        2304
+      ],
+      "alpha": [
+        255,
+        255
+      ]
+    },
+    "sofa": {
+      "size": [
+        986,
+        652
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "table_screen": {
+      "size": [
+        488,
+        312
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "phone_sos": {
+      "size": [
+        472,
+        848
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "phone_calling": {
+      "size": [
+        472,
+        848
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "phone_plane": {
+      "size": [
+        472,
+        848
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "phone_table": {
+      "size": [
+        472,
+        836
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "call_tile": {
+      "size": [
+        436,
+        168
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "point": {
+      "size": [
+        166,
+        166
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "floor_shadow": {
+      "size": [
+        436,
+        66
+      ],
+      "alpha": [
+        0,
+        66
+      ]
+    },
+    "sleigh_lip": {
+      "size": [
+        559,
+        158
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "snow": {
+      "size": [
+        1292,
+        2208
+      ],
+      "alpha": [
+        0,
+        201
+      ]
+    },
+    "beams": {
+      "size": [
+        1330,
+        2310
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "upper_cable": {
+      "size": [
+        72,
+        829
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "canopy": {
+      "size": [
+        1332,
+        576
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "party_lights": {
+      "size": [
+        1330,
+        171
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    },
+    "letter_strip": {
+      "size": [
+        574,
+        110
+      ],
+      "alpha": [
+        0,
+        255
+      ]
+    }
+  },
+  "scenes": {
+    "S01": [
+      "lift",
+      "fairy_lights",
+      "jambs",
+      "counter_20",
+      "letter_strip",
+      "score_1",
+      "cake",
+      "doors",
+      "score_0",
+      "cable",
+      "fray",
+      "icing",
+      "counter_15",
+      "counter_16",
+      "counter_17",
+      "counter_18",
+      "counter_19",
+      "canopy",
+      "floor_shadow"
+    ],
+    "S02": [
+      "cellar",
+      "frost_pipe",
+      "cracks",
+      "last_guest",
+      "calendar",
+      "candle",
+      "rat",
+      "blanket",
+      "floor_shadow"
+    ],
+    "S03": [
+      "suite",
+      "velvet",
+      "suite_sign",
+      "football_tree",
+      "spyglass",
+      "balcony",
+      "box",
+      "party_lights",
+      "floor_shadow"
+    ],
+    "S04": [
+      "cellar",
+      "frost_pipe",
+      "cracks",
+      "last_guest",
+      "calendar",
+      "candle",
+      "torn_box",
+      "ladder",
+      "box",
+      "ladder_folded",
+      "fantasy",
+      "point",
+      "floor_shadow"
+    ],
+    "S05": [
+      "dining",
+      "team_photo",
+      "hairdryer",
+      "table",
+      "cup",
+      "napkin",
+      "phone_sos",
+      "phone_table",
+      "shards",
+      "floor_shadow"
+    ],
+    "S06": [
+      "roof",
+      "sleigh",
+      "shaft_mask",
+      "snow",
+      "floor_17",
+      "rescue_line",
+      "loop",
+      "floor_20",
+      "floor_19",
+      "floor_18",
+      "shaft",
+      "beams",
+      "sleigh_lip",
+      "floor_shadow"
+    ],
+    "S07": [
+      "shaft",
+      "floor_17",
+      "rope",
+      "cabinet",
+      "floor_18",
+      "floor_19",
+      "floor_20",
+      "loop",
+      "snap",
+      "upper_cable",
+      "cellar",
+      "cracks",
+      "floor_shadow"
+    ],
+    "S08": [
+      "lounge",
+      "sofa",
+      "table_screen",
+      "phone_plane",
+      "phone_calling",
+      "call_tile",
+      "cellar",
+      "cracks",
+      "floor_shadow"
+    ]
+  },
+  "rights": "Original episode illustrations, studio internal review. No reference media imported. Font Arial rendered through Windows, no font redistributed. Sharp Apache 2.0, SVG build-hotel.cjs by FootballShortsStudio. DOCX premise supplied by creator.",
+  "approval": "candidate"
+}

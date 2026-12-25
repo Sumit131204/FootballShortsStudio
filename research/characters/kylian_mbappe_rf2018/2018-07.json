@@ -1,0 +1,56 @@
+{
+  "character_id": "kylian_mbappe_rf2018",
+  "name": "Kylian Mbapp\u00e9",
+  "role": "player",
+  "aliases": [],
+  "nationality": "",
+  "club": "",
+  "national_team": "France",
+  "career_context": "",
+  "period": "July 2018",
+  "research_date": "2026-12-24",
+  "kit": {
+    "number": 10,
+    "shirt": "navy with blue sleeves",
+    "shorts": "white",
+    "socks": "red",
+    "accessories": ""
+  },
+  "references": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg",
+      "author": "\u0410\u043d\u0442\u043e\u043d \u0417\u0430\u0439\u0446\u0435\u0432",
+      "published": "2018-07-16",
+      "retrieved": "2026-12-24",
+      "angle": "near front",
+      "inspected": true,
+      "rights": "CC BY-SA 3.0, observation only",
+      "observations": "Close cropped hair, rounded cheek contour, navy shirt with blue sleeves and white 10, white shorts, red socks."
+    }
+  ],
+  "features": {
+    "face_shape": "",
+    "head_structure": "",
+    "hairline": "",
+    "hairstyle": "",
+    "hair_colour": "",
+    "forehead": "",
+    "brow_shape": "",
+    "brow_thickness": "",
+    "eye_shape": "",
+    "eye_spacing": "",
+    "nose_shape": "",
+    "nose_size": "",
+    "cheekbones": "",
+    "jawline": "",
+    "chin": "",
+    "mouth": "",
+    "smile": "",
+    "teeth": "",
+    "facial_hair": "",
+    "skin_tone": "",
+    "distinctive_features": ""
+  },
+  "description": "Close buzz cut, broad rounded forehead, high cheeks, compact rounded nose, wide mouth, soft jaw.",
+  "uncertainties": []
+}

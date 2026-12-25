@@ -1,0 +1,52 @@
+{
+  "id": "ft_bcd1240ebc3d436eb390b3cec8c272cd",
+  "full_name": "Reporter",
+  "aliases": [
+    "christmas_reporter"
+  ],
+  "fictional": true,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T06:06:14+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "christmas_reporter",
+      "status": "LEGACY",
+      "original_status": "legacy",
+      "identity": "assets/characters/christmas_reporter/identity.json",
+      "period": "Christmas 2026 fiction"
+    }
+  ],
+  "sources": [],
+  "episodes": [
+    "bruno-christmas-nightmare-001"
+  ],
+  "research": {},
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "christmas_reporter": {
+      "appearance_period": "Christmas 2026 fiction",
+      "face_characteristics": "Dark braided high bun, raised brow, brown eyes, hoop earrings and questioning smile",
+      "rig": {
+        "canvas": [
+          450,
+          989
+        ],
+        "source_crop": [
+          0,
+          0,
+          450,
+          989
+        ],
+        "head_mode": "intact"
+      },
+      "license": "Original episode artwork for internal use"
+    }
+  }
+}

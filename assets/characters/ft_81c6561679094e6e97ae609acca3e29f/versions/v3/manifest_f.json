@@ -1,0 +1,20 @@
+{
+  "requests": 1,
+  "source": "exec-45df8508-de34-496b-9e16-d0ff2f6e6cf8.png",
+  "record": {
+    "name": "Cristiano Ronaldo",
+    "kind": "original",
+    "label": "F - Knowing side glance",
+    "version": "v3_f",
+    "period": "2026",
+    "author": "FootyToons via OpenAI ImageGen",
+    "license": "Internal still review only. Club marks and likeness not cleared for publication or endorsement.",
+    "provenance": "Expression revision of version_e.png, see brief_f.md and prompt_f.txt.",
+    "path": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/v3_f/originals/d437ad65f9a71a9e9611b730ec519393d98d0bddd544e9a294f5432993996fd1.png",
+    "sha256": "d437ad65f9a71a9e9611b730ec519393d98d0bddd544e9a294f5432993996fd1",
+    "created": "2026-12-25T06:45:22+00:00",
+    "id": "96262c52d5af40738108757c72e8eefb",
+    "status": "V3_CANDIDATE"
+  },
+  "review": "Raised near brow, visible far pupil, cheek creases and lopsided smirk. Far pupil almost merges with outline. Kit approximation inherited from E. Still 83/100 (16,14,9,8,9,8,7,9,3). Still feasibility 5/5. No motion tested."
+}

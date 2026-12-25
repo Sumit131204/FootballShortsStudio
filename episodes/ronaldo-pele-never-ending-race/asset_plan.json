@@ -1,0 +1,1926 @@
+{
+  "fps": 30,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0.0,
+      "end_sec": 1.2,
+      "duration_sec": 1.2,
+      "start_frame": 0,
+      "end_frame_exclusive": 36,
+      "duration_frames": 36,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "lift",
+              "path": "assets/characters/ronaldo_race_2026/poses/lift.png",
+              "prompt": "both handles stop at gap, eyes to lens"
+            }
+          ],
+          "missing_assets": [
+            "lift"
+          ],
+          "action_sequence": [
+            [
+              0,
+              "lift"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              0,
+              "lift"
+            ]
+          ],
+          "view_angle": "medium shelf",
+          "action": "both handles stop at gap, eyes to lens",
+          "eye_gaze": "both handles stop at gap, eyes to lens",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_cup",
+        "race_board",
+        "race_cabinet"
+      ],
+      "camera": "medium shelf",
+      "interaction": "both handles stop at gap, eyes to lens",
+      "direction": {
+        "composition": "9:16 medium shelf · both handles stop at gap, eyes to lens",
+        "positions": "R centre, gaze up right",
+        "angles": "medium shelf locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "both handles stop at gap, eyes to lens",
+        "expressions": "R:lift",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "cup board cabinet",
+        "reveal": "F18 One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up.",
+        "transition": "Cut F36 on  eyes to lens",
+        "cues": "cup:16 / speech captions only, top clear",
+        "purpose": "One shelf bows under silver. Ronaldo lifts a new cup into the only gap. The handles are an inch too wide. Behind him, **992 / 1000**. He looks straight out at us. Well, he can keep this one up."
+      },
+      "materials": [
+        {
+          "id": "bg_room",
+          "category": "background",
+          "path": "assets/backgrounds/race_room.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S02",
+      "start_sec": 1.2,
+      "end_sec": 3.0,
+      "duration_sec": 1.8,
+      "start_frame": 36,
+      "end_frame_exclusive": 90,
+      "duration_frames": 54,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "dip",
+              "path": "assets/characters/ronaldo_race_2026/poses/dip.png",
+              "prompt": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops"
+            },
+            {
+              "id": "jump",
+              "path": "assets/characters/ronaldo_race_2026/poses/jump.png",
+              "prompt": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops"
+            },
+            {
+              "id": "siuuu",
+              "path": "assets/characters/ronaldo_race_2026/poses/siuuu.png",
+              "prompt": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops"
+            },
+            {
+              "id": "hero",
+              "path": "assets/characters/ronaldo_race_2026/poses/hero.png",
+              "prompt": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops"
+            }
+          ],
+          "missing_assets": [
+            "dip",
+            "jump",
+            "siuuu",
+            "hero"
+          ],
+          "action_sequence": [
+            [
+              36,
+              "dip"
+            ],
+            [
+              47,
+              "jump"
+            ],
+            [
+              61,
+              "siuuu"
+            ],
+            [
+              71,
+              "hero"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              36,
+              "dip"
+            ],
+            [
+              47,
+              "jump"
+            ],
+            [
+              61,
+              "siuuu"
+            ],
+            [
+              71,
+              "hero"
+            ]
+          ],
+          "view_angle": "low full",
+          "action": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+          "eye_gaze": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_cup",
+        "race_board"
+      ],
+      "camera": "low full",
+      "interaction": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+      "direction": {
+        "composition": "9:16 low full · bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+        "positions": "R centre, gaze up right",
+        "angles": "low full locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "bend then spring, two boots wide, cup overhead, asymmetric jaw drops",
+        "expressions": "R:dip jump siuuu hero",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "cup board",
+        "reveal": "F61 Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell.",
+        "transition": "Cut F90 on  asymmetric jaw drops",
+        "cues": "brass:0 crowd:0 air:7 siuuu:8 plant:25 cup:30 / speech captions only, top clear",
+        "purpose": "Dip, little jump, feet wide. The handles judder in his fists. One eye almost disappears as his jaw drops. **“SIUUU!”** Crowd and brass swell."
+      },
+      "materials": [
+        {
+          "id": "bg_room",
+          "category": "background",
+          "path": "assets/backgrounds/race_room.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S03",
+      "start_sec": 3.0,
+      "end_sec": 6.0,
+      "duration_sec": 3.0,
+      "start_frame": 90,
+      "end_frame_exclusive": 180,
+      "duration_frames": 90,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "lower",
+              "path": "assets/characters/ronaldo_race_2026/poses/lower.png",
+              "prompt": "buzz freezes wrists, set base flat then release, phone to sky"
+            },
+            {
+              "id": "confusion",
+              "path": "assets/characters/ronaldo_race_2026/poses/confusion.png",
+              "prompt": "buzz freezes wrists, set base flat then release, phone to sky"
+            },
+            {
+              "id": "up",
+              "path": "assets/characters/ronaldo_race_2026/poses/up.png",
+              "prompt": "buzz freezes wrists, set base flat then release, phone to sky"
+            }
+          ],
+          "missing_assets": [
+            "lower",
+            "confusion",
+            "up"
+          ],
+          "action_sequence": [
+            [
+              90,
+              "lower"
+            ],
+            [
+              122,
+              "confusion"
+            ],
+            [
+              151,
+              "up"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              90,
+              "lower"
+            ],
+            [
+              122,
+              "confusion"
+            ],
+            [
+              151,
+              "up"
+            ]
+          ],
+          "view_angle": "insert to chest",
+          "action": "buzz freezes wrists, set base flat then release, phone to sky",
+          "eye_gaze": "buzz freezes wrists, set base flat then release, phone to sky",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_phone",
+        "race_cup",
+        "race_bench"
+      ],
+      "camera": "insert to chest",
+      "interaction": "buzz freezes wrists, set base flat then release, phone to sky",
+      "direction": {
+        "composition": "9:16 insert to chest · buzz freezes wrists, set base flat then release, phone to sky",
+        "positions": "R centre, gaze up right",
+        "angles": "insert to chest locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "buzz freezes wrists, set base flat then release, phone to sky",
+        "expressions": "R:lower confusion up",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "phone cup bench",
+        "reveal": "F106 BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there.",
+        "transition": "Cut F180 on  phone to sky",
+        "cues": "buzz:0 cup:22 / speech captions only, top clear",
+        "purpose": "BZZT. Hard stop. On the shelf phone, **PELÉ SCORES AGAIN** beside a tiny smiling portrait and a cloud-ball badge. Ronaldo lowers the cup onto the bench. His mouth catches up with the silence. One brow rises. His eyes go up, then his chin. Wait there."
+      },
+      "materials": [
+        {
+          "id": "bg_room",
+          "category": "background",
+          "path": "assets/backgrounds/race_room.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S04",
+      "start_sec": 6.0,
+      "end_sec": 8.0,
+      "duration_sec": 2.0,
+      "start_frame": 180,
+      "end_frame_exclusive": 240,
+      "duration_frames": 60,
+      "characters": [
+        {
+          "name": "Pelé",
+          "period": "1970",
+          "team": "Brazil",
+          "fictional": false,
+          "master": "assets/characters/pele_race_1970/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "roll",
+              "path": "assets/characters/pele_race_1970/poses/roll.png",
+              "prompt": "inside boot nudges right, glove misses low, turn 1 to 2"
+            }
+          ],
+          "missing_assets": [
+            "roll"
+          ],
+          "action_sequence": [
+            [
+              180,
+              "roll"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              180,
+              "roll"
+            ]
+          ],
+          "view_angle": "wide low",
+          "action": "inside boot nudges right, glove misses low, turn 1 to 2",
+          "eye_gaze": "inside boot nudges right, glove misses low, turn 1 to 2",
+          "notes": "Complete replacement. Register after approval."
+        },
+        {
+          "name": "Angel goalkeeper",
+          "period": "fiction",
+          "team": "Heaven",
+          "fictional": true,
+          "master": "assets/characters/angel_race_01/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "set",
+              "path": "assets/characters/angel_race_01/poses/set.png",
+              "prompt": "inside boot nudges right, glove misses low, turn 1 to 2"
+            },
+            {
+              "id": "dive",
+              "path": "assets/characters/angel_race_01/poses/dive.png",
+              "prompt": "inside boot nudges right, glove misses low, turn 1 to 2"
+            }
+          ],
+          "missing_assets": [
+            "set",
+            "dive"
+          ],
+          "action_sequence": [
+            [
+              180,
+              "set"
+            ],
+            [
+              202,
+              "dive"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              180,
+              "set"
+            ],
+            [
+              202,
+              "dive"
+            ]
+          ],
+          "view_angle": "wide low",
+          "action": "inside boot nudges right, glove misses low, turn 1 to 2",
+          "eye_gaze": "inside boot nudges right, glove misses low, turn 1 to 2",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "football",
+        "practice_goal",
+        "race_counter",
+        "race_two",
+        "race_wisp"
+      ],
+      "camera": "wide low",
+      "interaction": "inside boot nudges right, glove misses low, turn 1 to 2",
+      "direction": {
+        "composition": "9:16 wide low · inside boot nudges right, glove misses low, turn 1 to 2",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "wide low locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "inside boot nudges right, glove misses low, turn 1 to 2",
+        "expressions": "P:roll G:set dive",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "football practice_goal counter two wisp",
+        "reveal": "F225 Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2.",
+        "transition": "Cut F240 on  turn 1 to 2",
+        "cues": "wind:0 kick:9 dive:24 net:30 click:45 / speech captions only, top clear",
+        "purpose": "Above the clouds, a keeper in wings sets himself. Pelé rolls one just inside the post. The keeper lands a glove short. A brass drum marked **☁ TODAY** turns from 1 to 2."
+      },
+      "materials": [
+        {
+          "id": "bg_heaven",
+          "category": "background",
+          "path": "assets/backgrounds/race_heaven.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S05",
+      "start_sec": 8.0,
+      "end_sec": 11.0,
+      "duration_sec": 3.0,
+      "start_frame": 240,
+      "end_frame_exclusive": 330,
+      "duration_frames": 90,
+      "characters": [
+        {
+          "name": "Pelé",
+          "period": "1970",
+          "team": "Brazil",
+          "fictional": false,
+          "master": "assets/characters/pele_race_1970/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "play",
+              "path": "assets/characters/pele_race_1970/poses/play.png",
+              "prompt": "smile at keeper, chin dips to line, second pass exits right"
+            },
+            {
+              "id": "roll",
+              "path": "assets/characters/pele_race_1970/poses/roll.png",
+              "prompt": "smile at keeper, chin dips to line, second pass exits right"
+            }
+          ],
+          "missing_assets": [
+            "play",
+            "roll"
+          ],
+          "action_sequence": [
+            [
+              240,
+              "play"
+            ],
+            [
+              307,
+              "roll"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              240,
+              "play"
+            ],
+            [
+              307,
+              "roll"
+            ]
+          ],
+          "view_angle": "medium two",
+          "action": "smile at keeper, chin dips to line, second pass exits right",
+          "eye_gaze": "smile at keeper, chin dips to line, second pass exits right",
+          "notes": "Complete replacement. Register after approval."
+        },
+        {
+          "name": "Angel goalkeeper",
+          "period": "fiction",
+          "team": "Heaven",
+          "fictional": true,
+          "master": "assets/characters/angel_race_01/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "dive",
+              "path": "assets/characters/angel_race_01/poses/dive.png",
+              "prompt": "smile at keeper, chin dips to line, second pass exits right"
+            },
+            {
+              "id": "nod",
+              "path": "assets/characters/angel_race_01/poses/nod.png",
+              "prompt": "smile at keeper, chin dips to line, second pass exits right"
+            }
+          ],
+          "missing_assets": [
+            "dive",
+            "nod"
+          ],
+          "action_sequence": [
+            [
+              240,
+              "dive"
+            ],
+            [
+              294,
+              "nod"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              240,
+              "dive"
+            ],
+            [
+              294,
+              "nod"
+            ]
+          ],
+          "view_angle": "medium two",
+          "action": "smile at keeper, chin dips to line, second pass exits right",
+          "eye_gaze": "smile at keeper, chin dips to line, second pass exits right",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "football",
+        "practice_goal",
+        "race_two"
+      ],
+      "camera": "medium two",
+      "interaction": "smile at keeper, chin dips to line, second pass exits right",
+      "direction": {
+        "composition": "9:16 medium two · smile at keeper, chin dips to line, second pass exits right",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "medium two locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "smile at keeper, chin dips to line, second pass exits right",
+        "expressions": "P:play roll G:dive nod",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "football practice_goal two",
+        "reveal": "F300 Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame.",
+        "transition": "Cut F330 on  second pass exits right",
+        "cues": "counts:0 cloud:55 kick:77 / speech captions only, top clear",
+        "purpose": "Pelé smiles down at him. **“That counts too, right?”** The keeper checks the line. Eventually, one tiny nod. Another ball rolls to Pelé’s boot. He nudges it out of frame."
+      },
+      "materials": [
+        {
+          "id": "bg_heaven",
+          "category": "background",
+          "path": "assets/backgrounds/race_heaven.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S06",
+      "start_sec": 11.0,
+      "end_sec": 12.6,
+      "duration_sec": 1.6,
+      "start_frame": 330,
+      "end_frame_exclusive": 378,
+      "duration_frames": 48,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "phone",
+              "path": "assets/characters/ronaldo_race_2026/poses/phone.png",
+              "prompt": "thumb arrests below 23 DEC 2026 on hat trick alert"
+            }
+          ],
+          "missing_assets": [
+            "phone"
+          ],
+          "action_sequence": [
+            [
+              330,
+              "phone"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              330,
+              "phone"
+            ]
+          ],
+          "view_angle": "phone insert",
+          "action": "thumb arrests below 23 DEC 2026 on hat trick alert",
+          "eye_gaze": "thumb arrests below 23 DEC 2026 on hat trick alert",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_hat"
+      ],
+      "camera": "phone insert",
+      "interaction": "thumb arrests below 23 DEC 2026 on hat trick alert",
+      "direction": {
+        "composition": "9:16 phone insert · thumb arrests below 23 DEC 2026 on hat trick alert",
+        "positions": "R centre, gaze up right",
+        "angles": "phone insert locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "thumb arrests below 23 DEC 2026 on hat trick alert",
+        "expressions": "R:phone",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "hat",
+        "reveal": "F352 Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date.",
+        "transition": "Cut F378 on thumb arrests below 23 DEC 2026 on hat trick alert",
+        "cues": "buzz:0 / speech captions only, top clear",
+        "purpose": "Same buzz. **PELÉ SCORES A HAT-TRICK**. Ronaldo brings the phone close. **23 DEC 2026**. His thumb stops just shy of the date."
+      },
+      "materials": [
+        {
+          "id": "bg_room",
+          "category": "background",
+          "path": "assets/backgrounds/race_room.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S07",
+      "start_sec": 12.6,
+      "end_sec": 16.0,
+      "duration_sec": 3.4,
+      "start_frame": 378,
+      "end_frame_exclusive": 480,
+      "duration_frames": 102,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "up",
+              "path": "assets/characters/ronaldo_race_2026/poses/up.png",
+              "prompt": "portrait to ceiling, pocket then hook laces and exit right"
+            },
+            {
+              "id": "pocket",
+              "path": "assets/characters/ronaldo_race_2026/poses/pocket.png",
+              "prompt": "portrait to ceiling, pocket then hook laces and exit right"
+            },
+            {
+              "id": "boots",
+              "path": "assets/characters/ronaldo_race_2026/poses/boots.png",
+              "prompt": "portrait to ceiling, pocket then hook laces and exit right"
+            }
+          ],
+          "missing_assets": [
+            "up",
+            "pocket",
+            "boots"
+          ],
+          "action_sequence": [
+            [
+              378,
+              "up"
+            ],
+            [
+              426,
+              "pocket"
+            ],
+            [
+              449,
+              "boots"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              378,
+              "up"
+            ],
+            [
+              426,
+              "pocket"
+            ],
+            [
+              449,
+              "boots"
+            ]
+          ],
+          "view_angle": "chest to full",
+          "action": "portrait to ceiling, pocket then hook laces and exit right",
+          "eye_gaze": "portrait to ceiling, pocket then hook laces and exit right",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_portrait",
+        "race_phone",
+        "race_boots"
+      ],
+      "camera": "chest to full",
+      "interaction": "portrait to ceiling, pocket then hook laces and exit right",
+      "direction": {
+        "composition": "9:16 chest to full · portrait to ceiling, pocket then hook laces and exit right",
+        "positions": "R centre, gaze up right",
+        "angles": "chest to full locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "portrait to ceiling, pocket then hook laces and exit right",
+        "expressions": "R:up pocket boots",
+        "foreground": "bench rail",
+        "midground": "polished floor",
+        "background": "bowed oak shelves, amber window",
+        "props": "portrait phone boots",
+        "reveal": "F422 He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out.",
+        "transition": "Cut F480 on  pocket then hook laces and exit right",
+        "cues": "steps:75 / speech captions only, top clear",
+        "purpose": "He checks the matching smile in a framed Pelé portrait. Looks THROUGH the ceiling. A beat. He pockets the phone, hooks two boots by their laces and strides out."
+      },
+      "materials": [
+        {
+          "id": "bg_room",
+          "category": "background",
+          "path": "assets/backgrounds/race_room.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S08",
+      "start_sec": 16.0,
+      "end_sec": 18.0,
+      "duration_sec": 2.0,
+      "start_frame": 480,
+      "end_frame_exclusive": 540,
+      "duration_frames": 60,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "run",
+              "path": "assets/characters/ronaldo_race_2026/poses/run.png",
+              "prompt": "left plant, right instep drives through centre, net bows"
+            },
+            {
+              "id": "shoot",
+              "path": "assets/characters/ronaldo_race_2026/poses/shoot.png",
+              "prompt": "left plant, right instep drives through centre, net bows"
+            }
+          ],
+          "missing_assets": [
+            "run",
+            "shoot"
+          ],
+          "action_sequence": [
+            [
+              480,
+              "run"
+            ],
+            [
+              516,
+              "shoot"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              480,
+              "run"
+            ],
+            [
+              516,
+              "shoot"
+            ]
+          ],
+          "view_angle": "wide side",
+          "action": "left plant, right instep drives through centre, net bows",
+          "eye_gaze": "left plant, right instep drives through centre, net bows",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_cones",
+        "football",
+        "practice_goal"
+      ],
+      "camera": "wide side",
+      "interaction": "left plant, right instep drives through centre, net bows",
+      "direction": {
+        "composition": "9:16 wide side · left plant, right instep drives through centre, net bows",
+        "positions": "R centre, gaze up right",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "left plant, right instep drives through centre, net bows",
+        "expressions": "R:run shoot",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "cones football practice_goal",
+        "reveal": "F525 Training cones. Ronaldo runs hard and drives a ball into the practice net.",
+        "transition": "Cut F540 on  net bows",
+        "cues": "day:0 steps:0 kick:36 net:45 / speech captions only, top clear",
+        "purpose": "Training cones. Ronaldo runs hard and drives a ball into the practice net."
+      },
+      "materials": [
+        {
+          "id": "bg_training",
+          "category": "background",
+          "path": "assets/backgrounds/race_training.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S09",
+      "start_sec": 18.0,
+      "end_sec": 20.0,
+      "duration_sec": 2.0,
+      "start_frame": 540,
+      "end_frame_exclusive": 600,
+      "duration_frames": 60,
+      "characters": [
+        {
+          "name": "Pelé",
+          "period": "1970",
+          "team": "Brazil",
+          "fictional": false,
+          "master": "assets/characters/pele_race_1970/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "sip",
+              "path": "assets/characters/pele_race_1970/poses/sip.png",
+              "prompt": "straw stays at lip as open boot redirects right, gloves extend, four"
+            },
+            {
+              "id": "tap",
+              "path": "assets/characters/pele_race_1970/poses/tap.png",
+              "prompt": "straw stays at lip as open boot redirects right, gloves extend, four"
+            }
+          ],
+          "missing_assets": [
+            "sip",
+            "tap"
+          ],
+          "action_sequence": [
+            [
+              540,
+              "sip"
+            ],
+            [
+              562,
+              "tap"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              540,
+              "sip"
+            ],
+            [
+              562,
+              "tap"
+            ]
+          ],
+          "view_angle": "wide side",
+          "action": "straw stays at lip as open boot redirects right, gloves extend, four",
+          "eye_gaze": "straw stays at lip as open boot redirects right, gloves extend, four",
+          "notes": "Complete replacement. Register after approval."
+        },
+        {
+          "name": "Angel goalkeeper",
+          "period": "fiction",
+          "team": "Heaven",
+          "fictional": true,
+          "master": "assets/characters/angel_race_01/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "dive",
+              "path": "assets/characters/angel_race_01/poses/dive.png",
+              "prompt": "straw stays at lip as open boot redirects right, gloves extend, four"
+            }
+          ],
+          "missing_assets": [
+            "dive"
+          ],
+          "action_sequence": [
+            [
+              540,
+              "dive"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              540,
+              "dive"
+            ]
+          ],
+          "view_angle": "wide side",
+          "action": "straw stays at lip as open boot redirects right, gloves extend, four",
+          "eye_gaze": "straw stays at lip as open boot redirects right, gloves extend, four",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_coconut",
+        "football",
+        "practice_goal",
+        "race_two",
+        "race_four"
+      ],
+      "camera": "wide side",
+      "interaction": "straw stays at lip as open boot redirects right, gloves extend, four",
+      "direction": {
+        "composition": "9:16 wide side · straw stays at lip as open boot redirects right, gloves extend, four",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "straw stays at lip as open boot redirects right, gloves extend, four",
+        "expressions": "P:sip tap G:dive",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "coconut football practice_goal two four",
+        "reveal": "F586 Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding.",
+        "transition": "Cut F600 on  four",
+        "cues": "sip:0 kick:22 dive:31 ding:46 / speech captions only, top clear",
+        "purpose": "Same angle upstairs. Pelé sips coconut water. A pass comes in. He opens one ankle. Goal four. The keeper goes full length. Ding."
+      },
+      "materials": [
+        {
+          "id": "bg_heaven",
+          "category": "background",
+          "path": "assets/backgrounds/race_heaven.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S10",
+      "start_sec": 20.0,
+      "end_sec": 22.0,
+      "duration_sec": 2.0,
+      "start_frame": 600,
+      "end_frame_exclusive": 660,
+      "duration_frames": 60,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "shoot",
+              "path": "assets/characters/ronaldo_race_2026/poses/shoot.png",
+              "prompt": "weight over planted foot, second strike then hands on knees"
+            },
+            {
+              "id": "spent",
+              "path": "assets/characters/ronaldo_race_2026/poses/spent.png",
+              "prompt": "weight over planted foot, second strike then hands on knees"
+            }
+          ],
+          "missing_assets": [
+            "shoot",
+            "spent"
+          ],
+          "action_sequence": [
+            [
+              600,
+              "shoot"
+            ],
+            [
+              636,
+              "spent"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              600,
+              "shoot"
+            ],
+            [
+              636,
+              "spent"
+            ]
+          ],
+          "view_angle": "wide side",
+          "action": "weight over planted foot, second strike then hands on knees",
+          "eye_gaze": "weight over planted foot, second strike then hands on knees",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_cones",
+        "football",
+        "practice_goal"
+      ],
+      "camera": "wide side",
+      "interaction": "weight over planted foot, second strike then hands on knees",
+      "direction": {
+        "composition": "9:16 wide side · weight over planted foot, second strike then hands on knees",
+        "positions": "R centre, gaze up right",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "weight over planted foot, second strike then hands on knees",
+        "expressions": "R:shoot spent",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "cones football practice_goal",
+        "reveal": "F645 A soaked Ronaldo drags himself upright and hammers another. He folds over his knees.",
+        "transition": "Cut F660 on  second strike then hands on knees",
+        "cues": "kick:18 net:27 pant:33 / speech captions only, top clear",
+        "purpose": "A soaked Ronaldo drags himself upright and hammers another. He folds over his knees."
+      },
+      "materials": [
+        {
+          "id": "bg_training",
+          "category": "background",
+          "path": "assets/backgrounds/race_training.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S11",
+      "start_sec": 22.0,
+      "end_sec": 24.0,
+      "duration_sec": 2.0,
+      "start_frame": 660,
+      "end_frame_exclusive": 720,
+      "duration_frames": 60,
+      "characters": [
+        {
+          "name": "Pelé",
+          "period": "1970",
+          "team": "Brazil",
+          "fictional": false,
+          "master": "assets/characters/pele_race_1970/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "heel",
+              "path": "assets/characters/pele_race_1970/poses/heel.png",
+              "prompt": "heel flick right, keeper down, five with straw still"
+            }
+          ],
+          "missing_assets": [
+            "heel"
+          ],
+          "action_sequence": [
+            [
+              660,
+              "heel"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              660,
+              "heel"
+            ]
+          ],
+          "view_angle": "wide side",
+          "action": "heel flick right, keeper down, five with straw still",
+          "eye_gaze": "heel flick right, keeper down, five with straw still",
+          "notes": "Complete replacement. Register after approval."
+        },
+        {
+          "name": "Angel goalkeeper",
+          "period": "fiction",
+          "team": "Heaven",
+          "fictional": true,
+          "master": "assets/characters/angel_race_01/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "kneel",
+              "path": "assets/characters/angel_race_01/poses/kneel.png",
+              "prompt": "heel flick right, keeper down, five with straw still"
+            }
+          ],
+          "missing_assets": [
+            "kneel"
+          ],
+          "action_sequence": [
+            [
+              660,
+              "kneel"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              660,
+              "kneel"
+            ]
+          ],
+          "view_angle": "wide side",
+          "action": "heel flick right, keeper down, five with straw still",
+          "eye_gaze": "heel flick right, keeper down, five with straw still",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_coconut",
+        "football",
+        "practice_goal",
+        "race_four",
+        "race_five"
+      ],
+      "camera": "wide side",
+      "interaction": "heel flick right, keeper down, five with straw still",
+      "direction": {
+        "composition": "9:16 wide side · heel flick right, keeper down, five with straw still",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "heel flick right, keeper down, five with straw still",
+        "expressions": "P:heel G:kneel",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "coconut football practice_goal four five",
+        "reveal": "F705 Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved.",
+        "transition": "Cut F720 on  five with straw still",
+        "cues": "sip:0 kick:20 ding:45 / speech captions only, top clear",
+        "purpose": "Pelé, still drinking, heels one past a kneeling keeper. Five. Ding. The straw hasn't moved."
+      },
+      "materials": [
+        {
+          "id": "bg_heaven",
+          "category": "background",
+          "path": "assets/backgrounds/race_heaven.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S12",
+      "start_sec": 24.0,
+      "end_sec": 27.0,
+      "duration_sec": 3.0,
+      "start_frame": 720,
+      "end_frame_exclusive": 810,
+      "duration_frames": 90,
+      "characters": [
+        {
+          "name": "Angel goalkeeper",
+          "period": "fiction",
+          "team": "Heaven",
+          "fictional": true,
+          "master": "assets/characters/angel_race_01/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "first",
+              "path": "assets/characters/angel_race_01/poses/first.png",
+              "prompt": "pull cuffs one by one, drop at line, leave right, eyes follow late"
+            },
+            {
+              "id": "peel",
+              "path": "assets/characters/angel_race_01/poses/peel.png",
+              "prompt": "pull cuffs one by one, drop at line, leave right, eyes follow late"
+            },
+            {
+              "id": "drop",
+              "path": "assets/characters/angel_race_01/poses/drop.png",
+              "prompt": "pull cuffs one by one, drop at line, leave right, eyes follow late"
+            },
+            {
+              "id": "walk",
+              "path": "assets/characters/angel_race_01/poses/walk.png",
+              "prompt": "pull cuffs one by one, drop at line, leave right, eyes follow late"
+            }
+          ],
+          "missing_assets": [
+            "first",
+            "peel",
+            "drop",
+            "walk"
+          ],
+          "action_sequence": [
+            [
+              720,
+              "first"
+            ],
+            [
+              752,
+              "peel"
+            ],
+            [
+              763,
+              "drop"
+            ],
+            [
+              776,
+              "walk"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              720,
+              "first"
+            ],
+            [
+              752,
+              "peel"
+            ],
+            [
+              763,
+              "drop"
+            ],
+            [
+              776,
+              "walk"
+            ]
+          ],
+          "view_angle": "medium line",
+          "action": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+          "eye_gaze": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+          "notes": "Complete replacement. Register after approval."
+        },
+        {
+          "name": "Pelé",
+          "period": "1970",
+          "team": "Brazil",
+          "fictional": false,
+          "master": "assets/characters/pele_race_1970/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "sip",
+              "path": "assets/characters/pele_race_1970/poses/sip.png",
+              "prompt": "pull cuffs one by one, drop at line, leave right, eyes follow late"
+            },
+            {
+              "id": "watch",
+              "path": "assets/characters/pele_race_1970/poses/watch.png",
+              "prompt": "pull cuffs one by one, drop at line, leave right, eyes follow late"
+            }
+          ],
+          "missing_assets": [
+            "sip",
+            "watch"
+          ],
+          "action_sequence": [
+            [
+              720,
+              "sip"
+            ],
+            [
+              792,
+              "watch"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              720,
+              "sip"
+            ],
+            [
+              792,
+              "watch"
+            ]
+          ],
+          "view_angle": "medium line",
+          "action": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+          "eye_gaze": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_gloves",
+        "practice_goal",
+        "race_five"
+      ],
+      "camera": "medium line",
+      "interaction": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+      "direction": {
+        "composition": "9:16 medium line · pull cuffs one by one, drop at line, leave right, eyes follow late",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "medium line locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "pull cuffs one by one, drop at line, leave right, eyes follow late",
+        "expressions": "G:first peel drop walk P:sip watch",
+        "foreground": "cloud wisp",
+        "midground": "mint pitch",
+        "background": "peach cumulus and sun",
+        "props": "gloves practice_goal five",
+        "reveal": "F792 The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes.",
+        "transition": "Cut F810 on  eyes follow late",
+        "cues": "drop:30 drop:43 cloud:56 / speech captions only, top clear",
+        "purpose": "The keeper peels off one glove, then the other. Drops both on the line. Walks out. Only then does Pelé follow him with his eyes."
+      },
+      "materials": [
+        {
+          "id": "bg_heaven",
+          "category": "background",
+          "path": "assets/backgrounds/race_heaven.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S13",
+      "start_sec": 27.0,
+      "end_sec": 30.0,
+      "duration_sec": 3.0,
+      "start_frame": 810,
+      "end_frame_exclusive": 900,
+      "duration_frames": 90,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "call",
+              "path": "assets/characters/ronaldo_race_2026/poses/call.png",
+              "prompt": "raise chin to clouds while knees support hands, hold last 15"
+            }
+          ],
+          "missing_assets": [
+            "call"
+          ],
+          "action_sequence": [
+            [
+              810,
+              "call"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              810,
+              "call"
+            ]
+          ],
+          "view_angle": "low close",
+          "action": "raise chin to clouds while knees support hands, hold last 15",
+          "eye_gaze": "raise chin to clouds while knees support hands, hold last 15",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_cones"
+      ],
+      "camera": "low close",
+      "interaction": "raise chin to clouds while knees support hands, hold last 15",
+      "direction": {
+        "composition": "9:16 low close · raise chin to clouds while knees support hands, hold last 15",
+        "positions": "R centre, gaze up right",
+        "angles": "low close locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "raise chin to clouds while knees support hands, hold last 15",
+        "expressions": "R:call",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "cones",
+        "reveal": "F818 Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty.",
+        "transition": "Cut F900 on  hold last 15",
+        "cues": "retired:0 / speech captions only, top clear",
+        "purpose": "Hands on knees, Ronaldo raises his head. **“Pelé! You’re supposed to be retired!”** Leave the last half second empty."
+      },
+      "materials": [
+        {
+          "id": "bg_training",
+          "category": "background",
+          "path": "assets/backgrounds/race_training.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S14",
+      "start_sec": 30.0,
+      "end_sec": 32.5,
+      "duration_sec": 2.5,
+      "start_frame": 900,
+      "end_frame_exclusive": 975,
+      "duration_frames": 75,
+      "characters": [
+        {
+          "name": "Pelé",
+          "period": "1970",
+          "team": "Brazil",
+          "fictional": false,
+          "master": "assets/characters/pele_race_1970/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "reply",
+              "path": "assets/characters/pele_race_1970/poses/reply.png",
+              "prompt": "look down left, corner curls up, cloud supports thighs"
+            },
+            {
+              "id": "seat",
+              "path": "assets/characters/pele_race_1970/poses/seat.png",
+              "prompt": "look down left, corner curls up, cloud supports thighs"
+            }
+          ],
+          "missing_assets": [
+            "reply",
+            "seat"
+          ],
+          "action_sequence": [
+            [
+              900,
+              "reply"
+            ],
+            [
+              971,
+              "seat"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              900,
+              "reply"
+            ],
+            [
+              971,
+              "seat"
+            ]
+          ],
+          "view_angle": "high medium",
+          "action": "look down left, corner curls up, cloud supports thighs",
+          "eye_gaze": "look down left, corner curls up, cloud supports thighs",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "football",
+        "practice_goal",
+        "race_gloves"
+      ],
+      "camera": "high medium",
+      "interaction": "look down left, corner curls up, cloud supports thighs",
+      "direction": {
+        "composition": "9:16 high medium · look down left, corner curls up, cloud supports thighs",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "high medium locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "look down left, corner curls up, cloud supports thighs",
+        "expressions": "P:reply seat",
+        "foreground": "cloud lip",
+        "midground": "seated ledge",
+        "background": "distant mint pitch",
+        "props": "football practice_goal gloves",
+        "reveal": "F916 On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**",
+        "transition": "Cut F975 on  cloud supports thighs",
+        "cues": "earth:0 / speech captions only, top clear",
+        "purpose": "On a bank of cloud beside the empty goal, Pelé looks down. One corner of his mouth lifts. **“Retired from Earth, my friend.”**"
+      },
+      "materials": [
+        {
+          "id": "bg_seat",
+          "category": "background",
+          "path": "assets/backgrounds/race_seat.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S15",
+      "start_sec": 32.5,
+      "end_sec": 34.0,
+      "duration_sec": 1.5,
+      "start_frame": 975,
+      "end_frame_exclusive": 1020,
+      "duration_frames": 45,
+      "characters": [
+        {
+          "name": "Pelé",
+          "period": "1970",
+          "team": "Brazil",
+          "fictional": false,
+          "master": "assets/characters/pele_race_1970/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "seatedkick",
+              "path": "assets/characters/pele_race_1970/poses/seatedkick.png",
+              "prompt": "knee hinge sends ball off lip, six after line"
+            }
+          ],
+          "missing_assets": [
+            "seatedkick"
+          ],
+          "action_sequence": [
+            [
+              975,
+              "seatedkick"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              975,
+              "seatedkick"
+            ]
+          ],
+          "view_angle": "wide side",
+          "action": "knee hinge sends ball off lip, six after line",
+          "eye_gaze": "knee hinge sends ball off lip, six after line",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "football",
+        "practice_goal",
+        "race_five",
+        "race_gloves",
+        "race_last"
+      ],
+      "camera": "wide side",
+      "interaction": "knee hinge sends ball off lip, six after line",
+      "direction": {
+        "composition": "9:16 wide side · knee hinge sends ball off lip, six after line",
+        "positions": "P left looking right or down to Earth, G right facing left",
+        "angles": "wide side locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "knee hinge sends ball off lip, six after line",
+        "expressions": "P:seatedkick",
+        "foreground": "cloud lip",
+        "midground": "seated ledge",
+        "background": "distant mint pitch",
+        "props": "football practice_goal five gloves last",
+        "reveal": "F1009 Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six.",
+        "transition": "Cut F1020 on  six after line",
+        "cues": "kick:9 net:26 click:34 / speech captions only, top clear",
+        "purpose": "Still seated, he knocks the ball off the lip of the cloud into the empty net. Click. Six."
+      },
+      "materials": [
+        {
+          "id": "bg_seat",
+          "category": "background",
+          "path": "assets/backgrounds/race_seat.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S16",
+      "start_sec": 34.0,
+      "end_sec": 35.5,
+      "duration_sec": 1.5,
+      "start_frame": 1020,
+      "end_frame_exclusive": 1065,
+      "duration_frames": 45,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "shoot",
+              "path": "assets/characters/ronaldo_race_2026/poses/shoot.png",
+              "prompt": "right boot strike then both heels planted wide, arms back"
+            },
+            {
+              "id": "inhale",
+              "path": "assets/characters/ronaldo_race_2026/poses/inhale.png",
+              "prompt": "right boot strike then both heels planted wide, arms back"
+            }
+          ],
+          "missing_assets": [
+            "shoot",
+            "inhale"
+          ],
+          "action_sequence": [
+            [
+              1020,
+              "shoot"
+            ],
+            [
+              1047,
+              "inhale"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              1020,
+              "shoot"
+            ],
+            [
+              1047,
+              "inhale"
+            ]
+          ],
+          "view_angle": "wide low",
+          "action": "right boot strike then both heels planted wide, arms back",
+          "eye_gaze": "right boot strike then both heels planted wide, arms back",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "football",
+        "race_cones",
+        "practice_goal"
+      ],
+      "camera": "wide low",
+      "interaction": "right boot strike then both heels planted wide, arms back",
+      "direction": {
+        "composition": "9:16 wide low · right boot strike then both heels planted wide, arms back",
+        "positions": "R centre, gaze up right",
+        "angles": "wide low locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "right boot strike then both heels planted wide, arms back",
+        "expressions": "R:shoot inhale",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "football cones practice_goal",
+        "reveal": "F1050 Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air.",
+        "transition": "Cut F1065 on  arms back",
+        "cues": "kick:5 net:13 plant:27 / speech captions only, top clear",
+        "purpose": "Ronaldo buries a practice shot. He plants wide, arms back, taking in a magnificent lungful of air."
+      },
+      "materials": [
+        {
+          "id": "bg_training",
+          "category": "background",
+          "path": "assets/backgrounds/race_training.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S17",
+      "start_sec": 35.5,
+      "end_sec": 36.5,
+      "duration_sec": 1.0,
+      "start_frame": 1065,
+      "end_frame_exclusive": 1095,
+      "duration_frames": 30,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "phone",
+              "path": "assets/characters/ronaldo_race_2026/poses/phone.png",
+              "prompt": "cloud badge six interrupts before shout, thumb clear"
+            }
+          ],
+          "missing_assets": [
+            "phone"
+          ],
+          "action_sequence": [
+            [
+              1065,
+              "phone"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              1065,
+              "phone"
+            ]
+          ],
+          "view_angle": "insert",
+          "action": "cloud badge six interrupts before shout, thumb clear",
+          "eye_gaze": "cloud badge six interrupts before shout, thumb clear",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "race_six"
+      ],
+      "camera": "insert",
+      "interaction": "cloud badge six interrupts before shout, thumb clear",
+      "direction": {
+        "composition": "9:16 insert · cloud badge six interrupts before shout, thumb clear",
+        "positions": "R centre, gaze up right",
+        "angles": "insert locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "cloud badge six interrupts before shout, thumb clear",
+        "expressions": "R:phone",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "six",
+        "reveal": "F1068 BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6.",
+        "transition": "Cut F1095 on  thumb clear",
+        "cues": "buzz:0 / speech captions only, top clear",
+        "purpose": "BZZT. **PELÉ SCORES AGAIN**. The same cloud badge, now with a tiny 6."
+      },
+      "materials": [
+        {
+          "id": "bg_training",
+          "category": "background",
+          "path": "assets/backgrounds/race_training.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S18",
+      "start_sec": 36.5,
+      "end_sec": 38.8,
+      "duration_sec": 2.3,
+      "start_frame": 1095,
+      "end_frame_exclusive": 1164,
+      "duration_frames": 69,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "deadpan",
+              "path": "assets/characters/ronaldo_race_2026/poses/deadpan.png",
+              "prompt": "jaw closes, eyes alone move upward then freeze"
+            }
+          ],
+          "missing_assets": [
+            "deadpan"
+          ],
+          "action_sequence": [
+            [
+              1095,
+              "deadpan"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              1095,
+              "deadpan"
+            ]
+          ],
+          "view_angle": "tight face",
+          "action": "jaw closes, eyes alone move upward then freeze",
+          "eye_gaze": "jaw closes, eyes alone move upward then freeze",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [],
+      "camera": "tight face",
+      "interaction": "jaw closes, eyes alone move upward then freeze",
+      "direction": {
+        "composition": "9:16 tight face · jaw closes, eyes alone move upward then freeze",
+        "positions": "R centre, gaze up right",
+        "angles": "tight face locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "jaw closes, eyes alone move upward then freeze",
+        "expressions": "R:deadpan",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "none",
+        "reveal": "F1116 His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence.",
+        "transition": "Cut F1164 on  eyes alone move upward then freeze",
+        "cues": "silent / speech captions only, top clear",
+        "purpose": "His mouth closes slowly. His eyes settle on the sky. Hold the face in absolute silence."
+      },
+      "materials": [
+        {
+          "id": "bg_training",
+          "category": "background",
+          "path": "assets/backgrounds/race_training.png"
+        }
+      ]
+    },
+    {
+      "scene_id": "S19",
+      "start_sec": 38.8,
+      "end_sec": 40.0,
+      "duration_sec": 1.2,
+      "start_frame": 1164,
+      "end_frame_exclusive": 1200,
+      "duration_frames": 36,
+      "characters": [
+        {
+          "name": "Cristiano Ronaldo",
+          "period": "2026",
+          "team": "Portugal",
+          "fictional": false,
+          "master": "assets/characters/ronaldo_race_2026/master/front.png",
+          "reusable_assets": [],
+          "generation_prompts": [
+            {
+              "id": "pickup",
+              "path": "assets/characters/ronaldo_race_2026/poses/pickup.png",
+              "prompt": "inhale, fingers cup ball from below, lean into next step"
+            },
+            {
+              "id": "carry",
+              "path": "assets/characters/ronaldo_race_2026/poses/carry.png",
+              "prompt": "inhale, fingers cup ball from below, lean into next step"
+            }
+          ],
+          "missing_assets": [
+            "pickup",
+            "carry"
+          ],
+          "action_sequence": [
+            [
+              1164,
+              "pickup"
+            ],
+            [
+              1186,
+              "carry"
+            ]
+          ],
+          "expression_sequence": [
+            [
+              1164,
+              "pickup"
+            ],
+            [
+              1186,
+              "carry"
+            ]
+          ],
+          "view_angle": "medium low",
+          "action": "inhale, fingers cup ball from below, lean into next step",
+          "eye_gaze": "inhale, fingers cup ball from below, lean into next step",
+          "notes": "Complete replacement. Register after approval."
+        }
+      ],
+      "props": [
+        "football",
+        "race_cones"
+      ],
+      "camera": "medium low",
+      "interaction": "inhale, fingers cup ball from below, lean into next step",
+      "direction": {
+        "composition": "9:16 medium low · inhale, fingers cup ball from below, lean into next step",
+        "positions": "R centre, gaze up right",
+        "angles": "medium low locked unless push indicated, horizon 43%, upper-left light, 6% crop margin",
+        "actions": "inhale, fingers cup ball from below, lean into next step",
+        "expressions": "R:pickup carry",
+        "foreground": "cone",
+        "midground": "striped grass",
+        "background": "fence and cool blue sky",
+        "props": "football cones",
+        "reveal": "F1186 A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick.",
+        "transition": "Cut F1200 on  lean into next step",
+        "cues": "pant:0 steps:22 / speech captions only, top clear",
+        "purpose": "A deep breath. He picks up another ball. One purposeful step toward the cones. Cut before the next kick."
+      },
+      "materials": [
+        {
+          "id": "bg_training",
+          "category": "background",
+          "path": "assets/backgrounds/race_training.png"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "assets/characters/ronaldo_race_2026/poses/lift.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/dip.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/jump.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/siuuu.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/lower.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/phone.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/up.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/run.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/shoot.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/spent.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/call.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/inhale.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/deadpan.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/carry.png": "candidate",
+    "assets/characters/pele_race_1970/poses/roll.png": "candidate",
+    "assets/characters/pele_race_1970/poses/play.png": "candidate",
+    "assets/characters/pele_race_1970/poses/sip.png": "candidate",
+    "assets/characters/pele_race_1970/poses/tap.png": "candidate",
+    "assets/characters/pele_race_1970/poses/heel.png": "candidate",
+    "assets/characters/pele_race_1970/poses/seat.png": "candidate",
+    "assets/characters/pele_race_1970/poses/seatedkick.png": "candidate",
+    "assets/characters/angel_race_01/poses/set.png": "candidate",
+    "assets/characters/angel_race_01/poses/dive.png": "candidate",
+    "assets/characters/angel_race_01/poses/nod.png": "candidate",
+    "assets/characters/angel_race_01/poses/kneel.png": "candidate",
+    "assets/characters/angel_race_01/poses/peel.png": "candidate",
+    "assets/characters/angel_race_01/poses/walk.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/hero.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/confusion.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/pocket.png": "candidate",
+    "assets/characters/angel_race_01/poses/first.png": "candidate",
+    "assets/characters/angel_race_01/poses/drop.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/boots.png": "candidate",
+    "assets/characters/ronaldo_race_2026/poses/pickup.png": "candidate",
+    "assets/characters/pele_race_1970/poses/watch.png": "candidate",
+    "assets/characters/pele_race_1970/poses/reply.png": "candidate",
+    "assets/props/race_cup.png": "candidate",
+    "assets/props/race_boots.png": "candidate",
+    "assets/props/race_bench.png": "candidate",
+    "assets/props/race_coconut.png": "candidate",
+    "assets/props/race_gloves.png": "candidate",
+    "assets/props/race_cones.png": "candidate",
+    "assets/props/race_portrait.png": "candidate",
+    "assets/props/race_housing.png": "candidate",
+    "assets/props/race_wisp.png": "candidate",
+    "assets/props/race_phone.png": "candidate",
+    "assets/props/race_hat.png": "candidate",
+    "assets/props/race_six.png": "candidate",
+    "assets/props/race_board.png": "candidate",
+    "assets/props/race_counter.png": "candidate",
+    "assets/props/race_two.png": "candidate",
+    "assets/props/race_four.png": "candidate",
+    "assets/props/race_five.png": "candidate",
+    "assets/props/race_last.png": "candidate",
+    "assets/backgrounds/race_room.png": "candidate",
+    "assets/backgrounds/race_training.png": "candidate",
+    "assets/backgrounds/race_heaven.png": "candidate",
+    "assets/backgrounds/race_seat.png": "candidate",
+    "assets/props/race_cabinet.png": "candidate",
+    "assets/props/football.png": "existing",
+    "assets/props/practice_goal.png": "existing",
+    "assets/characters/ronaldo_race_2026/master/front.png": "candidate",
+    "assets/characters/pele_race_1970/master/front.png": "candidate",
+    "assets/characters/angel_race_01/master/front.png": "candidate"
+  },
+  "blocking_assets": [
+    "User visual approval pending. Full animation out of scope."
+  ]
+}

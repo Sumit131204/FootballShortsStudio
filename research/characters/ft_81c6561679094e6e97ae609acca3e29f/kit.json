@@ -1,0 +1,27 @@
+[
+  {
+    "finding": {
+      "number": 7,
+      "shirt": "Red, green collar, gold number",
+      "shorts": "",
+      "socks": "",
+      "accessories": ""
+    },
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Portugal.jpg",
+        "published": "2018-06-30 capture, publication unverified",
+        "context": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Iran_vs_Portugal.jpg",
+        "published": "2018-06-26 Commons, capture 2018-06-25",
+        "context": "CC BY 4.0"
+      }
+    ],
+    "period": "June 2018",
+    "checked": "2026-12-24",
+    "confidence": "low",
+    "club": ""
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "checked": "2026-12-25",
+    "period": "2026-27",
+    "finding": "Visible portrait has short dark curls, closely cropped sides, faint upper lip hair and a small chin patch. The 2024 photo shows a higher squared crown. No date for the portrait haircut.",
+    "sources": [
+      {
+        "url": "https://www.englandfootball.com/england/mens-senior-team/squad/bukayo-saka",
+        "published": "Undated live profile",
+        "context": "England Football roster and portrait. England debut 2020-10-08. Portrait capture date unknown."
+      },
+      {
+        "url": "https://www.englandfootball.com/articles/2024/Jul/06/bukayo-saka-reaction-euro-2024-england-switzerland-20240607",
+        "published": "2024-07-06",
+        "context": "Switzerland quarter-final 2024-07-06. Adam Drury, England Football. On-field photograph and post-match interview."
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "finding": "Dark complexion, close narrow cornrows along the scalp, rounded cheeks, clean chin, compact nose and full lips.",
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "published": "2026-12-23",
+        "context": "Arsenal role and period context only. Individual visual observations from user portrait 5f5dbfebc74d"
+      },
+      {
+        "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+        "published": "2026-12-24",
+        "context": "Arsenal role and period context only. Individual visual observations from user portrait 5f5dbfebc74d"
+      }
+    ],
+    "checked": "2026-12-25",
+    "period": "2026-12",
+    "club": "Arsenal"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "character_id": "bruno_fernandes",
+  "character_name": "Bruno Fernandes",
+  "aliases": [
+    "Bruno Fernandes",
+    "Bruno Fernandes 8"
+  ],
+  "role": "midfielder",
+  "appearance_period": "Christmas 2026 fictional episode, user-selected illustration",
+  "status": "legacy",
+  "style_reference": false,
+  "master": "assets/characters/bruno_fernandes/master/front.png",
+  "face_characteristics": "Long tapered jaw, prominent rounded nose, brown hooded eyes, arched dark brows, high cheekbones, prominent ears, asymmetric smile, short dark beard, cheek mole on viewer right.",
+  "hairstyle": "Short dark tapered sides, swept textured quiff and warm highlights",
+  "body_proportions": "Approx. 560 px head height on 1536 px canvas, narrow limbs, large boots",
+  "outfit": "Manchester United inspired red shirt 8, white shorts, black and red socks, black studded boots",
+  "national_team": "Portugal",
+  "colour_palette": "Warm peach skin, espresso hair, scarlet, cream white and black. Sample master for exact swatches.",
+  "line_style": "Tapered near-black ink with fine interior contours and warm dimensional shading",
+  "author": "FootballShortsStudio with ImageGen",
+  "license": "User supplied portrait and selected generated master for this project. Original reference photography rights not independently cleared for redistribution.",
+  "research_date": "2026-12-24",
+  "sources": [
+    "https://www.manutd.com/en/news/report-arsenal-v-united-20-dec-2026"
+  ],
+  "reference": "User-supplied portrait and selected illustration. No web photo imported.",
+  "generation_prompt": "Create an original full body 2D Bruno Fernandes caricature from the supplied portrait. Exaggerate nose, face, hair and eyebrows. Confident grin, small body, arms apart, red number 8 shirt, white shorts, black socks and large boots. Transparent background.",
+  "generation_method": "ImageGen, reference-guided still master and two atlases. Local rigid alignment.",
+  "expression_library": {
+    "confident": "assets/characters/bruno_fernandes/aligned-sprites/confident.png",
+    "half_blink": "assets/characters/bruno_fernandes/aligned-sprites/half_blink.png",
+    "closed_blink": "assets/characters/bruno_fernandes/aligned-sprites/closed_blink.png",
+    "look_down_right": "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png",
+    "smile_fades": "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png",
+    "confused": "assets/characters/bruno_fernandes/aligned-sprites/confused.png",
+    "startled": "assets/characters/bruno_fernandes/aligned-sprites/startled.png",
+    "surprised": "assets/characters/bruno_fernandes/aligned-sprites/surprised.png",
+    "shock": "assets/characters/bruno_fernandes/aligned-sprites/shock.png"
+  },
+  "pose_library": {
+    "brace": "assets/characters/bruno_fernandes/poses/brace.png",
+    "reach": "assets/characters/bruno_fernandes/poses/reach.png",
+    "slip": "assets/characters/bruno_fernandes/poses/slip.png",
+    "stand": "assets/characters/bruno_fernandes/master/front.png"
+  },
+  "sequences": {
+    "blink": "assets/characters/bruno_fernandes/blink-sequences/blink.json",
+    "reveal": "assets/characters/bruno_fernandes/expression-transitions/reveal.json",
+    "climb": "assets/characters/bruno_fernandes/action-sequences/climb.json"
+  },
+  "rig": {
+    "canvas": [
+      1024,
+      1536
+    ],
+    "head_anchor": [
+      505,
+      304
+    ],
+    "sprite_anchor": [
+      160,
+      212
+    ],
+    "sprite_scale": 1.55,
+    "neck": [
+      505,
+      553
+    ],
+    "feet": [
+      [
+        363,
+        1514
+      ],
+      [
+        649,
+        1514
+      ]
+    ],
+    "head_mode": "replace",
+    "alignment": [
+      "assets/characters/bruno_fernandes/rig/heads.json",
+      "assets/characters/bruno_fernandes/rig/climb.json"
+    ]
+  },
+  "quality": "See CHARACTER_GUIDE.md",
+  "animation_readiness": "Frontal reactions and three climbing key poses. No phoneme library.",
+  "design_standard": "legacy"
+}

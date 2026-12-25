@@ -1,0 +1,36 @@
+{
+  "fps": 30,
+  "mode": "replace",
+  "frames": [
+    {
+      "frame": 0,
+      "id": "look_down_right",
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/look_down_right.png"
+    },
+    {
+      "frame": 9,
+      "id": "smile_fades",
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/smile_fades.png"
+    },
+    {
+      "frame": 17,
+      "id": "confused",
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/confused.png"
+    },
+    {
+      "frame": 30,
+      "id": "startled",
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/startled.png"
+    },
+    {
+      "frame": 35,
+      "id": "surprised",
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/surprised.png"
+    },
+    {
+      "frame": 40,
+      "id": "shock",
+      "path": "assets/characters/bruno_fernandes/aligned-sprites/shock.png"
+    }
+  ]
+}

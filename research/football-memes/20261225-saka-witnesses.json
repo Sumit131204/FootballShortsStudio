@@ -1,0 +1,28 @@
+[
+  {
+    "id": "arsenal-witnesses-dec25-2026",
+    "subjects": [
+      "Declan Rice",
+      "William Saliba"
+    ],
+    "tags": [
+      "recent",
+      "context"
+    ],
+    "origin": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+    "context": "The report discusses Rice in midfield and Saliba in defence for Arsenal. No actual bench incident or lineup asserted.",
+    "application": "Use a midfielder spotting a passing lane and a defender reading the nutmeg late. Both reactions fictional.",
+    "confidence": "Role evidence only",
+    "relevance": "Arsenal teammates of Saka",
+    "event": "2026-12-24",
+    "verified": "2026-12-25",
+    "classification": "fact",
+    "sources": [
+      {
+        "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+        "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+        "published": "2026-12-24"
+      }
+    ]
+  }
+]

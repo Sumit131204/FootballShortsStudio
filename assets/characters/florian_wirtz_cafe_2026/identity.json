@@ -1,0 +1,303 @@
+{
+  "character_id": "florian_wirtz_cafe_2026",
+  "character_name": "Florian Wirtz",
+  "aliases": [
+    "Wirtz"
+  ],
+  "design_standard": "reference-first",
+  "recording_frames": [
+    "A11",
+    "B9"
+  ],
+  "status": "approved",
+  "review_scope": "Internal still-art review for the selected cafe pilot. No motion or release approval.",
+  "master": "assets/characters/florian_wirtz_cafe_2026/master/front.png",
+  "appearance_period": "December 2026",
+  "face_characteristics": "Uneven brown fringe, high ear silhouette, tapered jaw, thin moustache, broken chin tufts, long angular nose.",
+  "outfit": "Claret zipped track top with cream stripes",
+  "generation_prompt": "Narrow cheek to tapered chin. Short forward fringe, broken central curl, close sides. High fringe break, fine lips and small pointed chin  held for supplied references\n\nUse supplied player material for identity. Use recording A for legible limbs and silhouette, B for connected cheeks and asymmetrical eyes. Use the approved Ronaldo organic still for confident exterior line and minimal cloth folds, Mbappé for uneven eye compression. A finished seated master becomes the only continuity source. Draw whole heads on a consistent skull and neck pivot with lively tapered ink, flat lit planes and no extra face layers. Travel clothing, no badges, avoid smoothing, perfect symmetry and extra limbs. No full body poses or speech.\n\n**Wirtz / M** · Draw Florian Wirtz, chest-up three-quarter inward right, compact raised shoulders in a claret cream-trimmed zip jacket. Lock the thin bridge, angular chin and irregular fringe. F45–95 left thumb tilts rim, fingers below, one raised left brow then suspicious lower lid, mouth pinches opposite as eyes lift at 79. F96–140 left fingers shield the leather edge, eyes catch card first, shoulder unlocks and palm turns to pass. F243–299 right hand at bottle waist, elbow drives lift by 264, compress at 267. Left cheek lifts into a narrow victorious grin toward his teammate.\n\n**Gakpo / M and G** · Draw Cody Gakpo, taller upright neck and rolled shoulders, three-quarter inward left, deep petrol overshirt with ochre pocket trim. Preserve the dark crown contour and beard taper. F45–95 shift food into right cheek, compress right lid and settle the jaw in three keys while left hand offers the bottle. F96–140 right index touches cup and left fingers draw blue card. G close F198–242 drop eyes, arrest half chew at 205, stagger lid close at 218, eyes left at 228, chin after at 235. Preserve trapped cheek volume through disbelief. M return, concede with a nod at 278, lift card by left wrist at 286 into a reluctant half-smile.\n\n**T / hands only** · W left sleeve and hand push at 6 and release folder at 156. G right fork arrives at 18, lifts at 23, later right fingertips brake folder at 171. Left card meets lower reader at 180. Separate rear palm and front fingertips. Draw contact, compression and release with distinct wrist angles. Check handedness at each cut. No people or player artwork generated for this package apart from the anonymous server sleeve and hand accessory.\n",
+  "author": "FootballShortsStudio using OpenAI imagegen",
+  "generation_method": "Shared UEFA portrait as likeness guide, original drawn heads, seated contact sheets and transparent sprite packing",
+  "license": "Original generated artwork under applicable account terms. Portrait reference excluded from reuse. No release clearance.",
+  "reference": {
+    "link": "https://chatgpt.com/s/i_6b2d317d1fc48191a6a1bfe5f2f02252",
+    "file": "episodes/never-pass-him-the-bill/phase_c/wirtz.jpg",
+    "sha256": "46e647208ffcf2e58a124badbe65d3684f3680343c67f44598dfe58c4593645f",
+    "season": "2025/26",
+    "origin": "UEFA via user-selected ChatGPT shared image. Research and likeness only."
+  },
+  "expression_library": {
+    "blink": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/blink.png",
+    "glare": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/glare.png",
+    "hope": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/hope.png",
+    "laugh": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/laugh.png",
+    "narrow": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/narrow.png",
+    "notice": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/notice.png",
+    "plot": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/plot.png",
+    "puzzled": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/puzzled.png",
+    "spark": "assets/characters/florian_wirtz_cafe_2026/aligned-sprites/spark.png"
+  },
+  "pose_library": {
+    "grip": "assets/characters/florian_wirtz_cafe_2026/poses/grip.png",
+    "guard": "assets/characters/florian_wirtz_cafe_2026/poses/guard.png",
+    "lift": "assets/characters/florian_wirtz_cafe_2026/poses/lift.png",
+    "pass": "assets/characters/florian_wirtz_cafe_2026/poses/pass.png",
+    "reach": "assets/characters/florian_wirtz_cafe_2026/poses/reach.png",
+    "return": "assets/characters/florian_wirtz_cafe_2026/poses/return.png",
+    "serve": "assets/characters/florian_wirtz_cafe_2026/poses/serve.png",
+    "steady": "assets/characters/florian_wirtz_cafe_2026/poses/steady.png",
+    "tilt": "assets/characters/florian_wirtz_cafe_2026/poses/tilt.png"
+  },
+  "sequences": {
+    "pilot": "assets/characters/florian_wirtz_cafe_2026/rig/pilot.json"
+  },
+  "rig": {
+    "stage": [
+      600,
+      760
+    ],
+    "head_canvas": [
+      344,
+      366
+    ],
+    "neck": [
+      300,
+      365
+    ],
+    "head_origin": [
+      122,
+      90
+    ],
+    "overrides": {},
+    "origin": "Native pixels from upper left, active arm shoulder elbow wrist, whole drawings for grip changes.",
+    "body": {
+      "tilt": {
+        "atlas": "poses",
+        "rect": [
+          0,
+          110,
+          510,
+          380
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            169,
+            453
+          ],
+          [
+            116,
+            626
+          ],
+          [
+            204,
+            635
+          ]
+        ],
+        "contact": [
+          267,
+          570
+        ]
+      },
+      "guard": {
+        "atlas": "poses",
+        "rect": [
+          0,
+          538,
+          515,
+          408
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            380,
+            406
+          ],
+          [
+            476,
+            534
+          ],
+          [
+            472,
+            575
+          ]
+        ],
+        "contact": [
+          457,
+          594
+        ]
+      },
+      "lift": {
+        "atlas": "poses",
+        "rect": [
+          0,
+          950,
+          520,
+          460
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            183,
+            433
+          ],
+          [
+            73,
+            571
+          ],
+          [
+            81,
+            430
+          ]
+        ],
+        "contact": [
+          106,
+          361
+        ]
+      },
+      "steady": {
+        "atlas": "bridges",
+        "rect": [
+          0,
+          105,
+          507,
+          390
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            163,
+            430
+          ],
+          [
+            99,
+            630
+          ],
+          [
+            183,
+            642
+          ]
+        ],
+        "contact": [
+          231,
+          655
+        ]
+      },
+      "reach": {
+        "atlas": "bridges",
+        "rect": [
+          0,
+          532,
+          532,
+          385
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            162,
+            421
+          ],
+          [
+            187,
+            605
+          ],
+          [
+            273,
+            626
+          ]
+        ],
+        "contact": [
+          375,
+          638
+        ]
+      },
+      "grip": {
+        "atlas": "bridges",
+        "rect": [
+          0,
+          1000,
+          530,
+          415
+        ],
+        "neck": [
+          300,
+          365
+        ],
+        "shoulder_elbow_wrist": [
+          [
+            167,
+            432
+          ],
+          [
+            81,
+            612
+          ],
+          [
+            102,
+            638
+          ]
+        ],
+        "contact": [
+          170,
+          627
+        ]
+      }
+    },
+    "overhead": {
+      "serve": {
+        "thumb": [
+          165,
+          307
+        ],
+        "plate": [
+          300,
+          320
+        ]
+      },
+      "return": {
+        "thumb": [
+          155,
+          275
+        ],
+        "plate": [
+          295,
+          273
+        ]
+      },
+      "pass": {
+        "thumb": [
+          123,
+          262
+        ],
+        "folder": [
+          285,
+          280
+        ]
+      }
+    },
+    "depth": [
+      "room and chairs",
+      "seated body",
+      "table foreground",
+      "drawn arm and held prop contact",
+      "whole head",
+      "bite tip if eating",
+      "near salt"
+    ]
+  }
+}

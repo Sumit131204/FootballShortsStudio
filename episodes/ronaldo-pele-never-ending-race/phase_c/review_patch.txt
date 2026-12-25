@@ -1,0 +1,46 @@
+# Keep the falling gloves separate from the glove drawn into the release key.
+find('cast_drop758')['mask']=[[0,0],[512,0],[512,529],[190,529],[190,443],[207,381],[0,375]]
+for name,x,y in [('gloves743',251,552),('gloves756',271,542)]:
+    t=find(name)
+    for j,row in enumerate(t['keys']):
+        row[1]=x+(33 if not j else 0)
+        row[2]=y-(143 if not j else 0)
+find('cast_peel746')['start']=743
+find('cast_first720')['end']=743
+# Follow the ball through the goal mouth in front of a diving keeper.
+for t in tracks:
+    if t['id'].startswith('football'):
+        t['z']=11
+find('football975')['keys'].insert(0,[975,245,478,.94,0])
+find('football975')['keys'][1][5:]=['linear',14]
+find('last1009')['keys']=[[1009,374,241,.83,0],[1014,374,241,1,0,'overshoot']]
+# Keep score distinct from the top caption, and give the initial raise a visible path.
+find('cast_lift0')['keys'][0]=[0,257,850,1.16,-6]
+find('cast_lift0')['keys'][1]=[16,263,824,1.37,1,'out']
+find('cast_lift0')['keys'][2]=[19,262,839,1.32,-1]
+# Contact shadows are confined to the playing surface.
+parts={}
+def shadow(id,a,b,x,y,w,h,moves=None):
+    tracks.append(dict(id=id,start=a,end=b,z=1,keys=moves or [[a,x,y,1,0]]))
+    parts[id]=f'<div style="width:{w}px;height:{h}px;left:{-w/2}px;top:{-h/2}px;background:radial-gradient(ellipse,#18221778,transparent 70%)"></div>'
+shadow('floor',0,80,268,841,422,45,[[0,268,841,.87,0],[44,268,841,1,0],[53,268,841,.6,0],[61,268,841,1.19,0],[69,268,841,1,0]])
+for a,b,x,y,w in [(180,240,149,655,247),(240,330,151,722,244),(480,540,128,675,230),(540,600,180,674,216),(600,636,137,678,229),(636,660,197,741,294),(660,720,158,675,194),(720,810,104,719,158),(1020,1047,110,680,213),(1047,1065,259,830,522),(1164,1186,243,827,448)]:
+    shadow('turf'+str(a),a,b,x,y,w,33)
+# Stage the seated pass against clear sky and put the reply above the cloud lip.
+for t in [find('cast_reply900'),find('cast_seat971')]:
+    for row in t['keys']:row[2]-=49
+# Held reactions, with staggered keeper responses.
+p['acting_beats']=[]
+previous={}
+for s in read(E/'storyboard.json')['scenes']:
+    for j,beat in enumerate(s['acting_beats']):
+        who=beat['actor']
+        a,b=s['start_frame'],s['end_frame_exclusive']
+        delay=(5 if j else 0) if a!=720 else (72 if j else 0)
+        state=beat['keys'][-1][1]
+        trait='competitive' if who.startswith('Cristiano') else 'playful' if who.startswith('Pel') else 'duty giving way to fatigue'
+        transition=min(b-a-delay-1, max(0,beat['response_frame']-a-delay))
+        p['acting_beats'].append(dict(character=who,trigger_frame=a,delay=delay,transition=transition,hold=b-a-delay-transition,trigger=beat['cause'],knowledge=beat['intent'],intent=beat['intent'],previous=previous.get(who,'entry'),state=state,personality=trait,relationship='rivalry for goals',significance=s['direction']['purpose'],reason=beat['cause'],gaze=s['direction']['positions'],head=s['direction']['expressions'],body=s['direction']['actions'],drawing=state,intensity=beat['intensity']))
+        previous[who]=state
+p['sync_frames']=[[v['start_frame'],v['start_frame']] for v in read(E/'audio/audio_plan.json')['cues'] if 'attack_ms' in v]
+save(C/'parts.json',parts)

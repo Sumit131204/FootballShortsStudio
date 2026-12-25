@@ -1,0 +1,1 @@
+Private hotel episode, December 2026. Full body extension test. Preserve registered heads, hands, outfits and personality from the supplied approved cutouts. Front and three-quarter views. Plant both boots, support the weight, clear the floor edge. Inspect at 720p with the lift, cellar, balcony, rescue and lounge. No other use.

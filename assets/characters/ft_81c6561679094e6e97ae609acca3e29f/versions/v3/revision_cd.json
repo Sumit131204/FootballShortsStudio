@@ -1,0 +1,28 @@
+{
+  "requests": 2,
+  "reference": "User supplied trophy screenshot, visual guide only, rights unverified. No publication.",
+  "outputs": [
+    {
+      "original": "C:/Users/sumit/.codex/generated_images/01a2abae-f22f-7540-8c67-009fe243b0f4/exec-8cbda547-186f-49f4-ac3b-c7cd3283539c.png",
+      "canvas": [
+        887,
+        1774
+      ],
+      "path": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/v3/version_c.png",
+      "label": "C - Upright deadpan",
+      "prompt": "prompt_c.txt",
+      "version": "v3_c"
+    },
+    {
+      "original": "C:/Users/sumit/.codex/generated_images/01a2abae-f22f-7540-8c67-009fe243b0f4/exec-72dc62c0-47c0-4f22-a533-41aa7955a853.png",
+      "canvas": [
+        801,
+        1962
+      ],
+      "path": "assets/characters/ft_81c6561679094e6e97ae609acca3e29f/versions/v3/version_d.png",
+      "label": "D - Uneven stance",
+      "prompt": "prompt_d.txt",
+      "version": "v3_d"
+    }
+  ]
+}

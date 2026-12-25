@@ -1,0 +1,193 @@
+{
+  "acting_review": "See episode qa_report.md and phase_d/motion.json",
+  "sha256": "dc36b0cd53231b908cb9d04b02db7c169911dd526d3768c2e63bceb332759d77",
+  "threshold": 85,
+  "target": -12.0,
+  "tolerance": 4,
+  "peak_limit": -1.0,
+  "feasibility": [
+    3,
+    "Approved drawings, discrete grip and gait changes"
+  ],
+  "scores": {
+    "concept": [
+      18,
+      3,
+      "Phone defeats the trophy moment"
+    ],
+    "hook": [
+      13,
+      0.57,
+      "Dated numbers, small credit"
+    ],
+    "identity": [
+      13,
+      2.6,
+      "Asymmetric shout"
+    ],
+    "impact": [
+      12,
+      35.5,
+      "Alert interrupts again"
+    ],
+    "animation": [
+      9,
+      17.2,
+      "Strike lands, limited gait and grip drawings"
+    ],
+    "cinema": [
+      9,
+      21.47,
+      "Recovery close-up"
+    ],
+    "world": [
+      4,
+      18,
+      "Distinct pitch and clouds"
+    ],
+    "sound": [
+      4,
+      3,
+      "Hard cut after SIUUU"
+    ]
+  },
+  "perspectives": {
+    "casual": "Alert explains stakes",
+    "expert": "Trophy totals disputed",
+    "international": "Pictures carry the chase",
+    "newcomer": "First card dense",
+    "animation": "Visible pose switches",
+    "comedy": "Sip undercuts effort",
+    "editor": "Clear cut at alert",
+    "mobile": "Credit small"
+  },
+  "coverage": {
+    "motion": "NOT_VERIFIED continuous synchronized viewing. Frame sequences and timeline audit only.",
+    "listening": "Four ten-second sections",
+    "muted": "Two samples per second plus contact detail",
+    "retention_plan": "Inspect 3s interruption, 24s exit and 36s hold after publication",
+    "mobile": "Reduced contact sheets, physical handset untested"
+  },
+  "gates": {
+    "assets": [
+      "PASS",
+      "Live V4 media and source hashes"
+    ],
+    "technical": [
+      "PASS",
+      "FFmpeg decode"
+    ],
+    "facts": [
+      "PASS",
+      "38 attributed, 37 alternative documented"
+    ],
+    "identity": [
+      "PASS",
+      "Whole drawings preserved"
+    ],
+    "rights": [
+      "NOT_VERIFIED",
+      "Incoming author and credit terms unverified"
+    ],
+    "audio": [
+      "PASS",
+      "Original mix and cue review"
+    ],
+    "captions": [
+      "PASS",
+      "Small opening source, inside frame"
+    ],
+    "contacts": [
+      "PASS",
+      "17 solved contacts, hand release implied"
+    ],
+    "parody": [
+      "PASS",
+      "Imaginary match and dialogue"
+    ],
+    "disclosure": [
+      "PASS",
+      "AI use recommended"
+    ],
+    "file": [
+      "PASS",
+      "Separate direct approval record only"
+    ]
+  },
+  "policy_date": "2026-12-24",
+  "checked_urls": [
+    "https://support.google.com/youtube/answer/1311392?hl=en",
+    "https://support.google.com/youtube/answer/6162278?hl=en",
+    "https://support.google.com/youtube/answer/2797466?hl=en",
+    "https://support.google.com/youtube/answer/14328491?hl=en",
+    "https://support.google.com/youtube/answer/2801973?hl=en",
+    "https://support.google.com/youtube/answer/2802268?hl=en",
+    "https://support.google.com/youtube/answer/15424877?hl=en",
+    "https://support.google.com/youtube/answer/72431?hl=en"
+  ],
+  "issues": [],
+  "metadata": {
+    "titles": [
+      "Ronaldo Starts a SIUUU. Then Pelé Strikes ⚽",
+      "Ronaldo vs Pelé and the Goal That Shouldn’t Count",
+      "Why Is Pelé Still Scoring, Ronaldo?",
+      "Ronaldo Can’t Celebrate in Peace With Pelé Around",
+      "Ronaldo vs Pelé Gets Weird at 992 Goals"
+    ],
+    "recommended": "Ronaldo Starts a SIUUU. Then Pelé Strikes ⚽",
+    "description": "Ronaldo has the trophy. Pelé has a ball, a drink and all the time in the world. Who keeps sending those goal alerts?\n\nFootball parody. The heavenly goals, training, rivalry, alerts and dialogue are invented. No real quotes or endorsement. Includes AI-generated music and fictional voice performances.\n\nOn 23 December 2026, Ronaldo was reported at 992 career goals, eight from 1,000. The opening follows GOAL’s count of 38 trophies. AS counted 37.",
+    "hashtags": [
+      "#Ronaldo",
+      "#Pelé",
+      "#FootballComedy"
+    ],
+    "tags": [
+      "Cristiano Ronaldo",
+      "Pelé",
+      "Ronaldo vs Pelé",
+      "SIUUU",
+      "football animation",
+      "football parody",
+      "1000 goals"
+    ],
+    "cover_second": 2.2666666666666666,
+    "pinned": "You’re keeping score. Does a goal in heaven count? ⚽",
+    "topic": "A celebration interrupted by a rival in heaven",
+    "audience": "Football fans and animation viewers",
+    "timing": null,
+    "sources": [
+      "https://www.goal.com/en/news/cristiano-ronaldo-scores-and-wins-again-38th-career-trophy-eight-goals-from-1-000/blt2c112cb778e8bbc8",
+      "https://gulfnews.com/sport/football/cristiano-ronaldo-scores-his-992nd-career-goal-and-lifts-his-38th-trophy-as-al-nassr-win-saudi-super-cup-1.500794451",
+      "https://as.com/futbol/internacional/gloria-para-cristiano-f202612-n/"
+    ],
+    "attribution": "Original animation production by FootballShortsStudio. Harp, montage music and fictional dialogue made with OpenAI Sound. Fanfare, choir, SIUUU and other sounds supplied for this episode. Additional effects by Mixkit (mixkit.co) and FootballShortsStudio.",
+    "disclosure": "Recommend Yes for AI use. Fictional speech attributed to real people and generated music. Clearly stylized animation alone does not decide this. No voice cloning by the studio. Review the incoming shout separately.",
+    "published": null
+  },
+  "creative": {
+    "footballers": [
+      "Cristiano Ronaldo",
+      "Pelé"
+    ],
+    "clubs": [
+      "Al Nassr"
+    ],
+    "category": "Football parody",
+    "incident": "Saudi Super Cup, 23 December 2026",
+    "hook": "Trophy milestone into interrupted SIUUU",
+    "comedy": "Escalation and deadpan reversal",
+    "emotion": "Pride to panic to exhausted resolve versus effortless amusement",
+    "scenes": 19,
+    "dialogue": "Fictional English exchange",
+    "animation": "Asymmetric whole-pose swaps and anchored kicks",
+    "camera": "Reaction punches, match cuts and close inserts",
+    "punchline": "Second interruption and silent stare",
+    "loop": "Return to training, no seamless loop",
+    "sound": "Ducked fanfare, recurring alerts, timed kicks, silence",
+    "complexity": "Three characters, two worlds, training montage",
+    "freshness": "Heavenly score alerts during the 1,000 chase",
+    "editing": "Hard cuts, parallel montage, delayed reaction",
+    "rivalry": "Imaginary cross-era scoring contest"
+  },
+  "events": []
+}

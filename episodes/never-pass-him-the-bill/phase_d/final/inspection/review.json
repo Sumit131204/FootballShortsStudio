@@ -1,0 +1,175 @@
+{
+  "sha256": "06578a3fea70a977fae5f98cdee92b1dda7ffc038b5d2b50d502bd501f5ba5df",
+  "threshold": 85,
+  "target": -12.0,
+  "tolerance": 4,
+  "peak_limit": -1.0,
+  "feasibility": [
+    4,
+    "Uploaded reference matches, 90 local assets checked and all 300 frames decoded. Some pose swaps need hand-drawn breakdowns."
+  ],
+  "scores": {
+    "concept": [
+      18,
+      5.9,
+      "Payment turns the first assist back on the eater. The cup tap is brief."
+    ],
+    "hook": [
+      13,
+      0.5,
+      "The late fork intercepts the moving stack. Opening left edge crops the giver."
+    ],
+    "identity": [
+      12,
+      2.1,
+      "Fringe, nose, beard and fade distinguish the pair. No blind likeness test."
+    ],
+    "impact": [
+      12,
+      7.6,
+      "Delayed glance earns the answering toast. Broad jaw changes soften continuity."
+    ],
+    "animation": [
+      10,
+      1.6,
+      "Fork reaches mouth and heads act independently. Grip and elbow changes still pop."
+    ],
+    "cinema": [
+      8,
+      6.6,
+      "Payment insert cuts cleanly to a held reaction. Second and third shots are similar."
+    ],
+    "world": [
+      4,
+      3.8,
+      "Repeated scarf, table seam and chairs anchor geography. Prop drawings shift scale."
+    ],
+    "sound": [
+      5,
+      6.27,
+      "Chirp clears the music. Silent hold before the cap squeaks."
+    ]
+  },
+  "perspectives": {
+    "casual": "Plate to payment legible.",
+    "expert": "Some forearm transitions too sharp.",
+    "international": "No spoken language.",
+    "newcomer": "Opening labels support roles.",
+    "animation": "Whole-head swaps retain silhouette.",
+    "comedy": "Look held in quiet.",
+    "editor": "Two similar mediums.",
+    "mobile": "Reader tick clear, cup small."
+  },
+  "coverage": {
+    "motion": "Decoded frame differences across 300 frames and targeted image sequences. No continuous real-time playback.",
+    "listening": "Decoded mix listened to separately.",
+    "muted": "Sampled frames without audio.",
+    "retention_plan": "First-second theft and last toast.",
+    "mobile": "Portrait contact sheet, no physical device test."
+  },
+  "gates": {
+    "assets": [
+      "PASS",
+      "Pilot manifest hashes verified, isolated scope."
+    ],
+    "technical": [
+      "PASS",
+      "300 decoded frames and AAC, portrait 30 fps."
+    ],
+    "facts": [
+      "PASS",
+      "League and club verification recorded in story.md."
+    ],
+    "identity": [
+      "PASS",
+      "Both uploaded PNGs match the referenced portraits exactly."
+    ],
+    "rights": [
+      "NOT_VERIFIED",
+      "Reference photo redistribution and release permissions not assessed."
+    ],
+    "audio": [
+      "PASS",
+      "Mix and pause checked against decoded AAC."
+    ],
+    "captions": [
+      "PASS",
+      "Opening two lines remain clear of hands."
+    ],
+    "contacts": [
+      "NEEDS_CORRECTION",
+      "Contact poses read at 18 and 180. Finger and fork transition continuity imperfect."
+    ],
+    "parody": [
+      "PASS",
+      "Opening fictional parody label present."
+    ],
+    "disclosure": [
+      "NOT_VERIFIED",
+      "Internal pilot. Publication disclosure not evaluated."
+    ],
+    "file": [
+      "NOT_VERIFIED",
+      "Internal fixture only."
+    ]
+  },
+  "policy_date": "",
+  "checked_urls": [],
+  "issues": [
+    {
+      "kind": "contact",
+      "shot": 1,
+      "second": 0.8,
+      "fix": "Draw a mid-lift wrist turn between the vertical fork and tilted carry."
+    },
+    {
+      "kind": "pose",
+      "shot": 6,
+      "second": 9.43,
+      "fix": "Add a half-raised card pose between the low card and salute."
+    }
+  ],
+  "metadata": {
+    "titles": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recommended": "",
+    "description": "",
+    "hashtags": [],
+    "tags": [],
+    "cover_second": null,
+    "pinned": "",
+    "topic": "",
+    "audience": "",
+    "timing": null,
+    "sources": [],
+    "attribution": "",
+    "disclosure": "",
+    "published": null
+  },
+  "creative": {
+    "footballers": null,
+    "clubs": null,
+    "category": null,
+    "incident": null,
+    "hook": null,
+    "comedy": null,
+    "emotion": null,
+    "scenes": null,
+    "dialogue": null,
+    "animation": null,
+    "camera": null,
+    "punchline": null,
+    "loop": null,
+    "sound": null,
+    "complexity": null,
+    "freshness": null,
+    "editing": null,
+    "rivalry": null
+  },
+  "events": []
+}

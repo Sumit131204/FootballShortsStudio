@@ -1,0 +1,615 @@
+{
+  "private": true,
+  "technical": {
+    "sha256": "348af5de8ac4a450e601b45efc34ea1f2256b1b10f89d8f1c6b5982462a4b3af",
+    "duration": 53.0,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "level": 31,
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 720,
+        "height": 1280,
+        "coded_width": 720,
+        "coded_height": 1280,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 814080,
+        "duration": "53.000000",
+        "bit_rate": "1395178",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1590",
+        "extradata_size": 45,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "seek_preroll": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2544000,
+        "duration": "53.000000",
+        "bit_rate": "147340",
+        "nb_frames": "2486",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "decoded": true,
+    "preview_spec": true,
+    "final_spec": false,
+    "lufs": "-15.75",
+    "peak": "-1.64",
+    "silence": [
+      "silence_start: 0.596146",
+      "silence_end: 1.000021",
+      "silence_start: 11.09725",
+      "silence_end: 11.501146",
+      "silence_start: 12.199917",
+      "silence_end: 12.500396",
+      "silence_start: 18.604396",
+      "silence_end: 19.200375",
+      "silence_start: 21.192333",
+      "silence_end: 22.068312",
+      "silence_start: 22.759",
+      "silence_end: 23.133396",
+      "silence_start: 24.081021",
+      "silence_end: 25.101146",
+      "silence_start: 25.976458",
+      "silence_end: 26.433417",
+      "silence_start: 27.1325",
+      "silence_end: 28.3675",
+      "silence_start: 28.934958",
+      "silence_end: 29.833813",
+      "silence_start: 39.33225",
+      "silence_end: 39.884833",
+      "silence_start: 41.463917",
+      "silence_end: 42.534417",
+      "silence_start: 42.895292",
+      "silence_end: 43.534",
+      "silence_start: 44.796208",
+      "silence_end: 46.200063",
+      "silence_start: 47.049958",
+      "silence_end: 47.515875",
+      "silence_start: 48.224187",
+      "silence_end: 48.600042"
+    ]
+  },
+  "form": {
+    "reference_checks": {
+      "duplicate features": {
+        "test": "Count one functioning face per visible plane at the swap",
+        "example": "R09",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "identity drift": {
+        "test": "Compare silhouette and profile between distances",
+        "example": "R12",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "unmotivated change": {
+        "test": "Identify the information the actor acquired",
+        "example": "R10",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "excess motion": {
+        "test": "Find distracting movement during the read",
+        "example": "R11",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "stiff acting": {
+        "test": "Inspect compression and recovery in different joints",
+        "example": "R04",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "contact loss": {
+        "test": "Check palm, weight, occlusion and release across adjacent frames",
+        "example": "R05",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "eye line": {
+        "test": "Trace pupils to the same depth as the target",
+        "example": "R14",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "neck": {
+        "test": "Check collar attachment as jaw tilts",
+        "example": "R10",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "weak joke": {
+        "test": "Retell the reversal muted",
+        "example": "R03",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "repeated structure": {
+        "test": "Compare the causal device against previous batch and opening",
+        "example": "R08",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "missing cue": {
+        "test": "Hear impact or justify withholding it",
+        "example": "R06",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "music conflict": {
+        "test": "Check score ducking and planned silence",
+        "example": "R03",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      },
+      "generic art": {
+        "test": "Recognize from negative space and posture without kit text",
+        "example": "R07",
+        "status": "NOT_VERIFIED",
+        "second": null,
+        "evidence": ""
+      }
+    },
+    "acting_review": "Full-body cut, grip changes by linked poses, single mouth action at F1547.",
+    "sha256": "348af5de8ac4a450e601b45efc34ea1f2256b1b10f89d8f1c6b5982462a4b3af",
+    "threshold": 85,
+    "target": -12.0,
+    "tolerance": 4,
+    "peak_limit": -1.0,
+    "feasibility": [
+      4,
+      "Local private 1440p composite from verified sources. No native distribution receipt."
+    ],
+    "scores": {
+      "concept": [
+        19,
+        40,
+        "Twenty titles weigh down the rescue."
+      ],
+      "hook": [
+        13,
+        1,
+        "Lit lift score and palms clearly visible."
+      ],
+      "identity": [
+        14,
+        48,
+        "Kit patches, eyebrows and characteristic profiles read at phone size."
+      ],
+      "impact": [
+        14,
+        51.6,
+        "Only lips change after the laugh."
+      ],
+      "animation": [
+        10,
+        34.7,
+        "Feet and rope read clearly, limited pose changes."
+      ],
+      "cinema": [
+        8,
+        16.3,
+        "Both balconies stay visible during the fall."
+      ],
+      "world": [
+        4,
+        29,
+        "Crests and trophies separate the rooms."
+      ],
+      "sound": [
+        5,
+        48.6,
+        "Tap followed by supplied reaction."
+      ]
+    },
+    "perspectives": {
+      "casual": "",
+      "expert": "",
+      "international": "",
+      "newcomer": "",
+      "animation": "",
+      "comedy": "",
+      "editor": "",
+      "mobile": ""
+    },
+    "coverage": {
+      "motion": "21 contact triplets",
+      "listening": "Original mix and revised ending auditioned",
+      "muted": "Decoded phone grid",
+      "retention_plan": "Gift and rescue reveals held longer",
+      "mobile": "Frame samples at reduced scale"
+    },
+    "gates": {
+      "assets": [
+        "PASS",
+        "Private review against source record, 21 triplets and measured audio. Wordless visuals with reaction sound."
+      ],
+      "technical": [
+        "PASS",
+        "Private review against source record, 21 triplets and measured audio. Wordless visuals with reaction sound."
+      ],
+      "facts": [
+        "NOT_VERIFIED",
+        ""
+      ],
+      "identity": [
+        "PASS",
+        "Private review against source record, 21 triplets and measured audio. Wordless visuals with reaction sound."
+      ],
+      "rights": [
+        "BLOCKED",
+        "User assets restricted to private draft."
+      ],
+      "audio": [
+        "PASS",
+        "Private review against source record, 21 triplets and measured audio. Wordless visuals with reaction sound."
+      ],
+      "captions": [
+        "PASS",
+        "Private review against source record, 21 triplets and measured audio. Wordless visuals with reaction sound."
+      ],
+      "contacts": [
+        "NOT_VERIFIED",
+        ""
+      ],
+      "parody": [
+        "PASS",
+        "Private review against source record, 21 triplets and measured audio. Wordless visuals with reaction sound."
+      ],
+      "disclosure": [
+        "NOT_VERIFIED",
+        ""
+      ],
+      "file": [
+        "BLOCKED",
+        "No native Phase B release receipt."
+      ]
+    },
+    "policy_date": "",
+    "checked_urls": [],
+    "issues": [],
+    "metadata": {
+      "titles": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "recommended": "",
+      "description": "",
+      "hashtags": [],
+      "tags": [],
+      "cover_second": null,
+      "pinned": "",
+      "topic": "",
+      "audience": "",
+      "timing": null,
+      "sources": [],
+      "attribution": "",
+      "disclosure": "",
+      "published": null
+    },
+    "creative": {
+      "footballers": null,
+      "clubs": null,
+      "category": null,
+      "incident": null,
+      "hook": null,
+      "comedy": null,
+      "emotion": null,
+      "scenes": null,
+      "dialogue": null,
+      "animation": null,
+      "camera": null,
+      "punchline": null,
+      "loop": null,
+      "sound": null,
+      "complexity": null,
+      "freshness": null,
+      "editing": null,
+      "rivalry": null
+    },
+    "events": []
+  },
+  "release_decision": {
+    "stage": "fixture",
+    "score": 87,
+    "checks": {
+      "assets": "PASS",
+      "technical": "PASS",
+      "facts": "NOT_VERIFIED",
+      "identity": "PASS",
+      "rights": "BLOCKED",
+      "audio": "PASS",
+      "captions": "PASS",
+      "contacts": "NOT_VERIFIED",
+      "parody": "PASS",
+      "disclosure": "NOT_VERIFIED",
+      "file": "BLOCKED",
+      "perspectives casual": "NOT_VERIFIED",
+      "perspectives expert": "NOT_VERIFIED",
+      "perspectives international": "NOT_VERIFIED",
+      "perspectives newcomer": "NOT_VERIFIED",
+      "perspectives animation": "NOT_VERIFIED",
+      "perspectives comedy": "NOT_VERIFIED",
+      "perspectives editor": "NOT_VERIFIED",
+      "perspectives mobile": "NOT_VERIFIED",
+      "package": "NOT_VERIFIED"
+    },
+    "corrections": [],
+    "status": "BLOCKED"
+  },
+  "source": {
+    "draft": "348af5de8ac4a450e601b45efc34ea1f2256b1b10f89d8f1c6b5982462a4b3af",
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "level": 31,
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 720,
+        "height": 1280,
+        "coded_width": 720,
+        "coded_height": 1280,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 814080,
+        "duration": "53.000000",
+        "bit_rate": "1395178",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1590",
+        "extradata_size": 45,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "seek_preroll": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2544000,
+        "duration": "53.000000",
+        "bit_rate": "147340",
+        "nb_frames": "2486",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "private": true,
+    "final_authorized": false,
+    "recipe": [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-y",
+      "-f",
+      "rawvideo",
+      "-pix_fmt",
+      "rgb24",
+      "-s",
+      "720x1280",
+      "-framerate",
+      "30",
+      "-i",
+      "pipe:0",
+      "-i",
+      "episodes\\united-christmas-hotel-2026\\kit\\mix.wav",
+      "-c:v",
+      "libx264",
+      "-preset",
+      "veryfast",
+      "-crf",
+      "16",
+      "-threads",
+      "4",
+      "-pix_fmt",
+      "yuv420p",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "192k",
+      "-movflags",
+      "+faststart",
+      "episodes\\united-christmas-hotel-2026\\renders\\direction\\hotel-jerseys.mp4"
+    ],
+    "files": {
+      "jersey.py": "9550c5ab90233bca0d1c9b9b5c8fc3ad306f1291976d34e77374929a175ae218",
+      "kit/user-files.json": "df316c02b65eed16e3ac44f9d746a6078ae9b3138b25032b12acf7fe5b3a76d0",
+      "kit/7pucker.png": "af00385fd9a2a386557f939d0521f3280d227629ccd02f892788435a988dc8d2",
+      "kit/nassr.png": "4e33e6b14d182b7a2c61c1db4c19f00b93ed130663bacf2bcd11b6211b8eeaab",
+      "wide.py": "9e93905bfa2fb78bbea0d82d13bdfbbdd34d8da42170b1f696e0716cd0152a9f",
+      "reframe/inputs.json": "b71e3dc13a5d2842bcb850cce5de205adff9e43a811bbe423684e7cdc3231eb4",
+      "kit/timing.json": "ea1e298459f6ed8e04748d8586cdaf7c78362026719c607962d0ee72120d9d30",
+      "edit.py": "a38f1dc16fb3f0cef1eab5950cc452df09c9034d4827ba0404c49d85e4b533b1",
+      "intake.py": "3a8912ecc66f04878827667e75c1e02eb521dd02e3c145bdb69b62aebd29a0bc",
+      "asset_manifest.json": "8407de4072e4b5462a8470ba787701d8aa04746ef4174ee169647e216e5741b0",
+      "cast/emotion-chart.json": "907b59dee63d5d395271f3be602aecfe70b28dea90d69ddd02b1ef22f02b7cce",
+      "asset_plan.json": "3aad67836487b0687b302f0118bcdeb34a0e6b57cee8318bfb8a7533a8659bb4",
+      "kit/mix.wav": "719af44166761f2eb1f15d2a8f21fd7ed3067a5b7023de566808f7c144ee0be9",
+      "audio_cue_sheet.json": "2404c3e7101bacf05fa6a4cdc5ea660df19cdb5381341f7b1a4c3eabc6fa9d9a"
+    }
+  },
+  "render_script": "f2c24522dc36dbc73cd469ebe2dd3ef27f6e24c3ccf108f291c86dc04e709fff"
+}

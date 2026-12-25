@@ -1,0 +1,260 @@
+{
+  "files": {
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0.png": {
+      "sha256": "1bec0f1dda56f692d1949e525200693dc7221ca1ad44418d03f5aafcb5a58ca0"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00.png": {
+      "sha256": "7b1b4815baad581dd44728a9680ea503452437c1ee1a0e574cd5cfb63b73cc00"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae.png": {
+      "sha256": "dbc47532f184a00c7283db0bfb65131151c833b482e605e42d2ec3282e106fae"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983.png": {
+      "sha256": "71c79a0ce00cbc46b2bcad639c3006ef13b61b9d4d14a8ef837cb2619503a983"
+    },
+    "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7.png": {
+      "sha256": "b24ddbd955c52344114c343df2eed1a95d88f32b93e08c130169c69cf1728bc7"
+    },
+    "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc.png": {
+      "sha256": "b78a7b094a8b734225083cb0958f998bd2f5593c7687ee921ed5e9975cc289bc"
+    },
+    "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a.png": {
+      "sha256": "0a00b08e5153d7b722a1dbfd754a63867882b2ac730efcd295167180ac41158a"
+    },
+    "assets/backgrounds/dugout_team_v3/stadium.png": {
+      "sha256": "b01e1380d453d669e7c2cc24869c69e8b026ffd44cd3b84fd409d5392050366a"
+    },
+    "assets/backgrounds/dugout_team_v3/match_grass.png": {
+      "sha256": "dd21814955430559f18dd75ce28bda194fb346146d4cc1aedd7fe1f54a004da9"
+    },
+    "assets/props/dugout_team_v3/dugout_shell.png": {
+      "sha256": "16af95b5b25ed52fdd24c8d963378b8c7c4b8613f60be42063ab0c3f8406d393"
+    },
+    "assets/props/dugout_team_v3/bucket_pair.png": {
+      "sha256": "e4dc5bcea48b8ddfa19ef1d8fa6197cca52178855ea6cde3a67d72d07bc871a5"
+    },
+    "assets/props/dugout_team_v3/cushion_edge.png": {
+      "sha256": "ed99faa58afd447a58f8c3afa8a97530cd1485d101daf37761c66ae9b8c5c971"
+    },
+    "assets/props/dugout_team_v3/winter_matchball.png": {
+      "sha256": "4eb999283ac4b8b90bb0cf95f61f8453788c582526ca4f9581072c31afd4fb66"
+    },
+    "assets/props/dugout_team_v3/match_boots.png": {
+      "sha256": "9dda77f2c03c2658da12b93336640336c5f1d87a5d3f989142d5a24af974ea4b"
+    },
+    "assets/props/dugout_team_v3/pitch_contact.png": {
+      "sha256": "008213917b26355e63807b4627d573c63842588ce90fff51f0d365e26f653c6b"
+    },
+    "assets/props/dugout_team_v3/stud_contact.png": {
+      "sha256": "1c2fb8ee57d9d72db5b77c15ad03fb218314e98bc4c4d29ab5ee7cd1b58edca7"
+    },
+    "assets/props/dugout_team_v3/rear_row.png": {
+      "sha256": "248e78a52cec3942c93dce9e77a6efcbf17ffa2f831ba82a909cf0b05d70ef93"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397.png": {
+      "sha256": "4769e822d91d4731904a1ed3336e7bb1940038bd94415bc075054440862c6397"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb.png": {
+      "sha256": "54f3543418c349e7500c97333101b684e19ff8bce46e68e75e7320652454c6bb"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c.png": {
+      "sha256": "beb5ec6e26ec515421c621fcd1ca4d379cb68da168ffb8f73895ab084d1cd92c"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b.png": {
+      "sha256": "d93b6b70dc8982aa4ab9fb52da7c310cbcfdfd01a20d8c5d5342de571bd6a92b"
+    },
+    "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009.png": {
+      "sha256": "229eb1b7b43d8e39e01c4e8382100b620f5583ee5727b006960a4ab8aa52b009"
+    },
+    "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62.png": {
+      "sha256": "7d3fc19796daf7042c4350d0921bb1a2942f5e6e3cc0d4a24baed7e65a1f1b62"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b.png": {
+      "sha256": "ddf725efd58ca655e79e26947398a05e7f34589bc7adc1cf7245af791a71cd2b"
+    },
+    "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806.png": {
+      "sha256": "d2f8471d5fb5b3ab1801890c4276c92248946f06edb27f1bb4e25c9e7468c806"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579.png": {
+      "sha256": "a2782e510b5d33a6800c1e0b926d11f9b569f89cefe9682ef2dc0a0690d0e579"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30.png": {
+      "sha256": "a304b6b1dc455f4ca2055b12982de3563a2c9c8868e50e9000908f5def1e5d30"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41.png": {
+      "sha256": "e6b1fb026e3c97e1a8fe98b73a119396e819217778d6b8facf68e87aed17ef41"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33.png": {
+      "sha256": "29f6c76c3991da9c54b144841865829863a7ced4355db96b688d0e47bf155e33"
+    },
+    "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7.png": {
+      "sha256": "bf583f07eb8ac4772b4447de0e935cfd87348aee5f3311133e7c0e54c8ba62e7"
+    },
+    "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067.png": {
+      "sha256": "199cfea570be2217b2a15a52525476f236a9657bc8e8fe27dc16f6eb5777b067"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f.png": {
+      "sha256": "734250654cb9a06383c98bd5743396b3cc67d3e0d8ce81bcd49bfe6f28c4b93f"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11.png": {
+      "sha256": "894b4166172fcebb734ada8c6ea0a70291b40b4ab7a018fd0e507cb0841eed11"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458.png": {
+      "sha256": "b62bc73da6036b0ac2f8ed0026ddb01bd29967f775dd108c72cdac8fa1a1f458"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862.png": {
+      "sha256": "8b754894029ceda26b416669db75f098606a0124a8adba7e2d1b0f42d5890862"
+    },
+    "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c.png": {
+      "sha256": "89b42f07f8a638c5aeb5bec3647ed0977f143301ccd83203741a5d4faea79c0c"
+    },
+    "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca.png": {
+      "sha256": "dfa7baf637879710a35914c98bb872cb1074bcada6ebe816699f3a12aecd5aca"
+    },
+    "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86.png": {
+      "sha256": "7148601acabfd644514bea2d22be91834bdafe0b6d00f543b60c6d054f975f86"
+    },
+    "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3.png": {
+      "sha256": "3eef3b34649d1e093e016668b00914e623c1ee6083e6efc82d508617548560c3"
+    },
+    "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326.png": {
+      "sha256": "8abc7b698a5eaf31bc7c38a4c627182ebddf3aff8a5e4d97172c60932da7c326"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3.png": {
+      "sha256": "7155fad8fc403fefd9ad912ddb9858033bf6c0cb04ef2c22fb8a21cf28efdfc3"
+    },
+    "assets/characters/ft_e07ad7236b2e448e9e91aaefe8254eed/versions/v3_dugout_02/poses/42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff.png": {
+      "sha256": "42bf29942a0722060b5fd719482e25b651e459da566537bcfbc2758a9baf9aff"
+    },
+    "assets/characters/ft_2a8b91c68c364ea3a419beb07f05a30e/versions/v3_dugout_02/poses/4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408.png": {
+      "sha256": "4b254d1ae15fc4dd0b1f6fdee61bd5d41187d4a3f864eb4be5a7f021279ae408"
+    },
+    "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a.png": {
+      "sha256": "09cea5dad3293986917d31722178ac0690a993bd70713a4c272b92800e17c41a"
+    },
+    "assets/characters/ft_df4d1d5a11a0431a8fd09bd609c88872/versions/v3_dugout_02/poses/bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300.png": {
+      "sha256": "bb338c15f951f5d9e56b081b17d0b8b345b161816c49dd74a4cd169405647300"
+    },
+    "assets/characters/ft_12d5369f52f047bc861d0f9a7e5fdcda/versions/v3_dugout_02/poses/77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380.png": {
+      "sha256": "77427e709634787e7add630e20ba27f06e9b786aa5bf5d3fd26265fdcb7f8380"
+    }
+  },
+  "audio": {
+    "fx_stand": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand.wav",
+      "sha256": "f7c815c08ceef500b6070857775a36b2641236178a8013e1c234f096d570fd16"
+    },
+    "fx_roll": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_roll.wav",
+      "sha256": "af21948f7a79d438a4d329deb076cce6ed38b86d5e4e4fbcc3502328f39ff626"
+    },
+    "fx_stop": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stop.wav",
+      "sha256": "4c5c1e7998c0256b8423cffa42505109db82e1ca0a3d9d4390f94b318e146278"
+    },
+    "comic_brake": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_brake.wav",
+      "sha256": "48c4edd3c3e78c8aa0e66130defc7b347edabb2b68b3de138350f4a59fe9d5d0"
+    },
+    "comic_look": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_look.wav",
+      "sha256": "8b9c496e49789489fe45b0f4b4206ca467d65f7a598068a7d41afffc6e5c4290"
+    },
+    "fx_stand2": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand2.wav",
+      "sha256": "0653a50312ecbc6c6f4167f3f538ad992709e1c855c0bfa3ded5bc0e6984934c"
+    },
+    "comic_pluck": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_pluck.wav",
+      "sha256": "24dc1f2b9d8f13cfae316141a326b4aa93a1e06291dc89a7f1b5d994d35b1533"
+    },
+    "fx_stud": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stud.wav",
+      "sha256": "d8460091abf0fc0d142f5acd423ff15d2077b1e735eb622dd9fc1b3214c198fe"
+    },
+    "comic_zip": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_zip.wav",
+      "sha256": "28b8c5befcfd9bbb7e7fc14e4208d2aedc399f7cb4106e93b95c01dcd89deeb1"
+    },
+    "fx_tap1": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_tap1.wav",
+      "sha256": "bf8a657999eb359e46d5fac5d025bbef6cb21d618f5583f3cdf45b0259e72712"
+    },
+    "fx_tap2": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_tap2.wav",
+      "sha256": "9c3b6759706d92af90ed3c3b650617574da25667c9ca66c84231dd7f8843c285"
+    },
+    "comic_idea": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_idea.wav",
+      "sha256": "74fb8e3b7372344becc4629385d2cca8ea96be39754d29716dcfadea583ca633"
+    },
+    "fx_stand3": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand3.wav",
+      "sha256": "f5785d797c9d7739905bce7ea09dd2870dbd9d1c31bdd346bc55491f792a5aa2"
+    },
+    "comic_point": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_point.wav",
+      "sha256": "02dc5f5f150d97b0e743e1bce4cb7ea1447ed559c34bd6ba97064e851af858e4"
+    },
+    "fx_pivot": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_pivot.wav",
+      "sha256": "48a8af4cce4e83708fb8077cc24b14f35d82f1eb77f4bb4a92dfda932054a11a"
+    },
+    "comic_turn": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_turn.wav",
+      "sha256": "36f2cfcd9f12f8c3e68529bdae62174c00e248054e00ce60ff15dc0269231b9f"
+    },
+    "fx_stand4": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand4.wav",
+      "sha256": "3b0fd09b532e752fed4523a589fa07b17ecd03054bd9e9140f53e8c9119434bc"
+    },
+    "comic_pulse": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_pulse.wav",
+      "sha256": "06ced474443cbf5832234bde8f0cdc7cb88427843741ba936e3cceb596d30893"
+    },
+    "fx_1922": {
+      "path": "assets/sound-effects/ronaldo_pele/1922.wav",
+      "sha256": "2050df8162220a7441a65ba80a2722255278eddca24ae3c4ca84a290c880df0e"
+    },
+    "fx_2108": {
+      "path": "assets/sound-effects/ronaldo_pele/2108.wav",
+      "sha256": "ab761dc7126ca1f0425dbd1b0cea3ccbab71ff156602d0a6953a140b8c55f659"
+    },
+    "comic_slip": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_slip.wav",
+      "sha256": "f08778f3cfe0f84f83eb2eb9d9c2b5988903518685e50f4f28df70e72c377a52"
+    },
+    "fx_away": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_away.wav",
+      "sha256": "a4172114fb30d904845b252fe2c04500e6783314cfa3b88c88cc7e3d10b11696"
+    },
+    "fx_stand5": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_stand5.wav",
+      "sha256": "93c7206102784e3ef19e619bfbed4b92d130f26a31ba39c41f3aa6c8b0e80ec6"
+    },
+    "fx_sleeve": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_sleeve.wav",
+      "sha256": "115ae10ec45619dace2495d870267a42b6c54b9e200f4e447c0c315fb2475bb2"
+    },
+    "comic_gulp": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_gulp.wav",
+      "sha256": "432741261cdaba4f5a5886b5cb0f3fc70d7a4ea5d1787123fa8e9283c93414b2"
+    },
+    "comic_blink": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_blink.wav",
+      "sha256": "9aa53ecb36a6c9639ab87842294a7c5c3c703348463b4c8465cbdf5308e454d4"
+    },
+    "fx_close": {
+      "path": "episodes/both-feet-on-the-floor/audio/fx_close.wav",
+      "sha256": "a7ce5ed0652cdea0371ec3a5559175f84d9be078f38fa079ab365461e6756b5d"
+    },
+    "comic_squeak": {
+      "path": "assets/sound-effects/bill_pilot/1013.wav",
+      "sha256": "508e9476fedec4d8f11126aa92929cafb19e53f00ee6faabc84484db13ea0e46"
+    },
+    "comic_wobble": {
+      "path": "episodes/both-feet-on-the-floor/audio/comic_wobble.wav",
+      "sha256": "94eea1e49eba96019d412b4bf0240e7678949a49cf946c0db3eb97b49188e4f2"
+    }
+  }
+}

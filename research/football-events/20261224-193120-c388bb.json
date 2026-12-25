@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-24T19:31:20.022634+05:30",
+  "window": "18–24 December 2026 inclusive, IST. All five inspirations fall in the last seven calendar days. Checked 24 December. Match dates follow the reporting competition.",
+  "sources": {
+    "SAT": {
+      "title": "Key talking points from Saturday's matches",
+      "url": "https://www.premierleague.com/en/news/4798163/matchweek-16-saturday-what-we-learned/",
+      "published": "2026-12-19"
+    },
+    "COV": {
+      "title": "Silva on target as points shared with Sky Blues",
+      "url": "https://www.premierleague.com/en/news/4799050/silva-on-target-as-points-shared-with-sky-blues",
+      "published": "2026-12-19"
+    },
+    "SPL": {
+      "url": "https://www.spl.com.sa/en/news/we-deserve-this-ronaldo-reigns-again-as-al-nassr-seal-saudi-super-cup",
+      "title": "Saudi Pro League · Ronaldo reigns again as Al Nassr seal Saudi Super Cup",
+      "published": "2026-12-24"
+    },
+    "RM": {
+      "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-cumple-28-anos-13-12-2026",
+      "title": "Real Madrid · Mbappé turns 28 years old",
+      "published": "2026-12-20"
+    },
+    "BL": {
+      "url": "https://www.bundesliga.com/en/bundesliga/news/rb-leipzig-borussia-dortmund-match-report-highlights-matchday-14-40498/",
+      "title": "Bundesliga · Leipzig beat nine-man Dortmund",
+      "published": "2026-12-19"
+    }
+  },
+  "events": {
+    "CUP": {
+      "date": "2026-12-23",
+      "competition": "Saudi Super Cup",
+      "players": [
+        "Cristiano Ronaldo",
+        "Sadio Mané"
+      ],
+      "clubs": [
+        "Al Nassr",
+        "Al Ahli"
+      ],
+      "facts": "Al Nassr beat Al Ahli 3–1. Ronaldo converted a penalty and Mané scored late. The league counted it as Ronaldo’s 992nd career goal.",
+      "sources": [
+        "SPL"
+      ],
+      "evidence": "Thursday report identifies Wednesday night in Kuwait, both scorers and Mané as player of the tournament. Use the league’s count only.",
+      "angle": "Who fits in a victory picture?",
+      "relevance": "The individual milestone and a shared trophy compete for attention.",
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "verified": true
+    },
+    "CAKE": {
+      "date": "2026-12-20",
+      "competition": "Club birthday notice",
+      "players": [
+        "Kylian Mbappé"
+      ],
+      "clubs": [
+        "Real Madrid"
+      ],
+      "facts": "Real Madrid marked Mbappé’s 28th birthday on 20 December.",
+      "sources": [
+        "RM"
+      ],
+      "evidence": "Visible dateline 20/12/2026 and birth date 20 December 1998. The URL slug contains an earlier date. No claim about a real party.",
+      "angle": "A wish meets a last defender.",
+      "relevance": "A birthday ritual instantly becomes a striker’s problem.",
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "verified": true
+    },
+    "POINT": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "players": [
+        "Tatsuhiro Sakamoto",
+        "Frank Lampard"
+      ],
+      "clubs": [
+        "Coventry City",
+        "Bournemouth"
+      ],
+      "facts": "Substitute Sakamoto headed a late equaliser at Bournemouth for a 1–1 draw. Coventry had gone three months without an away league point.",
+      "sources": [
+        "SAT",
+        "COV"
+      ],
+      "evidence": "League review identifies Lampard and the away drought. Club report confirms the substitute and header. Omit precise minute because the reports phrase it differently.",
+      "angle": "What is a single point worth?",
+      "relevance": "A small result can mean a lot to the people who travelled.",
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "verified": true
+    },
+    "FINISH": {
+      "date": "2026-12-19",
+      "competition": "Premier League",
+      "players": [
+        "Florian Wirtz",
+        "Cody Gakpo"
+      ],
+      "clubs": [
+        "Liverpool",
+        "Tottenham Hotspur"
+      ],
+      "facts": "Gakpo scored both Liverpool goals against Tottenham. Wirtz supplied the first.",
+      "sources": [
+        "SAT"
+      ],
+      "evidence": "League analysis explicitly credits the opening assist and both finishes. No claim that Wirtz created the second.",
+      "angle": "When an assist is impossible to refuse.",
+      "relevance": "A provider and a finisher have incompatible lunch plans.",
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "verified": true
+    },
+    "TABLE": {
+      "date": "2026-12-19",
+      "competition": "Bundesliga",
+      "players": [
+        "Christopher Nkunku",
+        "Alexander Meyer",
+        "Antonio Nusa"
+      ],
+      "clubs": [
+        "RB Leipzig",
+        "Borussia Dortmund"
+      ],
+      "facts": "Nkunku scored both goals in Leipzig’s 2–0 win. Nusa set up the opener. Dortmund finished with nine men.",
+      "sources": [
+        "BL"
+      ],
+      "evidence": "Report identifies keeper Meyer, dismissals of Anton then Ryerson and the second finish after the second dismissal. Tabletop sequence compresses the action.",
+      "angle": "Can the keeper cover two gaps?",
+      "relevance": "A numerical disadvantage becomes a physical problem.",
+      "unverified": [],
+      "quotes": [],
+      "checked": "2026-12-24",
+      "verified": true
+    }
+  },
+  "query": "Latest Saudi Super Cup, Real Madrid milestones, PL MW16, Bundesliga MD14, Italy Super Cup, Barcelona, French cup and FIFA. Reused wider pool 20261224-152042-33ceec and checked new reports. No wider window needed.",
+  "coverage": "Screened the existing 15 incidents plus new club and league reports. Prior batches already used the Haaland set, Bayern armband, Lazio final, repeated leads, offside calls and European qualification. Avoid those treatments. Use a new late-point mechanism, a diner and a physical tabletop contest. No claim of exhaustive coverage."
+}

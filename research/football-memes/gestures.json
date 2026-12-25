@@ -1,0 +1,139 @@
+[
+  {
+    "id": "fold",
+    "subjects": [
+      "Kylian Mbappé",
+      "Mbappé"
+    ],
+    "tags": [
+      "player",
+      "historical",
+      "recurring",
+      "celebration",
+      "interview"
+    ],
+    "event": "2017-04-29",
+    "verified": "2026-12-25",
+    "classification": "meme",
+    "sources": [
+      {
+        "url": "https://www.lequipe.fr/Football/Actualites/Kylian-mbappe-un-chambrage-avec-son-frere-a-l-origine-de-la-celebration-de-ses-buts/798635",
+        "published": "2017-05-05"
+      }
+    ],
+    "origin": "Brotherly teasing informed the folded-arm celebration.",
+    "application": "Read reserve through arm compression.",
+    "confidence": "high for public association",
+    "context": "Independent personality research. No claim this gesture occurs in the capture.",
+    "relevance": "A ensemble"
+  },
+  {
+    "id": "run",
+    "subjects": [
+      "Antonio Rüdiger",
+      "Rüdiger"
+    ],
+    "tags": [
+      "player",
+      "historical",
+      "recurring",
+      "viral"
+    ],
+    "event": "2025-03-12",
+    "verified": "2026-12-25",
+    "classification": "meme",
+    "sources": [
+      {
+        "url": "https://the18.com/en/soccer-entertainment/watch-antonio-rudigers-teammates-copy-his-running-form-after-winning-penalty-kick/139861",
+        "published": "2025-03-13"
+      }
+    ],
+    "origin": "Madrid teammates joined his distinctive run after the shootout.",
+    "application": "Use uneven knee lift to identify a gait.",
+    "confidence": "high for public association",
+    "context": "Independent personality research. No claim this gesture occurs in the capture.",
+    "relevance": "A ensemble"
+  },
+  {
+    "id": "dance",
+    "subjects": [
+      "Vinícius Júnior",
+      "Vini Jr"
+    ],
+    "tags": [
+      "player",
+      "historical",
+      "recurring",
+      "celebration"
+    ],
+    "event": "2022-09-16",
+    "verified": "2026-12-25",
+    "classification": "meme",
+    "sources": [
+      {
+        "url": "https://kelo.com/2022/09/16/soccer-neymar-defends-vinicius-over-criticism-of-goal-celebrations/",
+        "published": "2022-09-16"
+      }
+    ],
+    "origin": "Brazil teammates defended his right to dance after goals.",
+    "application": "Let rhythm signal confidence. Avoid racist readings.",
+    "confidence": "high for public association",
+    "context": "Independent personality research. No claim this gesture occurs in the capture.",
+    "relevance": "A ensemble"
+  },
+  {
+    "id": "arms",
+    "subjects": [
+      "Jude Bellingham",
+      "Bellingham"
+    ],
+    "tags": [
+      "player",
+      "historical",
+      "recurring",
+      "celebration",
+      "interview"
+    ],
+    "event": "2023-09-30",
+    "verified": "2026-12-25",
+    "classification": "meme",
+    "sources": [
+      {
+        "url": "https://www.goal.com/en/news/jude-bellingham-explains-iconic-celebration-scoring-again-real-madrid-win-girona/bltbad9b1f90ba800c6",
+        "published": "2023-10-01"
+      }
+    ],
+    "origin": "Discussed his familiar open arms after Girona.",
+    "application": "Rehearse a change in occupied space.",
+    "confidence": "high for public association",
+    "context": "Independent personality research. No claim this gesture occurs in the capture.",
+    "relevance": "A ensemble"
+  },
+  {
+    "id": "ears",
+    "subjects": [
+      "Bruno Fernandes"
+    ],
+    "tags": [
+      "player",
+      "historical",
+      "recurring",
+      "celebration",
+      "interview"
+    ],
+    "event": "by 2020-10-06",
+    "verified": "2026-12-25",
+    "classification": "meme",
+    "sources": [
+      {
+        "url": "https://www.theplayerstribune.com/articles/bruno-fernandes-manchester-united-portugal-cover-your-ears",
+        "published": "2020-10-06"
+      }
+    ],
+    "origin": "Fernandes links hands over ears to daughter Matilde playing at ignoring instructions.",
+    "application": "Distinguish affectionate play from defiance.",
+    "confidence": "high for public association",
+    "context": "Independent personality research. No claim this gesture occurs in the capture.",
+    "relevance": "B captain"
+  }
+]

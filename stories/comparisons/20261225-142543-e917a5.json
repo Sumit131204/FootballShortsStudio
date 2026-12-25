@@ -1,0 +1,2974 @@
+{
+  "note": "Check the actions and final images manually, including low-overlap paraphrases. Episode terms are leads only.",
+  "rows": [
+    {
+      "title": "Both Feet on the Floor",
+      "signature": [
+        "benched winger wants a touch",
+        "seated sock nutmeg during distraction",
+        "innocent posture defeats reprimand",
+        "coach closes stance"
+      ],
+      "references": [
+        {
+          "source": "R01",
+          "signature": [
+            "armrest taunt",
+            "giant ally appears",
+            "bully kicked away",
+            "two victors under a giant"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R02",
+          "signature": [
+            "injured defenders",
+            "concealed strength in chair",
+            "raider launched to ship",
+            "rivals laughing around cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R03",
+          "signature": [
+            "premature celebration",
+            "blackout score reversal",
+            "party collapses",
+            "money covered room in tears"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R04",
+          "signature": [
+            "borrowed identity",
+            "costume exchange",
+            "high kick punished",
+            "identity relay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R05",
+          "signature": [
+            "keeper nostalgia",
+            "visitor triggers save montage",
+            "reunion hug",
+            "discarded trident in monochrome"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R06",
+          "signature": [
+            "basket confrontation",
+            "snake capture",
+            "eagle intervenes",
+            "shocked musician below bird"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R07",
+          "signature": [
+            "missing star",
+            "celebration echoes",
+            "one player outweighs team",
+            "arms beside comparison sign"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R08",
+          "signature": [
+            "trophy drought",
+            "empty cabinet exposed",
+            "party turns into pursuit",
+            "rival tableau across wasteland"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R09",
+          "signature": [
+            "two patients",
+            "rescue redirected",
+            "first patient flatlines",
+            "smiling television witness"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R10",
+          "signature": [
+            "inescapable broadcast",
+            "domestic resets",
+            "television thrown out",
+            "screen survives fall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R11",
+          "signature": [
+            "bottom ranked gift",
+            "concealed paper reveal",
+            "recipient breaks down",
+            "group laughs by ranking tree"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R12",
+          "signature": [
+            "opponents as decorations",
+            "giants bend over palm",
+            "trophy count displayed",
+            "pointing in trophy hall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R13",
+          "signature": [
+            "premature funeral",
+            "giant hand resurrection",
+            "pursuit reverses defeat",
+            "crest throne and cannon"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R14",
+          "signature": [
+            "rivals compare awards",
+            "third party provokes both",
+            "rivals unite against intruder",
+            "shared human bench"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "history": [
+        {
+          "source": "20261224-152042-33ceec/3 The Other Captain",
+          "signature": [
+            "child imitates captain",
+            "sock armband",
+            "copy becomes leadership",
+            "child acts as captain"
+          ],
+          "overlap": 0.042,
+          "parts": [
+            0.0,
+            0.167,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/4 One More Save",
+          "signature": [
+            "scorer wants portrait",
+            "camera timer tips",
+            "keeper saves phone",
+            "keeper fills photo"
+          ],
+          "overlap": 0.042,
+          "parts": [
+            0.167,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/3 How Hard Did You Hit It?",
+          "signature": [
+            "coach wants to chip",
+            "harder practice swings",
+            "lesson ends",
+            "accidental delicate touch"
+          ],
+          "overlap": 0.042,
+          "parts": [
+            0.167,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/1 The Suspended High Five",
+          "signature": [
+            "goal under review",
+            "high five suspended",
+            "goal disallowed",
+            "hands held together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/2 Four Leads, One Chair",
+          "signature": [
+            "lead keeps changing",
+            "chair belongs to leader",
+            "draw leaves chair empty",
+            "rivals comfortable together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/5 Already Got Him",
+          "signature": [
+            "incomplete opponent collection",
+            "sticker trade",
+            "star is a duplicate",
+            "rare player worthless sticker"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/1 You Can Have the Celebration",
+          "signature": [
+            "goal credit disputed",
+            "unused celebration",
+            "scorer yields gesture",
+            "teammate gets celebration"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/2 Save Me a Panel",
+          "signature": [
+            "hat trick souvenir",
+            "reserve signature panel",
+            "scorer gives space away",
+            "last goal gets biggest panel"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/4 One More Minute",
+          "signature": [
+            "farewell shirt swap",
+            "hand over delayed",
+            "both hesitate",
+            "mutual request to stay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/5 After You",
+          "signature": [
+            "offside hesitation",
+            "polite invitation to run",
+            "both decline pass",
+            "ball runs through alone"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/1 The Only One in Focus",
+          "signature": [
+            "milestone versus team",
+            "photo booth excludes teammate",
+            "trophy reflection",
+            "whole squad in cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/2 The Last Candle",
+          "signature": [
+            "birthday wish",
+            "mini keeper saves breath",
+            "whistle extinguishes candle",
+            "keeper defeats himself"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/3 One Point Home",
+          "signature": [
+            "point from draw",
+            "bus coin slot",
+            "toy bus perspective",
+            "passengers lean together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/4 Never Pass Him the Bill",
+          "signature": [
+            "breakfast interception",
+            "plate pass",
+            "wallet trapped",
+            "card pays bill"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/5 Mind the Gap",
+          "signature": [
+            "two dismissals",
+            "table football rods",
+            "keeper triggers return",
+            "missing figures rebound"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "peers": [
+        {
+          "source": "2",
+          "signature": [
+            "marginal early run",
+            "turn backwards to hide leading nose",
+            "opposite body part crosses plane",
+            "red line clips shorts"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "3",
+          "signature": [
+            "returning player feels unfamiliar",
+            "old boot tap releases stuck hinge",
+            "new shirt fills faded imprint",
+            "hand aligns old and new hems"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "4",
+          "signature": [
+            "disputed uneven split",
+            "slow motion review of snack",
+            "claimant watches replay while rival eats",
+            "empty palm delivers crumbs"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "5",
+          "signature": [
+            "stop a repeat scorer",
+            "pin a marker on a model pitch",
+            "real head enters miniature game",
+            "thumb checks trapped portrait"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "episodes": {
+        "after-you-001": [],
+        "bruno-christmas-nightmare-001": [],
+        "never-pass-him-the-bill": [
+          "innocent"
+        ],
+        "ronaldo-pele-never-ending-race": [
+          "closes",
+          "seated"
+        ]
+      }
+    },
+    {
+      "title": "Check the Other End",
+      "signature": [
+        "marginal early run",
+        "turn backwards to hide leading nose",
+        "opposite body part crosses plane",
+        "red line clips shorts"
+      ],
+      "references": [
+        {
+          "source": "R01",
+          "signature": [
+            "armrest taunt",
+            "giant ally appears",
+            "bully kicked away",
+            "two victors under a giant"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R02",
+          "signature": [
+            "injured defenders",
+            "concealed strength in chair",
+            "raider launched to ship",
+            "rivals laughing around cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R03",
+          "signature": [
+            "premature celebration",
+            "blackout score reversal",
+            "party collapses",
+            "money covered room in tears"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R04",
+          "signature": [
+            "borrowed identity",
+            "costume exchange",
+            "high kick punished",
+            "identity relay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R05",
+          "signature": [
+            "keeper nostalgia",
+            "visitor triggers save montage",
+            "reunion hug",
+            "discarded trident in monochrome"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R06",
+          "signature": [
+            "basket confrontation",
+            "snake capture",
+            "eagle intervenes",
+            "shocked musician below bird"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R07",
+          "signature": [
+            "missing star",
+            "celebration echoes",
+            "one player outweighs team",
+            "arms beside comparison sign"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R08",
+          "signature": [
+            "trophy drought",
+            "empty cabinet exposed",
+            "party turns into pursuit",
+            "rival tableau across wasteland"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R09",
+          "signature": [
+            "two patients",
+            "rescue redirected",
+            "first patient flatlines",
+            "smiling television witness"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R10",
+          "signature": [
+            "inescapable broadcast",
+            "domestic resets",
+            "television thrown out",
+            "screen survives fall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R11",
+          "signature": [
+            "bottom ranked gift",
+            "concealed paper reveal",
+            "recipient breaks down",
+            "group laughs by ranking tree"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R12",
+          "signature": [
+            "opponents as decorations",
+            "giants bend over palm",
+            "trophy count displayed",
+            "pointing in trophy hall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R13",
+          "signature": [
+            "premature funeral",
+            "giant hand resurrection",
+            "pursuit reverses defeat",
+            "crest throne and cannon"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R14",
+          "signature": [
+            "rivals compare awards",
+            "third party provokes both",
+            "rivals unite against intruder",
+            "shared human bench"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "history": [
+        {
+          "source": "20261224-152042-33ceec/1 The Suspended High Five",
+          "signature": [
+            "goal under review",
+            "high five suspended",
+            "goal disallowed",
+            "hands held together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/2 Four Leads, One Chair",
+          "signature": [
+            "lead keeps changing",
+            "chair belongs to leader",
+            "draw leaves chair empty",
+            "rivals comfortable together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/3 The Other Captain",
+          "signature": [
+            "child imitates captain",
+            "sock armband",
+            "copy becomes leadership",
+            "child acts as captain"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/4 One More Save",
+          "signature": [
+            "scorer wants portrait",
+            "camera timer tips",
+            "keeper saves phone",
+            "keeper fills photo"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/5 Already Got Him",
+          "signature": [
+            "incomplete opponent collection",
+            "sticker trade",
+            "star is a duplicate",
+            "rare player worthless sticker"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/1 You Can Have the Celebration",
+          "signature": [
+            "goal credit disputed",
+            "unused celebration",
+            "scorer yields gesture",
+            "teammate gets celebration"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/2 Save Me a Panel",
+          "signature": [
+            "hat trick souvenir",
+            "reserve signature panel",
+            "scorer gives space away",
+            "last goal gets biggest panel"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/3 How Hard Did You Hit It?",
+          "signature": [
+            "coach wants to chip",
+            "harder practice swings",
+            "lesson ends",
+            "accidental delicate touch"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/4 One More Minute",
+          "signature": [
+            "farewell shirt swap",
+            "hand over delayed",
+            "both hesitate",
+            "mutual request to stay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/5 After You",
+          "signature": [
+            "offside hesitation",
+            "polite invitation to run",
+            "both decline pass",
+            "ball runs through alone"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/1 The Only One in Focus",
+          "signature": [
+            "milestone versus team",
+            "photo booth excludes teammate",
+            "trophy reflection",
+            "whole squad in cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/2 The Last Candle",
+          "signature": [
+            "birthday wish",
+            "mini keeper saves breath",
+            "whistle extinguishes candle",
+            "keeper defeats himself"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/3 One Point Home",
+          "signature": [
+            "point from draw",
+            "bus coin slot",
+            "toy bus perspective",
+            "passengers lean together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/4 Never Pass Him the Bill",
+          "signature": [
+            "breakfast interception",
+            "plate pass",
+            "wallet trapped",
+            "card pays bill"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/5 Mind the Gap",
+          "signature": [
+            "two dismissals",
+            "table football rods",
+            "keeper triggers return",
+            "missing figures rebound"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "peers": [
+        {
+          "source": "1",
+          "signature": [
+            "benched winger wants a touch",
+            "seated sock nutmeg during distraction",
+            "innocent posture defeats reprimand",
+            "coach closes stance"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "3",
+          "signature": [
+            "returning player feels unfamiliar",
+            "old boot tap releases stuck hinge",
+            "new shirt fills faded imprint",
+            "hand aligns old and new hems"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "4",
+          "signature": [
+            "disputed uneven split",
+            "slow motion review of snack",
+            "claimant watches replay while rival eats",
+            "empty palm delivers crumbs"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "5",
+          "signature": [
+            "stop a repeat scorer",
+            "pin a marker on a model pitch",
+            "real head enters miniature game",
+            "thumb checks trapped portrait"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "episodes": {
+        "after-you-001": [
+          "backwards",
+          "line",
+          "nose",
+          "red",
+          "turn"
+        ],
+        "bruno-christmas-nightmare-001": [
+          "line",
+          "nose",
+          "red"
+        ],
+        "never-pass-him-the-bill": [
+          "run"
+        ],
+        "ronaldo-pele-never-ending-race": [
+          "line"
+        ]
+      }
+    },
+    {
+      "title": "The Stubborn Locker",
+      "signature": [
+        "returning player feels unfamiliar",
+        "old boot tap releases stuck hinge",
+        "new shirt fills faded imprint",
+        "hand aligns old and new hems"
+      ],
+      "references": [
+        {
+          "source": "R01",
+          "signature": [
+            "armrest taunt",
+            "giant ally appears",
+            "bully kicked away",
+            "two victors under a giant"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R02",
+          "signature": [
+            "injured defenders",
+            "concealed strength in chair",
+            "raider launched to ship",
+            "rivals laughing around cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R03",
+          "signature": [
+            "premature celebration",
+            "blackout score reversal",
+            "party collapses",
+            "money covered room in tears"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R04",
+          "signature": [
+            "borrowed identity",
+            "costume exchange",
+            "high kick punished",
+            "identity relay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R05",
+          "signature": [
+            "keeper nostalgia",
+            "visitor triggers save montage",
+            "reunion hug",
+            "discarded trident in monochrome"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R06",
+          "signature": [
+            "basket confrontation",
+            "snake capture",
+            "eagle intervenes",
+            "shocked musician below bird"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R07",
+          "signature": [
+            "missing star",
+            "celebration echoes",
+            "one player outweighs team",
+            "arms beside comparison sign"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R08",
+          "signature": [
+            "trophy drought",
+            "empty cabinet exposed",
+            "party turns into pursuit",
+            "rival tableau across wasteland"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R09",
+          "signature": [
+            "two patients",
+            "rescue redirected",
+            "first patient flatlines",
+            "smiling television witness"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R10",
+          "signature": [
+            "inescapable broadcast",
+            "domestic resets",
+            "television thrown out",
+            "screen survives fall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R11",
+          "signature": [
+            "bottom ranked gift",
+            "concealed paper reveal",
+            "recipient breaks down",
+            "group laughs by ranking tree"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R12",
+          "signature": [
+            "opponents as decorations",
+            "giants bend over palm",
+            "trophy count displayed",
+            "pointing in trophy hall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R13",
+          "signature": [
+            "premature funeral",
+            "giant hand resurrection",
+            "pursuit reverses defeat",
+            "crest throne and cannon"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R14",
+          "signature": [
+            "rivals compare awards",
+            "third party provokes both",
+            "rivals unite against intruder",
+            "shared human bench"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "history": [
+        {
+          "source": "20261224-152042-33ceec/1 The Suspended High Five",
+          "signature": [
+            "goal under review",
+            "high five suspended",
+            "goal disallowed",
+            "hands held together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/2 Four Leads, One Chair",
+          "signature": [
+            "lead keeps changing",
+            "chair belongs to leader",
+            "draw leaves chair empty",
+            "rivals comfortable together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/3 The Other Captain",
+          "signature": [
+            "child imitates captain",
+            "sock armband",
+            "copy becomes leadership",
+            "child acts as captain"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/4 One More Save",
+          "signature": [
+            "scorer wants portrait",
+            "camera timer tips",
+            "keeper saves phone",
+            "keeper fills photo"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/5 Already Got Him",
+          "signature": [
+            "incomplete opponent collection",
+            "sticker trade",
+            "star is a duplicate",
+            "rare player worthless sticker"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/1 You Can Have the Celebration",
+          "signature": [
+            "goal credit disputed",
+            "unused celebration",
+            "scorer yields gesture",
+            "teammate gets celebration"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/2 Save Me a Panel",
+          "signature": [
+            "hat trick souvenir",
+            "reserve signature panel",
+            "scorer gives space away",
+            "last goal gets biggest panel"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/3 How Hard Did You Hit It?",
+          "signature": [
+            "coach wants to chip",
+            "harder practice swings",
+            "lesson ends",
+            "accidental delicate touch"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/4 One More Minute",
+          "signature": [
+            "farewell shirt swap",
+            "hand over delayed",
+            "both hesitate",
+            "mutual request to stay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/5 After You",
+          "signature": [
+            "offside hesitation",
+            "polite invitation to run",
+            "both decline pass",
+            "ball runs through alone"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/1 The Only One in Focus",
+          "signature": [
+            "milestone versus team",
+            "photo booth excludes teammate",
+            "trophy reflection",
+            "whole squad in cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/2 The Last Candle",
+          "signature": [
+            "birthday wish",
+            "mini keeper saves breath",
+            "whistle extinguishes candle",
+            "keeper defeats himself"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/3 One Point Home",
+          "signature": [
+            "point from draw",
+            "bus coin slot",
+            "toy bus perspective",
+            "passengers lean together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/4 Never Pass Him the Bill",
+          "signature": [
+            "breakfast interception",
+            "plate pass",
+            "wallet trapped",
+            "card pays bill"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/5 Mind the Gap",
+          "signature": [
+            "two dismissals",
+            "table football rods",
+            "keeper triggers return",
+            "missing figures rebound"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "peers": [
+        {
+          "source": "1",
+          "signature": [
+            "benched winger wants a touch",
+            "seated sock nutmeg during distraction",
+            "innocent posture defeats reprimand",
+            "coach closes stance"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "2",
+          "signature": [
+            "marginal early run",
+            "turn backwards to hide leading nose",
+            "opposite body part crosses plane",
+            "red line clips shorts"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "4",
+          "signature": [
+            "disputed uneven split",
+            "slow motion review of snack",
+            "claimant watches replay while rival eats",
+            "empty palm delivers crumbs"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "5",
+          "signature": [
+            "stop a repeat scorer",
+            "pin a marker on a model pitch",
+            "real head enters miniature game",
+            "thumb checks trapped portrait"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "episodes": {
+        "after-you-001": [
+          "hand"
+        ],
+        "bruno-christmas-nightmare-001": [
+          "boot",
+          "shirt"
+        ],
+        "never-pass-him-the-bill": [
+          "hand"
+        ],
+        "ronaldo-pele-never-ending-race": [
+          "boot",
+          "new"
+        ]
+      }
+    },
+    {
+      "title": "Go to the Monitor",
+      "signature": [
+        "disputed uneven split",
+        "slow motion review of snack",
+        "claimant watches replay while rival eats",
+        "empty palm delivers crumbs"
+      ],
+      "references": [
+        {
+          "source": "R01",
+          "signature": [
+            "armrest taunt",
+            "giant ally appears",
+            "bully kicked away",
+            "two victors under a giant"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R02",
+          "signature": [
+            "injured defenders",
+            "concealed strength in chair",
+            "raider launched to ship",
+            "rivals laughing around cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R03",
+          "signature": [
+            "premature celebration",
+            "blackout score reversal",
+            "party collapses",
+            "money covered room in tears"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R04",
+          "signature": [
+            "borrowed identity",
+            "costume exchange",
+            "high kick punished",
+            "identity relay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R05",
+          "signature": [
+            "keeper nostalgia",
+            "visitor triggers save montage",
+            "reunion hug",
+            "discarded trident in monochrome"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R06",
+          "signature": [
+            "basket confrontation",
+            "snake capture",
+            "eagle intervenes",
+            "shocked musician below bird"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R07",
+          "signature": [
+            "missing star",
+            "celebration echoes",
+            "one player outweighs team",
+            "arms beside comparison sign"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R08",
+          "signature": [
+            "trophy drought",
+            "empty cabinet exposed",
+            "party turns into pursuit",
+            "rival tableau across wasteland"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R09",
+          "signature": [
+            "two patients",
+            "rescue redirected",
+            "first patient flatlines",
+            "smiling television witness"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R10",
+          "signature": [
+            "inescapable broadcast",
+            "domestic resets",
+            "television thrown out",
+            "screen survives fall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R11",
+          "signature": [
+            "bottom ranked gift",
+            "concealed paper reveal",
+            "recipient breaks down",
+            "group laughs by ranking tree"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R12",
+          "signature": [
+            "opponents as decorations",
+            "giants bend over palm",
+            "trophy count displayed",
+            "pointing in trophy hall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R13",
+          "signature": [
+            "premature funeral",
+            "giant hand resurrection",
+            "pursuit reverses defeat",
+            "crest throne and cannon"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R14",
+          "signature": [
+            "rivals compare awards",
+            "third party provokes both",
+            "rivals unite against intruder",
+            "shared human bench"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "history": [
+        {
+          "source": "20261224-170125-459f64/1 You Can Have the Celebration",
+          "signature": [
+            "goal credit disputed",
+            "unused celebration",
+            "scorer yields gesture",
+            "teammate gets celebration"
+          ],
+          "overlap": 0.05,
+          "parts": [
+            0.2,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/1 The Suspended High Five",
+          "signature": [
+            "goal under review",
+            "high five suspended",
+            "goal disallowed",
+            "hands held together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/2 Four Leads, One Chair",
+          "signature": [
+            "lead keeps changing",
+            "chair belongs to leader",
+            "draw leaves chair empty",
+            "rivals comfortable together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/3 The Other Captain",
+          "signature": [
+            "child imitates captain",
+            "sock armband",
+            "copy becomes leadership",
+            "child acts as captain"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/4 One More Save",
+          "signature": [
+            "scorer wants portrait",
+            "camera timer tips",
+            "keeper saves phone",
+            "keeper fills photo"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/5 Already Got Him",
+          "signature": [
+            "incomplete opponent collection",
+            "sticker trade",
+            "star is a duplicate",
+            "rare player worthless sticker"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/2 Save Me a Panel",
+          "signature": [
+            "hat trick souvenir",
+            "reserve signature panel",
+            "scorer gives space away",
+            "last goal gets biggest panel"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/3 How Hard Did You Hit It?",
+          "signature": [
+            "coach wants to chip",
+            "harder practice swings",
+            "lesson ends",
+            "accidental delicate touch"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/4 One More Minute",
+          "signature": [
+            "farewell shirt swap",
+            "hand over delayed",
+            "both hesitate",
+            "mutual request to stay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/5 After You",
+          "signature": [
+            "offside hesitation",
+            "polite invitation to run",
+            "both decline pass",
+            "ball runs through alone"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/1 The Only One in Focus",
+          "signature": [
+            "milestone versus team",
+            "photo booth excludes teammate",
+            "trophy reflection",
+            "whole squad in cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/2 The Last Candle",
+          "signature": [
+            "birthday wish",
+            "mini keeper saves breath",
+            "whistle extinguishes candle",
+            "keeper defeats himself"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/3 One Point Home",
+          "signature": [
+            "point from draw",
+            "bus coin slot",
+            "toy bus perspective",
+            "passengers lean together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/4 Never Pass Him the Bill",
+          "signature": [
+            "breakfast interception",
+            "plate pass",
+            "wallet trapped",
+            "card pays bill"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/5 Mind the Gap",
+          "signature": [
+            "two dismissals",
+            "table football rods",
+            "keeper triggers return",
+            "missing figures rebound"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "peers": [
+        {
+          "source": "1",
+          "signature": [
+            "benched winger wants a touch",
+            "seated sock nutmeg during distraction",
+            "innocent posture defeats reprimand",
+            "coach closes stance"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "2",
+          "signature": [
+            "marginal early run",
+            "turn backwards to hide leading nose",
+            "opposite body part crosses plane",
+            "red line clips shorts"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "3",
+          "signature": [
+            "returning player feels unfamiliar",
+            "old boot tap releases stuck hinge",
+            "new shirt fills faded imprint",
+            "hand aligns old and new hems"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "5",
+          "signature": [
+            "stop a repeat scorer",
+            "pin a marker on a model pitch",
+            "real head enters miniature game",
+            "thumb checks trapped portrait"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "episodes": {
+        "after-you-001": [
+          "empty",
+          "replay",
+          "slow"
+        ],
+        "bruno-christmas-nightmare-001": [
+          "motion"
+        ],
+        "never-pass-him-the-bill": [
+          "eats",
+          "empty",
+          "palm",
+          "replay"
+        ],
+        "ronaldo-pele-never-ending-race": [
+          "empty"
+        ]
+      }
+    },
+    {
+      "title": "Mark Him Here",
+      "signature": [
+        "stop a repeat scorer",
+        "pin a marker on a model pitch",
+        "real head enters miniature game",
+        "thumb checks trapped portrait"
+      ],
+      "references": [
+        {
+          "source": "R01",
+          "signature": [
+            "armrest taunt",
+            "giant ally appears",
+            "bully kicked away",
+            "two victors under a giant"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R02",
+          "signature": [
+            "injured defenders",
+            "concealed strength in chair",
+            "raider launched to ship",
+            "rivals laughing around cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R03",
+          "signature": [
+            "premature celebration",
+            "blackout score reversal",
+            "party collapses",
+            "money covered room in tears"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R04",
+          "signature": [
+            "borrowed identity",
+            "costume exchange",
+            "high kick punished",
+            "identity relay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R05",
+          "signature": [
+            "keeper nostalgia",
+            "visitor triggers save montage",
+            "reunion hug",
+            "discarded trident in monochrome"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R06",
+          "signature": [
+            "basket confrontation",
+            "snake capture",
+            "eagle intervenes",
+            "shocked musician below bird"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R07",
+          "signature": [
+            "missing star",
+            "celebration echoes",
+            "one player outweighs team",
+            "arms beside comparison sign"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R08",
+          "signature": [
+            "trophy drought",
+            "empty cabinet exposed",
+            "party turns into pursuit",
+            "rival tableau across wasteland"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R09",
+          "signature": [
+            "two patients",
+            "rescue redirected",
+            "first patient flatlines",
+            "smiling television witness"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R10",
+          "signature": [
+            "inescapable broadcast",
+            "domestic resets",
+            "television thrown out",
+            "screen survives fall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R11",
+          "signature": [
+            "bottom ranked gift",
+            "concealed paper reveal",
+            "recipient breaks down",
+            "group laughs by ranking tree"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R12",
+          "signature": [
+            "opponents as decorations",
+            "giants bend over palm",
+            "trophy count displayed",
+            "pointing in trophy hall"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R13",
+          "signature": [
+            "premature funeral",
+            "giant hand resurrection",
+            "pursuit reverses defeat",
+            "crest throne and cannon"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "R14",
+          "signature": [
+            "rivals compare awards",
+            "third party provokes both",
+            "rivals unite against intruder",
+            "shared human bench"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "history": [
+        {
+          "source": "20261224-152042-33ceec/4 One More Save",
+          "signature": [
+            "scorer wants portrait",
+            "camera timer tips",
+            "keeper saves phone",
+            "keeper fills photo"
+          ],
+          "overlap": 0.05,
+          "parts": [
+            0.2,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/1 The Suspended High Five",
+          "signature": [
+            "goal under review",
+            "high five suspended",
+            "goal disallowed",
+            "hands held together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/2 Four Leads, One Chair",
+          "signature": [
+            "lead keeps changing",
+            "chair belongs to leader",
+            "draw leaves chair empty",
+            "rivals comfortable together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/3 The Other Captain",
+          "signature": [
+            "child imitates captain",
+            "sock armband",
+            "copy becomes leadership",
+            "child acts as captain"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-152042-33ceec/5 Already Got Him",
+          "signature": [
+            "incomplete opponent collection",
+            "sticker trade",
+            "star is a duplicate",
+            "rare player worthless sticker"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/1 You Can Have the Celebration",
+          "signature": [
+            "goal credit disputed",
+            "unused celebration",
+            "scorer yields gesture",
+            "teammate gets celebration"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/2 Save Me a Panel",
+          "signature": [
+            "hat trick souvenir",
+            "reserve signature panel",
+            "scorer gives space away",
+            "last goal gets biggest panel"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/3 How Hard Did You Hit It?",
+          "signature": [
+            "coach wants to chip",
+            "harder practice swings",
+            "lesson ends",
+            "accidental delicate touch"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/4 One More Minute",
+          "signature": [
+            "farewell shirt swap",
+            "hand over delayed",
+            "both hesitate",
+            "mutual request to stay"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-170125-459f64/5 After You",
+          "signature": [
+            "offside hesitation",
+            "polite invitation to run",
+            "both decline pass",
+            "ball runs through alone"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/1 The Only One in Focus",
+          "signature": [
+            "milestone versus team",
+            "photo booth excludes teammate",
+            "trophy reflection",
+            "whole squad in cup"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/2 The Last Candle",
+          "signature": [
+            "birthday wish",
+            "mini keeper saves breath",
+            "whistle extinguishes candle",
+            "keeper defeats himself"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/3 One Point Home",
+          "signature": [
+            "point from draw",
+            "bus coin slot",
+            "toy bus perspective",
+            "passengers lean together"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/4 Never Pass Him the Bill",
+          "signature": [
+            "breakfast interception",
+            "plate pass",
+            "wallet trapped",
+            "card pays bill"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "20261224-193120-c388bb/5 Mind the Gap",
+          "signature": [
+            "two dismissals",
+            "table football rods",
+            "keeper triggers return",
+            "missing figures rebound"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "peers": [
+        {
+          "source": "1",
+          "signature": [
+            "benched winger wants a touch",
+            "seated sock nutmeg during distraction",
+            "innocent posture defeats reprimand",
+            "coach closes stance"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "2",
+          "signature": [
+            "marginal early run",
+            "turn backwards to hide leading nose",
+            "opposite body part crosses plane",
+            "red line clips shorts"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "3",
+          "signature": [
+            "returning player feels unfamiliar",
+            "old boot tap releases stuck hinge",
+            "new shirt fills faded imprint",
+            "hand aligns old and new hems"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        },
+        {
+          "source": "4",
+          "signature": [
+            "disputed uneven split",
+            "slow motion review of snack",
+            "claimant watches replay while rival eats",
+            "empty palm delivers crumbs"
+          ],
+          "overlap": 0.0,
+          "parts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "repeat": false
+        }
+      ],
+      "episodes": {
+        "after-you-001": [
+          "checks",
+          "enters",
+          "game",
+          "pitch",
+          "real"
+        ],
+        "bruno-christmas-nightmare-001": [
+          "portrait"
+        ],
+        "never-pass-him-the-bill": [
+          "checks",
+          "thumb"
+        ],
+        "ronaldo-pele-never-ending-race": [
+          "checks",
+          "head",
+          "portrait",
+          "stop",
+          "thumb"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "lift": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/lift.png",
+    "shots": [
+      "S01"
+    ]
+  },
+  "dip": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/dip.png",
+    "shots": [
+      "S02"
+    ]
+  },
+  "jump": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/jump.png",
+    "shots": [
+      "S02"
+    ]
+  },
+  "siuuu": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/siuuu.png",
+    "shots": [
+      "S02"
+    ]
+  },
+  "lower": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/lower.png",
+    "shots": [
+      "S03"
+    ]
+  },
+  "phone": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/phone.png",
+    "shots": [
+      "S06",
+      "S17"
+    ]
+  },
+  "up": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/up.png",
+    "shots": [
+      "S03",
+      "S07"
+    ]
+  },
+  "run": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/run.png",
+    "shots": [
+      "S08"
+    ]
+  },
+  "shoot": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/shoot.png",
+    "shots": [
+      "S08",
+      "S10",
+      "S16"
+    ]
+  },
+  "spent": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/spent.png",
+    "shots": [
+      "S10"
+    ]
+  },
+  "call": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/call.png",
+    "shots": [
+      "S13"
+    ]
+  },
+  "inhale": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/inhale.png",
+    "shots": [
+      "S16"
+    ]
+  },
+  "deadpan": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/deadpan.png",
+    "shots": [
+      "S18"
+    ]
+  },
+  "carry": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/carry.png",
+    "shots": [
+      "S19"
+    ]
+  },
+  "hero": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/hero.png",
+    "shots": [
+      "S02"
+    ]
+  },
+  "confusion": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/confusion.png",
+    "shots": [
+      "S03"
+    ]
+  },
+  "pocket": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/pocket.png",
+    "shots": [
+      "S07"
+    ]
+  },
+  "boots": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/boots.png",
+    "shots": [
+      "S07"
+    ]
+  },
+  "pickup": {
+    "complete_drawing": "assets/characters/ronaldo_race_2026/poses/pickup.png",
+    "shots": [
+      "S19"
+    ]
+  }
+}

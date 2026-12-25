@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "mode": "replace",
+  "frames": [
+    {
+      "frame": 0,
+      "id": "anticipate",
+      "path": "assets/characters/<id>/poses/anticipate.png"
+    },
+    {
+      "frame": 6,
+      "id": "plant",
+      "path": "assets/characters/<id>/poses/plant.png"
+    },
+    {
+      "frame": 10,
+      "id": "contact",
+      "path": "assets/characters/<id>/poses/contact.png"
+    },
+    {
+      "frame": 13,
+      "id": "follow_through",
+      "path": "assets/characters/<id>/poses/follow_through.png"
+    },
+    {
+      "frame": 21,
+      "id": "recover",
+      "path": "assets/characters/<id>/poses/recover.png"
+    }
+  ]
+}

@@ -1,0 +1,1360 @@
+{
+  "units": "540x960 authoring units. PNGs 2x. Centre local origin in pixels at scene position x,y before scale and clockwise rotation.",
+  "assets": {
+    "lift": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/lift.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "5e766c483411c77b437313b32a5cd81f350dbc1fec77ec3b9d002bb27efd8498"
+    },
+    "jambs": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/jambs.png",
+      "type": "prop",
+      "w": 1336,
+      "h": 2324,
+      "origin": [
+        86,
+        206
+      ],
+      "sha256": "d2418967b67499a4fa0c8e9c2bd69e9a4435c69347f21b93c73fa4b4cb68f898"
+    },
+    "fairy_lights": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/fairy_lights.png",
+      "type": "prop",
+      "w": 1330,
+      "h": 171,
+      "origin": [
+        125,
+        -35
+      ],
+      "sha256": "aba7f0bc4b16be9afa98e386881855635dbd0c1f6433956c2dc854d6babc82bc"
+    },
+    "doors": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/doors.png",
+      "type": "prop",
+      "w": 750,
+      "h": 1298,
+      "origin": [
+        -205,
+        -215
+      ],
+      "sha256": "7a71c168586e3985b427c355f332a73327e514ed7aef171b3842f39dabec47c0"
+    },
+    "counter_15": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_15.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "cf1348c969b2c0f245072cb30a267bf739f535efd7f0c7ce38232848ca0feb92"
+    },
+    "counter_16": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_16.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "95379423081786ffc1c74cc43e060c922d36017162090e7ee73cda6ff5a928b2"
+    },
+    "counter_17": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_17.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "229d4edf741f02722bcf412658ae5833fbf33ecbeb13ee7e91576d8c0b7db000"
+    },
+    "counter_18": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_18.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "8787df6696775498b7f1c8c1248443112fada60068fabd7ce916c8b6497f2648"
+    },
+    "counter_19": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_19.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "20148e6ba98b13a23a49d0e52087ac1398ca190207e8d7626eab65741f2d2a4e"
+    },
+    "counter_20": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/counter_20.png",
+      "type": "prop",
+      "w": 320,
+      "h": 168,
+      "origin": [
+        160,
+        84
+      ],
+      "sha256": "e22f21aa5ca4dd602ac5c153af17b6b98e5995ce045b8b586ae64c34fbd93e50"
+    },
+    "score_0": {
+      "anchors": {
+        "press": [
+          0,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/score_0.png",
+      "type": "prop",
+      "w": 332,
+      "h": 272,
+      "origin": [
+        166,
+        136
+      ],
+      "sha256": "2694f0c6d680e83e814ef5f310ce620f6f6196550697b29cd27bb97df8a5e630"
+    },
+    "score_1": {
+      "anchors": {
+        "press": [
+          0,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/score_1.png",
+      "type": "prop",
+      "w": 332,
+      "h": 272,
+      "origin": [
+        166,
+        136
+      ],
+      "sha256": "51957299c69125ca65054d5db8e49334a07f77de356542402d5120743cfa9643"
+    },
+    "cable": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/cable.png",
+      "type": "prop",
+      "w": 34,
+      "h": 711,
+      "origin": [
+        17,
+        355
+      ],
+      "sha256": "40bda35757a8a276976cdf49137fea807c41ba484aca499d0c3ba061d6eea1f0"
+    },
+    "fray": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/fray.png",
+      "type": "prop",
+      "w": 72,
+      "h": 288,
+      "origin": [
+        33,
+        247
+      ],
+      "sha256": "6f8290664da9053a18b85ab86303578f635f16853540f24ec16e57a07b0c3405"
+    },
+    "cake": {
+      "anchors": {
+        "palms": [
+          [
+            -63,
+            51
+          ],
+          [
+            63,
+            51
+          ]
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/cake.png",
+      "type": "prop",
+      "w": 402,
+      "h": 259,
+      "origin": [
+        201,
+        120
+      ],
+      "sha256": "977ab1ae4d4015885f585477756d8dfe89799dc665b5d70a08ba509ed1330911"
+    },
+    "icing": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/icing.png",
+      "type": "prop",
+      "w": 310,
+      "h": 164,
+      "origin": [
+        153,
+        131
+      ],
+      "sha256": "0f851a14370d1130951a0d7f09ac81ca4b36919f5c3309f09a3da4ceace6ada2"
+    },
+    "cellar": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/cellar.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "3d25c917a6315f7380bfc85cb7ba92a27a1826d9afa94d319316f030569ed119"
+    },
+    "frost_pipe": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/frost_pipe.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 221,
+      "origin": [
+        126,
+        -131
+      ],
+      "sha256": "d77c0e279b29bc93926f8529293e33d644c59d4afa353b93e2f3a361a921aa2f"
+    },
+    "cracks": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/cracks.png",
+      "type": "prop",
+      "w": 738,
+      "h": 126,
+      "origin": [
+        -182,
+        -1554
+      ],
+      "sha256": "b2b3fefeeaee564ed1f6e5e0235ebe3e6cbab6e966f94b3399ccc9a7846d85fc"
+    },
+    "calendar": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/calendar.png",
+      "type": "prop",
+      "w": 406,
+      "h": 398,
+      "origin": [
+        206,
+        228
+      ],
+      "sha256": "72b9db76987f3247275cff5d1b5018099a79ea35fe27b69c7a0e6c0fe44aa130"
+    },
+    "candle": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/candle.png",
+      "type": "prop",
+      "w": 742,
+      "h": 742,
+      "origin": [
+        371,
+        545
+      ],
+      "sha256": "49392e7cfdae96d33f706f551f07420c5d40a0c1b918ce8019ed268fd63f2368"
+    },
+    "blanket": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/blanket.png",
+      "type": "prop",
+      "w": 462,
+      "h": 363,
+      "origin": [
+        238,
+        174
+      ],
+      "sha256": "b139b32221f0818b2308c7eb074685f145c148075e5f054a8537bf1932e7c984"
+    },
+    "rat": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/rat.png",
+      "type": "prop",
+      "w": 289,
+      "h": 85,
+      "origin": [
+        195,
+        72
+      ],
+      "sha256": "120bf336d598984fa9242a4604cf3428c0ae9b2bd6ba36bbeb0985526eeb92ad"
+    },
+    "last_guest": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/last_guest.png",
+      "type": "prop",
+      "w": 473,
+      "h": 1003,
+      "origin": [
+        239,
+        644
+      ],
+      "sha256": "3e629c04eb4754caa842e2cb38b4349ca841726e4438c3d87dc236610d1e6736"
+    },
+    "football_tree": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/football_tree.png",
+      "type": "prop",
+      "w": 442,
+      "h": 691,
+      "origin": [
+        227,
+        668
+      ],
+      "sha256": "9b675c165d3268cdfe00c753811191eadb4fa1b42466375ade53d82e0e3cfaa5"
+    },
+    "suite": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/suite.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "552dafe1994abb8c973a892ea2035f1aa81ee5eb3e2b26ac94f17def02104976"
+    },
+    "velvet": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/velvet.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 472,
+      "origin": [
+        126,
+        206
+      ],
+      "sha256": "7f522f91c71ec6aebd7b5c533006f3df0395b55711dca2085f993ad2a6f1be78"
+    },
+    "balcony": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/balcony.png",
+      "type": "prop",
+      "w": 1232,
+      "h": 292,
+      "origin": [
+        55,
+        -1281
+      ],
+      "sha256": "af11bd570132519fa6424038dee968cf4b41cc34a0790ff97a4c69678aedbe27"
+    },
+    "spyglass": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/spyglass.png",
+      "type": "prop",
+      "w": 294,
+      "h": 114,
+      "origin": [
+        117,
+        57
+      ],
+      "sha256": "d52c5a482f19c27f075c82ba68ba02730529a8ae924f73eeec5c0ae972d8f9cd"
+    },
+    "box": {
+      "anchors": {
+        "base": [
+          0,
+          65
+        ],
+        "bow": [
+          0,
+          -72
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/box.png",
+      "type": "prop",
+      "w": 352,
+      "h": 364,
+      "origin": [
+        176,
+        228
+      ],
+      "sha256": "4d05ec26d4e29934b3bb4d9ac9a7d600cafdd117c4bcdd0c9d0ae1a1ffba7c26"
+    },
+    "torn_box": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/torn_box.png",
+      "type": "prop",
+      "w": 490,
+      "h": 256,
+      "origin": [
+        246,
+        130
+      ],
+      "sha256": "d92aa1b9547b84f28a779acf9a1fc5835b70eee2bd9df6dd982a087c01ced3dc"
+    },
+    "suite_sign": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/suite_sign.png",
+      "type": "prop",
+      "w": 514,
+      "h": 114,
+      "origin": [
+        257,
+        57
+      ],
+      "sha256": "ed52aeb48c694905beffa580c9df061a638065526578ea7752408d8f47a465cd"
+    },
+    "ladder": {
+      "anchors": {
+        "hinge": [
+          0,
+          -140
+        ],
+        "base": [
+          0,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/ladder.png",
+      "type": "prop",
+      "w": 272,
+      "h": 304,
+      "origin": [
+        127,
+        299
+      ],
+      "sha256": "8ce57968abaa47f1db151eececc17fbd62549d0a56c3b12a87fbb2d89dbedeee"
+    },
+    "ladder_folded": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/ladder_folded.png",
+      "type": "prop",
+      "w": 88,
+      "h": 294,
+      "origin": [
+        47,
+        289
+      ],
+      "sha256": "664a1a73233894725583c79ab7ed2619f4deb85cb39104276ca0cdc51966fe35"
+    },
+    "fantasy": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/fantasy.png",
+      "type": "prop",
+      "w": 1682,
+      "h": 1759,
+      "origin": [
+        360,
+        -88
+      ],
+      "sha256": "1dc60f441413b1068aa1228e2786a9e307a330f1c240dc86b7067cfba79553ab"
+    },
+    "dining": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/dining.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "52710ade6f8e97fdb58dbbab2f1b9cbaa2adfe8eb6e95b82b2d563107b7a692b"
+    },
+    "team_photo": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/team_photo.png",
+      "type": "prop",
+      "w": 428,
+      "h": 264,
+      "origin": [
+        214,
+        132
+      ],
+      "sha256": "5b28ef563503b976ef7e68060e1c802c0a9b73d46b02a86db41aad190b04d203"
+    },
+    "hairdryer": {
+      "anchors": {
+        "grip": [
+          4,
+          44
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/hairdryer.png",
+      "type": "prop",
+      "w": 287,
+      "h": 232,
+      "origin": [
+        155,
+        83
+      ],
+      "sha256": "60cc797d885ffc47f2ae16336f5f09f1f222ceec3b4b0bc130a375c85c796fb6"
+    },
+    "table": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/table.png",
+      "type": "prop",
+      "w": 1338,
+      "h": 947,
+      "origin": [
+        126,
+        -1238
+      ],
+      "sha256": "2c27316fe26c1ff0636a087b1c065941d7dedf0a9ea97a0031193d504bc14e90"
+    },
+    "cup": {
+      "anchors": {
+        "handle": [
+          52,
+          -29
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/cup.png",
+      "type": "prop",
+      "w": 254,
+      "h": 241,
+      "origin": [
+        127,
+        205
+      ],
+      "sha256": "5db3fd1569a223ceb19f6d1a6e307a7e91a4312b9216f43195ed7604697a4ab7"
+    },
+    "shards": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/shards.png",
+      "type": "prop",
+      "w": 341,
+      "h": 118,
+      "origin": [
+        178,
+        40
+      ],
+      "sha256": "12efa621a93e3cd93d38071c77d13741525aa46f8b77c04a8254214f824f6667"
+    },
+    "napkin": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/napkin.png",
+      "type": "prop",
+      "w": 272,
+      "h": 134,
+      "origin": [
+        119,
+        71
+      ],
+      "sha256": "71ee3024c76baa68b1d0b7e8d859292efd6449307940ca5e22f8f3fd43348e60"
+    },
+    "roof": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/roof.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "fd9937dff649e79a50ec02fbb7ed756d7e1a9016406051827f9c0f9878f07bb4"
+    },
+    "sleigh": {
+      "anchors": {
+        "anchor": [
+          111,
+          13
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/sleigh.png",
+      "type": "prop",
+      "w": 661,
+      "h": 335,
+      "origin": [
+        340,
+        174
+      ],
+      "sha256": "7433d54218b4d468576933334ee2e0ddf72e84afd9e6c250db28881c9506d6a5"
+    },
+    "shaft": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/shaft.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "31a038cad0ad530355802d77a6e6c4f4d81d3e475e81be8d128db87c62b5dd20"
+    },
+    "floor_17": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_17.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 168,
+      "origin": [
+        126,
+        84
+      ],
+      "sha256": "d1b9f6a91ecc5c1fb77e1a5168b1a6970b7105e03149b75797a53682a427e2f2"
+    },
+    "floor_18": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_18.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 168,
+      "origin": [
+        126,
+        84
+      ],
+      "sha256": "4b523dc1b4c4b161aa6ec46059d7a6f9e15a4c618c496a6146fc9dee1b88602f"
+    },
+    "floor_19": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_19.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 168,
+      "origin": [
+        126,
+        84
+      ],
+      "sha256": "716b669d7e03cd8fd8bf5212244e073e6e54ed639bc13e30ffee851e8a1e4030"
+    },
+    "floor_20": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_20.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 168,
+      "origin": [
+        126,
+        84
+      ],
+      "sha256": "57960c014421cca16a423692ec6db6bfded41202f09f809e24672670ae8610be"
+    },
+    "rope": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/rope.png",
+      "type": "prop",
+      "w": 40,
+      "h": 2552,
+      "origin": [
+        20,
+        1252
+      ],
+      "sha256": "62802d46501a0a553952c537167d346e48b91f1c3ecfcbd56cd46bd70c7130b8"
+    },
+    "rescue_line": {
+      "anchors": {
+        "cleat": [
+          0,
+          0
+        ],
+        "knot": [
+          0,
+          485
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/rescue_line.png",
+      "type": "prop",
+      "w": 38,
+      "h": 980,
+      "origin": [
+        19,
+        5
+      ],
+      "sha256": "008bd3bcca16a6da447ec9d48bfc6f5a6075288a908f223605db2b2b454eec08"
+    },
+    "loop": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/loop.png",
+      "type": "prop",
+      "w": 350,
+      "h": 208,
+      "origin": [
+        175,
+        111
+      ],
+      "sha256": "81fa87c5804a867e89233f2d66afd07a234dac099e7dd685589bfcfe62822c81"
+    },
+    "snap": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/snap.png",
+      "type": "prop",
+      "w": 258,
+      "h": 240,
+      "origin": [
+        122,
+        118
+      ],
+      "sha256": "aa776d30639de7acefbfb0c642a1b4e70fce929d6b8df899c88ceb0b36b18137"
+    },
+    "shaft_mask": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/shaft_mask.png",
+      "type": "prop",
+      "w": 1330,
+      "h": 1133,
+      "origin": [
+        125,
+        -1083
+      ],
+      "sha256": "e33b72d1e871d16307d68e9824c40e1fc8b778b4799b44406d9dc108331f930b"
+    },
+    "cabinet": {
+      "anchors": {
+        "handle": [
+          0,
+          -225
+        ],
+        "hug": [
+          -168,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/cabinet.png",
+      "type": "prop",
+      "w": 876,
+      "h": 866,
+      "origin": [
+        438,
+        464
+      ],
+      "sha256": "892dbe58cb45f56a256291b8685bef0b114477157e4729cb04a735fc08f0296a"
+    },
+    "lounge": {
+      "anchors": {},
+      "path": "assets/backgrounds/league_hotel_v1/lounge.png",
+      "type": "background",
+      "w": 1296,
+      "h": 2304,
+      "origin": [
+        108,
+        192
+      ],
+      "sha256": "6491c34c7bf0d96d1c564dc9a9f4f5f77f2de715eeb7c164d362e21329b78c84"
+    },
+    "sofa": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/sofa.png",
+      "type": "prop",
+      "w": 986,
+      "h": 652,
+      "origin": [
+        -42,
+        -996
+      ],
+      "sha256": "bb59d4ed04b7473f7b5bce328cf6a70f75a79684217d17a26e8763c122534d06"
+    },
+    "table_screen": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/table_screen.png",
+      "type": "prop",
+      "w": 488,
+      "h": 312,
+      "origin": [
+        244,
+        156
+      ],
+      "sha256": "87859152ce2e74f777954d7d82dfbbf2289024919580f03b21a8c155a0527fbd"
+    },
+    "phone_sos": {
+      "anchors": {
+        "hand": [
+          -99,
+          87
+        ],
+        "tap": [
+          52,
+          129
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/phone_sos.png",
+      "type": "prop",
+      "w": 472,
+      "h": 848,
+      "origin": [
+        236,
+        424
+      ],
+      "sha256": "8bc893e53093c51fc72e71f750560c28450cd57b9fadc57cb1bff06c992a1ce8"
+    },
+    "phone_calling": {
+      "anchors": {
+        "hand": [
+          -99,
+          87
+        ],
+        "tap": [
+          52,
+          129
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/phone_calling.png",
+      "type": "prop",
+      "w": 472,
+      "h": 848,
+      "origin": [
+        236,
+        424
+      ],
+      "sha256": "139b086bf6b2c5f504b4bc53c2e48d28e10122f8a36cf323de98ce28b5af1d7f"
+    },
+    "phone_plane": {
+      "anchors": {
+        "hand": [
+          -99,
+          87
+        ],
+        "tap": [
+          0,
+          0
+        ]
+      },
+      "path": "assets/props/league_hotel_v1/phone_plane.png",
+      "type": "prop",
+      "w": 472,
+      "h": 848,
+      "origin": [
+        236,
+        424
+      ],
+      "sha256": "88b17748bda95a22ccfe79a9a142543b6c7a33429e871abb0036a16f9cf63cd0"
+    },
+    "phone_table": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/phone_table.png",
+      "type": "prop",
+      "w": 472,
+      "h": 836,
+      "origin": [
+        236,
+        418
+      ],
+      "sha256": "52764f14fd9cec01f92fbf6ea3162b0fafccefaa218e314d28e4073d5ee18aea"
+    },
+    "call_tile": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/call_tile.png",
+      "type": "prop",
+      "w": 436,
+      "h": 168,
+      "origin": [
+        218,
+        84
+      ],
+      "sha256": "7f92c7a1f15624dcc834eb17df4d91e294ddbb07afbf2b8e2f04ef001ae6eca2"
+    },
+    "point": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/point.png",
+      "type": "prop",
+      "w": 166,
+      "h": 166,
+      "origin": [
+        83,
+        83
+      ],
+      "sha256": "2c629f9c87a87eb533fcbd77388c2e0f3a1165437745b0dec8e2f3e362cc3009"
+    },
+    "floor_shadow": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/floor_shadow.png",
+      "type": "prop",
+      "w": 436,
+      "h": 66,
+      "origin": [
+        218,
+        33
+      ],
+      "sha256": "741c1557972a5b25ffccd6d13be1f597ac0c7df3de25be0dc688157ff296648f"
+    },
+    "sleigh_lip": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/sleigh_lip.png",
+      "type": "prop",
+      "w": 559,
+      "h": 158,
+      "origin": [
+        275,
+        59
+      ],
+      "sha256": "5c6a46e6919119c32b38064ede4f94766f1bbf545ca16d9355bf6af3363b1ab6"
+    },
+    "snow": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/snow.png",
+      "type": "prop",
+      "w": 1292,
+      "h": 2208,
+      "origin": [
+        104,
+        164
+      ],
+      "sha256": "f77a9484ff00b6ec0f99bdaaaf331f1829bfef9bfb07607bb66b96ffcdea90e3"
+    },
+    "beams": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/beams.png",
+      "type": "prop",
+      "w": 1330,
+      "h": 2310,
+      "origin": [
+        125,
+        193
+      ],
+      "sha256": "cc2b66bb57af2f0f846891d6d1c85d30ef71502479f64d6a39404588180dcde8"
+    },
+    "upper_cable": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/upper_cable.png",
+      "type": "prop",
+      "w": 72,
+      "h": 829,
+      "origin": [
+        30,
+        785
+      ],
+      "sha256": "750863ab2c6bf7020c116da76acb532f05705c7171e83ef44a91a3c8ff2fae24"
+    },
+    "canopy": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/canopy.png",
+      "type": "prop",
+      "w": 1332,
+      "h": 576,
+      "origin": [
+        126,
+        202
+      ],
+      "sha256": "9e8dad6f2e8664f5d05c84e5d6f1fc32c88e4090408f4c16c1d729edd8e712b2"
+    },
+    "party_lights": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/party_lights.png",
+      "type": "prop",
+      "w": 1330,
+      "h": 171,
+      "origin": [
+        125,
+        -19
+      ],
+      "sha256": "aba7f0bc4b16be9afa98e386881855635dbd0c1f6433956c2dc854d6babc82bc"
+    },
+    "letter_strip": {
+      "anchors": {},
+      "path": "assets/props/league_hotel_v1/letter_strip.png",
+      "type": "prop",
+      "w": 574,
+      "h": 110,
+      "origin": [
+        287,
+        55
+      ],
+      "sha256": "d73a8e6da9b0afa889685ccb04e727cfe9c0655dd41ce98f3e975d69ee38e4ba"
+    }
+  },
+  "scenes": [
+    {
+      "title": "Going down",
+      "layers": [
+        [
+          "lift",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "fairy_lights",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "jambs",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "counter_20",
+          285,
+          172,
+          1,
+          0
+        ],
+        [
+          "letter_strip",
+          285,
+          102,
+          0.76,
+          0
+        ],
+        [
+          "score_1",
+          94,
+          412,
+          0.94,
+          0
+        ],
+        [
+          "cake",
+          298,
+          516,
+          0.95,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "The last guest",
+      "layers": [
+        [
+          "cellar",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "frost_pipe",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "cracks",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "last_guest",
+          414,
+          635,
+          0.79,
+          0
+        ],
+        [
+          "calendar",
+          380,
+          294,
+          0.88,
+          -5
+        ],
+        [
+          "candle",
+          103,
+          747,
+          0.97,
+          0
+        ],
+        [
+          "rat",
+          223,
+          832,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "Special delivery",
+      "layers": [
+        [
+          "suite",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "velvet",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "suite_sign",
+          258,
+          149,
+          1,
+          0
+        ],
+        [
+          "football_tree",
+          84,
+          394,
+          0.73,
+          0
+        ],
+        [
+          "spyglass",
+          333,
+          304,
+          0.86,
+          45
+        ],
+        [
+          "balcony",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "box",
+          278,
+          543,
+          0.65,
+          13
+        ]
+      ]
+    },
+    {
+      "title": "Three precious points",
+      "layers": [
+        [
+          "cellar",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "frost_pipe",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "cracks",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "last_guest",
+          414,
+          635,
+          0.79,
+          0
+        ],
+        [
+          "calendar",
+          380,
+          294,
+          0.88,
+          -5
+        ],
+        [
+          "candle",
+          103,
+          747,
+          0.97,
+          0
+        ],
+        [
+          "torn_box",
+          166,
+          811,
+          0.72,
+          0
+        ],
+        [
+          "ladder",
+          294,
+          814,
+          0.85,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "One call left",
+      "layers": [
+        [
+          "dining",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "team_photo",
+          174,
+          175,
+          0.92,
+          -3
+        ],
+        [
+          "hairdryer",
+          393,
+          241,
+          1,
+          0
+        ],
+        [
+          "table",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "cup",
+          147,
+          735,
+          1,
+          0
+        ],
+        [
+          "napkin",
+          363,
+          732,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "Rooftop rescue",
+      "layers": [
+        [
+          "roof",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "sleigh",
+          194,
+          292,
+          0.94,
+          -6
+        ],
+        [
+          "shaft_mask",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "snow",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "floor_17",
+          0,
+          649,
+          1,
+          0
+        ],
+        [
+          "rescue_line",
+          299,
+          270,
+          1,
+          0
+        ],
+        [
+          "loop",
+          299,
+          795,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "The weight of history",
+      "layers": [
+        [
+          "shaft",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "floor_17",
+          0,
+          124,
+          1,
+          0
+        ],
+        [
+          "rope",
+          257,
+          -75,
+          1,
+          0
+        ],
+        [
+          "cabinet",
+          254,
+          608,
+          0.98,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "Airplane mode",
+      "layers": [
+        [
+          "lounge",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "sofa",
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          "table_screen",
+          336,
+          224,
+          0.88,
+          0
+        ],
+        [
+          "phone_plane",
+          244,
+          525,
+          0.98,
+          -7
+        ]
+      ]
+    }
+  ]
+}

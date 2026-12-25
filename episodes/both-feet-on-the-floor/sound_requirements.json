@@ -1,0 +1,114 @@
+{
+  "footstep": {
+    "source": "R10",
+    "time": 40,
+    "function": "weight transfer",
+    "heard": "0–2 clicks, 2 goal call, 8 insects, 12.5 call, 19 rooster, 24 call, 31 festive plucks, 35 call, 40 foot taps, 42.6 sweep, 43.5 crash, 45–47.7 quiet, 48 last call and laughter",
+    "local_candidates": [
+      "assets/audio/incoming/ronaldo_pele/FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP.mp3",
+      "assets/audio/incoming/ronaldo_pele/Football Soccer Net Sound Effects Free Download Royalty Free.mp3",
+      "assets/audio/incoming/ronaldo_pele/Footsteps Grass Sound Effect (HD).mp3",
+      "assets/audio/incoming/ronaldo_pele/Footsteps walking on grass sound clip.mp3",
+      "assets/sound-effects/cartoon-reactions/movement/cartoon-footsteps.wav"
+    ],
+    "status": "check rights and audition"
+  },
+  "movement": {
+    "source": "R10",
+    "time": 42.6,
+    "function": "release",
+    "heard": "0–2 clicks, 2 goal call, 8 insects, 12.5 call, 19 rooster, 24 call, 31 festive plucks, 35 call, 40 foot taps, 42.6 sweep, 43.5 crash, 45–47.7 quiet, 48 last call and laughter",
+    "local_candidates": [
+      "assets/audio/incoming/ronaldo_pele/Whoosh Sounds effects No copyright.mp3",
+      "assets/sound-effects/cartoon-reactions/football/net-swish.wav",
+      "assets/sound-effects/cartoon-reactions/head-movement/quick-whoosh.wav",
+      "assets/sound-effects/cartoon-reactions/head-movement/short-cartoon-swish.wav",
+      "assets/sound-effects/cartoon-reactions/transitions/whip-whoosh.wav"
+    ],
+    "status": "check rights and audition"
+  },
+  "impact": {
+    "source": "R04",
+    "time": 11.37,
+    "function": "contact",
+    "heard": "0 bright repeating tones, 7 low hit, 9 wind-up voice, 11 yell, 13 sharp snap, 14 beat returns, 18 laughter",
+    "local_candidates": [
+      "assets/audio/incoming/ronaldo_pele/FOOTBALL KICK SOUND EFFECT FIFA WORLD CUP.mp3",
+      "assets/sound-effects/cartoon-reactions/football/ball-kick.wav",
+      "assets/sound-effects/cartoon-reactions/physical-comedy/rubber-impact.wav",
+      "assets/sound-effects/cartoon-reactions/shock/orchestral-hit.wav"
+    ],
+    "status": "check rights and audition"
+  },
+  "prop": {
+    "source": "R10",
+    "time": 43.5,
+    "function": "offscreen answer",
+    "heard": "0–2 clicks, 2 goal call, 8 insects, 12.5 call, 19 rooster, 24 call, 31 festive plucks, 35 call, 40 foot taps, 42.6 sweep, 43.5 crash, 45–47.7 quiet, 48 last call and laughter",
+    "local_candidates": [
+      "assets/sound-effects/cartoon-reactions/falling/cartoon-crash.wav"
+    ],
+    "status": "check rights and audition"
+  },
+  "audience": {
+    "source": "R07",
+    "time": 16,
+    "function": "distance",
+    "heard": "0 twang, 4 spoken call, 7 picking and pops, 12 kick into drums, 15–23 commentary, 26 sung response, 30 heartbeat, 34 picking returns, 44 final accent",
+    "local_candidates": [
+      "assets/audio/incoming/ronaldo_pele/Stadium Crowd Sound Effects 1 hour.mp3",
+      "assets/sound-effects/cartoon-reactions/celebration/crowd-cheer.wav"
+    ],
+    "status": "check rights and audition"
+  },
+  "commentary": {
+    "source": "R05",
+    "time": 27,
+    "function": "recognition, original voice only",
+    "heard": "0 soft pad, 1–4 blunt taps, 5–16 staggered laughter, 17 low fall, 21 creak and sweep, 24 strings, 27 commentary and crowd, 37 crack and rumble, 39 whoosh, 43 sparse tap",
+    "local_candidates": [],
+    "status": "missing by name"
+  },
+  "reaction": {
+    "source": "R11",
+    "time": 20.75,
+    "function": "cry after reading",
+    "heard": "0.4 buoyant dance beat, 8 low punctuation, 17.5 sweep and descending hollow notes, 20 drum fill then cry, 24 laughter, 29.4 cut",
+    "local_candidates": [],
+    "status": "missing by name"
+  },
+  "laugh": {
+    "source": "R09",
+    "time": 27,
+    "function": "contradict effort",
+    "heard": "0 monitor ticks, 3 electrical crack, 6 gasp and pulse, 9 laugh, 11 squeak, 12.55 gap, 14 rising strings, 23 repeated cracks, 27 giggle, 29 sustained tone, 34 low chuckle",
+    "local_candidates": [],
+    "status": "missing by name"
+  },
+  "ambient": {
+    "source": "R10",
+    "time": 8,
+    "function": "time jump",
+    "heard": "0–2 clicks, 2 goal call, 8 insects, 12.5 call, 19 rooster, 24 call, 31 festive plucks, 35 call, 40 foot taps, 42.6 sweep, 43.5 crash, 45–47.7 quiet, 48 last call and laughter",
+    "local_candidates": [
+      "assets/sound-effects/cartoon-reactions/awkward-moments/cricket-chirping.wav"
+    ],
+    "status": "check rights and audition"
+  },
+  "music": {
+    "source": "R03",
+    "time": 5.17,
+    "function": "withdraw score to expose change",
+    "heard": "0 fast plucks and giggles, 5 clicks, 5.75 quiet, 8 buzz, 9.3 sung vocal, 11 pop and abrasive accent, 13 sustained vocal",
+    "local_candidates": [],
+    "status": "missing by name"
+  },
+  "silence": {
+    "source": "R14",
+    "time": 18.1,
+    "function": "make room for decision",
+    "heard": "0 sparse ticks and bass, 4–14 paired swishes and hits, 16 laugh, 18.1 gap, 19 falling tone and rise, 23 rhythmic smacks, 32 brass, 34 two voices, 36 hit and squeak",
+    "local_candidates": [],
+    "status": "intent only"
+  }
+}

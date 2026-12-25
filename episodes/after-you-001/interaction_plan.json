@@ -1,0 +1,35 @@
+[
+  {
+    "id": "touch_ground_and_goal",
+    "category": "interaction",
+    "scenes": [
+      "S01",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "path": "episodes/after-you-001/renders/check_touch_goal.mp4",
+    "route": "LOCAL_CREATE",
+    "participants": [
+      "danny_welbeck",
+      "joao_pedro"
+    ],
+    "positions": "Welbeck x=300 (screen-left), Joao x=780 (screen-right), chalk line y=1320",
+    "scale": "Both ~1:2.8 oversized caricature head (~36% height) matching Bruno master",
+    "hands": "Check raised surrender palms (S01), sweeping bow (S03), Joao clap meeting frame (S06)",
+    "feet": "Heels grounded strictly behind chalk line y=1320 during S01/S03/S04 retreat",
+    "anchors": "Turf contact baseline y=1320; ball rolling vector centerline x=540",
+    "orientation": "Welbeck 3/4 right, Joao 3/4 left throughout",
+    "gaze": "Ball -> chalk line -> mutual eye contact -> empty goal",
+    "poses": "step_back_a/b, gesture_after_you, hesitate_freeze, turn_to_goal, point_goal, applaud_open/clap",
+    "layers": "bg -> chalk_line -> mannequins -> ball -> actors -> sweat_drop/badges/captions",
+    "occlusion": "Mannequins occlude lower ball rim in S01/S04; net overlays ball inside goal in S05",
+    "dependencies": [
+      "danny_welbeck",
+      "joao_pedro",
+      "prop_football",
+      "prop_practice_goal",
+      "prop_practice_goal_ripple"
+    ]
+  }
+]

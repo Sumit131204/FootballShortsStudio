@@ -1,0 +1,49 @@
+test_disallow_feature_correction (test_acting_alignment.ActingAlignment.test_disallow_feature_correction) ... ok
+test_preserve_offsets_and_alpha (test_acting_alignment.ActingAlignment.test_preserve_offsets_and_alpha) ... ok
+test_batch (test_creative.Creative.test_batch) ... ok
+test_board (test_creative.Creative.test_board) ... ok
+test_footballer_rubric (test_creative.Creative.test_footballer_rubric) ... ok
+test_review (test_creative.Creative.test_review) ... ok
+test_v2_batch (test_creative.Creative.test_v2_batch) ... ok
+test_adapter (test_phase_c.PhaseC.test_adapter) ... ok
+test_ambiguity (test_phase_c.PhaseC.test_ambiguity) ... ok
+test_delayed (test_phase_c.PhaseC.test_delayed) ... ok
+test_freshness (test_phase_c.PhaseC.test_freshness) ... ok
+test_gate (test_phase_c.PhaseC.test_gate) ... ok
+test_learning (test_phase_c.PhaseC.test_learning) ... ok
+test_limit (test_phase_c.PhaseC.test_limit) ... ok
+test_no_pooling (test_phase_c.PhaseC.test_no_pooling) ... ok
+test_oauth_refresh (test_phase_c.PhaseC.test_oauth_refresh) ... ok
+test_protection (test_phase_c.PhaseC.test_protection) ... ok
+test_separate_events (test_phase_c.PhaseC.test_separate_events) ... ok
+test_conflicting_expressions (test_phase_e.Acting.test_conflicting_expressions) ... ok
+test_conflicting_layers (test_phase_e.Acting.test_conflicting_layers) ... ok
+test_motivation (test_phase_e.Acting.test_motivation) ... ok
+test_rapid_cycling (test_phase_e.Acting.test_rapid_cycling) ... ok
+test_review_notes (test_phase_e.Acting.test_review_notes) ... ok
+test_screen_space_grip (test_phase_e.Acting.test_screen_space_grip) ... ok
+test_stillness (test_phase_e.Acting.test_stillness) ... ok
+test_transition_timing (test_phase_e.Acting.test_transition_timing) ... ok
+test_dialogue (test_production.DirectionTests.test_dialogue) ... ok
+test_export (test_production.DirectionTests.test_export) ... ok
+test_joint_swap (test_production.DirectionTests.test_joint_swap) ... ok
+test_layout (test_production.DirectionTests.test_layout) ... ok
+test_pose_keys (test_production.DirectionTests.test_pose_keys) ... ok
+test_transfer (test_production.DirectionTests.test_transfer) ... ok
+test_archive (test_reference_first.ReferenceFirstTests.test_archive) ... ok
+test_registration_gate (test_reference_first.ReferenceFirstTests.test_registration_gate) ... ok
+test_research_and_reuse (test_reference_first.ReferenceFirstTests.test_research_and_reuse) ... ok
+test_selection (test_reference_first.ReferenceFirstTests.test_selection) ... ok
+test_christmas_inventory (test_story_assets.CollectorTests.test_christmas_inventory) ... ok
+test_package (test_story_assets.CollectorTests.test_package) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 2.385s
+
+OK
+20000101-000000-abcdef pending
+20000101-000000-abcdef selected
+Use hook 2
+{'score': 39, 'hook': 2, 'sha256': '97c4155fe2d6d94dec199718f99fd4eda120ce50413b6e900d341aa5907951cf', 'out_of': 50, 'feasibility': 3, 'direction': 2}
+20261224-212936-a23127
+20261224-212936-a23127 pending

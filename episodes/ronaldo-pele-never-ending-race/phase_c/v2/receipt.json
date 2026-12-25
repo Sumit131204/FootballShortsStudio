@@ -1,0 +1,17 @@
+{
+  "ready": true,
+  "status": "PASS",
+  "dry_run": false,
+  "scope": "private preview",
+  "resolution": [
+    540,
+    960
+  ],
+  "final_authorized": false,
+  "selection": "User approved screenplay directly",
+  "upload": "ad8fbd1bb2a12c8d7dce1a3ea8388209082c901669713e5e11b73e52df2eafbb",
+  "review_hash": "eb58787279b25005c161df4a71da5331b05cd06af36744ba88812d72a4ca396e",
+  "assets": 64,
+  "used": 55,
+  "audio_sources": 24
+}

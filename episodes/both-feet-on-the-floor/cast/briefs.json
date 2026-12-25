@@ -1,0 +1,172 @@
+[
+  {
+    "name": "Bukayo Saka",
+    "slug": "bukayo_saka",
+    "id": "ft_e07ad7236b2e448e9e91aaefe8254eed",
+    "source": "5d213ffbdea3494087384a27230405aa",
+    "brief": {
+      "date": "2026-12-25",
+      "episode": "both-feet-on-the-floor",
+      "face": "Dark complexion, close narrow cornrows along the scalp, rounded cheeks, clean chin, compact nose and full lips.",
+      "body": "Compact forward lean from seated hips. Left palm braces while left sock reaches.",
+      "contrast": "Saliba has a raised curly crown and goatee.",
+      "lead": "Left cheek lifts before the laugh.",
+      "reference": "assets/characters/incoming/bukayo_saka_reference.png",
+      "rights": "User supplied for internal animation work. No public photo licence assumed.",
+      "view": "three-quarter right",
+      "status": "candidate brief"
+    },
+    "outfit": "Red shirt with white shoulders and sleeves, dark red piping. White shorts, red socks with white band. Omit badges and advertising.",
+    "study": {
+      "subject": "Bukayo Saka",
+      "studies": [],
+      "direction": null,
+      "unverified_leads": [],
+      "method": {
+        "scope": "New player. Study techniques only. No inherited anatomy.",
+        "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+        "choices": [
+          "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+          "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+          "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+          "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+          "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+        ],
+        "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+        "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+        "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+      },
+      "next_step": "No indexed match. Use individual evidence and verify the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    }
+  },
+  {
+    "name": "Mikel Arteta",
+    "slug": "mikel_arteta",
+    "id": "ft_2a8b91c68c364ea3a419beb07f05a30e",
+    "source": "e182e985665b43ba8907fa613469566b",
+    "brief": {
+      "date": "2026-12-25",
+      "episode": "both-feet-on-the-floor",
+      "face": "Straight dark close crop with grey temples, low angular brows beside deep eyes, defined jaw and short stubble.",
+      "body": "Rigid upright shoulders, weight on left leg. Hands behind back at the finish.",
+      "contrast": "Rice has a wavier crown and sloping shoulders.",
+      "lead": "Right brow tightens first. Mouth resists a smile.",
+      "reference": "assets/characters/incoming/mikel_arteta_reference.png",
+      "rights": "User supplied for internal animation work. No public photo licence assumed.",
+      "view": "three-quarter left",
+      "status": "candidate brief"
+    },
+    "outfit": "Black quarter-zip jacket and charcoal trousers.",
+    "study": {
+      "subject": "Mikel Arteta",
+      "studies": [
+        {
+          "subject": "Mikel Arteta",
+          "frames": "R13 12",
+          "identity": "Probable dark straight hair cap and converging brows",
+          "silhouette": "Small black top, legs wide",
+          "parody": "Recoil below an intruding hand",
+          "evidence": "ref-london",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "direction": {
+        "basis": "Design proposal informed by R13 12. Check the period before use.",
+        "compare": "R13 2",
+        "aliases": [
+          "Arteta"
+        ],
+        "direction": "Keep the sharp hair cap distinct from the converging brows. Compress the jacket into a short dark block over wide feet. Hands at hips can lose their symmetry at surprise.",
+        "confidence": "tentative"
+      },
+      "unverified_leads": [],
+      "method": null,
+      "next_step": "Inspect cited frames and verify identity for the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    }
+  },
+  {
+    "name": "Declan Rice",
+    "slug": "declan_rice",
+    "id": "ft_df4d1d5a11a0431a8fd09bd609c88872",
+    "source": "b42fe32b5ff74d23846edcb3bad1a3d3",
+    "brief": {
+      "date": "2026-12-25",
+      "episode": "both-feet-on-the-floor",
+      "face": "Fair complexion, swept dark brown waves with lifted front, long chin, short brown beard and narrow eyes.",
+      "body": "Long neck, sloping shoulder line, tilted head and elbows close.",
+      "contrast": "Arteta has a flatter hairline and blockier stance.",
+      "lead": "Left cheek pinches in as he bites it.",
+      "reference": "assets/characters/incoming/declan_rice_reference.png",
+      "rights": "User supplied for internal animation work. No public photo licence assumed.",
+      "view": "three-quarter right",
+      "status": "candidate brief"
+    },
+    "outfit": "Red shirt with white shoulders and sleeves, dark red piping. White shorts, red socks with white band. Omit badges and advertising.",
+    "study": {
+      "subject": "Declan Rice",
+      "studies": [],
+      "direction": null,
+      "unverified_leads": [],
+      "method": {
+        "scope": "New player. Study techniques only. No inherited anatomy.",
+        "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+        "choices": [
+          "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+          "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+          "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+          "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+          "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+        ],
+        "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+        "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+        "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+      },
+      "next_step": "No indexed match. Use individual evidence and verify the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    }
+  },
+  {
+    "name": "William Saliba",
+    "slug": "william_saliba",
+    "id": "ft_12d5369f52f047bc861d0f9a7e5fdcda",
+    "source": "005a36c5b275497f9ba5680345d0406a",
+    "brief": {
+      "date": "2026-12-25",
+      "episode": "both-feet-on-the-floor",
+      "face": "Medium brown complexion, short dense curl cap with tight faded sides, lean long jaw, narrow moustache and distinct goatee.",
+      "body": "Broad level shoulders with a long upright torso. Right hand rises to cover mouth.",
+      "contrast": "Saka has a lower hair silhouette, rounder face and more forward lean.",
+      "lead": "Slight right lid squeeze as hand hides the grin.",
+      "reference": "assets/characters/incoming/william_saliba_reference.png",
+      "rights": "User supplied for internal animation work. No public photo licence assumed.",
+      "view": "three-quarter right",
+      "status": "candidate brief"
+    },
+    "outfit": "Red shirt with white shoulders and sleeves, dark red piping. White shorts, red socks with white band. Omit badges and advertising.",
+    "study": {
+      "subject": "William Saliba",
+      "studies": [],
+      "direction": null,
+      "unverified_leads": [],
+      "method": {
+        "scope": "New player. Study techniques only. No inherited anatomy.",
+        "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+        "choices": [
+          "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+          "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+          "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+          "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+          "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+        ],
+        "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+        "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+        "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+      },
+      "next_step": "No indexed match. Use individual evidence and verify the period",
+      "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+    }
+  }
+]

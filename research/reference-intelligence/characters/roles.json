@@ -1,0 +1,739 @@
+{
+  "R01": [
+    {
+      "second": 9,
+      "role": "Milan giant 22",
+      "observation": "Horns frame hanging braids and a triangular mouth. A fist wider than either spectator carries the threat.",
+      "type": "figure"
+    },
+    {
+      "second": 9,
+      "role": "Inter snake",
+      "observation": "Tiny eyes beyond a blue loop. Curl the tail against the gripping hand.",
+      "type": "symbol"
+    }
+  ],
+  "R02": [
+    {
+      "second": 1,
+      "role": "Ship crew",
+      "observation": "Mast and flag dominate. People too small to separate.",
+      "type": "group"
+    },
+    {
+      "second": 6,
+      "role": "Crutch player",
+      "observation": "Dark curls tipped light above downcast eyes. Both armpits ride high on poles.",
+      "type": "role",
+      "possible": "Lamine Yamal"
+    },
+    {
+      "second": 6,
+      "role": "Seated pale fringe",
+      "observation": "White fringe over dark brows. One straight supporting arm opposes a bent knee.",
+      "type": "role"
+    },
+    {
+      "second": 11,
+      "role": "Wrapped 15",
+      "observation": "Short curls and exposed ears above a collar of bandages. One straight leg extends out of the chair.",
+      "type": "role"
+    },
+    {
+      "second": 11,
+      "role": "Orange boot player",
+      "observation": "Dark rolling forelock and squared chin. Uneven stance between cast and boot.",
+      "type": "role",
+      "possible": "Pedri"
+    },
+    {
+      "second": 11,
+      "role": "Prone blond",
+      "observation": "Open mouth below a blond sweep. Both arms flatten wide with a sole facing out.",
+      "type": "role"
+    },
+    {
+      "second": 33,
+      "role": "Red bun 4",
+      "observation": "Tied hair and pointed beard extend a forward hinge. Hands hover by the knees.",
+      "type": "role",
+      "possible": "Virgil van Dijk"
+    },
+    {
+      "second": 33,
+      "role": "Red high locks",
+      "observation": "Upward tied strands behind a long nose. Upright behind the bent teammate.",
+      "type": "role"
+    },
+    {
+      "second": 33,
+      "role": "Red small witness",
+      "observation": "Small projecting nose below a pale hair band. Shoulders partly hidden behind white kit.",
+      "type": "role"
+    },
+    {
+      "second": 33,
+      "role": "White kit observer",
+      "observation": "Dark high curls, hand near cheek. Thin vertical silhouette behind the foreground.",
+      "type": "role"
+    },
+    {
+      "second": 33,
+      "role": "Striped right observer",
+      "observation": "Small cropped head with bright teeth leaning in from the right edge.",
+      "type": "role"
+    },
+    {
+      "second": 33,
+      "role": "Pale observer",
+      "observation": "Pale hair, folded arms up over the face. A triangle of elbows.",
+      "type": "role"
+    },
+    {
+      "second": 33.8,
+      "role": "Navy observer",
+      "observation": "Dark swept hair and stubby beard. Tiny clenched hands over oversized trousers.",
+      "type": "role"
+    }
+  ],
+  "R03": [
+    {
+      "second": 3,
+      "role": "Suited money counter",
+      "observation": "Small round glasses over a pinched nose. Hands work close together above the pile.",
+      "type": "role",
+      "possible": "Florentino Pérez"
+    },
+    {
+      "second": 3,
+      "role": "Kneeling brown fringe",
+      "observation": "Tall tuft, long tooth arc. Knees down with palms up, later leans onto hands.",
+      "type": "role"
+    },
+    {
+      "second": 14,
+      "role": "TV trio",
+      "observation": "Dark angular brow, pale fringe and highlighted curls distinguish the three screen heads.",
+      "type": "group"
+    },
+    {
+      "second": 3,
+      "role": "White-haired dancer",
+      "observation": "Closed lids above a toothy grin, one arm up and knees apart.",
+      "type": "role",
+      "possible": "José Mourinho"
+    },
+    {
+      "second": 3,
+      "role": "Kneeling foreground",
+      "observation": "Short dark crop and lips in profile, hands lifted together.",
+      "type": "role",
+      "possible": "Kylian Mbappé"
+    },
+    {
+      "second": 3,
+      "role": "Tall clapper",
+      "observation": "Short curled top and bright broad grin, hands meet high in front.",
+      "type": "role",
+      "possible": "Jude Bellingham"
+    },
+    {
+      "second": 13,
+      "role": "Coach on television",
+      "observation": "Short receding light hair over a deep smirk and a heavy brow. Head and upper chest only.",
+      "possible": "Hansi Flick",
+      "type": "role"
+    }
+  ],
+  "R04": [
+    {
+      "second": 2,
+      "role": "Striped opponent",
+      "observation": "Pushed-up fringe and projecting nose. Crouch and elbows out beneath the suspended ball.",
+      "type": "role"
+    },
+    {
+      "second": 13.9,
+      "role": "Referee",
+      "observation": "Card arm enters from the edge. Fingers and vertical card carry authority.",
+      "type": "partial"
+    },
+    {
+      "second": 18,
+      "role": "Dark shaggy teammate",
+      "observation": "Shaggy hair frames a wide mouth above a crowded hand clasp.",
+      "type": "role"
+    },
+    {
+      "second": 18,
+      "role": "Brown fringe teammate",
+      "observation": "Side-swept top, pursed lips and angular elbow. One hand reaches across the gap.",
+      "type": "role"
+    },
+    {
+      "second": 18,
+      "role": "Orange keeper",
+      "observation": "High fade and toothy jaw. Tall stick legs with white gloves hanging low.",
+      "type": "role"
+    }
+  ],
+  "R05": [
+    {
+      "second": 2,
+      "role": "United devil",
+      "observation": "Horns, triangular ear and pointed chin. Bent over the rail, tail droops below.",
+      "type": "symbol"
+    },
+    {
+      "second": 2,
+      "role": "Yellow keeper",
+      "observation": "High flat crop and short beard. Arms reach out together as the feet stay close.",
+      "type": "role"
+    },
+    {
+      "second": 12,
+      "role": "Pink keeper",
+      "observation": "Round curls, short tense jaw. Wide spread gloves and deeply bent knees.",
+      "type": "role"
+    },
+    {
+      "second": 12,
+      "role": "Chicken",
+      "observation": "White round body, tiny legs and red comb in front of goal.",
+      "type": "symbol"
+    },
+    {
+      "second": 28,
+      "role": "Yellow attacker",
+      "observation": "High dark top and short beard. Raised palms above an exaggerated round hip.",
+      "type": "role"
+    },
+    {
+      "second": 30.9,
+      "role": "Striped 7",
+      "observation": "Sharp fade and turned back. Huge running split between red boots.",
+      "type": "role",
+      "possible": "Cristiano Ronaldo"
+    },
+    {
+      "second": 33,
+      "role": "Arsenal 9",
+      "observation": "Low round silhouette. Palms cover both eyes, elbows meet in front.",
+      "type": "role"
+    },
+    {
+      "second": 33,
+      "role": "Arsenal 7",
+      "observation": "Short crop, tight lips, two black gloves. Weight pulled backwards onto a heel.",
+      "type": "role"
+    },
+    {
+      "second": 35,
+      "role": "Touchline elder",
+      "observation": "Silver fringe, small glasses and round cheeks. Clap close to a compact coat.",
+      "type": "role",
+      "possible": "Alex Ferguson"
+    },
+    {
+      "second": 25,
+      "role": "Blue keeper flashback",
+      "observation": "Narrow beard tip under the extended lead arm. Long trailing feet.",
+      "type": "role",
+      "possible": "David de Gea"
+    },
+    {
+      "second": 30.9,
+      "role": "Green keeper in striped match",
+      "observation": "One leading glove high, legs split behind a stretched torso.",
+      "possible": "David de Gea",
+      "type": "role"
+    }
+  ],
+  "R06": [
+    {
+      "second": 12,
+      "role": "Seated pipe player",
+      "observation": "Spiky top, high fade and small cheek. Bent elbows level with the pipe over short outstretched legs.",
+      "type": "role",
+      "possible": "Lautaro Martínez"
+    },
+    {
+      "second": 12,
+      "role": "Basket snake",
+      "observation": "Cap above two eyes. Thin rising S against the squat basket.",
+      "type": "symbol"
+    },
+    {
+      "second": 23,
+      "role": "Eagle",
+      "observation": "Long beak and spread wings above a narrow fork perch.",
+      "type": "symbol"
+    }
+  ],
+  "R07": [
+    {
+      "second": 3,
+      "role": "Drooping white player",
+      "observation": "Close fade, lips hanging below the brow. Head hangs forward on a long neck.",
+      "type": "role",
+      "possible": "Kylian Mbappé"
+    },
+    {
+      "second": 3,
+      "role": "Sleeping white player",
+      "observation": "Open mouth tipped sideways into the neighbouring shoulder. Compact knees.",
+      "type": "role",
+      "possible": "Vinícius Júnior"
+    },
+    {
+      "second": 16,
+      "role": "Blue 2",
+      "observation": "Heavy pointed beard and close fade. Chin rises above sloping shoulders.",
+      "type": "role"
+    },
+    {
+      "second": 16,
+      "role": "Blue 21",
+      "observation": "Light round curls and an upturned nose. Long backwards lean, hands low.",
+      "type": "role"
+    },
+    {
+      "second": 16,
+      "role": "Blue 24",
+      "observation": "Short dark top and small rear silhouette. Open fingers below hips.",
+      "type": "role"
+    },
+    {
+      "second": 16,
+      "role": "Pink diving keeper",
+      "observation": "White gloves make a diagonal reach. Feet trail at different heights.",
+      "type": "role"
+    },
+    {
+      "second": 24,
+      "role": "Suited spectator",
+      "observation": "Glossy dark part and long rectangular grin on an extremely tall neck. Fists held low.",
+      "type": "role"
+    },
+    {
+      "second": 24,
+      "role": "Small spectator",
+      "observation": "Side fringe and round open mouth. Both fists project past the narrow seat.",
+      "type": "role"
+    },
+    {
+      "second": 27,
+      "role": "Bench left",
+      "observation": "Light spikes and oval mouth above a lifted knee.",
+      "type": "role"
+    },
+    {
+      "second": 27,
+      "role": "Bench middle",
+      "observation": "Bald crown and deep forehead folds. Small clenched hand between neighbours.",
+      "type": "role"
+    },
+    {
+      "second": 27,
+      "role": "Bench right",
+      "observation": "Bare dome and projecting open jaw. Round eye looks along the pointing arm.",
+      "type": "role"
+    },
+    {
+      "second": 30,
+      "role": "Crest patient",
+      "observation": "Large badge, tiny red feet and oxygen mask. Oval body sinks into bedding.",
+      "type": "symbol"
+    },
+    {
+      "second": 39,
+      "role": "Opposing lineup",
+      "observation": "Different heights, head shapes and hair colours compress into one wedge. Individual names unresolved.",
+      "type": "group"
+    },
+    {
+      "second": 37,
+      "role": "Lineup front left",
+      "observation": "Curly dark fringe and short frame. Arms gather close to the chest.",
+      "type": "role"
+    },
+    {
+      "second": 37,
+      "role": "Lineup red centre",
+      "observation": "Light swept hair and large teeth. Leans forward past the taller line.",
+      "type": "role"
+    },
+    {
+      "second": 37,
+      "role": "Lineup right",
+      "observation": "Pale fringe near the edge of the bracket, one leg flung backwards.",
+      "type": "role"
+    },
+    {
+      "second": 37,
+      "role": "Back row",
+      "observation": "Pale swept top, brown part and dark squared crop form separate peaks.",
+      "type": "group"
+    }
+  ],
+  "R08": [
+    {
+      "second": 3,
+      "role": "Window witness",
+      "observation": "Tiny raised hand against the glass. Head cut off by the window frame.",
+      "type": "role",
+      "possible": "Vinícius Júnior"
+    },
+    {
+      "second": 3,
+      "role": "Cupboard 9",
+      "observation": "Skeletal head in a white strip. Bony fingers against the cheek.",
+      "type": "symbol"
+    },
+    {
+      "second": 3,
+      "role": "Santa figure",
+      "observation": "White hair above a dark lowered brow. Hands guard a parcel at chest height.",
+      "type": "role",
+      "possible": "José Mourinho"
+    },
+    {
+      "second": 3,
+      "role": "Floor teammate",
+      "observation": "Small brown quiff and beard on a low horizontal figure under the group.",
+      "type": "role"
+    },
+    {
+      "second": 3,
+      "role": "Party right",
+      "observation": "High swept brown fringe and wide grin. Knees down, open palms high.",
+      "type": "role"
+    },
+    {
+      "second": 16,
+      "role": "Bundled small player",
+      "observation": "Only head and red boots clear the bundle. Torso concealed.",
+      "type": "partial"
+    },
+    {
+      "second": 21,
+      "role": "Crying coach left",
+      "observation": "Tousled medium brown hair and long nose. Both arms wrap around the companion.",
+      "type": "role",
+      "possible": "Xabi Alonso"
+    },
+    {
+      "second": 21,
+      "role": "Crying coach right",
+      "observation": "Dark tall hair and outlined beard. Face pressed sideways into partner.",
+      "type": "role"
+    },
+    {
+      "second": 24,
+      "role": "Long coat observer",
+      "observation": "Loose dark curls over a broad tooth arc. Hands hidden by the long coat.",
+      "type": "role",
+      "possible": "Lamine Yamal"
+    },
+    {
+      "second": 24,
+      "role": "Braided captain",
+      "observation": "Short braid tails and broad teeth. Finger reaches away from the body.",
+      "type": "role",
+      "possible": "Raphinha"
+    },
+    {
+      "second": 24,
+      "role": "Grey coat observer",
+      "observation": "Short fair crest and gritted teeth above a compact padded torso. Arms hidden.",
+      "type": "role"
+    },
+    {
+      "second": 24,
+      "role": "Orange keeper",
+      "observation": "Tapered beard and tall grin. Long straight legs behind an axe prop.",
+      "type": "role"
+    },
+    {
+      "second": 24,
+      "role": "Martial artist",
+      "observation": "Thick irregular fringe, long jaw and tall throat. Closed fists below a belt.",
+      "type": "role",
+      "possible": "Gerard Martín"
+    },
+    {
+      "second": 3,
+      "role": "Cake centre",
+      "observation": "Close fade and rounded nose. Raised palms above the candles.",
+      "type": "role",
+      "possible": "Kylian Mbappé"
+    },
+    {
+      "second": 3,
+      "role": "Long beard",
+      "observation": "Thin throat, beard cutting across the foreground and knees close to the ground.",
+      "type": "role",
+      "possible": "Antonio Rüdiger"
+    },
+    {
+      "second": 3,
+      "role": "Rear clapper",
+      "observation": "High cheek and wide teeth above palms held together.",
+      "type": "role",
+      "possible": "Jude Bellingham"
+    }
+  ],
+  "R09": [
+    {
+      "second": 3,
+      "role": "Crest casualty",
+      "observation": "Small red shoes and gloves emerge from a reclining badge. Monitor gives the beat.",
+      "type": "symbol"
+    },
+    {
+      "second": 24,
+      "role": "White kit patient",
+      "observation": "Cropped spikes, open jaw tipped back, one limp arm outside the mattress.",
+      "type": "role",
+      "possible": "Vinícius Júnior"
+    },
+    {
+      "second": 36,
+      "role": "TV room",
+      "observation": "Two miniature attendants frame the horizontal patient. Treat as a screen reprise.",
+      "type": "group"
+    }
+  ],
+  "R10": [
+    {
+      "second": 3,
+      "role": "TV runner",
+      "observation": "Red and blue stripes with a small swinging arm beyond the ball. Screen only.",
+      "type": "partial"
+    },
+    {
+      "second": 16,
+      "role": "Blond sleeper",
+      "observation": "Light waves and closed eyes partly concealed by the bed edge. No readable stance.",
+      "type": "partial"
+    },
+    {
+      "second": 26,
+      "role": "TV scorer",
+      "observation": "Tiny central figure pointing beside the goal lettering. No stable facial evidence.",
+      "type": "partial"
+    },
+    {
+      "second": 34,
+      "role": "Santa hat player",
+      "observation": "High beard line below a soft hat. Short silhouette in front of the tree.",
+      "type": "role",
+      "possible": "Vinícius Júnior"
+    }
+  ],
+  "R11": [
+    {
+      "second": 11,
+      "role": "Upper left",
+      "observation": "Heavy dark sweep, closed lids and pinched mouth on a broad red upper body.",
+      "type": "role",
+      "possible": "Harry Maguire"
+    },
+    {
+      "second": 11,
+      "role": "Middle left",
+      "observation": "High dark hair and rounded beard. Head tilts out of a horizontal lean.",
+      "type": "role",
+      "possible": "Matheus Cunha"
+    },
+    {
+      "second": 11,
+      "role": "Lower left",
+      "observation": "Blond-tipped close curls above a broad grin. Long reach behind the seated player.",
+      "type": "role"
+    },
+    {
+      "second": 11,
+      "role": "Antler sweater",
+      "observation": "Wide dark curls falling beside a tiny worried face. Drooping sleeves under the mass.",
+      "type": "role",
+      "possible": "Joshua Zirkzee"
+    },
+    {
+      "second": 11,
+      "role": "Small right",
+      "observation": "Dark fringe, squeezed eyes and tight teeth. Clenched fists inside raised shoulders.",
+      "type": "role",
+      "possible": "Lisandro Martínez"
+    },
+    {
+      "second": 11,
+      "role": "Wall portraits",
+      "observation": "Tall bald head on one side and two facing profiles on the other. Portraits only.",
+      "type": "group"
+    },
+    {
+      "second": 21,
+      "role": "Gift giver",
+      "observation": "Soft central part and shaded cheeks under a red hat. Narrow hands present a wide box.",
+      "type": "role"
+    }
+  ],
+  "R12": [
+    {
+      "second": 3,
+      "role": "Inverted left",
+      "observation": "Close dark crop and full beard. White shoes against the trunk, pendant head below.",
+      "type": "role",
+      "possible": "Ivan Toney"
+    },
+    {
+      "second": 3,
+      "role": "Inverted right",
+      "observation": "Dark loose curls, pale face and thin legs. Uneven hair breaks the hanging outline.",
+      "type": "role"
+    },
+    {
+      "second": 16,
+      "role": "Trophy figure",
+      "observation": "Gold shape inside an oval raised above a green base. No independent acting.",
+      "type": "prop"
+    }
+  ],
+  "R13": [
+    {
+      "second": 2,
+      "role": "Arsenal front left",
+      "observation": "Close fade and clamped jaw. Tattooed forearm hangs beside the foreground box.",
+      "type": "role"
+    },
+    {
+      "second": 2,
+      "role": "Arsenal rear",
+      "observation": "Dark curls and an enormous bright grin. Neck rises behind the shorter player.",
+      "type": "role"
+    },
+    {
+      "second": 2,
+      "role": "Arsenal right",
+      "observation": "Swept brown hair and a high tilted chin. Two fists and elbows frame the chest.",
+      "type": "role"
+    },
+    {
+      "second": 16,
+      "role": "Crowned giant",
+      "observation": "Crest replaces head. Massive green sleeve extends toward a tiny captive.",
+      "type": "symbol"
+    },
+    {
+      "second": 24,
+      "role": "Scooter rider",
+      "observation": "Tiny beard below a narrow vertical neck. Upright back and two forward hands.",
+      "type": "role"
+    },
+    {
+      "second": 29,
+      "role": "Window player",
+      "observation": "Short spiky crown and beard. Hands spread flat to glass.",
+      "type": "role",
+      "possible": "Vinícius Júnior"
+    },
+    {
+      "second": 29,
+      "role": "High centre",
+      "observation": "Short dark fringe and large round eyes beside an upright teammate. Shoulders linked.",
+      "type": "role"
+    },
+    {
+      "second": 29,
+      "role": "High right",
+      "observation": "Dark separated hanging locks. Two fingers above the shoulder.",
+      "type": "role"
+    },
+    {
+      "second": 29,
+      "role": "Bandaged player",
+      "observation": "Large dark eye and short fade above a diagonal white sling. Feet offset.",
+      "type": "role",
+      "possible": "Kylian Mbappé"
+    },
+    {
+      "second": 29,
+      "role": "Star holder",
+      "observation": "Swept fringe above a small pleased smile. One squared elbow counters the upright staff.",
+      "type": "role"
+    },
+    {
+      "second": 29,
+      "role": "Wide curls",
+      "observation": "Long dark rippling hair spreads beyond both hands. Small face, low crouch and palms out. Green Madrid strip, identity unresolved.",
+      "type": "role"
+    },
+    {
+      "second": 29,
+      "role": "Tiny captive",
+      "observation": "Tiny red shirt and folded legs held clear of the green waist.",
+      "type": "partial"
+    },
+    {
+      "second": 29,
+      "role": "Small red witness",
+      "observation": "Seated red figure beside the window, too small for anatomy.",
+      "type": "partial"
+    },
+    {
+      "second": 34,
+      "role": "Cannon",
+      "observation": "Barrel droops over two wheels. Eyes placed near the muzzle.",
+      "type": "symbol"
+    },
+    {
+      "second": 34,
+      "role": "Cup",
+      "observation": "Two curled handles around eyes and a thin pointing arm. Narrow foot under wide bowl.",
+      "type": "symbol"
+    },
+    {
+      "second": 34,
+      "role": "Throne crest",
+      "observation": "Crowned badge over drooping hands and dangling feet. Relaxed seated pose.",
+      "type": "symbol"
+    },
+    {
+      "second": 24,
+      "role": "Chaser",
+      "observation": "Forward jutting chin, deep running stride with a fist pulled behind.",
+      "type": "role",
+      "possible": "Kylian Mbappé"
+    },
+    {
+      "second": 29,
+      "role": "Left celebrant",
+      "observation": "High curled top and broad teeth. Spread fingers at the end of an outstretched arm.",
+      "type": "role",
+      "possible": "Jude Bellingham"
+    },
+    {
+      "second": 29,
+      "role": "Injured spectator",
+      "observation": "Round glasses, turned-out bandaged foot between two supports.",
+      "type": "role",
+      "possible": "Florentino Pérez"
+    },
+    {
+      "second": 29,
+      "role": "Foreground coach",
+      "observation": "White fringe above a tight brow. Two fists tucked into the jacket outline.",
+      "type": "role",
+      "possible": "José Mourinho"
+    }
+  ],
+  "R14": [
+    {
+      "second": 5,
+      "role": "Floating award",
+      "observation": "Gold icon above a pointing finger. No independent face or acting.",
+      "type": "prop"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "character_id": "pele_race_1970",
+  "character_name": "Pelé",
+  "appearance_period": "1970",
+  "status": "candidate",
+  "description": "Round high hairline, cheek folds, relaxed lids, yellow green 10 and royal shorts.",
+  "master": "assets/characters/pele_race_1970/master/front.png",
+  "reference": "episodes/ronaldo-pele-never-ending-race/references/index.json",
+  "inspection": "episodes/ronaldo-pele-never-ending-race/phase_b/README.md"
+}

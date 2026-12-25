@@ -1,0 +1,26 @@
+{
+  "episode": "both-feet-on-the-floor",
+  "selection": 1,
+  "dry_run": false,
+  "ready": true,
+  "context": "e9a6add513617714d76978619759975c50ea08628d5fb8973377952a793f8be9",
+  "counts": {
+    "total": 126,
+    "essential": 126,
+    "optional": 0,
+    "existing": 126,
+    "reusable": 76,
+    "cleared_reuse": 0,
+    "collected": 0,
+    "generated": 0,
+    "technical": 126,
+    "reviewed": 126,
+    "missing": 0,
+    "blocked": 0,
+    "tests": 0,
+    "complete": 126,
+    "percent": 100.0
+  },
+  "issues": [],
+  "outstanding": []
+}

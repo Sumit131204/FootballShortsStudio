@@ -1,0 +1,127 @@
+{
+  "canvas": [
+    600,
+    1000
+  ],
+  "units": "px from upper left, clockwise degrees, rotate child before parent",
+  "layers": [
+    {
+      "id": "pelvis",
+      "file": "parts/pelvis.png",
+      "pivot": [
+        300,
+        602
+      ],
+      "parent": null
+    },
+    {
+      "id": "thigh_r",
+      "file": "parts/thigh_r.png",
+      "pivot": [
+        232,
+        611
+      ],
+      "parent": null
+    },
+    {
+      "id": "shin_r",
+      "file": "parts/shin_r.png",
+      "pivot": [
+        232,
+        736
+      ],
+      "parent": "thigh_r"
+    },
+    {
+      "id": "boot_r",
+      "file": "parts/boot_r.png",
+      "pivot": [
+        232,
+        904
+      ],
+      "parent": "shin_r"
+    },
+    {
+      "id": "forearm_r",
+      "file": "parts/forearm_r.png",
+      "pivot": [
+        132,
+        520
+      ],
+      "parent": "upper_arm_r"
+    },
+    {
+      "id": "upper_arm_r",
+      "file": "parts/upper_arm_r.png",
+      "pivot": [
+        178,
+        399
+      ],
+      "parent": null
+    },
+    {
+      "id": "thigh_l",
+      "file": "parts/thigh_l.png",
+      "pivot": [
+        368,
+        611
+      ],
+      "parent": null
+    },
+    {
+      "id": "shin_l",
+      "file": "parts/shin_l.png",
+      "pivot": [
+        368,
+        736
+      ],
+      "parent": "thigh_l"
+    },
+    {
+      "id": "boot_l",
+      "file": "parts/boot_l.png",
+      "pivot": [
+        368,
+        904
+      ],
+      "parent": "shin_l"
+    },
+    {
+      "id": "forearm_l",
+      "file": "parts/forearm_l.png",
+      "pivot": [
+        468,
+        520
+      ],
+      "parent": "upper_arm_l"
+    },
+    {
+      "id": "upper_arm_l",
+      "file": "parts/upper_arm_l.png",
+      "pivot": [
+        422,
+        399
+      ],
+      "parent": null
+    },
+    {
+      "id": "torso",
+      "file": "parts/torso.png",
+      "pivot": [
+        300,
+        566
+      ],
+      "parent": null
+    },
+    {
+      "id": "head_base",
+      "file": "parts/head_base.png",
+      "pivot": [
+        300,
+        325
+      ],
+      "parent": "torso"
+    }
+  ],
+  "face_overlay": "Composite selected expression over head_base before rotation"
+}

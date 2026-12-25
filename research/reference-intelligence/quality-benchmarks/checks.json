@@ -1,0 +1,54 @@
+{
+  "duplicate features": {
+    "test": "Count one functioning face per visible plane at the swap",
+    "example": "R09"
+  },
+  "identity drift": {
+    "test": "Compare silhouette and profile between distances",
+    "example": "R12"
+  },
+  "unmotivated change": {
+    "test": "Identify the information the actor acquired",
+    "example": "R10"
+  },
+  "excess motion": {
+    "test": "Find distracting movement during the read",
+    "example": "R11"
+  },
+  "stiff acting": {
+    "test": "Inspect compression and recovery in different joints",
+    "example": "R04"
+  },
+  "contact loss": {
+    "test": "Check palm, weight, occlusion and release across adjacent frames",
+    "example": "R05"
+  },
+  "eye line": {
+    "test": "Trace pupils to the same depth as the target",
+    "example": "R14"
+  },
+  "neck": {
+    "test": "Check collar attachment as jaw tilts",
+    "example": "R10"
+  },
+  "weak joke": {
+    "test": "Retell the reversal muted",
+    "example": "R03"
+  },
+  "repeated structure": {
+    "test": "Compare the causal device against previous batch and opening",
+    "example": "R08"
+  },
+  "missing cue": {
+    "test": "Hear impact or justify withholding it",
+    "example": "R06"
+  },
+  "music conflict": {
+    "test": "Check score ducking and planned silence",
+    "example": "R03"
+  },
+  "generic art": {
+    "test": "Recognize from negative space and posture without kit text",
+    "example": "R07"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "episode": null,
+  "rows": [
+    {
+      "request": {
+        "name": "Yan Diomande",
+        "kind": "master",
+        "period": "2026/27",
+        "club": "Real Madrid",
+        "animation": false,
+        "fields": [
+          "identity",
+          "appearance",
+          "anatomy",
+          "kit"
+        ]
+      },
+      "person_id": "ft_0e7ec2ab6cec47fda3cc1805008b2448",
+      "source": null,
+      "cache_hit": true,
+      "research": [],
+      "studies": [],
+      "cached": [],
+      "meme_ids": [],
+      "action": "CREATE_NEW_CHARACTER",
+      "reason": "no active V3 design, preserve existing identity",
+      "path": null,
+      "asset_id": null,
+      "player_design": {
+        "subject": "Yan Diomande",
+        "studies": [],
+        "direction": null,
+        "unverified_leads": [],
+        "method": {
+          "scope": "New player. Study techniques only. No inherited anatomy.",
+          "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+          "choices": [
+            "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+            "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+            "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+            "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+            "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+          ],
+          "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+          "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+          "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+        },
+        "next_step": "No indexed match. Use individual evidence and verify the period",
+        "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+      }
+    }
+  ],
+  "counts": {
+    "CREATE_NEW_CHARACTER": 1
+  },
+  "generation_requests": [
+    {
+      "name": "Yan Diomande",
+      "kind": "master",
+      "period": "2026/27",
+      "player_design": {
+        "subject": "Yan Diomande",
+        "studies": [],
+        "direction": null,
+        "unverified_leads": [],
+        "method": {
+          "scope": "New player. Study techniques only. No inherited anatomy.",
+          "observe": "Verify player, period and kit. Compare dated front, side and active views. Record repeated features separately from single reactions.",
+          "choices": [
+            "Hair dominates the outline? Compare R11 16 s with R13 29 s for high versus wide masses. Use the player's actual perimeter and gaps.",
+            "Teeth or mouth drive recognition? Compare R11 10 s with R07 21 s for isolated teeth versus one broad arch. Check what remains at rest.",
+            "Profile more distinct than front? Compare R14 16 s and R10 3 s for opposing nose, chin, ear and neck relationships.",
+            "Posture leads? Compare R06 12 s and R05 35 s for shoulder width, weight, elbow space and reach.",
+            "Only a back or distant view? R01 2 s shows how a nape and asymmetric weight read. Leave unseen features unresolved until checked."
+          ],
+          "apply": "Choose the strongest supported feature and a quiet counter-shape. Add an independent weight or hand choice. Separate temporary acting, costume, props and jokes from recurring anatomy.",
+          "test": "Hide kit markings, then the head. Compare the nearest existing design at phone size. Revise interchangeable silhouettes before approval.",
+          "remember": "Save dated evidence and design choices under the permanent identity and period. Keep uncertain observations separate and preserve prior versions."
+        },
+        "next_step": "No indexed match. Use individual evidence and verify the period",
+        "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+      }
+    }
+  ],
+  "research_requests": [],
+  "metrics": {
+    "total": 1,
+    "reusable": 0,
+    "reused": 0,
+    "adapted": 0,
+    "generated": 0,
+    "missing": 1,
+    "cache_hits": 1,
+    "new_research_requests": 0,
+    "duplicate_generation_prevented": 0,
+    "failed_attempts": 0,
+    "reuse_percent": 0.0,
+    "planning_seconds": 0.016,
+    "stage_seconds": null,
+    "generation_calls": null,
+    "credits": null
+  }
+}

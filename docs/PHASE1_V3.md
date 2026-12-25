@@ -1,0 +1,26 @@
+# Phase 1 · implementation report
+25 December 2026 · research, configuration, local tooling and validation only
+
+[Evidence and motion](../style-bibles/REFERENCE_ANALYSIS_V3.md) · [sound cue sheet](../style-bibles/SOUND_DIRECTION_V3.md) · [comparison and score](CREATIVE_GAP_ANALYSIS.md) · [operating standard](../style-bibles/CREATIVE_DIRECTION_V3.md) · [source register](../style-bibles/FOOTBALL_MEME_GUIDE.md) · [file inventory](V3_INVENTORY.md)
+
+## Decisions
+The recordings show three ways to control information. A repeats an audible consequence until physical escape fails. B lets a supporter read bad news after the viewer has seen the league position. C makes an achievement feel disproportionate before revealing a number. The main production deficit is staging and drawing choice. A faster project clock would leave both untouched.
+
+No universal body, inherited face master, continuous motion requirement, default score, fixed silence or compulsory zoom survives as a new-work requirement. Use asymmetric person-specific construction and motivated stillness. Keep explicit story choice, supplied-source, technical validation, editorial evidence and rights boundaries. Old examples remain for regression and historical review. No skills deleted. Earlier design specifications are retired as defaults. The technical label reference-first still means approved provenance and eligibility. It does not mandate an old style.
+
+## Active routes
+- Added football-meme-intelligence with 15 dated incident and gesture records. Revised the story generator, writers, creative strategy, character generation, consistency, rigging, animation, camera, audio, editing, collection, reference, review and orchestration skills. Updated seven workflow skills. See the inventory for each file. Technical release, OAuth and monitoring responsibilities remain separate.
+- story_batch.py creates V3 fields, discovers subjects with memes ID and checks evidence at review and choice. football_memes.py validates records, normalizes aliases, appends versions and returns research queries. creative.py checks selected evidence and preserves /50 and separate feasibility for V3. Subject relevance, originality and suitability require editorial review. A missing subject triggers web work through the agent, never through a paid service.
+- character_library.py checks V3 frame IDs against measured capture logs. story_assets.py requests V3 inputs. Updated prompts, animation, acting, editorial, report, creative and collection templates plus AGENTS, style config, index and handoff docs.
+- performance_v3.py compiles deterministic dry schedules for joint chains, replacement exposures, holds, grips, camera and sample cues. direction.py separately validates native V3 acting clocks, actual held IDs, deliberate camera movement, absence of idle generators and declared cue alignment. production.py requires a V3 native plan for a V3 receipt. Native plans remain authoritative. No new engine or video generation.
+- reference_v3.py performs the video scan and, with audio argument, FFprobe and FFmpeg analysis. v3_sheets.py builds comparisons from measured media. audit_v3.py inventories source and configuration against the backup. validate_studio_architecture.py checks the new skill, guides, cache and routing and includes the previously uncounted analytics tracker. Updated test_creative.py and test_reference_first.py plus new test_v3.py.
+
+## Backup and verification
+[Pre-migration archive](../backups/v3-phase1/before.tar) SHA-256 B0F582D96F9C93EB2407146939A870EB5A11DD24DED2F536B2889359EAD35AB8. Contains the previous studio rules, skills, scripts, templates, style bibles and affected existing docs. Analysis helpers had already been staged. To recover, extract into a separate empty review directory with tar -xf backups/v3-phase1/before.tar -C DIRECTORY. Compare only the paths in the inventory. Restore selected prior versions as a coherent set after approval. Newly added paths are listed separately and need no overwrite. Never overwrite live publishing data.
+
+Local checks from the root use .venv/Scripts/python.exe with scripts/validate_studio_architecture.py, scripts/football_memes.py and -m unittest discover -s scripts. FFmpeg must be accessible for decoding an existing regression fixture. No live batch, real story selection, new media production or publication is part of these checks. See [validation log](V3_VALIDATION.md).
+
+## Limits and next boundary
+Capture compression obscures fine eye motion. Drawing counts and tempo are estimates. Uncertain cameos stay uncertain. Neither local file is independently matched to the uploaded cut. No private analytics used. Changing the config and code affects future render fingerprints. Never treat an old approval as a fresh V3 receipt. Tests prove data behaviour only. No end-to-end rendered V3 pilot exists.
+
+Recommended next phase, after separate authorization, is one scoped performance proof using cleared original material. Write a shot contract and inspect one information change, one contact and the hold at phone scale muted and with sound. Compare against the same rubric before committing to a longer production. No previous episode, Christmas work, story batch, new artwork, video, paid activation or channel action authorized here.

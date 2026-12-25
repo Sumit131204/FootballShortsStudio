@@ -1,0 +1,311 @@
+{
+  "notes": [],
+  "contract": {
+    "beats": [
+      {
+        "trigger": 0,
+        "intent": "reach left sock",
+        "character": "Bukayo Saka",
+        "hold": 80,
+        "states": [
+          "eager grin"
+        ]
+      },
+      {
+        "trigger": 0,
+        "intent": "stop under right sole",
+        "character": "Mikel Arteta",
+        "hold": 80,
+        "states": [
+          "firm"
+        ]
+      },
+      {
+        "trigger": 90,
+        "intent": "reach for loops",
+        "character": "Bukayo Saka",
+        "hold": 104,
+        "states": [
+          "hopeful"
+        ]
+      },
+      {
+        "trigger": 114,
+        "intent": "slide boots then tap twice",
+        "character": "Mikel Arteta",
+        "hold": 82,
+        "states": [
+          "patient warning"
+        ]
+      },
+      {
+        "trigger": 210,
+        "intent": "brace left palm",
+        "character": "Bukayo Saka",
+        "hold": 68,
+        "states": [
+          "calculating"
+        ]
+      },
+      {
+        "trigger": 210,
+        "intent": "guard ball",
+        "character": "Mikel Arteta",
+        "hold": 80,
+        "states": [
+          "watchful"
+        ]
+      },
+      {
+        "trigger": 300,
+        "intent": "point right",
+        "character": "Bukayo Saka",
+        "hold": 105,
+        "states": [
+          "mock alarm"
+        ]
+      },
+      {
+        "trigger": 324,
+        "intent": "pivot on left leg",
+        "character": "Mikel Arteta",
+        "hold": 56,
+        "states": [
+          "suspicious"
+        ]
+      },
+      {
+        "trigger": 437,
+        "intent": "sweep left instep",
+        "character": "Bukayo Saka",
+        "hold": 51,
+        "states": [
+          "concentrating"
+        ]
+      },
+      {
+        "trigger": 420,
+        "intent": "plant wide",
+        "character": "Mikel Arteta",
+        "hold": 76,
+        "states": [
+          "searching"
+        ]
+      },
+      {
+        "trigger": 503,
+        "intent": "fold hands",
+        "character": "Bukayo Saka",
+        "hold": 105,
+        "states": [
+          "innocent"
+        ]
+      },
+      {
+        "trigger": 532,
+        "intent": "look back",
+        "character": "Mikel Arteta",
+        "hold": 75,
+        "states": [
+          "caught out"
+        ]
+      },
+      {
+        "trigger": 699,
+        "intent": "break into laughter",
+        "character": "Bukayo Saka",
+        "hold": 50,
+        "states": [
+          "suppressed laughter"
+        ]
+      },
+      {
+        "trigger": 630,
+        "intent": "close stance",
+        "character": "Mikel Arteta",
+        "hold": 128,
+        "states": [
+          "deadpan"
+        ]
+      },
+      {
+        "trigger": 12,
+        "intent": "look down",
+        "character": "Declan Rice",
+        "hold": 34,
+        "states": [
+          "curious"
+        ]
+      },
+      {
+        "trigger": 48,
+        "intent": "watch coach",
+        "character": "William Saliba",
+        "hold": 20,
+        "states": [
+          "attentive"
+        ]
+      },
+      {
+        "trigger": 146,
+        "intent": "follow boots",
+        "character": "Declan Rice",
+        "hold": 34,
+        "states": [
+          "tracking boots"
+        ]
+      },
+      {
+        "trigger": 176,
+        "intent": "look out",
+        "character": "William Saliba",
+        "hold": 22,
+        "states": [
+          "relaxed"
+        ]
+      },
+      {
+        "trigger": 241,
+        "intent": "purse lips",
+        "character": "Declan Rice",
+        "hold": 40,
+        "states": [
+          "suppressed grin"
+        ]
+      },
+      {
+        "trigger": 324,
+        "intent": "hold gaze low",
+        "character": "Declan Rice",
+        "hold": 72,
+        "states": [
+          "anticipating"
+        ]
+      },
+      {
+        "trigger": 376,
+        "intent": "turn right",
+        "character": "William Saliba",
+        "hold": 33,
+        "states": [
+          "distracted"
+        ]
+      },
+      {
+        "trigger": 510,
+        "intent": "catch the joke",
+        "character": "Declan Rice",
+        "hold": 31,
+        "states": [
+          "half grin"
+        ]
+      },
+      {
+        "trigger": 521,
+        "intent": "face forward",
+        "character": "Declan Rice",
+        "hold": 64,
+        "states": [
+          "playing innocent"
+        ]
+      },
+      {
+        "trigger": 545,
+        "intent": "cover mouth",
+        "character": "William Saliba",
+        "hold": 69,
+        "states": [
+          "stifled laugh"
+        ]
+      },
+      {
+        "trigger": 699,
+        "intent": "hold shoulders still",
+        "character": "Declan Rice",
+        "hold": 65,
+        "states": [
+          "biting cheek"
+        ]
+      },
+      {
+        "trigger": 741,
+        "intent": "small shoulder bounce",
+        "character": "William Saliba",
+        "hold": 28,
+        "states": [
+          "amused"
+        ]
+      }
+    ],
+    "strikes": [
+      {
+        "track": "ball",
+        "frame": 462
+      }
+    ],
+    "cuts": [
+      {
+        "frame": 90,
+        "reason": "boot reach"
+      },
+      {
+        "frame": 210,
+        "reason": "idea"
+      },
+      {
+        "frame": 300,
+        "reason": "distraction"
+      },
+      {
+        "frame": 420,
+        "reason": "pass"
+      },
+      {
+        "frame": 510,
+        "reason": "witnesses"
+      },
+      {
+        "frame": 630,
+        "reason": "payoff"
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "ball",
+      "start": 12,
+      "keys": [
+        [
+          12,
+          643,
+          1441,
+          1,
+          0
+        ],
+        [
+          462,
+          643,
+          1441,
+          1,
+          0
+        ],
+        [
+          470,
+          920,
+          1420,
+          1,
+          0,
+          "linear"
+        ],
+        [
+          482,
+          1329,
+          1386,
+          1,
+          0,
+          "linear"
+        ]
+      ]
+    }
+  ]
+}

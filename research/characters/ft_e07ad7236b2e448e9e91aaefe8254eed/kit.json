@@ -1,0 +1,21 @@
+[
+  {
+    "finding": "Red shirt with white shoulders and sleeves, dark red piping. White shorts, red socks with white band. Omit badges and advertising. Supplied top, proposed lower kit. Photo date unverified.",
+    "confidence": "medium",
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "published": "2026-12-23",
+        "context": "Arsenal role and period context only. Individual visual observations from user portrait 5f5dbfebc74d"
+      },
+      {
+        "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+        "published": "2026-12-24",
+        "context": "Arsenal role and period context only. Individual visual observations from user portrait 5f5dbfebc74d"
+      }
+    ],
+    "checked": "2026-12-25",
+    "period": "2026-12",
+    "club": "Arsenal"
+  }
+]

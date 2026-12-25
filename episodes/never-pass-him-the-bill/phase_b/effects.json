@@ -1,0 +1,165 @@
+[
+  {
+    "file": "assets/sound-effects/bill_pilot/1013.wav",
+    "title": "Rubber fast squeak",
+    "source": "https://mixkit.co/free-sound-effects/squeak/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/1013/1013.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "267"
+    ],
+    "duration": 1.651066,
+    "sha256": "508e9476fedec4d8f11126aa92929cafb19e53f00ee6faabc84484db13ea0e46"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/1016.wav",
+    "title": "Chair seat wood squeak",
+    "source": "https://mixkit.co/free-sound-effects/squeak/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/1016/1016.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "88"
+    ],
+    "duration": 0.645828,
+    "sha256": "fd14797733457494de10dfddca8ae4a9a246c1e955656a99ed1dd4ec137558c8"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/1073.wav",
+    "title": "Shop scanner beeps",
+    "source": "https://mixkit.co/free-sound-effects/beep/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/1073/1073.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "188"
+    ],
+    "duration": 6.095147,
+    "sha256": "83b9abb8552553d411cfaddce3eced2f330041f9d1a88c7b6b743ee1258948b0"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/131.wav",
+    "title": "Human eating a potato chip",
+    "source": "https://mixkit.co/free-sound-effects/food/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/131/131.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "45"
+    ],
+    "duration": 8.096984,
+    "sha256": "200500a4602636f6de9292ddc708d3278012901e50dd634db7ca5b55012496be"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/132.wav",
+    "title": "Placing cutlery on a plate",
+    "source": "https://mixkit.co/free-sound-effects/food/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/132/132.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [],
+    "duration": 1.499977,
+    "sha256": "4392f8010dc05624f66061453ca630e94fd42d265257de2544c6d8ac9408641f"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/133.wav",
+    "title": "Taking cutlery from a plate",
+    "source": "https://mixkit.co/free-sound-effects/restaurant/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/133/133.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "18",
+      "78"
+    ],
+    "duration": 1.175986,
+    "sha256": "f16c073349aac79e74bdf88488ab69677e6652690e6a266c1544b1e5116f6779"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/1527.wav",
+    "title": "Glass plate slide",
+    "source": "https://mixkit.co/free-sound-effects/slide/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/1527/1527.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "6",
+      "32"
+    ],
+    "duration": 1.131814,
+    "sha256": "c77d0a8ec6756fd6ee69f10b38638a9bd0e051d822c92aed2fca150e14784161"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/1530.wav",
+    "title": "Paper slide",
+    "source": "https://mixkit.co/free-sound-effects/paper/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/1530/1530.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "98",
+      "121",
+      "156",
+      "285"
+    ],
+    "duration": 1.094263,
+    "sha256": "2e945267f56208884153867d062838888e6bddc92b512e130aa9566255ad36bb"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/2244.wav",
+    "title": "Chewing something crunchy",
+    "source": "https://mixkit.co/free-sound-effects/food/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/2244/2244.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "64"
+    ],
+    "duration": 0.937506,
+    "sha256": "422b7384510f0b62f39a5f6ea34222f21d8a34085bd30cbac3791b6eb2240c38"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/2933.wav",
+    "title": "Dish placed in a wood table",
+    "source": "https://mixkit.co/free-sound-effects/restaurant/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/2933/2933.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "42",
+      "102",
+      "171",
+      "180"
+    ],
+    "duration": 1.491361,
+    "sha256": "09efda1e588e5a1dedf4900d2a5806973329fd3ba78d17e7a6717ffa42a9c798"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/2935.wav",
+    "title": "Plate over a plate",
+    "source": "https://mixkit.co/free-sound-effects/restaurant/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/2935/2935.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "111"
+    ],
+    "duration": 1.873243,
+    "sha256": "89e5add987d8f32110de65fbcdd190d5cfa94b7dd1a8d5f3960e1b01fd7c09bd"
+  },
+  {
+    "file": "assets/sound-effects/bill_pilot/444.wav",
+    "title": "Restaurant crowd talking ambience",
+    "source": "https://mixkit.co/free-sound-effects/restaurant/",
+    "download": "https://assets.mixkit.co/active_storage/sfx/444/444.wav",
+    "author": "Mixkit, individual unlisted",
+    "license": "Mixkit Sound Effects Free License",
+    "frames": [
+      "0",
+      "243"
+    ],
+    "duration": 120.0,
+    "sha256": "6ec124dc7ce3f66be9859a11f113b11a020a38f9ad78b7e0cebc0d7e44e6db6f"
+  }
+]

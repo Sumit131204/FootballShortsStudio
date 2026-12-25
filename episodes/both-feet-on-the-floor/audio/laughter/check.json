@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "cue": "Saliba snort",
+      "frame": 553,
+      "end_sample": 898234,
+      "onset_samples": 103,
+      "offset": 0.12,
+      "limit": 0.39,
+      "speed": 0.92,
+      "peak": 0.38,
+      "bed_gain": 0.8,
+      "aac_correlation": 0.9998691983927628
+    },
+    {
+      "cue": "Rice giggle",
+      "frame": 707,
+      "end_sample": 1175197,
+      "onset_samples": 51,
+      "offset": 0.99,
+      "limit": 1.94,
+      "speed": 1.02,
+      "peak": 0.32,
+      "bed_gain": 1,
+      "aac_correlation": 0.9999858598884862
+    },
+    {
+      "cue": "Saka laugh",
+      "frame": 741,
+      "end_sample": 1244617,
+      "onset_samples": 48,
+      "offset": 2.04,
+      "limit": 3.32,
+      "speed": 1,
+      "peak": 0.53,
+      "bed_gain": 0.12,
+      "aac_correlation": 0.9999313870345433
+    }
+  ],
+  "peak": 0.609832763671875,
+  "duration": 26,
+  "video": "Identical H264 packet hash to draft.mp4, 780 frames",
+  "review": "Full decoded mono audition. Original sound through frame 552. S06 short suppressed reaction, S07 giggle then bigger laugh. User audio revision supersedes silent ending."
+}

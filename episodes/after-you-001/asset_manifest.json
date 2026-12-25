@@ -1,0 +1,2256 @@
+{
+  "assets": [
+    {
+      "id": "ambience_daylight",
+      "name": "ambience daylight",
+      "category": "audio",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "episodes/after-you-001/audio/ambience_daylight.wav",
+      "expected_path": "episodes/after-you-001/audio/ambience_daylight.wav",
+      "sha256": "51c3965cd76191f2ba85a16a510b61bb095ad7431cbe2a95d885a1056c3d372e",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 29.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck",
+      "name": "danny welbeck",
+      "category": "master",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/danny_welbeck/master/front.png",
+      "expected_path": "assets/characters/danny_welbeck/master/front.png",
+      "sha256": "595c04843d1468c94db194e29ae6737b7387647e5ab1f0fbb65b306271051511",
+      "author": "FootballShortsStudio with image-generator",
+      "source": "generated",
+      "license": "User-supplied ref / generated internal studio asset",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck_source"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          832,
+          1248
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_expr_alert",
+      "name": "danny welbeck expr alert",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/danny_welbeck/aligned-sprites/alert.png",
+      "expected_path": "assets/characters/danny_welbeck/aligned-sprites/alert.png",
+      "sha256": "2a4f14c0233d03f701d97e21643cdb383edfc8242b4ee0121d02d5f4d9f7203d",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_expr_amused",
+      "name": "danny welbeck expr amused",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/danny_welbeck/aligned-sprites/amused.png",
+      "expected_path": "assets/characters/danny_welbeck/aligned-sprites/amused.png",
+      "sha256": "65ea06f81d56de6794fe364149e56af6b7393f1f57961136fa87c2ee5b59e32f",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_expr_awkward",
+      "name": "danny welbeck expr awkward",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/danny_welbeck/aligned-sprites/awkward.png",
+      "expected_path": "assets/characters/danny_welbeck/aligned-sprites/awkward.png",
+      "sha256": "08df23dc8adb9b2cd09211f48186e97caaa5cf74bea1cdb064c61414fecf4e61",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_expr_confused",
+      "name": "danny welbeck expr confused",
+      "category": "pose",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/characters/danny_welbeck/aligned-sprites/confused.png",
+      "expected_path": "assets/characters/danny_welbeck/aligned-sprites/confused.png",
+      "sha256": "d2a85728ab3dc0c962cea6696be1c083b04d3c158872c1a3d0cc1ba6b6188c4b",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_expr_embarrassed",
+      "name": "danny welbeck expr embarrassed",
+      "category": "pose",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/danny_welbeck/aligned-sprites/embarrassed.png",
+      "expected_path": "assets/characters/danny_welbeck/aligned-sprites/embarrassed.png",
+      "sha256": "82b93f58da7a83aec9ac74a169626170c22a1968081fc7f0ddfabdb36af4a491",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_expr_nervous",
+      "name": "danny welbeck expr nervous",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/danny_welbeck/aligned-sprites/nervous.png",
+      "expected_path": "assets/characters/danny_welbeck/aligned-sprites/nervous.png",
+      "sha256": "5614271e8fe35b583a4133a381accbbb561aa9ff5c8b17b6e96e6878051e8d7f",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_expr_shocked",
+      "name": "danny welbeck expr shocked",
+      "category": "pose",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/characters/danny_welbeck/aligned-sprites/shocked.png",
+      "expected_path": "assets/characters/danny_welbeck/aligned-sprites/shocked.png",
+      "sha256": "ac1fe2ac2d36e475ca02c2467e104a56c0b642ff7c227b83103b8c41d69b1e16",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_expr_suspicious",
+      "name": "danny welbeck expr suspicious",
+      "category": "pose",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/characters/danny_welbeck/aligned-sprites/suspicious.png",
+      "expected_path": "assets/characters/danny_welbeck/aligned-sprites/suspicious.png",
+      "sha256": "230c8ff0f0e4646239a982298a4d01420ebd17692a7b74a356027c0a7da34715",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_gesture_after_you",
+      "name": "danny welbeck gesture after you",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/danny_welbeck/poses/gesture_after_you.png",
+      "expected_path": "assets/characters/danny_welbeck/poses/gesture_after_you.png",
+      "sha256": "bf2178ed64ca3d0b7fe37d6f0de8efc830efa20a3daa836567e411e58f9db238",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_hesitate_freeze",
+      "name": "danny welbeck hesitate freeze",
+      "category": "pose",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/characters/danny_welbeck/poses/hesitate_freeze.png",
+      "expected_path": "assets/characters/danny_welbeck/poses/hesitate_freeze.png",
+      "sha256": "b7a296f6159cdc060b47a79fb83af64d1bfe7924db76a5e26dcea2e6484bebf2",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_point_goal",
+      "name": "danny welbeck point goal",
+      "category": "pose",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/danny_welbeck/poses/point_goal.png",
+      "expected_path": "assets/characters/danny_welbeck/poses/point_goal.png",
+      "sha256": "dd66c65a3b967230b9de5f0ce1bb5c52c21a4dc80b9eeb8cf9f78e2a3266b2e1",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_source",
+      "name": "danny welbeck source",
+      "category": "reference",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/incoming/danny_welbeck_reference.png",
+      "expected_path": "assets/characters/incoming/danny_welbeck_reference.png",
+      "sha256": "a13cdc7f5e5611b40e858b83b2bc695aa4a79d3b1d00204fb1b3a7a29647e3cf",
+      "author": "User-supplied portrait reference",
+      "source": "user_supplied",
+      "license": "User-supplied ref / generated internal studio asset",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          474,
+          474
+        ],
+        "alpha": [
+          255,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "danny_welbeck_step_back_a",
+      "name": "danny welbeck step back a",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/danny_welbeck/poses/step_back_a.png",
+      "expected_path": "assets/characters/danny_welbeck/poses/step_back_a.png",
+      "sha256": "2d8cdb5663c00ad3d351946340f24440114c243b9865b89f6f713d674648e295",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_step_back_b",
+      "name": "danny welbeck step back b",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/danny_welbeck/poses/step_back_b.png",
+      "expected_path": "assets/characters/danny_welbeck/poses/step_back_b.png",
+      "sha256": "d7e5e6edcb8db8e16786fa18bed087a62a5646863b9b8ea3e0803bb0a5cf4c95",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "danny_welbeck_turn_to_goal",
+      "name": "danny welbeck turn to goal",
+      "category": "pose",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/characters/danny_welbeck/poses/turn_to_goal.png",
+      "expected_path": "assets/characters/danny_welbeck/poses/turn_to_goal.png",
+      "sha256": "6c61352347581951f15c0fd2d966cae4b5dc216e3e77fdd84ae7db0472c820b9",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Danny Welbeck",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "flashback_blue_wash",
+      "name": "flashback blue wash",
+      "category": "background",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/backgrounds/flashback_blue_wash.png",
+      "expected_path": "assets/backgrounds/flashback_blue_wash.png",
+      "sha256": "82912f4037eb628299c0e259e027831ca0b52c00e1100bdbebf51d55dba8d3b1",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1080,
+          1920
+        ],
+        "alpha": [
+          255,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro",
+      "name": "joao pedro",
+      "category": "master",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/joao_pedro/master/front.png",
+      "expected_path": "assets/characters/joao_pedro/master/front.png",
+      "sha256": "d66fe67a2796246edc1848d0878b23ef2b10592d0f1fa7812b6818627d55e723",
+      "author": "FootballShortsStudio (user-supplied generated master)",
+      "source": "user_supplied",
+      "license": "User-supplied master caricature for studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro_source"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          682,
+          1024
+        ],
+        "alpha": [
+          0,
+          254
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_applaud_clap",
+      "name": "joao pedro applaud clap",
+      "category": "pose",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/joao_pedro/poses/applaud_clap.png",
+      "expected_path": "assets/characters/joao_pedro/poses/applaud_clap.png",
+      "sha256": "b9cb456e1abafcdb94da7a82524c755876b1c9ef4b53d99cdd8245dc25d4cc54",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_applaud_open",
+      "name": "joao pedro applaud open",
+      "category": "pose",
+      "scenes": [
+        "S06"
+      ],
+      "path": null,
+      "expected_path": "assets/characters/incoming/joao_pedro_applaud_open.png",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "USER_INPUT_REQUIRED",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "User-supplied material required at assets/characters/incoming/joao_pedro_applaud_open.png",
+      "status": "USER_INPUT_REQUIRED",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "joao_pedro_expr_alert",
+      "name": "joao pedro expr alert",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/joao_pedro/aligned-sprites/alert.png",
+      "expected_path": "assets/characters/joao_pedro/aligned-sprites/alert.png",
+      "sha256": "7826cc4a99d0a242353bc19b505abe7fc9edd709dbf2c2dec086bbfef72a7cac",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_expr_amused",
+      "name": "joao pedro expr amused",
+      "category": "pose",
+      "scenes": [
+        "S06"
+      ],
+      "path": "assets/characters/joao_pedro/aligned-sprites/amused.png",
+      "expected_path": "assets/characters/joao_pedro/aligned-sprites/amused.png",
+      "sha256": "10081ed85b8aedb3fa13ad540b84347ab46827eab8d476331510f99ad18ea69d",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_expr_awkward",
+      "name": "joao pedro expr awkward",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/joao_pedro/aligned-sprites/awkward.png",
+      "expected_path": "assets/characters/joao_pedro/aligned-sprites/awkward.png",
+      "sha256": "6127989d58ba45247bfc351b2c8a794704f103d7d83dda49356a4d4d07c3c9c9",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_expr_confused",
+      "name": "joao pedro expr confused",
+      "category": "pose",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/characters/joao_pedro/aligned-sprites/confused.png",
+      "expected_path": "assets/characters/joao_pedro/aligned-sprites/confused.png",
+      "sha256": "339c227b3c73ab2eeb3c9a6a4161b65d6980b914e96b7661b69006f167ba9c51",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_expr_nervous",
+      "name": "joao pedro expr nervous",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/joao_pedro/aligned-sprites/nervous.png",
+      "expected_path": "assets/characters/joao_pedro/aligned-sprites/nervous.png",
+      "sha256": "448b3dc2fa4a06c0847f5404c5defbbd7002242a0fcf67a06ecfc6141e1d0d4a",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_expr_shocked",
+      "name": "joao pedro expr shocked",
+      "category": "pose",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/characters/joao_pedro/aligned-sprites/shocked.png",
+      "expected_path": "assets/characters/joao_pedro/aligned-sprites/shocked.png",
+      "sha256": "20f9af06ef534972182eeec2f2fad1bfaa3992cdf3bc6d997b43d1e010062897",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_expr_suspicious",
+      "name": "joao pedro expr suspicious",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/joao_pedro/aligned-sprites/suspicious.png",
+      "expected_path": "assets/characters/joao_pedro/aligned-sprites/suspicious.png",
+      "sha256": "23dd95c3c97ca77a1c3c395e6e51bab6a00560a06f33b9b8896c8043b2a5889e",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          512,
+          512
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_gesture_after_you",
+      "name": "joao pedro gesture after you",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/joao_pedro/poses/gesture_after_you.png",
+      "expected_path": "assets/characters/joao_pedro/poses/gesture_after_you.png",
+      "sha256": "eac7ae985e53ab8449361214d3a55fb661ce3927c213d4c97c6a914813509c6b",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_hesitate_freeze",
+      "name": "joao pedro hesitate freeze",
+      "category": "pose",
+      "scenes": [
+        "S03"
+      ],
+      "path": "assets/characters/joao_pedro/poses/hesitate_freeze.png",
+      "expected_path": "assets/characters/joao_pedro/poses/hesitate_freeze.png",
+      "sha256": "606997362d3f301286628834d8cff7f793a5e46fa876662ca17b250eb763da79",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_source",
+      "name": "joao pedro source",
+      "category": "reference",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/characters/incoming/joao_pedro_reference.png",
+      "expected_path": "assets/characters/incoming/joao_pedro_reference.png",
+      "sha256": "6889b48720455408baa6593f82b8117abfdc063309125bc26303918e6edec87c",
+      "author": "User-supplied portrait reference",
+      "source": "user_supplied",
+      "license": "User-supplied ref / generated internal studio asset",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          300,
+          300
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "joao_pedro_step_back_a",
+      "name": "joao pedro step back a",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/joao_pedro/poses/step_back_a.png",
+      "expected_path": "assets/characters/joao_pedro/poses/step_back_a.png",
+      "sha256": "ca21398a370927a14364dc6455b885d86d50a3c0fe1cbc0e934a83b43864aea3",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_step_back_b",
+      "name": "joao pedro step back b",
+      "category": "pose",
+      "scenes": [
+        "S01"
+      ],
+      "path": "assets/characters/joao_pedro/poses/step_back_b.png",
+      "expected_path": "assets/characters/joao_pedro/poses/step_back_b.png",
+      "sha256": "06162f3a7fd470ef2c5a142e486c568b6fe2f94e07205532ca347706715ea49f",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "joao_pedro_turn_to_goal",
+      "name": "joao pedro turn to goal",
+      "category": "pose",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/characters/joao_pedro/poses/turn_to_goal.png",
+      "expected_path": "assets/characters/joao_pedro/poses/turn_to_goal.png",
+      "sha256": "3aae8a17463093838753991e2667d1055e7de085c9f5a75d7dd5c26d5432c340",
+      "author": "FootballShortsStudio (externally generated atlas, locally sliced/cleaned/aligned)",
+      "source": "user_supplied",
+      "license": "User-supplied generated sprite atlas for internal studio production",
+      "attribution": "none",
+      "version": 1,
+      "method": "existing",
+      "essential": true,
+      "dependencies": [
+        "joao_pedro"
+      ],
+      "technical": true,
+      "metadata": {
+        "size": [
+          640,
+          800
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": "Joao Pedro",
+      "reuse_candidate": true,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "music_cheeky_bass",
+      "name": "music cheeky bass",
+      "category": "audio",
+      "scenes": [
+        "S03",
+        "S04"
+      ],
+      "path": "episodes/after-you-001/audio/music_cheeky_bass.wav",
+      "expected_path": "episodes/after-you-001/audio/music_cheeky_bass.wav",
+      "sha256": "7923cfa384115e2383ea35d313ef4eda9eb793e4237597ec9876fdc77e01217a",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 13.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "prop_chalk_line",
+      "name": "chalk_line",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "path": "assets/props/chalk_line.png",
+      "expected_path": "assets/props/chalk_line.png",
+      "sha256": "85c782787dccf38aa481ee6c9490f38b1596aabf849a007f5305298b9c24c96b",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1080,
+          72
+        ],
+        "alpha": [
+          0,
+          238
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_football",
+      "name": "football",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": "assets/props/football.png",
+      "expected_path": "assets/props/football.png",
+      "sha256": "a92c8d4d67f7466588de96ae4cde4eeeeddc2ffe8b7dc9524415f5c75b9c6408",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          260,
+          260
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_mannequin_row",
+      "name": "mannequin_row",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "path": "assets/props/mannequin_row.png",
+      "expected_path": "assets/props/mannequin_row.png",
+      "sha256": "d671e67d26e139e50ffc565dd9cbb729d6f4bb3502fd2f9d27e22064c53c8bc0",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          920,
+          420
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_offside_card_joao",
+      "name": "offside_card_joao",
+      "category": "prop",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/props/offside_card_joao.png",
+      "expected_path": "assets/props/offside_card_joao.png",
+      "sha256": "0fc38860f99bee3a1f065a0eea9eb519bca545924bf9ee4771d5c550772abf8c",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          894,
+          668
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_offside_card_welbeck",
+      "name": "offside_card_welbeck",
+      "category": "prop",
+      "scenes": [
+        "S02"
+      ],
+      "path": "assets/props/offside_card_welbeck.png",
+      "expected_path": "assets/props/offside_card_welbeck.png",
+      "sha256": "ae90c8f02a6f6750ad4b4291c26c69958216404ee759604fa4e29c970a440e15",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          898,
+          672
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_onside_badge",
+      "name": "onside_badge",
+      "category": "prop",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/props/onside_badge.png",
+      "expected_path": "assets/props/onside_badge.png",
+      "sha256": "7b18f087d4f8b266a4092130d688ef777ecf6479d1ae3e3644a26f2d075315f1",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          440,
+          168
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_practice_goal",
+      "name": "practice_goal",
+      "category": "prop",
+      "scenes": [
+        "S05",
+        "S06"
+      ],
+      "path": "assets/props/practice_goal.png",
+      "expected_path": "assets/props/practice_goal.png",
+      "sha256": "11cc2924e0f92f6456661c39385469402fc08f4463b5da9360071fe91d6e9760",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          920,
+          560
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_practice_goal_ripple",
+      "name": "prop practice goal ripple",
+      "category": "prop",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/props/practice_goal_ripple.png",
+      "expected_path": "assets/props/practice_goal_ripple.png",
+      "sha256": "8ebaf1bfba12917e2c5fef5fb176912744c0a75ca7df4ba956f784e14e20fab2",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          920,
+          560
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "prop_sweat_drop",
+      "name": "sweat_drop",
+      "category": "prop",
+      "scenes": [
+        "S04"
+      ],
+      "path": "assets/props/sweat_drop.png",
+      "expected_path": "assets/props/sweat_drop.png",
+      "sha256": "87009b715c08781fca5bd12b1f6903d387b62f54ffd865cd896d9500b9edb077",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          160,
+          160
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "Define anchors",
+      "status": "MODIFY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "sfx_backsteps",
+      "name": "sfx backsteps",
+      "category": "audio",
+      "scenes": [
+        "S01"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_backsteps.wav",
+      "expected_path": "episodes/after-you-001/audio/sfx_backsteps.wav",
+      "sha256": "00cf305bdcd104b9aa944319c802432141a8e5e2c7840ddbdb09cc1e9e423812",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 3.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "sfx_freeze_skid",
+      "name": "sfx freeze skid",
+      "category": "audio",
+      "scenes": [
+        "S04"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_freeze_skid.wav",
+      "expected_path": "episodes/after-you-001/audio/sfx_freeze_skid.wav",
+      "sha256": "33230bac7ea20992e285095e2aec55ece1bb9489fb7e53c1179d723a90c83d2b",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 2.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "sfx_net_swish",
+      "name": "sfx net swish",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_net_swish.wav",
+      "expected_path": "episodes/after-you-001/audio/sfx_net_swish.wav",
+      "sha256": "d5b31b615f1ce1eb15c43749460bf6eb56ca9aa5b73ccf1bdf7d66606ba173c9",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 3.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "sfx_onside_ding",
+      "name": "sfx onside ding",
+      "category": "audio",
+      "scenes": [
+        "S05"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_onside_ding.wav",
+      "expected_path": "episodes/after-you-001/audio/sfx_onside_ding.wav",
+      "sha256": "dce8909a7352b895d72f4edb39e5086591ed6997c13004b30c58954625ed3f3e",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 1.5
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "sfx_slow_claps",
+      "name": "sfx slow claps",
+      "category": "audio",
+      "scenes": [
+        "S06"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_slow_claps.wav",
+      "expected_path": "episodes/after-you-001/audio/sfx_slow_claps.wav",
+      "sha256": "0171ab620d07845df462bc78b7845a52eb7affdd31bd44dd102d8c6f6cc704a7",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 3.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "sfx_var_cards",
+      "name": "sfx var cards",
+      "category": "audio",
+      "scenes": [
+        "S02"
+      ],
+      "path": "episodes/after-you-001/audio/sfx_var_cards.wav",
+      "expected_path": "episodes/after-you-001/audio/sfx_var_cards.wav",
+      "sha256": "6817e9fbd2bacf10f5c0525a0075a8672371ed335f7160c58ba9ac13913c15a9",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "seconds": 4.0
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "touch_ground_and_goal",
+      "name": "touch ground and goal",
+      "category": "interaction",
+      "scenes": [
+        "S01",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "path": null,
+      "expected_path": "episodes/after-you-001/renders/check_touch_goal.mp4",
+      "sha256": null,
+      "author": null,
+      "source": null,
+      "license": null,
+      "attribution": null,
+      "version": 1,
+      "method": "LOCAL_CREATE",
+      "essential": true,
+      "dependencies": [
+        "danny_welbeck",
+        "joao_pedro",
+        "prop_football",
+        "prop_practice_goal",
+        "prop_practice_goal_ripple"
+      ],
+      "technical": false,
+      "metadata": null,
+      "reviewed": false,
+      "quality": "pending",
+      "reason": "Missing or empty file | needs prop_football | needs prop_practice_goal | needs prop_practice_goal_ripple",
+      "status": "LOCAL_CREATE",
+      "anchors": "Turf contact baseline y=1320; ball rolling vector centerline x=540",
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": false,
+      "reusable": false
+    },
+    {
+      "id": "training_pitch_day",
+      "name": "training pitch day",
+      "category": "background",
+      "scenes": [
+        "S01",
+        "S03",
+        "S04",
+        "S06"
+      ],
+      "path": "assets/backgrounds/training_pitch_day.png",
+      "expected_path": "assets/backgrounds/training_pitch_day.png",
+      "sha256": "c9c63333ced71f1585b4ec1bcb5f263e2e40ecbb2f8675cff20839a1882dd1b0",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1080,
+          1920
+        ],
+        "alpha": [
+          175,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    },
+    {
+      "id": "training_pitch_goal",
+      "name": "training pitch goal",
+      "category": "background",
+      "scenes": [
+        "S05"
+      ],
+      "path": "assets/backgrounds/training_pitch_goal.png",
+      "expected_path": "assets/backgrounds/training_pitch_goal.png",
+      "sha256": "229dac62f6c9d72778ac7e61f3f99fd397802669a4c3ee190d98c40065166344",
+      "author": "FootballShortsStudio (local procedural)",
+      "source": "episodes/after-you-001/build_assets.py",
+      "license": "Original local asset (CC0 / commercial OK)",
+      "attribution": "none",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1080,
+          1920
+        ],
+        "alpha": [
+          225,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": null,
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": true
+    }
+  ],
+  "scenes": {
+    "S01": [
+      "ambience_daylight",
+      "danny_welbeck",
+      "danny_welbeck_expr_alert",
+      "danny_welbeck_expr_nervous",
+      "danny_welbeck_source",
+      "danny_welbeck_step_back_a",
+      "danny_welbeck_step_back_b",
+      "joao_pedro",
+      "joao_pedro_expr_alert",
+      "joao_pedro_expr_nervous",
+      "joao_pedro_source",
+      "joao_pedro_step_back_a",
+      "joao_pedro_step_back_b",
+      "prop_chalk_line",
+      "prop_football",
+      "prop_mannequin_row",
+      "sfx_backsteps",
+      "touch_ground_and_goal",
+      "training_pitch_day"
+    ],
+    "S02": [
+      "ambience_daylight",
+      "flashback_blue_wash",
+      "prop_offside_card_joao",
+      "prop_offside_card_welbeck",
+      "sfx_var_cards"
+    ],
+    "S03": [
+      "ambience_daylight",
+      "danny_welbeck",
+      "danny_welbeck_expr_amused",
+      "danny_welbeck_expr_awkward",
+      "danny_welbeck_gesture_after_you",
+      "danny_welbeck_source",
+      "joao_pedro",
+      "joao_pedro_expr_awkward",
+      "joao_pedro_expr_suspicious",
+      "joao_pedro_gesture_after_you",
+      "joao_pedro_hesitate_freeze",
+      "joao_pedro_source",
+      "music_cheeky_bass",
+      "prop_chalk_line",
+      "prop_mannequin_row",
+      "training_pitch_day"
+    ],
+    "S04": [
+      "ambience_daylight",
+      "danny_welbeck",
+      "danny_welbeck_expr_shocked",
+      "danny_welbeck_expr_suspicious",
+      "danny_welbeck_hesitate_freeze",
+      "danny_welbeck_source",
+      "joao_pedro",
+      "joao_pedro_expr_shocked",
+      "joao_pedro_source",
+      "music_cheeky_bass",
+      "prop_chalk_line",
+      "prop_football",
+      "prop_mannequin_row",
+      "prop_sweat_drop",
+      "sfx_freeze_skid",
+      "touch_ground_and_goal",
+      "training_pitch_day"
+    ],
+    "S05": [
+      "ambience_daylight",
+      "danny_welbeck",
+      "danny_welbeck_expr_confused",
+      "danny_welbeck_source",
+      "danny_welbeck_turn_to_goal",
+      "joao_pedro",
+      "joao_pedro_expr_confused",
+      "joao_pedro_source",
+      "joao_pedro_turn_to_goal",
+      "prop_football",
+      "prop_onside_badge",
+      "prop_practice_goal",
+      "prop_practice_goal_ripple",
+      "sfx_net_swish",
+      "sfx_onside_ding",
+      "touch_ground_and_goal",
+      "training_pitch_goal"
+    ],
+    "S06": [
+      "ambience_daylight",
+      "danny_welbeck",
+      "danny_welbeck_expr_embarrassed",
+      "danny_welbeck_point_goal",
+      "danny_welbeck_source",
+      "joao_pedro",
+      "joao_pedro_applaud_clap",
+      "joao_pedro_applaud_open",
+      "joao_pedro_expr_amused",
+      "joao_pedro_source",
+      "prop_football",
+      "prop_practice_goal",
+      "sfx_slow_claps",
+      "touch_ground_and_goal",
+      "training_pitch_day"
+    ]
+  },
+  "duplicates": []
+}

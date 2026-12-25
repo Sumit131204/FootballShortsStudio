@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "path": "research/football-news/2026-12-24_bruno_christmas.md",
+      "scope": "Cached match context only. Dream, phone call and map are parody."
+    },
+    {
+      "path": "episodes/bruno-christmas-nightmare-001/EXPRESSION_REVIEW.md",
+      "scope": "Frontal test only"
+    },
+    {
+      "path": "assets/characters/bruno_fernandes/CHARACTER_GUIDE.md",
+      "scope": "Nine aligned heads, three poses, blink, reveal and climb tracks. Contact checks pending."
+    }
+  ],
+  "cast": {
+    "Bruno Fernandes": {
+      "research": [],
+      "matches": [
+        "bruno_fernandes"
+      ],
+      "missing": {
+        "assets/characters/incoming/bruno_fernandes_look_up_right.png": {
+          "next": "generate",
+          "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the look up right variant for Look to top rung. Direction up right, gaze up right, camera Full frontal wide. Match the neighboring states [[120, 'confident'], [180, 'smile_fades'], [228, 'confused']] and [[120, 'stand'], [177, 'tilt up'], [265, 'brace']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+        },
+        "assets/characters/incoming/bruno_fernandes_hold_card.png": {
+          "next": "generate",
+          "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the hold card variant for Show result. Direction right, gaze screen then table, camera Two-shot with phone insert. Match the neighboring states [[450, 'confused'], [501, 'smile_fades'], [539, 'look_down_right'], [573, 'confused']] and [[450, 'stand'], [510, 'lift card'], [570, 'hold card']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+        },
+        "assets/characters/incoming/bruno_fernandes_receive.png": {
+          "next": "generate",
+          "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the receive variant for Expect points and find a map. Direction down right, gaze box, camera Medium two-shot. Match the neighboring states [[630, 'confident'], [690, 'look_down_right'], [758, 'smile_fades'], [772, 'confused'], [781, 'startled'], [791, 'surprised'], [800, 'shock']] and [[630, 'stand'], [688, 'receive'], [754, 'raise lid'], [781, 'recoil']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+        },
+        "assets/characters/incoming/bruno_fernandes_raise_lid.png": {
+          "next": "generate",
+          "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the raise lid variant for Expect points and find a map. Direction down right, gaze box, camera Medium two-shot. Match the neighboring states [[630, 'confident'], [690, 'look_down_right'], [758, 'smile_fades'], [772, 'confused'], [781, 'startled'], [791, 'surprised'], [800, 'shock']] and [[630, 'stand'], [688, 'receive'], [754, 'raise lid'], [781, 'recoil']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+        },
+        "assets/characters/incoming/bruno_fernandes_look_right.png": {
+          "next": "generate",
+          "prompt": "Using assets/characters/bruno_fernandes/master/front.png isolate Bruno Fernandes. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the look right variant for Glance then recoil. Direction right to front, gaze Santa then camera, camera Medium to frontal punch-in. Match the neighboring states [[810, 'surprised'], [837, 'confused'], [883, 'startled'], [898, 'surprised'], [902, 'shock']] and [[810, 'freeze'], [837, 'turn'], [902, 'recoil'], [922, 'hold']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+        }
+      }
+    },
+    "Reporter": {
+      "research": [],
+      "matches": [
+        "christmas_reporter"
+      ],
+      "missing": {}
+    },
+    "Fictional caller": {
+      "research": [],
+      "matches": [
+        "christmas_caller"
+      ],
+      "missing": {
+        "assets/characters/incoming/fictional_caller_caller_shock.png": {
+          "next": "generate",
+          "prompt": "Using assets/characters/christmas_caller/master/front.png isolate Fictional caller. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the caller shock variant for React on phone. Direction front, gaze toward camera, camera Two-shot with phone insert. Match the neighboring states [[450, 'smile'], [563, 'notice'], [571, 'shock']] and [[450, 'enter'], [568, 'recoil'], [591, 'freeze']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+        }
+      }
+    },
+    "Santa Claus": {
+      "research": [],
+      "matches": [
+        "santa_claus"
+      ],
+      "missing": {
+        "assets/characters/incoming/santa_claus_offer_box.png": {
+          "next": "generate",
+          "prompt": "Using assets/characters/santa_claus/master/front.png isolate Santa Claus. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the offer box variant for Give gift. Direction left, gaze Bruno, camera Medium two-shot. Match the neighboring states [[630, 'jolly']] and [[630, 'enter'], [674, 'offer'], [706, 'release']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+        },
+        "assets/characters/incoming/santa_claus_sheepish.png": {
+          "next": "generate",
+          "prompt": "Using assets/characters/santa_claus/master/front.png isolate Santa Claus. Preserve face, hair, nose, jaw, outfit, scale, color, ink and lighting. Create only the sheepish variant for Retreat. Direction left, gaze Bruno, camera Medium to frontal punch-in. Match the neighboring states [[810, 'jolly'], [831, 'sheepish']] and [[810, 'hesitate'], [843, 'backstep'], [896, 'exit']]. Draw an integrated complete face. Keep hands clear for prop interaction, one subject, transparent canvas."
+        }
+      }
+    }
+  },
+  "cache": [
+    "assets/characters/asset_manifest.json",
+    "episodes/bruno-christmas-nightmare-001/asset_manifest.json"
+  ]
+}

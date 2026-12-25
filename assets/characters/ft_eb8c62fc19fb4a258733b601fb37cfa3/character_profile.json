@@ -1,0 +1,42 @@
+{
+  "id": "ft_eb8c62fc19fb4a258733b601fb37cfa3",
+  "full_name": "Pelé",
+  "aliases": [
+    "pele_race_1970"
+  ],
+  "fictional": false,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T06:06:14+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "pele_race_1970",
+      "status": "LEGACY",
+      "original_status": "candidate",
+      "identity": "assets/characters/pele_race_1970/identity.json",
+      "period": "1970"
+    }
+  ],
+  "sources": [],
+  "episodes": [
+    "ronaldo-pele-never-ending-race"
+  ],
+  "research": {},
+  "studies": [],
+  "legacy_research": [],
+  "missing": [
+    "Confirm period and intended use",
+    "V3 visual approval"
+  ],
+  "design": {
+    "pele_race_1970": {
+      "appearance_period": "1970",
+      "reference": "episodes/ronaldo-pele-never-ending-race/references/index.json"
+    }
+  },
+  "meme_ids": []
+}

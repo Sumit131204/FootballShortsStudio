@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "period": "2025/26",
+    "checked": "2026-12-25",
+    "confidence": "high",
+    "finding": "Lionel Messi, Inter Miami captain.",
+    "sources": [
+      {
+        "url": "https://www.intermiamicf.com/news/inter-miami-cf-captain-leo-messi-named-2025-landon-donovan-mls-most-valuable-player",
+        "context": "Club announcement, 2025 season",
+        "published": "2025, exact date unverified"
+      }
+    ]
+  },
+  "kit": {
+    "period": "2025/26",
+    "checked": "2026-12-25",
+    "confidence": "high",
+    "finding": "Two shades of pink with vertical stripes. Interpret as 25/26.",
+    "sources": [
+      {
+        "url": "https://www.adidas.com/qa/en/inter-miami-cf-25-26-messi-home-jersey/JI6817.html",
+        "context": "adidas 25/26",
+        "published": "Product page undated"
+      }
+    ]
+  },
+  "appearance": {
+    "period": "2025/26",
+    "checked": "2026-12-25",
+    "confidence": "medium",
+    "finding": "Caricature direction based on supplied R14 at 16 seconds. Dark lifted forelock, short neck, big nose, brown beard and compact limbs. Photo metadata as identity context only.",
+    "sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File%3ALionel_Messi_NYCFC_Miami_24_Sep_2025-007.jpg",
+        "context": "Bryan Berlin CC BY-SA 4.0, NYCFC Miami Sep 24 2025",
+        "published": "2025-10-11"
+      }
+    ]
+  }
+}

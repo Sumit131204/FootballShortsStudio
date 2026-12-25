@@ -1,0 +1,10 @@
+{
+  "alert": "assets/characters/joao_pedro/aligned-sprites/alert.png",
+  "nervous": "assets/characters/joao_pedro/aligned-sprites/nervous.png",
+  "awkward": "assets/characters/joao_pedro/aligned-sprites/awkward.png",
+  "amused": "assets/characters/joao_pedro/aligned-sprites/amused.png",
+  "shocked": "assets/characters/joao_pedro/aligned-sprites/shocked.png",
+  "suspicious": "assets/characters/joao_pedro/aligned-sprites/suspicious.png",
+  "confused": "assets/characters/joao_pedro/aligned-sprites/confused.png",
+  "laugh": "assets/characters/joao_pedro/aligned-sprites/laugh.png"
+}

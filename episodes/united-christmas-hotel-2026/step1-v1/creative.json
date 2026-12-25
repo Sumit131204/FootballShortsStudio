@@ -1,0 +1,1033 @@
+{
+  "reference_timing": {
+    "R02": {
+      "mechanism": "reversal",
+      "evidence": [
+        "ref-depleted"
+      ],
+      "beats": [
+        {
+          "start": 0,
+          "end": 5.1,
+          "intent": "A flag assigns sides to a ship and port"
+        },
+        {
+          "start": 5.1,
+          "end": 12.13,
+          "intent": "Crutches and casts lower the defenders. A horned upside-down grin invades from high left"
+        },
+        {
+          "start": 12.13,
+          "end": 14.63,
+          "intent": "Quick returns through wounded groups test whether anyone can stand"
+        },
+        {
+          "start": 14.63,
+          "end": 17.07,
+          "intent": "Pull out to isolate a seated opponent at the gate"
+        },
+        {
+          "start": 17.07,
+          "end": 19.5,
+          "intent": "Tighten on a covered lap against blurred architecture"
+        },
+        {
+          "start": 19.5,
+          "end": 24.4,
+          "intent": "Cover drops, boots emerge and the captain towers above his chair. The intruder is caught bent over"
+        },
+        {
+          "start": 24.4,
+          "end": 26.9,
+          "intent": "A strike sends him clear of the scene"
+        },
+        {
+          "start": 26.9,
+          "end": 30.3,
+          "intent": "Splash resolves the opening geography"
+        },
+        {
+          "start": 30.3,
+          "end": 36.6,
+          "intent": "Widen to a second audience around the cup. Their laughter makes the defeat public"
+        },
+        {
+          "start": 36.6,
+          "end": 37.1,
+          "intent": "Black"
+        }
+      ],
+      "principle": "Split the blanket into front and rear shapes. Change torso length by replacing the seated drawing. The bent captive needs a new spine and hand occlusion.",
+      "windows": {
+        "setup": [
+          0,
+          5.1
+        ],
+        "escalation": [
+          5.1,
+          14.63
+        ],
+        "anticipation": [
+          14.63,
+          19.5
+        ],
+        "turn": [
+          19.5,
+          24.4
+        ],
+        "flight": [
+          24.4,
+          26.9
+        ],
+        "callback": [
+          26.9,
+          30.3
+        ],
+        "tag": [
+          30.3,
+          36.6
+        ]
+      },
+      "intervals": [
+        5.1,
+        7.03,
+        2.5,
+        2.44,
+        2.43,
+        4.9,
+        2.5,
+        3.4,
+        6.3,
+        0.5
+      ],
+      "scene_study": {
+        "palette": "Cool water under warm sky, peach field, muted blue masonry and a soft crowd gradient.",
+        "blocking": "The harbour sets geography. Gate towers converge on a small central figure. The cup in front gives the final crowd a common target.",
+        "transfer": "Establish a distant endpoint before an interior exchange. Return by matching horizon colour and direction.",
+        "frames": [
+          {
+            "second": 1.5,
+            "label": "Port"
+          },
+          {
+            "second": 6,
+            "label": "Injured line"
+          },
+          {
+            "second": 11,
+            "label": "Chair cluster"
+          },
+          {
+            "second": 15.8,
+            "label": "Fortress gate"
+          },
+          {
+            "second": 18,
+            "label": "Covered lap"
+          },
+          {
+            "second": 22,
+            "label": "Countermove"
+          },
+          {
+            "second": 28,
+            "label": "Harbour return"
+          },
+          {
+            "second": 33,
+            "label": "Cup circle"
+          }
+        ]
+      },
+      "internal_sheet": "research/reference-intelligence/storytelling/backgrounds/R02.jpg"
+    },
+    "R11": {
+      "mechanism": "delay",
+      "evidence": [
+        "strand",
+        "drop",
+        "united",
+        "ensemble",
+        "portraits"
+      ],
+      "beats": [
+        {
+          "start": 0,
+          "end": 5.37,
+          "intent": "Downward badge scan with cup at top"
+        },
+        {
+          "start": 5.37,
+          "end": 8.63,
+          "intent": "Profiles funnel the eye toward rank 20"
+        },
+        {
+          "start": 8.63,
+          "end": 14.1,
+          "intent": "Widen into giant soles and conflicting smiles"
+        },
+        {
+          "start": 14.1,
+          "end": 17.5,
+          "intent": "Soft background isolates a curly obstruction reaching into red bag"
+        },
+        {
+          "start": 17.5,
+          "end": 19.27,
+          "intent": "Paper covers giver"
+        },
+        {
+          "start": 19.27,
+          "end": 20.73,
+          "intent": "Turn the rectangle toward us"
+        },
+        {
+          "start": 20.73,
+          "end": 24.77,
+          "intent": "Mouth and cry supply delayed understanding"
+        },
+        {
+          "start": 24.77,
+          "end": 29.4,
+          "intent": "Wide group laughs at the private defeat"
+        },
+        {
+          "start": 29.4,
+          "end": 31.933,
+          "intent": "Replay at 29.83"
+        }
+      ],
+      "principle": "Hair hides the face until the joke needs it. Let thumb overlap pale paper. An effect tail can create anticipation without digital silence. The ranking is fictional.",
+      "windows": {
+        "setup": [
+          0,
+          8.63
+        ],
+        "escalation": [
+          8.63,
+          14.1
+        ],
+        "anticipation": [
+          14.1,
+          17.5
+        ],
+        "read": [
+          17.5,
+          20.73
+        ],
+        "reaction": [
+          20.73,
+          24.77
+        ],
+        "tag": [
+          24.77,
+          29.4
+        ]
+      },
+      "intervals": [
+        5.37,
+        3.26,
+        5.47,
+        3.4,
+        1.77,
+        1.46,
+        4.04,
+        4.63,
+        2.533
+      ],
+      "scene_study": {
+        "palette": "Burgundy wall, oval portraits and green tree with a pale floor. The gift insert softens the room.",
+        "blocking": "The tree is a vertical reading path. A low semicircle leaves the middle visible. Red sleeves bracket pale paper.",
+        "transfer": "Build a vertical hierarchy out of an original venue feature. Reduce contrast behind a small hand action.",
+        "frames": [
+          {
+            "second": 2.4,
+            "label": "Upper tree"
+          },
+          {
+            "second": 7,
+            "label": "Badge descent"
+          },
+          {
+            "second": 11,
+            "label": "Tree group"
+          },
+          {
+            "second": 16,
+            "label": "Gift close-up"
+          },
+          {
+            "second": 21,
+            "label": "Paper turn"
+          },
+          {
+            "second": 26,
+            "label": "Room return"
+          }
+        ]
+      },
+      "internal_sheet": "research/reference-intelligence/storytelling/backgrounds/R11.jpg"
+    },
+    "R12": {
+      "mechanism": "scale",
+      "evidence": [
+        "cup",
+        "greens",
+        "siu"
+      ],
+      "beats": [
+        {
+          "start": 0,
+          "end": 3.77,
+          "intent": "Inverted pair decorate a palm"
+        },
+        {
+          "start": 3.77,
+          "end": 7.7,
+          "intent": "Light falls and a mass approaches"
+        },
+        {
+          "start": 7.7,
+          "end": 9.9,
+          "intent": "Giant shoulders exceed trunk width"
+        },
+        {
+          "start": 9.9,
+          "end": 12.13,
+          "intent": "Two pursed profiles bend and clear foreground"
+        },
+        {
+          "start": 12.13,
+          "end": 13.97,
+          "intent": "Cut to a purple trophy hall"
+        },
+        {
+          "start": 13.97,
+          "end": 16.4,
+          "intent": "Bent knee passes a planted foot beneath a level cup"
+        },
+        {
+          "start": 16.4,
+          "end": 20.9,
+          "intent": "Stop and point at numbers"
+        },
+        {
+          "start": 20.9,
+          "end": 22.25,
+          "intent": "Resume gait"
+        },
+        {
+          "start": 22.25,
+          "end": 25.267,
+          "intent": "Opening returns at 22.37"
+        }
+      ],
+      "principle": "Draw the bend as a new view. Leading chin, pursed lip and supporting neck must change together. Check the short companion’s lower eye line. Numbers are graphic claims requiring their own sources.",
+      "windows": {
+        "setup": [
+          0,
+          3.77
+        ],
+        "anticipation": [
+          3.77,
+          7.7
+        ],
+        "read": [
+          7.7,
+          9.9
+        ],
+        "answer": [
+          9.9,
+          12.13
+        ],
+        "escalation": [
+          12.13,
+          16.4
+        ],
+        "hold": [
+          16.4,
+          20.9
+        ],
+        "tag": [
+          20.9,
+          22.25
+        ]
+      },
+      "intervals": [
+        3.77,
+        3.93,
+        2.2,
+        2.23,
+        1.84,
+        2.43,
+        4.5,
+        1.35,
+        3.017
+      ],
+      "scene_study": {
+        "palette": "Orange sky and green ground switch to violet display cases, gold objects and a darker lower wall.",
+        "blocking": "The trunk divides two mirrored figures. Repeating shelves give scale to the walker. The lower side is free for a pointing gesture.",
+        "transfer": "Create scale with a repeated architectural unit. Separate its rhythm from the walking silhouette.",
+        "frames": [
+          {
+            "second": 2,
+            "label": "Sunset palm"
+          },
+          {
+            "second": 6,
+            "label": "Shadow"
+          },
+          {
+            "second": 9,
+            "label": "Giant reveal"
+          },
+          {
+            "second": 10.7,
+            "label": "Low profiles"
+          },
+          {
+            "second": 14,
+            "label": "Hall entrance"
+          },
+          {
+            "second": 19,
+            "label": "Numbers"
+          },
+          {
+            "second": 20.4,
+            "label": "Held count"
+          }
+        ]
+      },
+      "internal_sheet": "research/reference-intelligence/storytelling/backgrounds/R12.jpg"
+    },
+    "R13": {
+      "mechanism": "scale",
+      "evidence": [
+        "ref-london"
+      ],
+      "beats": [
+        {
+          "start": 0,
+          "end": 3.8,
+          "intent": "Mourners surround a crest-marked box"
+        },
+        {
+          "start": 3.8,
+          "end": 9.37,
+          "intent": "Lid moves before the spectators separate"
+        },
+        {
+          "start": 9.37,
+          "end": 12,
+          "intent": "Huge hand intrudes"
+        },
+        {
+          "start": 12,
+          "end": 15.33,
+          "intent": "Small manager recoils as another figure lifts"
+        },
+        {
+          "start": 15.33,
+          "end": 21.43,
+          "intent": "Pull back to crest-headed giant holding the miniature"
+        },
+        {
+          "start": 21.43,
+          "end": 27.4,
+          "intent": "Moving chase competes with scooter speed"
+        },
+        {
+          "start": 27.4,
+          "end": 31.77,
+          "intent": "Crutch, bandage and curls supply quick secondary silhouettes"
+        },
+        {
+          "start": 31.77,
+          "end": 37,
+          "intent": "Throne beside a cup reduces challenger to floor level"
+        },
+        {
+          "start": 37,
+          "end": 40,
+          "intent": "Distress outlasts action"
+        },
+        {
+          "start": 40,
+          "end": 40.167,
+          "intent": "Cut"
+        }
+      ],
+      "principle": "Offer a near-plane intrusion before disclosing its owner. Lock thumb overlap despite the camera pullback. The cup is a status symbol, not the match prize.",
+      "windows": {
+        "setup": [
+          0,
+          3.8
+        ],
+        "anticipation": [
+          3.8,
+          9.37
+        ],
+        "reveal": [
+          9.37,
+          15.33
+        ],
+        "hold": [
+          15.33,
+          21.43
+        ],
+        "escalation": [
+          21.43,
+          31.77
+        ],
+        "tag": [
+          31.77,
+          40
+        ]
+      },
+      "intervals": [
+        3.8,
+        5.57,
+        2.63,
+        3.33,
+        6.1,
+        5.97,
+        4.37,
+        5.23,
+        3,
+        0.167
+      ],
+      "scene_study": {
+        "palette": "Clouded blue clearing, pink horizon over green road, flat neutral wall then pale ground.",
+        "blocking": "The box is a low diagonal. A hand crosses the near plane. The chase needs a horizontal lane before the final steps settle the hierarchy.",
+        "transfer": "Plan an offscreen entrance and a clear path out. Anchor the final status change with different floor elevations.",
+        "frames": [
+          {
+            "second": 2,
+            "label": "Box clearing"
+          },
+          {
+            "second": 6,
+            "label": "Lid open"
+          },
+          {
+            "second": 11,
+            "label": "Hand entry"
+          },
+          {
+            "second": 17,
+            "label": "Giant reveal"
+          },
+          {
+            "second": 24,
+            "label": "Chase road"
+          },
+          {
+            "second": 29,
+            "label": "Group wall"
+          },
+          {
+            "second": 34,
+            "label": "Throne"
+          },
+          {
+            "second": 38,
+            "label": "Last reaction"
+          }
+        ]
+      },
+      "internal_sheet": "research/reference-intelligence/storytelling/backgrounds/R13.jpg"
+    },
+    "R14": {
+      "mechanism": "interruption",
+      "evidence": [
+        "ref-provocation"
+      ],
+      "beats": [
+        {
+          "start": 0,
+          "end": 4,
+          "intent": "Two benches and unequal legs establish opposition"
+        },
+        {
+          "start": 4,
+          "end": 6.7,
+          "intent": "Trophy appears above one claim"
+        },
+        {
+          "start": 6.7,
+          "end": 9.37,
+          "intent": "A competing award answers"
+        },
+        {
+          "start": 9.37,
+          "end": 12,
+          "intent": "Badges and pointing fingers trade turns"
+        },
+        {
+          "start": 12,
+          "end": 15.8,
+          "intent": "Labels keep the dispute going"
+        },
+        {
+          "start": 15.8,
+          "end": 19,
+          "intent": "Green #5 enters above the gap"
+        },
+        {
+          "start": 19,
+          "end": 21.37,
+          "intent": "Two opposed noses meet before attention shifts"
+        },
+        {
+          "start": 21.37,
+          "end": 22.77,
+          "intent": "The rivals break the face-off and look up together"
+        },
+        {
+          "start": 22.77,
+          "end": 27.23,
+          "intent": "An abrupt alliance begins a slapstick sequence"
+        },
+        {
+          "start": 27.23,
+          "end": 31.9,
+          "intent": "New low poses reverse relative height"
+        },
+        {
+          "start": 31.9,
+          "end": 33.2,
+          "intent": "The pair pauses above a prone figure"
+        },
+        {
+          "start": 33.2,
+          "end": 36.2,
+          "intent": "Simultaneous lifted legs suspend both silhouettes"
+        },
+        {
+          "start": 36.2,
+          "end": 41.7,
+          "intent": "Landing recreates the seated opening with one shared support"
+        },
+        {
+          "start": 41.7,
+          "end": 42.1,
+          "intent": "Cut"
+        }
+      ],
+      "principle": "Measure each eye target against the other nose before redirecting both. Use separate seated, airborne and weight-bearing shapes. Shared orientation explains the alliance even without labels.",
+      "windows": {
+        "setup": [
+          0,
+          4
+        ],
+        "escalation": [
+          4,
+          15.8
+        ],
+        "quiet": [
+          18.1,
+          19.05
+        ],
+        "read": [
+          15.8,
+          19
+        ],
+        "turn": [
+          19,
+          22.77
+        ],
+        "reaction": [
+          22.77,
+          31.9
+        ],
+        "anticipation": [
+          31.9,
+          36.2
+        ],
+        "tag": [
+          36.2,
+          41.7
+        ],
+        "redirect": [
+          19,
+          21.37
+        ]
+      },
+      "intervals": [
+        4,
+        2.7,
+        2.67,
+        2.63,
+        3.8,
+        3.2,
+        2.37,
+        1.4,
+        4.46,
+        4.67,
+        1.3,
+        3.0,
+        5.5,
+        0.4
+      ],
+      "scene_study": {
+        "palette": "Blue atmospheric stands and a green lower field with a strongly marked white line.",
+        "blocking": "Two blue seats define left and right. The open centre receives claims, then an entrant. The line registers the height of feet and bodies.",
+        "transfer": "Hold a fixed axis and give an empty gap a second function. Never reuse the seat gag.",
+        "frames": [
+          {
+            "second": 2,
+            "label": "Opposed seats"
+          },
+          {
+            "second": 8,
+            "label": "Award space"
+          },
+          {
+            "second": 16,
+            "label": "Centre arrival"
+          },
+          {
+            "second": 20,
+            "label": "Face-off"
+          },
+          {
+            "second": 24,
+            "label": "Contact"
+          },
+          {
+            "second": 29,
+            "label": "Floor reversal"
+          },
+          {
+            "second": 35,
+            "label": "Air gap"
+          },
+          {
+            "second": 39,
+            "label": "Closing pose"
+          }
+        ]
+      },
+      "internal_sheet": "research/reference-intelligence/storytelling/backgrounds/R14.jpg"
+    }
+  },
+  "direction": 3,
+  "feasibility": 3,
+  "batch": "direct-united-christmas-hotel-2026",
+  "choice": 1,
+  "title": "Manchester United’s Christmas Disaster",
+  "premise": "The Premier League table is a 20-storey hotel. Arsenal have the penthouse. United are about to find out what’s in the basement.",
+  "verified_sources": "See sources.json and linked story. Match 20 Dec 2026. Premier League 23 Dec 2026 confirms 1936 comparison.",
+  "fiction": "All hotel action, rescue and phone decisions invented. No quotes or actual departure from 15th claimed.",
+  "mode": "comedy",
+  "passes": 1,
+  "blockers": [],
+  "hooks": [
+    {
+      "frame": "Arteta beside the cake lift",
+      "first_second": "Button lights under his finger",
+      "question": "Who is going down?",
+      "tradeoff": "Score panel needs contrast",
+      "ratings": {
+        "football": 2,
+        "emotion": 2,
+        "curiosity": 2,
+        "readability": 2,
+        "feasibility": 2
+      }
+    },
+    {
+      "frame": "Frosted calendar",
+      "first_second": "Rat scurries",
+      "question": "Why 1936?",
+      "tradeoff": "Reveals the basement first",
+      "ratings": {
+        "football": 1,
+        "emotion": 1,
+        "curiosity": 2,
+        "readability": 1,
+        "feasibility": 2
+      }
+    },
+    {
+      "frame": "Moonlit sleigh",
+      "first_second": "Rope drops",
+      "question": "Who needs rescue?",
+      "tradeoff": "Spends the rescue surprise early",
+      "ratings": {
+        "football": 1,
+        "emotion": 2,
+        "curiosity": 1,
+        "readability": 2,
+        "feasibility": 1
+      }
+    }
+  ],
+  "chosen": 1,
+  "rationale": "The score on a physical button makes Arteta the visible cause. Cake shows gravity before the next floor marker.",
+  "ending": "A single tap vetoes a second rescue. Preserve one full second on the icon.",
+  "originality_comparison": "The archived Bruno story uses a reporter, sack and map. Both use Christmas, climbing and imaginary points. This supplied story makes the lift a table, the captain choose a cabinet and the final caller refuse. R11 informs the timed date read, R01 the ladder scale and R09 the failed fix. No footage reuse.",
+  "duration_reason": "Keep the supplied eight windows. The history and phone inserts need quiet holds.",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0,
+      "end_sec": 4,
+      "question": "What happens to Brass panel and lit button?",
+      "change": "20th glows over the icing",
+      "action": "F0 score panel left, cake centre. F18 press. F30 cable parts. F40-78 counter passes 15th through 20th. F82 floor hits. F92 cake lands.",
+      "face": "F4 Mikel Arteta sly focus toward button / F37 Bruno Fernandes alarm toward cake / F93 Bruno Fernandes disbelief toward icing",
+      "gaze": "button",
+      "body": "extend index finger",
+      "dialogue": "Silent acting",
+      "pause": "Hold 28 frames. Doors part on the same axis.",
+      "emotion": "sly focus",
+      "camera": "Front medium, insert above doors, then back to the same axis",
+      "sound": "F18 button alarm / F31 fall whistle / F82 lift thud / F92 wet splat",
+      "prop": "Cake leaves both palms at F35. Icing hides one brow only.",
+      "transition": "Hold 28 frames. Doors part on the same axis.",
+      "retention": "Bruno balances a Christmas cake in a hotel lift. Arteta presses ARSENAL 3-2 MAN UNITED. The lift drops. The cake hangs in the air for one glorious second. Bruno looks up. Splat."
+    },
+    {
+      "scene_id": "S02",
+      "start_sec": 4,
+      "end_sec": 9,
+      "question": "What happens to Rat and low candle?",
+      "change": "The shirt connects the two guests",
+      "action": "F120 doors open. F142 rat crosses. F160 candle bends. F186 skeleton. F216 date fills frame.",
+      "face": "F147 Mauricio Pochettino unease toward rat / F192 Bruno Fernandes dread toward calendar",
+      "gaze": "rat",
+      "body": "tuck elbows",
+      "dialogue": "Silent acting",
+      "pause": "Hold the date 54 frames. Travel up the shaft.",
+      "emotion": "unease",
+      "camera": "Low tracking shot, then over Bruno to a still insert",
+      "sound": "F120 cold draft / F143 rat squeak / F216 horror sting",
+      "prop": "Blanket held at chest. No rat across the date.",
+      "transition": "Hold the date 54 frames. Travel up the shaft.",
+      "retention": "A rat darts past the candle. Pochettino pulls a United blanket around his shoulders. Bruno follows the rat to a skeleton wearing the same shirt. His eyes climb to the calendar. DECEMBER 1936."
+    },
+    {
+      "scene_id": "S03",
+      "start_sec": 9,
+      "end_sec": 14,
+      "question": "What happens to Red bow on dark opening?",
+      "change": "The delivery goes to the basement",
+      "action": "F270 ride up. F294 telescope. F314 bow enters. F336 both touch. F354 release. F374 floor 2. F402 parcel exits below.",
+      "face": "F297 Mikel Arteta curiosity toward shaft / F318 Bukayo Saka mischief toward Arteta / F378 Pep Guardiola amusement toward box / F387 Erling Haaland laughter toward Pep",
+      "gaze": "shaft",
+      "body": "lower telescope",
+      "dialogue": "Silent acting",
+      "pause": "Follow the bow to the same screen x at impact.",
+      "emotion": "curiosity",
+      "camera": "Vertical cutaway, side two-shot upstairs, track the parcel down",
+      "sound": "F292 party chatter / F354 air rush / F379 two staggered chuckles",
+      "prop": "Saka supports base until F341. Arteta opens both palms at F354. Leave a clear drop lane.",
+      "transition": "Follow the bow to the same screen x at impact.",
+      "retention": "At the top, Arteta lowers his telescope. Saka offers a red parcel. They share a grin. Down it goes past the City balcony. Pep folds first. Haaland tries to stay upright and fails."
+    },
+    {
+      "scene_id": "S04",
+      "start_sec": 14,
+      "end_sec": 20,
+      "question": "What happens to Red parcel and ladder?",
+      "change": "A knee-high ladder for nineteen floors",
+      "action": "F420 landing. F444-468 three gold dots pulse into +3. F490 dance. F504 return to closed lid. F512 tear. F537 ladder locks. F576 upstairs.",
+      "face": "F449 Bruno Fernandes hope toward gold points / F476 Mauricio Pochettino delight toward third dot / F541 Bruno Fernandes deflation toward top rung / F577 Mikel Arteta laughter toward Saka / F579 Bukayo Saka laughter toward Arteta",
+      "gaze": "gold points",
+      "body": "reach with open hands",
+      "dialogue": "Silent acting",
+      "pause": "Hold size contrast 39 frames. Match hinge to phone vibration.",
+      "emotion": "hope",
+      "camera": "Same basement wide, subjective gold insert, hard cut back, then wide at shin height",
+      "sound": "F420 parcel thump / F444 heavenly swell / F504 hard mute / F537 hinge squeak / F576 laughter burst",
+      "prop": "Left hand pins base, right lifts hinge. Feet remain on floor. Dots exist only in fantasy.",
+      "transition": "Hold size contrast 39 frames. Match hinge to phone vibration.",
+      "retention": "Bruno sees three golden points rise out of the parcel. Pochettino counts them on his fingers and dances. The glow pops. The box is still shut. Bruno rips it open and unfolds a ladder that barely reaches his knee. Upstairs, Arteta and Saka collapse laughing."
+    },
+    {
+      "scene_id": "S05",
+      "start_sec": 20,
+      "end_sec": 25,
+      "question": "What happens to Cup, napkin and phone?",
+      "change": "The hairdryer means business",
+      "action": "F600 contact tile. F622 answer. F645 table insert. F669 cup drops. F689 mantel grab. F718 exit.",
+      "face": "F601 Bruno Fernandes resolve toward call tile / F650 Sir Alex Ferguson shock toward bottom row / F691 Sir Alex Ferguson resolve toward door",
+      "gaze": "call tile",
+      "body": "stab dial",
+      "dialogue": "Silent acting",
+      "pause": "Whip on the napkin into roof snow.",
+      "emotion": "resolve",
+      "camera": "Phone close-up to warm medium. Pan left with Ferguson.",
+      "sound": "F602 phone buzz / F681 china break / F718 dryer blast",
+      "prop": "Ferguson holds phone left. Right hand releases cup before taking dryer. Keep dryer visible from F622.",
+      "transition": "Whip on the napkin into roof snow.",
+      "retention": "Bruno taps EMERGENCY / SIR ALEX. Through the video call, Ferguson sees MAN UNITED 20th. His teacup slips. He snatches the hairdryer from the mantel and charges out, blowing a paper napkin after him."
+    },
+    {
+      "scene_id": "S06",
+      "start_sec": 25,
+      "end_sec": 31,
+      "question": "What happens to Taut rope and green stripe?",
+      "change": "17th appears safe",
+      "action": "F750 sleigh silhouette. F770 rope falls. F795 catch. Floors at F808, 834, 860, 885. F915 stop.",
+      "face": "F754 Santa focus toward line / F774 Sir Alex Ferguson urgency toward shaft / F796 Mauricio Pochettino effort toward rope / F890 Bruno Fernandes relief toward green stripe",
+      "gaze": "line",
+      "body": "brace heels",
+      "dialogue": "Silent acting",
+      "pause": "Hold strained line 15 frames before tilting down.",
+      "emotion": "focus",
+      "camera": "Roof wide to rising chest-level close-up. Keep everything below the waist concealed.",
+      "sound": "F750 bells / F795 rope catch / F885 short cheer / F915 strain then quiet",
+      "prop": "Santa feeds rope right. Pochettino grips higher with both hands. A fixed loop supports Bruno under his arms. Left hand holds rope. Right forearm disappears below crop.",
+      "transition": "Hold strained line 15 frames before tilting down.",
+      "retention": "Ferguson arrives beside Santa. Down goes a rope. Pochettino and Bruno rise past 20th, 19th, 18th. At the green 17th stripe Bruno sheds one tear. The rope stops dead."
+    },
+    {
+      "scene_id": "S07",
+      "start_sec": 31,
+      "end_sec": 35,
+      "question": "What happens to Two-line gold plaque?",
+      "change": "The captain chooses the cabinet",
+      "action": "F930 tilt. F944-986 gold plaque stays in view. F960 Ferguson inset opens hand. F977 glance to green. F991 hug. F1012 break above both riders. F1038 impact.",
+      "face": "F934 Mauricio Pochettino worry toward rail / F960 Sir Alex Ferguson alarm toward cabinet / F977 Bruno Fernandes defiance toward 17th then plaque",
+      "gaze": "rail",
+      "body": "lock elbows",
+      "dialogue": "Silent acting",
+      "pause": "Hold the embrace for 21 frames. Match the lit 20 to the call badge.",
+      "emotion": "worry",
+      "camera": "Tilt along rope, plaque centre, small corner inset, face close-up then descending track",
+      "sound": "F930 silence / F1012 rope snap / F1038 metal crash",
+      "prop": "Loop bears Bruno. Right elbow hooks rail. Left releases rope at F990 to hug. Break above Pochettino. No plaque occlusion before F987.",
+      "transition": "Hold the embrace for 21 frames. Match the lit 20 to the call badge.",
+      "retention": "The rope is carrying more than two men. A massive trophy cabinet hangs from Bruno’s right arm. 20 ENGLISH LEAGUE TITLES. Ferguson orders him to let go with an open hand. Bruno looks up at 17th, then wraps both arms around the cabinet. Snap. Back to 20th."
+    },
+    {
+      "scene_id": "S08",
+      "start_sec": 35,
+      "end_sec": 38,
+      "question": "What happens to Phone held to camera?",
+      "change": "The final rescue is cancelled",
+      "action": "F1050 dial. F1056 caller. F1075 gaze hits 20th. F1091 controls slide up. F1104 plane on. F1137 black.",
+      "face": "F1050 Bruno Fernandes desperation toward phone / F1058 Cristiano Ronaldo pleasure toward caller / F1078 Cristiano Ronaldo deadpan toward table then phone",
+      "gaze": "phone",
+      "body": "tap call",
+      "dialogue": "Silent acting",
+      "pause": "Thirty unobstructed silent frames, then three black.",
+      "emotion": "desperation",
+      "camera": "Short match cut to phone, reaction medium, tight control insert",
+      "sound": "F1056 one ring / F1104 dry tap / F1105 silence",
+      "prop": "Left palm holds phone, right thumb taps then clears icon at F1107. No airline graphic elsewhere.",
+      "transition": "Thirty unobstructed silent frames, then three black.",
+      "retention": "One last tap from Bruno. MANCHESTER UNITED CALLING. Ronaldo smiles, checks the table behind his phone and goes completely blank. His thumb switches on airplane mode. The little plane stays lit. Cut to black."
+    }
+  ],
+  "jokes": [
+    {
+      "scene_id": "S04",
+      "setup": "Red parcel",
+      "expectation": "Three points",
+      "anticipation": "Gold dots",
+      "reaction": "Pochettino hops",
+      "pause": "Closed lid",
+      "reveal": "Tiny ladder",
+      "punchline": "Only shin height",
+      "final_reaction": "Pair fall laughing"
+    },
+    {
+      "scene_id": "S07",
+      "setup": "Rescue rope",
+      "expectation": "Safety",
+      "anticipation": "Line strains",
+      "reaction": "Bruno tears up",
+      "pause": "Plaque hold",
+      "reveal": "20 titles",
+      "punchline": "He chooses the cabinet",
+      "final_reaction": "Both fall"
+    },
+    {
+      "scene_id": "S08",
+      "setup": "Final call",
+      "expectation": "An answer",
+      "anticipation": "Caller ID",
+      "reaction": "Smile drops",
+      "pause": "Thumb hovers",
+      "reveal": "Plane icon",
+      "punchline": "No rescue",
+      "final_reaction": "Still icon"
+    }
+  ],
+  "weaknesses": [
+    {
+      "at": 1,
+      "problem": "Unverified starting rank",
+      "fix": "15th appears in transit only"
+    },
+    {
+      "at": 31,
+      "problem": "Two hands needed to hug",
+      "fix": "Underarm loop carries Bruno"
+    },
+    {
+      "at": 35,
+      "problem": "Tiny status symbol",
+      "fix": "Use a full-screen control insert and a 30-frame clear hold"
+    }
+  ],
+  "scores": {
+    "concept": {
+      "points": 19,
+      "evidence": "The 20 titles and 20th place rhyme visually at 31s. The parallel gift joke adds complexity."
+    },
+    "hook": {
+      "points": 13,
+      "evidence": "Score, cake and button compete in the first second. Keep the panel clear."
+    },
+    "impact": {
+      "points": 14,
+      "evidence": "A clear choice at 33s, silent refusal at 36.8s. Two endings need tight transitions."
+    }
+  },
+  "mute": {
+    "who": "Bruno",
+    "situation": "League hotel",
+    "conflict": "He must climb",
+    "feeling": "Hope to pride",
+    "change": "He hugs the weight",
+    "ending": "Plane replaces ring"
+  },
+  "inventory": {
+    "registry": "Bruno legacy folder and private Arsenal drafts only. No approval carried over.",
+    "expressions": "27 timed intentions",
+    "poses": "New grip and fall poses",
+    "backgrounds": "Shaft, basement, rooftop, rooms",
+    "props": "Cake, parcel, phone, cups, cabinet",
+    "interactions": "Rope loop and hooked arm",
+    "hyperframes": "Test the supported renderer and receipt before assembly",
+    "missing_art": "User-supplied identity references and use scope must be checked before animation. No embedded photos.",
+    "time": "38 seconds, eight locations or angles, multi-character workload"
+  },
+  "share": {
+    "reaction": "Pochettino counts",
+    "surprise": "Ladder",
+    "relatable": "Hope for points",
+    "detail": "Mantel dryer",
+    "callback": "Floor 20 returns",
+    "reward": "Trophy choice",
+    "replay": "Rewatch the hidden hand",
+    "fan_share": "Drop the titles or accept 20th?"
+  },
+  "checks": {
+    "facts": true,
+    "opening": true,
+    "progression": true,
+    "payoff": true,
+    "original": true,
+    "honest": true,
+    "animatable": true,
+    "assets": true,
+    "concept": true,
+    "mute": true
+  }
+}

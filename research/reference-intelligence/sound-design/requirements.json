@@ -1,0 +1,68 @@
+{
+  "footstep": [
+    "R10",
+    40,
+    "weight transfer",
+    "step|foot|walk"
+  ],
+  "movement": [
+    "R10",
+    42.6,
+    "release",
+    "swish|whoosh"
+  ],
+  "impact": [
+    "R04",
+    11.37,
+    "contact",
+    "hit|kick|impact"
+  ],
+  "prop": [
+    "R10",
+    43.5,
+    "offscreen answer",
+    "glass|break|crash"
+  ],
+  "audience": [
+    "R07",
+    16,
+    "distance",
+    "crowd|stadium"
+  ],
+  "commentary": [
+    "R05",
+    27,
+    "recognition, original voice only",
+    "comment"
+  ],
+  "reaction": [
+    "R11",
+    20.75,
+    "cry after reading",
+    "cry|sob"
+  ],
+  "laugh": [
+    "R09",
+    27,
+    "contradict effort",
+    "laugh"
+  ],
+  "ambient": [
+    "R10",
+    8,
+    "time jump",
+    "insect|night|cricket"
+  ],
+  "music": [
+    "R03",
+    5.17,
+    "withdraw score to expose change",
+    "music|score|theme"
+  ],
+  "silence": [
+    "R14",
+    18.1,
+    "make room for decision",
+    ""
+  ]
+}

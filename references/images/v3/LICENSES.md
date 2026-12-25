@@ -1,0 +1,5 @@
+# Internal study manifest · 2026-12-25
+
+All sheets, native crops, metrics and charts in this directory are analysis evidence only. Each key's JSON probe names its input. A/B/C come from user-provided references/creative-v3 screen recordings. HAMID mark visible, authorship and music, broadcast, likeness, logo and redistribution rights unverified. No commercial or public reuse. No audio extracted to production storage. V/F/E/D/X/T come from local FootyToons exports, studio provenance subject to the corresponding source manifests. No fresh rights granted. Composite sheets inherit the most restrictive input. No tracing, extraction into assets, external sharing or inclusion in an export.
+
+Tools are local Python (PSF), NumPy (BSD-3-Clause), OpenCV (Apache 2.0, built-in Hershey labels), FFmpeg and FFprobe (Gyan build, GPL per studio inventory), Windows shell and available Video Understanding for inspection. See docs/PHASE_C_REPORT.md. Web reporting links in research/football-memes support research only. No external images, fonts, sampled voices or music incorporated.

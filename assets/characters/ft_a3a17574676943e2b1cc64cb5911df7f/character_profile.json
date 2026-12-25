@@ -1,0 +1,38 @@
+{
+  "id": "ft_a3a17574676943e2b1cc64cb5911df7f",
+  "full_name": "Angel goalkeeper",
+  "aliases": [
+    "angel_race_01"
+  ],
+  "fictional": true,
+  "nationality": "",
+  "clubs": [],
+  "role": "",
+  "birth_date": "",
+  "created": "2026-12-25T06:06:14+00:00",
+  "modified": "2026-12-25T06:06:14+00:00",
+  "active_master": null,
+  "history": [
+    {
+      "version": "angel_race_01",
+      "status": "LEGACY",
+      "original_status": "candidate",
+      "identity": "assets/characters/angel_race_01/identity.json",
+      "period": "fiction"
+    }
+  ],
+  "sources": [],
+  "episodes": [
+    "ronaldo-pele-never-ending-race"
+  ],
+  "research": {},
+  "studies": [],
+  "legacy_research": [],
+  "missing": [],
+  "design": {
+    "angel_race_01": {
+      "appearance_period": "fiction",
+      "reference": "original"
+    }
+  }
+}

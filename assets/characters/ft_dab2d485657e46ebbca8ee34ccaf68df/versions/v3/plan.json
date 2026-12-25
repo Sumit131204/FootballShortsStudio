@@ -1,0 +1,131 @@
+{
+  "episode": null,
+  "rows": [
+    {
+      "request": {
+        "name": "Bruno Fernandes",
+        "period": "2025/26",
+        "club": "Manchester United",
+        "animation": false,
+        "kind": "master",
+        "fields": [
+          "identity",
+          "appearance",
+          "anatomy",
+          "kit"
+        ]
+      },
+      "person_id": "ft_dab2d485657e46ebbca8ee34ccaf68df",
+      "source": null,
+      "cache_hit": true,
+      "research": [],
+      "studies": [
+        {
+          "subject": "Bruno Fernandes",
+          "frames": "R11 7,10",
+          "identity": "Probable taper beard, unequal circles, incisors and flared ears",
+          "silhouette": "Tiny trunk, huge soles",
+          "parody": "One raised hand against a rigid tree",
+          "evidence": "ears",
+          "reviewed": "2026-12-25",
+          "aliases": []
+        }
+      ],
+      "cached": [
+        "research/characters/bruno_fernandes/2026.json"
+      ],
+      "meme_ids": [
+        "united",
+        "ears"
+      ],
+      "action": "CREATE_NEW_CHARACTER",
+      "reason": "no active V3 design, preserve existing identity",
+      "path": null,
+      "asset_id": null,
+      "player_design": {
+        "subject": "Bruno Fernandes",
+        "studies": [
+          {
+            "subject": "Bruno Fernandes",
+            "frames": "R11 7,10",
+            "identity": "Probable taper beard, unequal circles, incisors and flared ears",
+            "silhouette": "Tiny trunk, huge soles",
+            "parody": "One raised hand against a rigid tree",
+            "evidence": "ears",
+            "reviewed": "2026-12-25",
+            "aliases": []
+          }
+        ],
+        "direction": {
+          "direction": "Let the upper incisors peek past the lip, framed by a tapered beard. Keep the ears clear of the head. Try a small trunk over broad soles.",
+          "basis": "User direction and probable R11 figure at 10 s. The tooth shape should survive a change of expression without forcing a grin.",
+          "compare": "R11 7,11,26",
+          "aliases": [
+            "Bruno Fernandes"
+          ],
+          "confidence": "tentative"
+        },
+        "unverified_leads": [],
+        "method": null,
+        "next_step": "Inspect cited frames and verify identity for the period",
+        "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+      }
+    }
+  ],
+  "counts": {
+    "CREATE_NEW_CHARACTER": 1
+  },
+  "generation_requests": [
+    {
+      "name": "Bruno Fernandes",
+      "kind": "master",
+      "period": "2025/26",
+      "player_design": {
+        "subject": "Bruno Fernandes",
+        "studies": [
+          {
+            "subject": "Bruno Fernandes",
+            "frames": "R11 7,10",
+            "identity": "Probable taper beard, unequal circles, incisors and flared ears",
+            "silhouette": "Tiny trunk, huge soles",
+            "parody": "One raised hand against a rigid tree",
+            "evidence": "ears",
+            "reviewed": "2026-12-25",
+            "aliases": []
+          }
+        ],
+        "direction": {
+          "direction": "Let the upper incisors peek past the lip, framed by a tapered beard. Keep the ears clear of the head. Try a small trunk over broad soles.",
+          "basis": "User direction and probable R11 figure at 10 s. The tooth shape should survive a change of expression without forcing a grin.",
+          "compare": "R11 7,11,26",
+          "aliases": [
+            "Bruno Fernandes"
+          ],
+          "confidence": "tentative"
+        },
+        "unverified_leads": [],
+        "method": null,
+        "next_step": "Inspect cited frames and verify identity for the period",
+        "check": "Record the defining feature, supporting contour and independent body gesture. Compare with kit hidden and head covered."
+      }
+    }
+  ],
+  "research_requests": [],
+  "metrics": {
+    "total": 1,
+    "reusable": 0,
+    "reused": 0,
+    "adapted": 0,
+    "generated": 0,
+    "missing": 1,
+    "cache_hits": 1,
+    "new_research_requests": 0,
+    "duplicate_generation_prevented": 0,
+    "failed_attempts": 0,
+    "reuse_percent": 0.0,
+    "planning_seconds": 0.0,
+    "stage_seconds": null,
+    "generation_calls": null,
+    "credits": null
+  }
+}

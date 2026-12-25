@@ -1,0 +1,218 @@
+{
+  "Bruno Fernandes": {
+    "direction": "Let the upper incisors peek past the lip, framed by a tapered beard. Keep the ears clear of the head. Try a small trunk over broad soles.",
+    "basis": "User direction and probable R11 figure at 10 s. The tooth shape should survive a change of expression without forcing a grin.",
+    "compare": "R11 7,11,26",
+    "aliases": [
+      "Bruno Fernandes"
+    ],
+    "confidence": "tentative"
+  },
+  "Marc Cucurella": {
+    "direction": "Build the silhouette around the wide, irregular outer edge of the curls. Break the sides into unequal clumps and check where the hair covers the shoulders. Verify the stance independently.",
+    "basis": "User direction. No confirmed player match in the indexed recordings. Check period photos.",
+    "confidence": "user direction only",
+    "aliases": [
+      "Cucurella",
+      "Cucurrela"
+    ]
+  },
+  "Mbappé": {
+    "basis": "R10 at 3 and 51 s. The open jaw is a reaction. Forward balance is a staging choice for a new neutral design.",
+    "compare": "R03 3 R07 3 R08 3,16 R10 23,34,49 R13 29",
+    "aliases": [
+      "Mbappe",
+      "Kylian Mbappe",
+      "KM10"
+    ],
+    "confidence": "study attribution",
+    "direction": "Read the rounded brow and low ear against a close fade. Keep both lip contours clear in profile. Let the narrow chest incline forward, one elbow tucked and the wrist loose, with weight toward the toes. Avoid Ronaldo F's upright chest, paired elbows and fixed sideways smirk."
+  },
+  "Jude Bellingham": {
+    "basis": "Design proposal informed by R07 7.43,21 R10 3. Check the period before use.",
+    "compare": "R03 3 R07 14,21 R08 3 R10 23,49 R13 29",
+    "aliases": [
+      "Bellingham"
+    ],
+    "direction": "Interrupt the high hair edge with a small brow line. Hold the tooth arch back until recognition. Give the shins length and leave gaps under high elbows. The full V is a payoff.",
+    "confidence": "study attribution"
+  },
+  "Vinícius Júnior": {
+    "basis": "Design proposal informed by R03 13 R09 24 R10 51. Check the period before use.",
+    "compare": "R03 14 R07 3 R08 3 R09 24 R10 23,49 R13 29",
+    "aliases": [
+      "Vinicius Junior",
+      "Vini Jr",
+      "Vinicius"
+    ],
+    "direction": "Set a broken crown above a short dark jaw edge. Let cheek volume narrow the eyes when the grin opens. Raise one shoulder under a tilted head before dropping the weight sideways.",
+    "confidence": "study attribution"
+  },
+  "Antonio Rüdiger": {
+    "basis": "Design proposal informed by R10 3,24. Check the period before use.",
+    "compare": "R03 3 R08 3,16 R10 23,49",
+    "aliases": [
+      "Rudiger"
+    ],
+    "direction": "Let the beard point project clear of the chest. A compressed brow anchors the nose. Lead turns with a shoulder, with the ear and trailing beard visible on different beats.",
+    "confidence": "study attribution"
+  },
+  "Raphinha": {
+    "basis": "Design proposal informed by R02 22 R10 3. Check the period before use.",
+    "compare": "R02 20,33 R08 24",
+    "aliases": [
+      "Raphinha"
+    ],
+    "direction": "Show the braid ends behind a clean jaw corner. Keep the torso long and one elbow sharply boxed away from it. Save the wide exposed teeth for a reversal.",
+    "confidence": "tentative"
+  },
+  "Cristiano Ronaldo": {
+    "basis": "Design proposal informed by R03 13 R12 9,18 R14 16. Check the period before use.",
+    "compare": "R05 30.9 R12 19 R14 29",
+    "aliases": [
+      "Ronaldo",
+      "CR7"
+    ],
+    "direction": "Use a hard temple step, lifted chin and compressed lip line. Carry the long throat off a proud chest. Counter a forceful pointing arm with a soft wrist. A pucker belongs to one thought.",
+    "confidence": "study attribution"
+  },
+  "Lionel Messi": {
+    "basis": "Design proposal informed by R14 16,20,38. Check the period before use.",
+    "compare": "R14 29",
+    "aliases": [
+      "Messi",
+      "Leo Messi",
+      "LM10"
+    ],
+    "direction": "Balance the forelock against the round nose and compact beard. Expose a little ear behind the cheek. Set the elbows close and let the torso follow a nose-led lean. Avoid a stretched upright stance.",
+    "confidence": "study attribution"
+  },
+  "Ali Al-Bulayhi": {
+    "basis": "Design proposal informed by R14 20,38. Check the period before use.",
+    "compare": "R14 29",
+    "aliases": [
+      "Al Bulayhi",
+      "Ali Al Bulayhi"
+    ],
+    "direction": "Keep the hair high and the chin edge thin. Let long arms divide the space between shorter figures. The flattened pose follows contact only.",
+    "confidence": "study attribution"
+  },
+  "José Mourinho": {
+    "basis": "Design proposal informed by R07 4 R09 24. Check the period before use.",
+    "compare": "R07 3,27,34 R08 3 R09 3 R13 29",
+    "aliases": [
+      "Mourinho"
+    ],
+    "direction": "Set a small tight mouth below a heavy brow. Sink the jaw near the collar. Keep hands together and still until a sudden decisive reach breaks the compact outline.",
+    "confidence": "study attribution"
+  },
+  "Florentino Pérez": {
+    "basis": "Design proposal informed by R08 9 R09 24 R13 28. Check the period before use.",
+    "compare": "R03 3 R08 16 R09 12 R13 29",
+    "aliases": [
+      "Florentino Perez"
+    ],
+    "direction": "Shape the glasses around the nose with space for a brow lift. Tuck the shoulders into a narrow suit and use one tiny open palm against the larger cast. Crutches are temporary.",
+    "confidence": "study attribution"
+  },
+  "Xabi Alonso": {
+    "basis": "Design proposal informed by R09 36. Check the period before use.",
+    "compare": "R08 21 R09 36",
+    "aliases": [
+      "Xabi Alonso"
+    ],
+    "direction": "Separate the blunt beard from the raised collar with a slim throat. Let the chin tip while the elbows flare. Closed lids express satisfaction only in the observer beat.",
+    "confidence": "tentative"
+  },
+  "David de Gea": {
+    "basis": "Design proposal informed by R05 21. Check the period before use.",
+    "compare": "R05 28,33,35",
+    "aliases": [
+      "De Gea"
+    ],
+    "direction": "Place the curved nose between half lids and a loose beard tip. Lower one shoulder and let a long glove reach the partner first. The multiple arms are a visual gag.",
+    "confidence": "study attribution"
+  },
+  "Gennaro Gattuso": {
+    "basis": "Design proposal informed by R06 6. Check the period before use.",
+    "compare": "R06 12,23",
+    "aliases": [
+      "Gattuso"
+    ],
+    "direction": "Press the bristling jaw into a broad curved back. Keep the feet planted wide and low. A short arm and a clenched hand can carry the change in pressure before the mouth opens.",
+    "confidence": "study attribution"
+  },
+  "Erling Haaland": {
+    "basis": "Design proposal informed by R02 8,22. Check the period before use.",
+    "compare": "R02 14,20,25",
+    "aliases": [
+      "Haaland"
+    ],
+    "direction": "Let the light swept hair and jaw lead an unusually long bowed back. Keep wrists far from the hips. Choose the grin for the moment. Exclude the horns from identity.",
+    "confidence": "study attribution"
+  },
+  "Gerard Martín": {
+    "basis": "Design proposal informed by R04 11.4. Check the period before use.",
+    "compare": "R04 2,18 R08 24",
+    "aliases": [
+      "Gerard Martin"
+    ],
+    "direction": "Balance a narrow chin against a tousled top. Put the pelvis high above one light ankle. Let the free foot gain emphasis only when lifted. The martial costume is situational.",
+    "confidence": "study attribution"
+  },
+  "Luka Modrić": {
+    "basis": "Design proposal informed by R01 2,12. Check the period before use.",
+    "compare": "R01 9",
+    "aliases": [
+      "Modric"
+    ],
+    "direction": "Read the light shaggy nape against narrow shoulders and a tucked elbow. Keep the ankles close together. Check separate face evidence before a front view.",
+    "confidence": "limited view"
+  },
+  "Hakan Çalhanoğlu": {
+    "basis": "Design proposal informed by R01 2. Check the period before use.",
+    "compare": "R01 9",
+    "aliases": [
+      "Calhanoglu"
+    ],
+    "direction": "At the turn, dark curls reveal a narrow cheek and beard. Place the weight on a tilted hip with ankles crossed. Release the leaning elbow when support goes away.",
+    "confidence": "limited view"
+  },
+  "Mikel Arteta": {
+    "basis": "Design proposal informed by R13 12. Check the period before use.",
+    "compare": "R13 2",
+    "aliases": [
+      "Arteta"
+    ],
+    "direction": "Keep the sharp hair cap distinct from the converging brows. Compress the jacket into a short dark block over wide feet. Hands at hips can lose their symmetry at surprise.",
+    "confidence": "tentative"
+  },
+  "Diogo Dalot": {
+    "basis": "Design proposal informed by R11 10. Check the period before use.",
+    "compare": "R11 11,26",
+    "aliases": [
+      "Dalot"
+    ],
+    "direction": "Set a long nose ahead of a squared tooth edge. Lean the whole spine into the group while the feet stay planted. Keep the mouth shape separate from Bruno’s two incisors.",
+    "confidence": "tentative"
+  },
+  "Frank Ilett": {
+    "basis": "Design proposal informed by R11 17.5. Check the period before use.",
+    "compare": "R11 16,21",
+    "aliases": [
+      "Frank Ilett",
+      "The United Strand"
+    ],
+    "direction": "Use a dense high mass of hair that can obscure the eyes. Let an isolated sleeve and a small visible mouth carry attention. Check the period before choosing hair length.",
+    "confidence": "study attribution"
+  },
+  "Sadio Mané": {
+    "basis": "Design proposal informed by R12 9. Check the period before use.",
+    "compare": "R12 10",
+    "aliases": [
+      "Mane"
+    ],
+    "direction": "Interrupt the close crop with a thin light edge. Use a rounded lower lip over a broader head and low shoulders. Bend from the waist in a shorter arc than the taller companion.",
+    "confidence": "study attribution"
+  }
+}

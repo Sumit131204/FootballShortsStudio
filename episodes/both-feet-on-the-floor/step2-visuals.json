@@ -1,0 +1,2716 @@
+{
+  "scope": "Stadium with elevated team row",
+  "assets": [
+    {
+      "id": "bucket_pair",
+      "name": "bucket pair",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/bucket_pair.png",
+      "expected_path": "assets/props/dugout_team_v3/bucket_pair.png",
+      "sha256": "e4dc5bcea48b8ddfa19ef1d8fa6197cca52178855ea6cde3a67d72d07bc871a5",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/bucket_pair.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          590,
+          674
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "seat": [
+          423,
+          439
+        ],
+        "neighbor": [
+          135,
+          439
+        ],
+        "base": [
+          401,
+          661
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "cushion_edge",
+      "name": "cushion edge",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/cushion_edge.png",
+      "expected_path": "assets/props/dugout_team_v3/cushion_edge.png",
+      "sha256": "ed99faa58afd447a58f8c3afa8a97530cd1485d101daf37761c66ae9b8c5c971",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/cushion_edge.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          590,
+          674
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "tap": [
+          239,
+          463
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "dugout_shell",
+      "name": "dugout shell",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/dugout_shell.png",
+      "expected_path": "assets/props/dugout_team_v3/dugout_shell.png",
+      "sha256": "16af95b5b25ed52fdd24c8d963378b8c7c4b8613f60be42063ab0c3f8406d393",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/dugout_shell.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1296,
+          2304
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "match_boots",
+      "name": "match boots",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/match_boots.png",
+      "expected_path": "assets/props/dugout_team_v3/match_boots.png",
+      "sha256": "9dda77f2c03c2658da12b93336640336c5f1d87a5d3f989142d5a24af974ea4b",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/match_boots.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          436,
+          296
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "loop": [
+          60,
+          108
+        ],
+        "far_loop": [
+          161,
+          63
+        ],
+        "studs": [
+          202,
+          286
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "match_grass",
+      "name": "match grass",
+      "category": "background",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+      "expected_path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+      "sha256": "dd21814955430559f18dd75ce28bda194fb346146d4cc1aedd7fe1f54a004da9",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/backgrounds/dugout_team_v3/match_grass.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1296,
+          2304
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "pitch_contact",
+      "name": "pitch contact",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/pitch_contact.png",
+      "expected_path": "assets/props/dugout_team_v3/pitch_contact.png",
+      "sha256": "008213917b26355e63807b4627d573c63842588ce90fff51f0d365e26f653c6b",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/pitch_contact.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          620,
+          120
+        ],
+        "alpha": [
+          0,
+          117
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "center": [
+          310,
+          60
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "rear_row",
+      "name": "rear row",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/rear_row.png",
+      "expected_path": "assets/props/dugout_team_v3/rear_row.png",
+      "sha256": "248e78a52cec3942c93dce9e77a6efcbf17ffa2f831ba82a909cf0b05d70ef93",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/rear_row.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          590,
+          674
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "left": [
+          138,
+          438
+        ],
+        "right": [
+          423,
+          438
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "stadium",
+      "name": "stadium",
+      "category": "background",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+      "expected_path": "assets/backgrounds/dugout_team_v3/stadium.png",
+      "sha256": "b01e1380d453d669e7c2cc24869c69e8b026ffd44cd3b84fd409d5392050366a",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/backgrounds/dugout_team_v3/stadium.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          1296,
+          2304
+        ],
+        "alpha": [
+          255,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "frame_origin": [
+          108,
+          192
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "stud_contact",
+      "name": "stud contact",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "path": "assets/props/dugout_team_v3/stud_contact.png",
+      "expected_path": "assets/props/dugout_team_v3/stud_contact.png",
+      "sha256": "1c2fb8ee57d9d72db5b77c15ad03fb218314e98bc4c4d29ab5ee7cd1b58edca7",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/stud_contact.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          436,
+          296
+        ],
+        "alpha": [
+          0,
+          166
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "base": [
+          177,
+          278
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    },
+    {
+      "id": "winter_matchball",
+      "name": "winter matchball",
+      "category": "prop",
+      "scenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "path": "assets/props/dugout_team_v3/winter_matchball.png",
+      "expected_path": "assets/props/dugout_team_v3/winter_matchball.png",
+      "sha256": "4eb999283ac4b8b90bb0cf95f61f8453788c582526ca4f9581072c31afd4fb66",
+      "author": "FootballShortsStudio / Codex",
+      "source": "assets/props/dugout_team_v3/winter_matchball.svg",
+      "license": "Original studio artwork. No recording pixels or third party assets incorporated.",
+      "attribution": "No external attribution required",
+      "version": 1,
+      "method": "local",
+      "essential": true,
+      "dependencies": [],
+      "technical": true,
+      "metadata": {
+        "size": [
+          400,
+          400
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "reviewed": true,
+      "quality": "approved",
+      "reason": "",
+      "status": "READY",
+      "anchors": {
+        "pivot": [
+          200,
+          200
+        ],
+        "crown": [
+          200,
+          4
+        ],
+        "ground": [
+          200,
+          396
+        ]
+      },
+      "character": null,
+      "reuse_candidate": false,
+      "component": null,
+      "ready": true,
+      "reusable": false
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_frame": 0,
+      "end_frame_exclusive": 90,
+      "materials": [
+        {
+          "id": "stadium",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "match_grass",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "dugout_shell",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/dugout_shell.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "bucket_pair",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/bucket_pair.png",
+          "anchors": {
+            "seat": [
+              423,
+              439
+            ],
+            "neighbor": [
+              135,
+              439
+            ],
+            "base": [
+              401,
+              661
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "cushion_edge",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/cushion_edge.png",
+          "anchors": {
+            "tap": [
+              239,
+              463
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "winter_matchball",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/winter_matchball.png",
+          "anchors": {
+            "pivot": [
+              200,
+              200
+            ],
+            "crown": [
+              200,
+              4
+            ],
+            "ground": [
+              200,
+              396
+            ]
+          },
+          "method": "local",
+          "w": 400,
+          "h": 400
+        },
+        {
+          "id": "match_boots",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/match_boots.png",
+          "anchors": {
+            "loop": [
+              60,
+              108
+            ],
+            "far_loop": [
+              161,
+              63
+            ],
+            "studs": [
+              202,
+              286
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "pitch_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/pitch_contact.png",
+          "anchors": {
+            "center": [
+              310,
+              60
+            ]
+          },
+          "method": "local",
+          "w": 620,
+          "h": 120
+        },
+        {
+          "id": "stud_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/stud_contact.png",
+          "anchors": {
+            "base": [
+              177,
+              278
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "rear_row",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/rear_row.png",
+          "anchors": {
+            "left": [
+              138,
+              438
+            ],
+            "right": [
+              423,
+              438
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        }
+      ],
+      "interaction": "Trainer on crown F12. Keep front seam exposed."
+    },
+    {
+      "scene_id": "S02",
+      "start_frame": 90,
+      "end_frame_exclusive": 210,
+      "materials": [
+        {
+          "id": "stadium",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "match_grass",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "dugout_shell",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/dugout_shell.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "bucket_pair",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/bucket_pair.png",
+          "anchors": {
+            "seat": [
+              423,
+              439
+            ],
+            "neighbor": [
+              135,
+              439
+            ],
+            "base": [
+              401,
+              661
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "cushion_edge",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/cushion_edge.png",
+          "anchors": {
+            "tap": [
+              239,
+              463
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "winter_matchball",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/winter_matchball.png",
+          "anchors": {
+            "pivot": [
+              200,
+              200
+            ],
+            "crown": [
+              200,
+              4
+            ],
+            "ground": [
+              200,
+              396
+            ]
+          },
+          "method": "local",
+          "w": 400,
+          "h": 400
+        },
+        {
+          "id": "match_boots",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/match_boots.png",
+          "anchors": {
+            "loop": [
+              60,
+              108
+            ],
+            "far_loop": [
+              161,
+              63
+            ],
+            "studs": [
+              202,
+              286
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "pitch_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/pitch_contact.png",
+          "anchors": {
+            "center": [
+              310,
+              60
+            ]
+          },
+          "method": "local",
+          "w": 620,
+          "h": 120
+        },
+        {
+          "id": "stud_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/stud_contact.png",
+          "anchors": {
+            "base": [
+              177,
+              278
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "rear_row",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/rear_row.png",
+          "anchors": {
+            "left": [
+              138,
+              438
+            ],
+            "right": [
+              423,
+              438
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        }
+      ],
+      "interaction": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers."
+    },
+    {
+      "scene_id": "S03",
+      "start_frame": 210,
+      "end_frame_exclusive": 300,
+      "materials": [
+        {
+          "id": "stadium",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "match_grass",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "dugout_shell",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/dugout_shell.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "bucket_pair",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/bucket_pair.png",
+          "anchors": {
+            "seat": [
+              423,
+              439
+            ],
+            "neighbor": [
+              135,
+              439
+            ],
+            "base": [
+              401,
+              661
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "cushion_edge",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/cushion_edge.png",
+          "anchors": {
+            "tap": [
+              239,
+              463
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "winter_matchball",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/winter_matchball.png",
+          "anchors": {
+            "pivot": [
+              200,
+              200
+            ],
+            "crown": [
+              200,
+              4
+            ],
+            "ground": [
+              200,
+              396
+            ]
+          },
+          "method": "local",
+          "w": 400,
+          "h": 400
+        },
+        {
+          "id": "match_boots",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/match_boots.png",
+          "anchors": {
+            "loop": [
+              60,
+              108
+            ],
+            "far_loop": [
+              161,
+              63
+            ],
+            "studs": [
+              202,
+              286
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "pitch_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/pitch_contact.png",
+          "anchors": {
+            "center": [
+              310,
+              60
+            ]
+          },
+          "method": "local",
+          "w": 620,
+          "h": 120
+        },
+        {
+          "id": "stud_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/stud_contact.png",
+          "anchors": {
+            "base": [
+              177,
+              278
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "rear_row",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/rear_row.png",
+          "anchors": {
+            "left": [
+              138,
+              438
+            ],
+            "right": [
+              423,
+              438
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        }
+      ],
+      "interaction": "Ball under right sole throughout."
+    },
+    {
+      "scene_id": "S04",
+      "start_frame": 300,
+      "end_frame_exclusive": 420,
+      "materials": [
+        {
+          "id": "stadium",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "match_grass",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "dugout_shell",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/dugout_shell.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "bucket_pair",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/bucket_pair.png",
+          "anchors": {
+            "seat": [
+              423,
+              439
+            ],
+            "neighbor": [
+              135,
+              439
+            ],
+            "base": [
+              401,
+              661
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "cushion_edge",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/cushion_edge.png",
+          "anchors": {
+            "tap": [
+              239,
+              463
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "winter_matchball",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/winter_matchball.png",
+          "anchors": {
+            "pivot": [
+              200,
+              200
+            ],
+            "crown": [
+              200,
+              4
+            ],
+            "ground": [
+              200,
+              396
+            ]
+          },
+          "method": "local",
+          "w": 400,
+          "h": 400
+        },
+        {
+          "id": "match_boots",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/match_boots.png",
+          "anchors": {
+            "loop": [
+              60,
+              108
+            ],
+            "far_loop": [
+              161,
+              63
+            ],
+            "studs": [
+              202,
+              286
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "pitch_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/pitch_contact.png",
+          "anchors": {
+            "center": [
+              310,
+              60
+            ]
+          },
+          "method": "local",
+          "w": 620,
+          "h": 120
+        },
+        {
+          "id": "stud_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/stud_contact.png",
+          "anchors": {
+            "base": [
+              177,
+              278
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "rear_row",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/rear_row.png",
+          "anchors": {
+            "left": [
+              138,
+              438
+            ],
+            "right": [
+              423,
+              438
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        }
+      ],
+      "interaction": "Right index clears face F324. Heel lifts F404."
+    },
+    {
+      "scene_id": "S05",
+      "start_frame": 420,
+      "end_frame_exclusive": 510,
+      "materials": [
+        {
+          "id": "stadium",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "match_grass",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "dugout_shell",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/dugout_shell.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "bucket_pair",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/bucket_pair.png",
+          "anchors": {
+            "seat": [
+              423,
+              439
+            ],
+            "neighbor": [
+              135,
+              439
+            ],
+            "base": [
+              401,
+              661
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "cushion_edge",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/cushion_edge.png",
+          "anchors": {
+            "tap": [
+              239,
+              463
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "winter_matchball",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/winter_matchball.png",
+          "anchors": {
+            "pivot": [
+              200,
+              200
+            ],
+            "crown": [
+              200,
+              4
+            ],
+            "ground": [
+              200,
+              396
+            ]
+          },
+          "method": "local",
+          "w": 400,
+          "h": 400
+        },
+        {
+          "id": "match_boots",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/match_boots.png",
+          "anchors": {
+            "loop": [
+              60,
+              108
+            ],
+            "far_loop": [
+              161,
+              63
+            ],
+            "studs": [
+              202,
+              286
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "pitch_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/pitch_contact.png",
+          "anchors": {
+            "center": [
+              310,
+              60
+            ]
+          },
+          "method": "local",
+          "w": 620,
+          "h": 120
+        },
+        {
+          "id": "stud_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/stud_contact.png",
+          "anchors": {
+            "base": [
+              177,
+              278
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "rear_row",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/rear_row.png",
+          "anchors": {
+            "left": [
+              138,
+              438
+            ],
+            "right": [
+              423,
+              438
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        }
+      ],
+      "interaction": "Near leg in front of ball, far leg behind. Keep exit open F482–503."
+    },
+    {
+      "scene_id": "S06",
+      "start_frame": 510,
+      "end_frame_exclusive": 630,
+      "materials": [
+        {
+          "id": "stadium",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "match_grass",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "dugout_shell",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/dugout_shell.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "bucket_pair",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/bucket_pair.png",
+          "anchors": {
+            "seat": [
+              423,
+              439
+            ],
+            "neighbor": [
+              135,
+              439
+            ],
+            "base": [
+              401,
+              661
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "cushion_edge",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/cushion_edge.png",
+          "anchors": {
+            "tap": [
+              239,
+              463
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "match_boots",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/match_boots.png",
+          "anchors": {
+            "loop": [
+              60,
+              108
+            ],
+            "far_loop": [
+              161,
+              63
+            ],
+            "studs": [
+              202,
+              286
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "pitch_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/pitch_contact.png",
+          "anchors": {
+            "center": [
+              310,
+              60
+            ]
+          },
+          "method": "local",
+          "w": 620,
+          "h": 120
+        },
+        {
+          "id": "stud_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/stud_contact.png",
+          "anchors": {
+            "base": [
+              177,
+              278
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "rear_row",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/rear_row.png",
+          "anchors": {
+            "left": [
+              138,
+              438
+            ],
+            "right": [
+              423,
+              438
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        }
+      ],
+      "interaction": "F532 overlap wrists above lap. Keep fingers visible."
+    },
+    {
+      "scene_id": "S07",
+      "start_frame": 630,
+      "end_frame_exclusive": 780,
+      "materials": [
+        {
+          "id": "stadium",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/stadium.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "match_grass",
+          "category": "background",
+          "path": "assets/backgrounds/dugout_team_v3/match_grass.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "dugout_shell",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/dugout_shell.png",
+          "anchors": {
+            "frame_origin": [
+              108,
+              192
+            ]
+          },
+          "method": "local",
+          "w": 1296,
+          "h": 2304
+        },
+        {
+          "id": "bucket_pair",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/bucket_pair.png",
+          "anchors": {
+            "seat": [
+              423,
+              439
+            ],
+            "neighbor": [
+              135,
+              439
+            ],
+            "base": [
+              401,
+              661
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "cushion_edge",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/cushion_edge.png",
+          "anchors": {
+            "tap": [
+              239,
+              463
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        },
+        {
+          "id": "match_boots",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/match_boots.png",
+          "anchors": {
+            "loop": [
+              60,
+              108
+            ],
+            "far_loop": [
+              161,
+              63
+            ],
+            "studs": [
+              202,
+              286
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "pitch_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/pitch_contact.png",
+          "anchors": {
+            "center": [
+              310,
+              60
+            ]
+          },
+          "method": "local",
+          "w": 620,
+          "h": 120
+        },
+        {
+          "id": "stud_contact",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/stud_contact.png",
+          "anchors": {
+            "base": [
+              177,
+              278
+            ]
+          },
+          "method": "local",
+          "w": 436,
+          "h": 296
+        },
+        {
+          "id": "rear_row",
+          "category": "prop",
+          "path": "assets/props/dugout_team_v3/rear_row.png",
+          "anchors": {
+            "left": [
+              138,
+              438
+            ],
+            "right": [
+              423,
+              438
+            ]
+          },
+          "method": "local",
+          "w": 590,
+          "h": 674
+        }
+      ],
+      "interaction": "Inner shoe edges meet F699 without overlap."
+    }
+  ],
+  "contact_targets": [
+    {
+      "id": "contact_s01",
+      "category": "interaction",
+      "scenes": [
+        "S01"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S01.mp4",
+      "positions": "F12 crown [518,1432], F18 sock stop [443,1498]",
+      "hands": "Trainer on crown F12. Keep front seam exposed. Seat center [358,1194].",
+      "feet": "Far sole [765,1480], near plant [690,1595], adjust at acting check. F12 crown [518,1432], F18 sock stop [443,1498]",
+      "scale": "1080x1920. Ball diameter 133. Seat pair width 590. Feet 140 long at action plane.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "ball then coach",
+        "ball",
+        "ball",
+        "coach"
+      ],
+      "poses": [
+        [
+          [
+            0,
+            "reach left sock"
+          ]
+        ],
+        [
+          [
+            0,
+            "stop under right sole"
+          ]
+        ],
+        [
+          [
+            0,
+            "sit upright"
+          ],
+          [
+            48,
+            "look down"
+          ]
+        ],
+        [
+          [
+            0,
+            "sit upright"
+          ],
+          [
+            62,
+            "watch coach"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Trainer on crown F12. Keep front seam exposed.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s02",
+      "category": "interaction",
+      "scenes": [
+        "S02"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S02.mp4",
+      "positions": "F96 near loop [75,1138], F114 release. F118–146 slide x53 to x-4. F160 and F176 tap [171,1221].",
+      "hands": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers. Seat center [358,1194].",
+      "feet": "Far sole [765,1480], near plant [690,1595], adjust at acting check. F96 near loop [75,1138], F114 release. F118–146 slide x53 to x-4. F160 and F176 tap [171,1221].",
+      "scale": "1080x1920. Ball diameter 133. Seat pair width 590. Feet 140 long at action plane.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "boot loops",
+        "bench",
+        "boots",
+        "pitch"
+      ],
+      "poses": [
+        [
+          [
+            90,
+            "reach left sock"
+          ],
+          [
+            96,
+            "reach for loops"
+          ]
+        ],
+        [
+          [
+            90,
+            "stop under right sole"
+          ],
+          [
+            118,
+            "slide boots then tap twice"
+          ]
+        ],
+        [
+          [
+            90,
+            "look down"
+          ],
+          [
+            168,
+            "follow boots"
+          ]
+        ],
+        [
+          [
+            90,
+            "watch coach"
+          ],
+          [
+            180,
+            "look out"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "F114 release loops, coach grips F118–146. Keep cushion edge below fingers.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s03",
+      "category": "interaction",
+      "scenes": [
+        "S03"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S03.mp4",
+      "positions": "F222 gaze to [518,1498], F241 lane [655,1498]",
+      "hands": "Ball under right sole throughout. Seat center [358,1194].",
+      "feet": "Far sole [765,1480], near plant [690,1595], adjust at acting check. F222 gaze to [518,1498], F241 lane [655,1498]",
+      "scale": "1080x1920. Ball diameter 133. Seat pair width 590. Feet 140 long at action plane.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "gap",
+        "Saka",
+        "gap"
+      ],
+      "poses": [
+        [
+          [
+            210,
+            "reach for loops"
+          ],
+          [
+            222,
+            "brace left palm"
+          ]
+        ],
+        [
+          [
+            210,
+            "guard ball"
+          ]
+        ],
+        [
+          [
+            210,
+            "follow boots"
+          ],
+          [
+            252,
+            "purse lips"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Ball under right sole throughout.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s04",
+      "category": "interaction",
+      "scenes": [
+        "S04"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S04.mp4",
+      "positions": "F324 point right. F404 heel lifts from [518,1432].",
+      "hands": "Right index clears face F324. Heel lifts F404. Seat center [358,1194].",
+      "feet": "Far sole [765,1480], near plant [690,1595], adjust at acting check. F324 point right. F404 heel lifts from [518,1432].",
+      "scale": "1080x1920. Ball diameter 133. Seat pair width 590. Feet 140 long at action plane.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "past coach then ball",
+        "right touchline",
+        "ball",
+        "empty right"
+      ],
+      "poses": [
+        [
+          [
+            300,
+            "brace left palm"
+          ],
+          [
+            305,
+            "point right"
+          ]
+        ],
+        [
+          [
+            300,
+            "guard ball"
+          ],
+          [
+            354,
+            "pivot on left leg"
+          ]
+        ],
+        [
+          [
+            300,
+            "purse lips"
+          ],
+          [
+            340,
+            "hold gaze low"
+          ]
+        ],
+        [
+          [
+            300,
+            "look out"
+          ],
+          [
+            379,
+            "turn right"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Right index clears face F324. Heel lifts F404.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s05",
+      "category": "interaction",
+      "scenes": [
+        "S05"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S05.mp4",
+      "positions": "F424 clear ball, F437 plant near [690,1595]. F462 touch [452,1498]. F470 center [655,1498]. F482 center [854,1498]. F503 center [1160,1498].",
+      "hands": "Near leg in front of ball, far leg behind. Keep exit open F482–503. Seat center [358,1194].",
+      "feet": "Far sole [765,1480], near plant [690,1595], adjust at acting check. F424 clear ball, F437 plant near [690,1595]. F462 touch [452,1498]. F470 center [655,1498]. F482 center [854,1498]. F503 center [1160,1498].",
+      "scale": "1080x1920. Ball diameter 133. Seat pair width 590. Feet 140 long at action plane.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "winter_matchball": [
+          450,
+          1430,
+          136,
+          136
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "ball lane",
+        "empty pitch"
+      ],
+      "poses": [
+        [
+          [
+            420,
+            "point right"
+          ],
+          [
+            449,
+            "sweep left instep"
+          ]
+        ],
+        [
+          [
+            420,
+            "pivot on left leg"
+          ],
+          [
+            424,
+            "plant wide"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Near leg in front of ball, far leg behind. Keep exit open F482–503.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "winter_matchball",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s06",
+      "category": "interaction",
+      "scenes": [
+        "S06"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S06.mp4",
+      "positions": "F532 wrists meet above lap [337,1100]",
+      "hands": "F532 overlap wrists above lap. Keep fingers visible. Seat center [358,1194]. F553 Saliba raises right hand to mouth near [332,525].",
+      "feet": "Far sole [765,1480], near plant [690,1595], adjust at acting check. F532 wrists meet above lap [337,1100]",
+      "scale": "1080x1920. Ball diameter 133. Seat pair width 590. Feet 140 long at action plane.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "coach",
+        "ground then Saka",
+        "straight ahead",
+        "empty patch"
+      ],
+      "poses": [
+        [
+          [
+            510,
+            "sweep left instep"
+          ],
+          [
+            515,
+            "fold hands"
+          ]
+        ],
+        [
+          [
+            510,
+            "plant wide"
+          ],
+          [
+            545,
+            "look back"
+          ]
+        ],
+        [
+          [
+            510,
+            "hold gaze low"
+          ],
+          [
+            558,
+            "face forward"
+          ]
+        ],
+        [
+          [
+            510,
+            "turn right"
+          ],
+          [
+            553,
+            "cover mouth"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "F532 overlap wrists above lap. Keep fingers visible.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    },
+    {
+      "id": "contact_s07",
+      "category": "interaction",
+      "scenes": [
+        "S07"
+      ],
+      "route": "LOCAL_CREATE",
+      "participants": [
+        "Bukayo Saka",
+        "Mikel Arteta",
+        "Declan Rice",
+        "William Saliba"
+      ],
+      "path": "episodes/both-feet-on-the-floor/renders/contact_S07.mp4",
+      "positions": "F672–699 close inner edges at [740,1564]",
+      "hands": "Inner shoe edges meet F699 without overlap. Seat center [358,1194].",
+      "feet": "Far sole [765,1480], near plant [690,1595], adjust at acting check. F672–699 close inner edges at [740,1564]",
+      "scale": "1080x1920. Ball diameter 133. Seat pair width 590. Feet 140 long at action plane.",
+      "anchors": {
+        "stadium": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "match_grass": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "dugout_shell": [
+          -108,
+          -192,
+          1296,
+          2304
+        ],
+        "bucket_pair": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "cushion_edge": [
+          -65,
+          755,
+          590,
+          674
+        ],
+        "match_boots": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "pitch_contact": [
+          -91,
+          1349,
+          627,
+          110
+        ],
+        "stud_contact": [
+          53,
+          1099,
+          157,
+          107
+        ],
+        "rear_row": [
+          -2,
+          434,
+          466,
+          532
+        ]
+      },
+      "orientation": "Saka left facing right, coach right facing left. Ball rolls clockwise after F462.",
+      "gaze": [
+        "shoes then face",
+        "feet then forward",
+        "shoes",
+        "Saka"
+      ],
+      "poses": [
+        [
+          [
+            630,
+            "fold hands"
+          ],
+          [
+            720,
+            "cheek lifts"
+          ],
+          [
+            741,
+            "break into laughter"
+          ]
+        ],
+        [
+          [
+            630,
+            "look back"
+          ],
+          [
+            642,
+            "inspect stance"
+          ],
+          [
+            672,
+            "close stance"
+          ],
+          [
+            699,
+            "shoes together"
+          ]
+        ],
+        [
+          [
+            630,
+            "face forward"
+          ],
+          [
+            707,
+            "hold shoulders still"
+          ]
+        ],
+        [
+          [
+            630,
+            "cover mouth"
+          ],
+          [
+            744,
+            "small shoulder bounce"
+          ]
+        ]
+      ],
+      "layers": "stadium, turf, shadow, dugout shell, rear seats and witnesses, front seats, front cushion, stud shadow, boots, far foot, yellow ball, near leg. Split hands at grip.",
+      "occlusion": "Inner shoe edges meet F699 without overlap.",
+      "dependencies": [
+        "bukayo_saka",
+        "mikel_arteta",
+        "declan_rice",
+        "william_saliba",
+        "stadium",
+        "match_grass",
+        "dugout_shell",
+        "bucket_pair",
+        "cushion_edge",
+        "match_boots",
+        "pitch_contact",
+        "stud_contact",
+        "rear_row"
+      ]
+    }
+  ]
+}

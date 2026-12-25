@@ -1,0 +1,37 @@
+{
+  "gulp": {
+    "path": "assets/audio/incoming/ronaldo_pele/GULP sound effect.mp3",
+    "sha256": "524514d824251368e40bdf6c2e07b96906e4afe74212601d35b3ec8f87677bf8",
+    "scope": "Creator supplied for private episode, no publication clearance"
+  },
+  "eyes": {
+    "path": "assets/audio/incoming/ronaldo_pele/Blinking Eyes Sound Effect - Free Download (HD).mp3",
+    "sha256": "0193523be9c5d64b95fc1db06fe4de9fa66c62ffb05b12ce4405574e935d3e7f",
+    "scope": "Creator supplied for private episode, no publication clearance"
+  },
+  "huh": {
+    "path": "assets/audio/incoming/ronaldo_pele/Huh! Surprising Sound Effect No Copyright (FREE DOWNLOAD LINK IN DESCRIPTION).mp3",
+    "sha256": "10b1ee0fe95b7e4769929697f644e3b10485454d8b36e2e99db41bcf568d6fbb",
+    "scope": "Creator supplied for private episode, no publication clearance"
+  },
+  "crowd": {
+    "path": "assets/audio/incoming/ronaldo_pele/Iconic audience gasp sound effect.mp3",
+    "sha256": "9b0ecc092205745d0e16ae89e82d63184d6ee08128aa99b0a8e9e2c07173a02c",
+    "scope": "Creator supplied for private episode, no publication clearance"
+  },
+  "chomp": {
+    "path": "assets/audio/incoming/ronaldo_pele/Cartoon Chomp - Sound Effect HD.mp3",
+    "sha256": "efcb303d04568f7e31b7f621d5ddb61e09ad2c2ff76b7971e2aed3e055cecef9",
+    "scope": "Creator supplied for private episode, no publication clearance"
+  },
+  "siu": {
+    "path": "assets/audio/incoming/ronaldo_pele/SIUUU SOUND EFFECT.mp3",
+    "sha256": "b47505fad083f3e8453d3141f3346b833c530b59994cc53a3ed455b6b2c41fa4",
+    "scope": "Creator supplied for private episode, no publication clearance"
+  },
+  "hehe": {
+    "path": "assets/audio/incoming/ronaldo_pele/Hehehehe siuuu - Cristiano Ronaldo sound effect.mp3",
+    "sha256": "570ca97daafd6ecde83ef6496e8e2ff9536b103a1f270924b0efcc5f07df894d",
+    "scope": "User requested newly supplied sound in this private cut. No publication rights assumed."
+  }
+}
